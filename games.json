@@ -2031,6 +2031,15 @@
       "readme": "Build by day and defend by night in a realistic 3D wilderness, where quiet wooden neighbors keep moving your walls",
       "added": "2026-12-26",
       "size": 89697759
+    },
+    {
+      "id": "domes-of-coral",
+      "name": "DOMES",
+      "title": "Domes of Coral",
+      "path": "../JORJ1989F08/games/domes-of-coral/index.html",
+      "readme": "Guard seven glass domes on a glowing reef with three snail-shell guns as trawlers pass lower each time; a lost dome goes dark until you light it again: five 4K places, ten bosses, endless, boss rush, score attack and two players.",
+      "added": "2026-12-26",
+      "size": 79105695
     }
   ]
 }

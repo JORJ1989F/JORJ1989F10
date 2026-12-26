@@ -25194,6 +25194,83 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Story, world, models, textures, sounds and music were made for this game. Voices are synthetic, made with Kokoro-82M (Apache License 2.0). Kalam and Nunito Sans are under the SIL Open Font License 1.1. 3D graphics by three.js (MIT).",
    "readme": "Build by day and defend by night in a realistic 3D wilderness, where quiet wooden neighbors keep moving your walls"
+  },
+  {
+   "id": "domes-of-coral",
+   "title": "Domes of Coral",
+   "path": "../../JORJ1989F08/games/domes-of-coral/index.html",
+   "manual": "manuals/books/domes-of-coral.txt",
+   "tagline": "Three guns, seven glass domes and a fleet of trawlers. Every light you lose stays dark until you win it back.",
+   "kind": "game",
+   "added": "2026-12-26",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Shooter",
+    "Arcade",
+    "3D",
+    "Plush",
+    "Boss Fights"
+   ],
+   "controls": [
+    [
+     "Left gun",
+     "X",
+     "J"
+    ],
+    [
+     "Center gun",
+     "Y",
+     "K"
+    ],
+    [
+     "Right gun",
+     "B",
+     "L"
+    ],
+    [
+     "Lean the lines",
+     "Left stick",
+     "A D"
+    ],
+    [
+     "Aim and fire",
+     "Right stick, RT",
+     "Mouse"
+    ],
+    [
+     "Call the whale",
+     "A",
+     "Space"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../../JORJ1989F08/games/domes-of-coral/art/cover.jpg",
+   "hero": "../../JORJ1989F08/games/domes-of-coral/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F08/games/domes-of-coral/art/shot1.jpg",
+     "The Marrowbone swings its anchor"
+    ],
+    [
+     "../../JORJ1989F08/games/domes-of-coral/art/shot2.jpg",
+     "The Reactor Dome beats, and the domes answer"
+    ],
+    [
+     "../../JORJ1989F08/games/domes-of-coral/art/shot3.jpg",
+     "Something large answers the whale call"
+    ],
+    [
+     "../../JORJ1989F08/games/domes-of-coral/art/shot4.jpg",
+     "Dot has news"
+    ]
+   ]
   }
  ]
 }
