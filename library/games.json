@@ -14843,7 +14843,7 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "readme": "A cozy farming story made of felt and thread",
-   "remadeAs": "plush-valley-4k"
+   "remadeAs": "plush-valley-beta"
   },
   {
    "id": "plush-valley-4k",
@@ -14945,6 +14945,172 @@
     "Flower meadows, falling leaves, butterflies and fireflies",
     "Caves lit by glowing crystals and mushrooms",
     "Loading pages on a real-looking sewing table, with every place name stitched by hand",
+    "Five-chapter story and 12 other ways to play",
+    "12 festival and party games",
+    "1 to 4 players on one screen",
+    "Three cameras",
+    "720p to 4K, set by hand or by itself"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "WASD or arrows"
+    ],
+    [
+     "Use a tool",
+     "A",
+     "Space or Z"
+    ],
+    [
+     "Talk, open, pick up",
+     "A",
+     "E or Enter"
+    ],
+    [
+     "Eat",
+     "X",
+     "F"
+    ],
+    [
+     "Change tool",
+     "LB / RB",
+     "Q / R or 1 to 0"
+    ],
+    [
+     "Run",
+     "LT",
+     "Shift"
+    ],
+    [
+     "Bag, craft, map",
+     "Y",
+     "Tab"
+    ],
+    [
+     "Change the camera",
+     "",
+     "B"
+    ],
+    [
+     "Closer or further",
+     "",
+     "V"
+    ],
+    [
+     "What should I do?",
+     "",
+     "H"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The plush cast, animals, buildings, furniture and items are modelled in code; music and sound are made in code. Photographed surfaces and some plants and rocks are from Poly Haven and ambientCG (CC0), and some leaves are from EZ-Tree (MIT). 3D by three.js (MIT). Lettering: Gluten, Nunito and Barlow Semi Condensed, under the SIL Open Font License.",
+   "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D",
+   "remadeAs": "plush-valley-beta"
+  },
+  {
+   "id": "plush-valley-beta",
+   "title": "Plush Valley Beta",
+   "path": "../../JORJ1989F10/games/plush-valley-beta/index.html",
+   "manual": "manuals/books/plush-valley-beta.txt",
+   "tagline": "The felt-and-thread farm, relit: drifting clouds, a light for every place, Quick to 4K Ultra.",
+   "kind": "game",
+   "categories": [
+    "Life sims"
+   ],
+   "tags": [
+    "Farming",
+    "Cozy",
+    "3D",
+    "Plush",
+    "Realistic"
+   ],
+   "keywords": [
+    "realistic",
+    "remaster",
+    "3d",
+    "farming",
+    "cozy",
+    "felt",
+    "plush",
+    "animals",
+    "crops",
+    "fishing",
+    "festivals",
+    "co-op",
+    "local multiplayer",
+    "story"
+   ],
+   "genres": [
+    "Farming",
+    "Cozy"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F10/games/plush-valley-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#7a4a8c",
+    "ink": "#fff4df",
+    "font": "../../JORJ1989F10/games/plush-valley-beta/fonts/gluten-800.woff2",
+    "size": 0.81
+   },
+   "hero": "../../JORJ1989F10/games/plush-valley-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F10/games/plush-valley-beta/art/shot1.jpg",
+     "A spring morning on Patchwork Farm"
+    ],
+    [
+     "../../JORJ1989F10/games/plush-valley-beta/art/shot2.jpg",
+     "The village square and the Great Quilt"
+    ],
+    [
+     "../../JORJ1989F10/games/plush-valley-beta/art/shot3.jpg",
+     "Summer evening by the lake"
+    ],
+    [
+     "../../JORJ1989F10/games/plush-valley-beta/art/shot4.jpg",
+     "Juniper's Bakery"
+    ],
+    [
+     "../../JORJ1989F10/games/plush-valley-beta/art/shot5.jpg",
+     "A snowy noon in Stitchwick"
+    ],
+    [
+     "../../JORJ1989F10/games/plush-valley-beta/art/shot6.jpg",
+     "Summer Splash Day"
+    ],
+    [
+     "../../JORJ1989F10/games/plush-valley-beta/art/shot7.jpg",
+     "Glowing crystals in Thimble Cave"
+    ],
+    [
+     "../../JORJ1989F10/games/plush-valley-beta/art/shot8.jpg",
+     "Fireflies over the Wooly Wilds"
+    ],
+    [
+     "../../JORJ1989F10/games/plush-valley-beta/art/shot9.jpg",
+     "Pick how finely it is sewn"
+    ]
+   ],
+   "about": [
+    "This is the whole of Plush Valley again, with its light rebuilt. The farm wakes up bright and green, the village square glows like warm stone, sun comes down in shafts through the wilds, and every depth of the cave has a color of its own. Clouds drift over the fields, shadows are crisp at the paws and soft at the treetops, and trees and roofs turn see-through when you walk behind them.",
+    "Before it loads you pick one of five cloth samples, from Quick for phones to 4K Ultra for big screens. The story, villagers, festivals and music are the ones you know. Farms from the Remastered game come along the first time, and the old saves stay as they were."
+   ],
+   "features": [
+    "A light plan for every map, room and cave depth",
+    "Cloud shadows, soft sun shadows and clear water",
+    "Five graphics levels, picked before anything large downloads",
+    "Four seasons with rain, snow, fog, storms and nightfall",
     "Five-chapter story and 12 other ways to play",
     "12 festival and party games",
     "1 to 4 players on one screen",
@@ -15282,175 +15448,6 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. The toys, cloth, cabin, sounds and words were made for this game. Snow and one rock from Poly Haven and ambientCG (CC0), leaf shapes and two rocks from EZ-Tree (MIT), sleeves from MakeHuman data (CC0). 3D graphics by three.js (MIT). Lettering: Bagel Fat One, Barlow and Kalam (SIL Open Font License).",
    "readme": "Green Hill sewn again from cloth: the same frightening survival game in two huge quilted valleys, where everyone is a stuffed animal. Hunt, fish, craft, build and mind the hill people."
-  },
-  {
-   "id": "plush-valley-beta",
-   "title": "Plush Valley Beta",
-   "path": "../../JORJ1989F25/games/plush-valley-beta/index.html",
-   "manual": "manuals/books/plush-valley-beta.txt",
-   "tagline": "The felt-and-thread farm, relit from morning to midnight.",
-   "kind": "game",
-   "categories": [
-    "Life sims"
-   ],
-   "tags": [
-    "Farming",
-    "Cozy",
-    "3D",
-    "Plush",
-    "Realistic"
-   ],
-   "keywords": [
-    "realistic",
-    "remaster",
-    "3d",
-    "farming",
-    "cozy",
-    "felt",
-    "plush",
-    "animals",
-    "crops",
-    "fishing",
-    "festivals",
-    "co-op",
-    "local multiplayer",
-    "story",
-    "beta"
-   ],
-   "genres": [
-    "Farming",
-    "Cozy"
-   ],
-   "version": "0.9",
-   "added": "2026-12-26",
-   "input": [
-    "Keyboard",
-    "Controller",
-    "Touch"
-   ],
-   "cover": "../../JORJ1989F25/games/plush-valley-beta/art/cover.jpg",
-   "spine": {
-    "bg": "#4f7a3a",
-    "ink": "#fff4df",
-    "font": "../../JORJ1989F07/games/plush-valley-4k/fonts/gluten-800.woff2",
-    "size": 0.81
-   },
-   "hero": "../../JORJ1989F25/games/plush-valley-beta/art/hero.jpg",
-   "shots": [
-    [
-     "../../JORJ1989F25/games/plush-valley-beta/art/shot1.jpg",
-     "A spring morning on Patchwork Farm"
-    ],
-    [
-     "../../JORJ1989F25/games/plush-valley-beta/art/shot2.jpg",
-     "The village square and the Great Quilt"
-    ],
-    [
-     "../../JORJ1989F25/games/plush-valley-beta/art/shot3.jpg",
-     "Summer evening by the lake"
-    ],
-    [
-     "../../JORJ1989F25/games/plush-valley-beta/art/shot4.jpg",
-     "Juniper's Bakery"
-    ],
-    [
-     "../../JORJ1989F25/games/plush-valley-beta/art/shot5.jpg",
-     "A snowy evening in Stitchwick"
-    ],
-    [
-     "../../JORJ1989F25/games/plush-valley-beta/art/shot6.jpg",
-     "Summer Splash Day"
-    ],
-    [
-     "../../JORJ1989F25/games/plush-valley-beta/art/shot7.jpg",
-     "Glowing crystals in Thimble Cave"
-    ],
-    [
-     "../../JORJ1989F25/games/plush-valley-beta/art/shot8.jpg",
-     "Fireflies over the Wooly Wilds"
-    ],
-    [
-     "../../JORJ1989F25/games/plush-valley-beta/art/shot9.jpg",
-     "Each place is sewn in the hoop while it loads"
-    ]
-   ],
-   "about": [
-    "This is Plush Valley with its whole picture rebuilt. The plushies have real fur, the grass bends as you walk through it, and sunbeams slant through the trees. The lake is clear to the bottom and mirrors the shore, and fireflies come out after dark. Every map is new: the farm, the village, the wilds, the cave, eight shops, the barns and the greenhouse.",
-    "In this beta every place has its own light, clouds drift over the fields, shadows are softer, and you pick how finely it is sewn, from Quick to 4K Ultra.",
-    "The story, villagers, festivals, music and sounds are the ones you know. Farms from the original come along the first time you open it, and after that the two keep separate saves."
-   ],
-   "features": [
-    "New light for every place, morning to midnight",
-    "Every map, character, building, crop and item in 3D",
-    "Four seasons with rain, snow, fog, storms and nightfall",
-    "Flower meadows, falling leaves, butterflies and fireflies",
-    "Caves lit by glowing crystals and mushrooms",
-    "Loading pages on a real-looking sewing table, with every place name stitched by hand",
-    "Five-chapter story and 12 other ways to play",
-    "12 festival and party games",
-    "1 to 4 players on one screen",
-    "Three cameras",
-    "720p to 4K, set by hand or by itself"
-   ],
-   "controls": [
-    [
-     "Move",
-     "Left stick",
-     "WASD or arrows"
-    ],
-    [
-     "Use a tool",
-     "A",
-     "Space or Z"
-    ],
-    [
-     "Talk, open, pick up",
-     "A",
-     "E or Enter"
-    ],
-    [
-     "Eat",
-     "X",
-     "F"
-    ],
-    [
-     "Change tool",
-     "LB / RB",
-     "Q / R or 1 to 0"
-    ],
-    [
-     "Run",
-     "LT",
-     "Shift"
-    ],
-    [
-     "Bag, craft, map",
-     "Y",
-     "Tab"
-    ],
-    [
-     "Change the camera",
-     "",
-     "B"
-    ],
-    [
-     "Closer or further",
-     "",
-     "V"
-    ],
-    [
-     "What should I do?",
-     "",
-     "H"
-    ],
-    [
-     "Pause",
-     "Start",
-     "Esc"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr. The plush cast, animals, buildings, furniture and items are modelled in code; music and sound are made in code. Photographed surfaces and some plants and rocks are from Poly Haven and ambientCG (CC0), and some leaves are from EZ-Tree (MIT). 3D by three.js (MIT). Lettering: Gluten, Nunito and Barlow Semi Condensed, under the SIL Open Font License.",
-   "readme": "The cozy farming story relit, with a graphics chooser from Quick to 4K Ultra"
   },
   {
    "id": "plush-voltage",

@@ -1,10 +1,10 @@
-logo PLUSH / VALLEY // Remastered Beta
-code plushv4kb
+logo PLUSH / VALLEY / BETA
+code plushvb
 band #d8544f
 frame #6f9a52
 deep #2c4a2a
 icon needle
-save The game saves when you go to bed, in this browser, apart from the original Plush Valley. Settings can save every farm to a file, so you can carry them to another computer.
+save The game saves when you go to bed, in this browser, apart from the older Plush Valleys. Settings can save every farm to a file, so you can carry them to another computer.
 = story Everyone Was Made of Felt
 In the sleepy valley of Stitchwick, everyone is made of felt, fluff and good intentions. In the middle of the village square hangs the Great Quilt, and as long as it is bright, so is the valley.
 It is not bright now. The Heart Spool is unraveling, and the colours are leaking out of the quilt, one patch at a time.
@@ -12,11 +12,25 @@ You have just inherited Patchwork Farm. It has weeds. It has rocks. It has poten
 " "Grow, mend, befriend,"
 " says Granny Thimble.
 " "And maybe we can save it."
+= what What Beta Means
+This is the whole game, story and all. What is new is how it looks and what you can set.
++ sun Light: The farm, the village, the wilds, every room and every depth of the cave has a light of its own.
++ cloud Clouds: Their shade drifts over the fields on a fine day.
++ needle Samples: Five pieces of cloth on the sewing table let you pick how finely the valley is sewn before it loads.
+$ Farms from the Remastered game come along the first time you open the Beta in the same browser. If there are none, it looks for farms from the first game. The old saves stay as they were.
 = quest Mend the Great Quilt
 fig 1 right
 The story has five chapters. Each one gives you a short list of jobs: clear land, grow things, cook, make friends. Finish the list and a golden star appears. Walk to it to begin the chapter's big event.
 Every event you win puts one patch of colour back in the quilt.
 $ There is no hurry. Nothing on the farm can hurt you, and every season comes round again.
+# Before It Loads
+| Sample | Good for |
+| Quick | Any phone, tablet or older laptop. Opens fastest |
+| Medium | Most laptops and newer tablets |
+| High | Computers with a graphics card |
+| 4K Ultra | Strong gaming computers and 4K screens |
+| Auto | When you are not sure |
+The ribbon marks the one that suits your screen. **Don't ask again** remembers your choice.
 # Your First Morning
 Choose **Story Mode**, or **Quick Start** if you would like to be planting within a minute.
 - Take the hoe, face some grass and till it.
@@ -55,7 +69,7 @@ Fifteen neighbours live in Stitchwick, and each keeps their own hours. Walk in w
 Give people things they like and their hearts fill up. Good friends have stories to tell you.
 # Under the Wooly Wilds
 fig 6
-Thimble Cave goes down and down. Swing the pickaxe at rocks for stone and ore. The dust bunnies are only bouncy. Ladders lead deeper, and the lift remembers how far you have been. The crystals and mushrooms glow, so the dark is never very dark.
+Thimble Cave goes down and down. Swing the pickaxe at rocks for stone and ore. The dust bunnies are only bouncy. Ladders lead deeper, and the lift remembers how far you have been. The light changes every two floors, from amber near the top to a cold white blue at the bottom.
 # Four Seasons, Four Festivals
 | Day 14 of | Festival |
 | Spring | Seed Swap: catch the right colour |
@@ -72,13 +86,9 @@ fig 5
 | Hot Potato, Food Fight | Party games, with bots if you are short of friends |
 | Daily Farm | The same two days for everybody |
 | Practice Playground | Anything you like, free |
-# How Sharp Is Your Screen?
-**3D resolution** in Settings can be 720p, 1080p, 1440p or 4K. Automatic uses the size of your own screen, and steps down by itself if the computer cannot keep up.
-**3D detail** changes how much grass, shadow and fur is drawn. It restarts the game, and your farm is saved first.
-$ Do you have a farm in the original Plush Valley? The first time you open the Remastered edition in the same browser, it copies your farms across. After that the two are separate.
 ## Hints from the crier
 - Rain waters everything. Use the day to go fishing.
-- If a tree is in the way, it turns see-through as you walk behind it.
+- If a tree or a roof is in the way, it turns see-through as you walk behind it.
 - Someone's favourite present is worth ten ordinary ones.
 - Stay up on a warm night. The fireflies come out over the meadows.
 - The Sleeping Giant snores. That is normal.

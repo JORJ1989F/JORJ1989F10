@@ -1089,7 +1089,7 @@
       "readme": "A cozy farming story made of felt and thread",
       "added": "2026-12-25",
       "size": 1329788,
-      "remadeAs": "plush-valley-4k"
+      "remadeAs": "plush-valley-beta"
     },
     {
       "id": "plush-valley-4k",
@@ -1099,7 +1099,17 @@
       "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D",
       "added": "2026-12-25",
       "size": 38071058,
-      "was": "PLUSH4K"
+      "was": "PLUSH4K",
+      "remadeAs": "plush-valley-beta"
+    },
+    {
+      "id": "plush-valley-beta",
+      "name": "PLUSHB",
+      "title": "Plush Valley Beta",
+      "path": "../JORJ1989F10/games/plush-valley-beta/index.html",
+      "readme": "The cozy farming story, relit from morning to midnight: drifting clouds, a light for every place, and five levels from Quick to 4K Ultra",
+      "added": "2026-12-26",
+      "size": 42715138
     },
     {
       "id": "plush-hill-beta",
@@ -1109,15 +1119,6 @@
       "readme": "Green Hill sewn again from cloth: the same frightening survival game in two huge quilted valleys, where everyone is a stuffed animal. Hunt, fish, craft, build and mind the hill people.",
       "added": "2026-12-26",
       "size": 47664138
-    },
-    {
-      "id": "plush-valley-beta",
-      "name": "PLUSHB",
-      "title": "Plush Valley Beta",
-      "path": "../JORJ1989F25/games/plush-valley-beta/index.html",
-      "readme": "The cozy farming story relit, with a graphics chooser from Quick to 4K Ultra",
-      "added": "2026-12-26",
-      "size": 43332392
     },
     {
       "id": "plush-voltage",
