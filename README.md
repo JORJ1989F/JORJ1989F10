@@ -1,0 +1,23 @@
+# J@ck's Projects: the finished library
+
+Every game and app, in three views:
+
+- **Arcade**: a 3D hall with a machine for every game and a desk for every app. Walk up and play. The site opens here.
+- **Steam**: banners, screenshots and a list down the side.
+- **Shelf**: every one as a box on a shelf.
+
+Each game and app has five tags, such as RPG, RTS, Rally Racing, Wrestling, 3D, 2D or Pixel Art. Click a tag to see everything else that has it. In the arcade, a glowing marker floats over each matching machine.
+
+## Turn the site on
+
+1. Open **Settings**, then **Pages** in this repository.
+2. Under **Branch**, choose **main** and **/ (root)**, then **Save**.
+3. After a few minutes it is at https://jorj1989f.github.io/JORJ1989F10/
+
+## Where the games are
+
+The games themselves stay in [JORJ1989F/JORJ1989F](https://github.com/JORJ1989F/JORJ1989F), because together they are about 5 GB and a GitHub site should stay under 1 GB. This site opens them from there, so keep that repository and its site switched on. Games added there show up here by themselves, and saves, favorites and play time are shared between the two.
+
+`python3 make.py ../JORJ1989F` refreshes the look of the library from a copy of that repository.
+
+Produced by Jack Orville Rose Jr
