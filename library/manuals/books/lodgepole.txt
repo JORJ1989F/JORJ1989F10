@@ -17,10 +17,18 @@ Lay in wood, food and warm clothes while the days are long. Keep the stove lit a
 There is a journal in your pack with a short list of what to do next. Nobody will hurry you through it except the weather.
 $ New to this? Start in summer, on Gentle. Winter is the hard way in.
 # Before You Start
-+ snow Start in: Any of the four seasons. Each one lasts three, four, six or ten days, as you like.
++ snow Start in: Any of the four seasons.
++ sun How long: Sixteen days, forty days, four months, six months, or a full year of 365 days. The story fits inside one year, whatever you choose.
 + heart How hard: Gentle, Honest or Brutal. It changes how fast you tire, hunger and bleed.
 + map Free roam: No hunger and no danger. Set the season, the hour and the weather, and go for a walk.
 + gears Settings: Picture size up to 4K, detail, mouse speed and how long a day takes.
+# A Year of It
+Every month brings something of its own, and one thing that wants doing. Look in the journal.
+After the first few days you can **let the days go by**. It is on the bed. Say how long, and what you will mostly do: wood, fish and hunt, garden, or mend and rest. You eat what is on the shelf and you burn what is in the pile.
+- If you run out of either one, you will wake up knowing it.
+- If something happens, you will be told.
+- Watch for the second week of January.
+$ Twelve days of food and sixty pieces of wood is a good way to meet the snow.
 # Hands and Feet
 controls
 & Do what the prompt says: Two prompts can show at once. The second one has its own button.
