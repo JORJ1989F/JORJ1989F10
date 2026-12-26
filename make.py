@@ -46,4 +46,9 @@ s = (out / 'manuals/index.html').read_text(encoding='utf8'); i = s.index('<scrip
   };
 })();
 ''' % SITE, encoding='utf8')
+# Lodgepole has a repo of its own
+for p in [here / 'games.json', *out.rglob('*'), *(here / 'dos').rglob('*')]:
+    if p.is_file() and p.suffix in ('.json', '.js', '.html', '.css'):
+        s = p.read_text(encoding='utf8'); t = s.replace('JORJ1989F03/games/lodgepole', 'JORJ1989F11/games/lodgepole')
+        if t != s: p.write_text(t, encoding='utf8')
 print('library and DOS copied from', src.parent)

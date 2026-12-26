@@ -9675,7 +9675,7 @@
   {
    "id": "lodgepole",
    "title": "Lodgepole",
-   "path": "../../JORJ1989F03/games/lodgepole/index.html",
+   "path": "../../JORJ1989F11/games/lodgepole/index.html",
    "manual": "manuals/books/lodgepole.txt",
    "exit": "own",
    "tagline": "One winter, one dog, ten feet by ten.",
@@ -9744,61 +9744,61 @@
     "Controller",
     "Touch"
    ],
-   "cover": "../../JORJ1989F03/games/lodgepole/art/cover.jpg",
+   "cover": "../../JORJ1989F11/games/lodgepole/art/cover.jpg",
    "spine": {
     "bg": "#2d4633",
     "ink": "#f2f1e8",
-    "font": "../../JORJ1989F03/games/lodgepole/fonts/barlow-condensed-latin-700-normal.woff2",
+    "font": "../../JORJ1989F11/games/lodgepole/fonts/barlow-condensed-latin-700-normal.woff2",
     "size": 1.2
    },
-   "hero": "../../JORJ1989F03/games/lodgepole/art/hero.jpg",
+   "hero": "../../JORJ1989F11/games/lodgepole/art/hero.jpg",
    "shots": [
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot1.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot1.jpg",
      "Tick, who thinks this was all his idea"
     ],
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot2.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot2.jpg",
      "Ten feet by ten, with a lake"
     ],
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot3.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot3.jpg",
      "Supper over the fire, and the rest of it drying"
     ],
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot4.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot4.jpg",
      "The stove lit and nowhere to be"
     ],
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot5.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot5.jpg",
      "The aspens go yellow all at once"
     ],
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot6.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot6.jpg",
      "Wolves come in the dark"
     ],
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot7.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot7.jpg",
      "The first clear morning after the snow"
     ],
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot8.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot8.jpg",
      "He has your line and the whole lake"
     ],
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot9.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot9.jpg",
      "Seven logs, seven points, and a gate"
     ],
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot10.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot10.jpg",
      "Somebody took a few of the boards"
     ],
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot11.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot11.jpg",
      "Harrow. Go in the daytime"
     ],
     [
-     "../../JORJ1989F03/games/lodgepole/art/shot12.jpg",
+     "../../JORJ1989F11/games/lodgepole/art/shot12.jpg",
      "Two and a half hours of light"
     ]
    ],
