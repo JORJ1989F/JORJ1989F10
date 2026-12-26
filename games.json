@@ -2040,6 +2040,15 @@
       "readme": "Guard seven glass domes on a glowing reef with three snail-shell guns as trawlers pass lower each time; a lost dome goes dark until you light it again: five 4K places, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-26",
       "size": 79105695
+    },
+    {
+      "id": "windmill-isles",
+      "name": "WINDMILL",
+      "title": "Windmill Isles",
+      "path": "../JORJ1989F03/games/windmill-isles/index.html",
+      "readme": "Survival and building with beasts who choose to work beside you, on one island with five lands",
+      "added": "2026-12-26",
+      "size": 5388493
     }
   ]
 }

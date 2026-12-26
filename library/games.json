@@ -25271,6 +25271,128 @@
      "Dot has news"
     ]
    ]
+  },
+  {
+   "id": "windmill-isles",
+   "title": "Windmill Isles",
+   "path": "../../JORJ1989F03/games/windmill-isles/index.html",
+   "manual": "manuals/books/windmill-isles.txt",
+   "tagline": "Wash ashore with nothing, earn the trust of real-looking beasts, and let them help you raise a windmill town.",
+   "kind": "game",
+   "categories": [
+    "Walking and exploring"
+   ],
+   "tags": [
+    "Survival",
+    "Crafting",
+    "3D",
+    "Animals",
+    "Exploration"
+   ],
+   "keywords": [
+    "survival",
+    "crafting",
+    "building",
+    "creatures",
+    "farming",
+    "windmill",
+    "island",
+    "open world",
+    "peaceful",
+    "offline"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F03/games/windmill-isles/art/cover.jpg",
+   "spine": {
+    "bg": "#14284b",
+    "ink": "#8ccbea",
+    "size": 1.1
+   },
+   "hero": "../../JORJ1989F03/games/windmill-isles/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F03/games/windmill-isles/art/shot1.jpg",
+     "Windmill Beach, where the boat broke up"
+    ],
+    [
+     "../../JORJ1989F03/games/windmill-isles/art/shot2.jpg",
+     "A storm over the town"
+    ],
+    [
+     "../../JORJ1989F03/games/windmill-isles/art/shot3.jpg",
+     "The Tea Hills in the morning"
+    ],
+    [
+     "../../JORJ1989F03/games/windmill-isles/art/shot4.jpg",
+     "Noon House in the Salt Desert"
+    ]
+   ],
+   "about": [
+    "Beasts are never caught here. Bring one its favorite food, walk softly, and offer it a harness tag. Then it takes jobs from the board: chopping, digging, farming, hauling, milling and standing guard.",
+    "Five lands ring a volcano, each with its own weather, danger and secret. Build for the storms, dress for the frost, and find out why the last settlers left."
+   ],
+   "features": [
+    "135 kinds of beast",
+    "Five lands and one ending",
+    "Snap building with walls, roofs and real shelter",
+    "Peaceful and creative worlds",
+    "Works offline"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Attack or fire",
+     "RT",
+     "Left click"
+    ],
+    [
+     "Aim",
+     "LT",
+     "Right click"
+    ],
+    [
+     "Interact",
+     "Y",
+     "E"
+    ],
+    [
+     "Call your beast",
+     "RB",
+     "Q"
+    ],
+    [
+     "Dodge",
+     "B",
+     "Shift"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Models, textures, music and sound are original and made in code. 3D drawing uses three.js (MIT). Chakra Petch and Exo 2 are under the SIL Open Font License 1.1.",
+   "readme": "Survival and building with beasts who choose to work beside you, on one island with five lands"
   }
  ]
 }
