@@ -2,7 +2,7 @@
 //  warm   the first time a scene is drawn, every shader needed for what the camera sees is started at once, so the graphics driver builds them side by side instead of one after another
 //  quiet  shader logs are not read back (each read makes the page wait for the graphics card)
 //  power  asks a laptop for its faster graphics chip
-export function patchThree(s){const did=[];if(/\/\*sp:warm\*\/|\.__sp=1/.test(s))return{s,did};
+export function patchThree(s){const did=[];if(/\/\*sp:warm\*\/|\.__sp=1/.test(s)){s=patchOnce(s,did);return{s,did}}
  const at=s.indexOf('WebGLRenderer.render: camera is not');
  if(at>0){const rx=/this\.render\s*=\s*function\s*\(\s*([\w$]+)\s*,\s*([\w$]+)\s*(?:,[^)]*)?\)\s*\{/g;let m,last=null;const from=Math.max(0,at-3000);rx.lastIndex=from;while((m=rx.exec(s))&&m.index<at)last=m;
   if(last&&/this\.compileAsync\s*=\s*(?:async )?function/.test(s)){const[a,b]=[last[1],last[2]],p=last.index+last[0].length;
@@ -12,7 +12,12 @@ export function patchThree(s){const did=[];if(/\/\*sp:warm\*\/|\.__sp=1/.test(s)
  s=s.replace(/!1\s*===\s*([\w$]+)\.getShaderParameter\(\s*([\w$]+)\s*,\s*35713\s*\)\s*&&\s*console\.error/g,(m)=>{did.push('quiet');return '!1&&console.error'});
  s=s.replace(/checkShaderErrors(\s*):(\s*)(!0|true)/g,(m,x,y)=>{did.push('quiet');return `checkShaderErrors${x}:${y}${m.endsWith('true')?'false':'!1'}`});
  s=s.replace(/(powerPreference\s*:\s*[\w$]+\s*=\s*)(["'`])default\2/g,(m,x,q)=>{did.push('power');return x+q+'high-performance'+q});
+ s=patchOnce(s,did);
  return{s,did}}
+//  once   a game that builds its shaders ahead of time used to build them for the screen, although it draws into a picture first, so every one was built twice.
+//         On pages that say so (window.__spTarget) they are built for the picture straight away
+export function patchOnce(s,did){if(s.includes('sp:once')||s.includes('.__spTarget'))return s;const at=s.indexOf('WebGLRenderer.render: camera is not');if(at<0)return s;
+ return s.replace(/(this\.compile\s*=\s*function\s*\(\s*([\w$]+)\s*,\s*([\w$]+)\s*,\s*([\w$]+)\s*=\s*null\s*\)\s*\{)/,(m,h,a,b,c)=>{did.push('once');return h+`/*sp:once*/if(globalThis.__spTarget&&this.getRenderTarget()===null){const g=this.getRenderTarget;this.getRenderTarget=()=>({isXRRenderTarget:!1,isWebGLRenderTarget:!0,textures:[],texture:{}});try{return this.compile(${a},${b},${c})}finally{this.getRenderTarget=g}}`})}
 //  decode pictures become graphics-card textures without stopping the page: the browser unpacks them on other processor cores first
 const HELP=`
 /*sp:tex2*/var __spN=0,__spOk=typeof createImageBitmap==="function"&&typeof navigator!=="undefined"&&/Chrome\\//.test(navigator.userAgent);
