@@ -1066,6 +1066,168 @@
    "credits": "Produced by Jack Orville Rose Jr. Real roads © OpenStreetMap contributors, under the Open Database License. 3D graphics by three.js (MIT). Some vehicles by Kenney, KayKit, Quaternius, Cesium and others, listed in games/apex-rally/models/CREDITS.txt. Film looks from Lemo-Opuscar by Lemomo."
   },
   {
+   "id": "apex-rally-beta",
+   "title": "Apex Rally Beta",
+   "path": "../../JORJ1989F21/games/apex-rally-beta/index.html",
+   "manual": "manuals/books/apex-rally-beta.txt",
+   "tagline": "Twenty-five rallies, eleven rivals and 135 vehicles, remade with photographed ground, new woods and a landmark at every rally.",
+   "kind": "game",
+   "categories": [
+    "Racing"
+   ],
+   "tags": [
+    "Rally Racing",
+    "Racing",
+    "3D",
+    "Cars",
+    "Championship"
+   ],
+   "keywords": [
+    "beta",
+    "remaster",
+    "4k",
+    "realistic",
+    "rally",
+    "cars",
+    "co-driver",
+    "championship",
+    "snow",
+    "gravel",
+    "tarmac",
+    "driving",
+    "replays",
+    "photo mode",
+    "real roads",
+    "West Virginia"
+   ],
+   "genres": [
+    "Racing",
+    "Rally"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Controller",
+    "Keyboard",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F21/games/apex-rally-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#17181a",
+    "ink": "#ff5a1f",
+    "font": "../../JORJ1989F21/games/apex-rally-beta/fonts/barlow-condensed-latin-700-normal.woff2",
+    "size": 1.2
+   },
+   "hero": "../../JORJ1989F21/games/apex-rally-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F21/games/apex-rally-beta/art/shot1.jpg",
+     "Dust and a low sun in Finland"
+    ],
+    [
+     "../../JORJ1989F21/games/apex-rally-beta/art/shot2.jpg",
+     "The village above the Monte Carlo road"
+    ],
+    [
+     "../../JORJ1989F21/games/apex-rally-beta/art/shot3.jpg",
+     "Pace notes, clock and map on a tarmac stage in Japan"
+    ],
+    [
+     "../../JORJ1989F21/games/apex-rally-beta/art/shot4.jpg",
+     "Balloons and baobabs in Kenya"
+    ],
+    [
+     "../../JORJ1989F21/games/apex-rally-beta/art/shot5.jpg",
+     "Snow and the ice hall in Sweden"
+    ],
+    [
+     "../../JORJ1989F21/games/apex-rally-beta/art/shot6.jpg",
+     "Black sand and the glaciers of Iceland"
+    ]
+   ],
+   "about": [
+    "Drive special stages in ten rallies, from Monte Carlo's mountain tarmac to Kenya's red gravel, plus real roads from fifteen more maps. A co-driver reads the road ahead.",
+    "Eleven rivals set times on every stage. Run a season of four or eight rallies, scored on points, and pick it up again whenever you like.",
+    "The Beta is the same game with a new look: photographed ground, road and rock, new trees and grass, a light plan and a landmark for every rally, and new menus made like a rally road book. The driving, the stages, the times and the 135 vehicles are the original ones.",
+    "It asks how good the graphics should be before it downloads anything large. Quick is about 3 MB and suits phones and older laptops. Best times, ghosts and the season are copied over from Apex Rally on the first start, and its own save stays as it is."
+   ],
+   "features": [
+    "Championship and rivals",
+    "135 vehicles",
+    "25 rallies and road maps",
+    "A landmark at every rally",
+    "325 camera views",
+    "Ghosts, replays and photo mode",
+    "Snow, storms, fog and night",
+    "Every button and key can be moved",
+    "High visibility and colour-vision settings",
+    "Quick to 4K Ultra"
+   ],
+   "controls": [
+    [
+     "Steer",
+     "Left stick",
+     "A / D"
+    ],
+    [
+     "Throttle",
+     "RT",
+     "W"
+    ],
+    [
+     "Brake, reverse",
+     "LT",
+     "S"
+    ],
+    [
+     "Handbrake",
+     "B",
+     "Space"
+    ],
+    [
+     "Next, previous view",
+     "D-pad up, down",
+     "V, Shift+V"
+    ],
+    [
+     "Default view",
+     "D-pad left",
+     "0"
+    ],
+    [
+     "Look back",
+     "Click right stick",
+     "B"
+    ],
+    [
+     "Reset to road",
+     "Click left stick",
+     "R"
+    ],
+    [
+     "Shift up, down",
+     "A, X",
+     "E, Q"
+    ],
+    [
+     "Headlights",
+     "RB",
+     "L"
+    ],
+    [
+     "2D or 3D",
+     "D-pad right",
+     "T"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Real roads © OpenStreetMap contributors, under the Open Database License. Photographed surfaces from Poly Haven and ambientCG (CC0). 3D graphics by three.js (MIT). Some vehicles by Kenney, KayKit, Quaternius, Cesium and others, listed in games/apex-rally-beta/models/CREDITS.txt. Film looks from Lemo-Opuscar by Lemomo. The full list is in LICENSES.txt beside the game."
+  },
+  {
    "id": "apex-rally-x",
    "title": "Apex Rally X",
    "path": "../../JORJ1989F09/games/apex-rally-x/index.html",
