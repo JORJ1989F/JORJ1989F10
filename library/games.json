@@ -638,7 +638,6 @@
     "Six other worlds",
     "Design your own vehicles",
     "Three difficulties",
-    "Up to 4K graphics",
     "Industrial soundtrack that follows the fighting",
     "Saves by itself"
    ],
@@ -1453,7 +1452,7 @@
    ],
    "about": [
     "You have the keys to an empty shop, a hundred dollars and three wobbly tables. Set the menu and the prices, open the green door, and take orders, make them and serve them before anybody loses patience. Twenty-four levels lead to Cafe of the Year, and the cafe can stay open after that.",
-    "Version 3 rebuilds the whole cafe in realistic 3D. Light from the street windows crosses the floor as the day goes on, and the lamps take over at dusk. Watch from above, walk behind your barista, or see it all in first person, with pictures up to 4K. The rules and prices are the same as before, so a cafe you started in the 2D game carries over. The original is still there, on the title menu."
+    "Version 3 rebuilds the whole cafe in realistic 3D. Light from the street windows crosses the floor as the day goes on, and the lamps take over at dusk. Watch from above, walk behind your barista, or see it all in first person. The rules and prices are the same as before, so a cafe you started in the 2D game carries over. The original is still there, on the title menu."
    ],
    "features": [
     "24 levels, then endless days",
@@ -1462,7 +1461,7 @@
     "18 decorations, 14 walls and floors",
     "Whole cafe, behind you, or first person",
     "Weather, festivals, critics and rushes",
-    "Saves 4K photos",
+    "Saves your photos",
     "Includes the original 2D game"
    ],
    "controls": [
@@ -1507,7 +1506,7 @@
      "Q and E"
     ],
     [
-     "Take a 4K photo",
+     "Take a photo",
      "",
      "F"
     ],
@@ -1793,8 +1792,7 @@
     "Every level again in a mirror",
     "Race the ghost of your best run",
     "Badges to earn",
-    "Photographed card, wood, brick and steel",
-    "Picture size up to 4K"
+    "Photographed card, wood, brick and steel"
    ],
    "controls": [
     [
@@ -2342,8 +2340,7 @@
     "Boss fights with the Hunter and his red dragon",
     "Three hero friends to rescue, each with a power",
     "Exploding barrels, dino rage and slow-motion dodges",
-    "An endless fight",
-    "A 4K picture setting"
+    "An endless fight"
    ],
    "controls": [
     [
@@ -2529,7 +2526,6 @@
     "A land yacht to sail",
     "Medal times and a ghost of your best run",
     "4 difficulty levels",
-    "Up to 4K, with automatic detail",
     "Full controller support: every menu, three button layouts, vibration and aim help",
     "Made for phones and tablets too, with thumb controls and a lighter download",
     "Saves at every checkpoint, so you can stop and carry on"
@@ -2975,7 +2971,7 @@
   },
   {
    "id": "dab-4k",
-   "title": "Dab and the Colourless Book 4K",
+   "title": "Dab and the Colourless Book Remastered",
    "path": "../../JORJ1989F07/games/dab-4k/index.html",
    "manual": "manuals/books/dab-4k.txt",
    "tagline": "The pencil book again, but now the drawings turn into a real world wherever Dab runs.",
@@ -3017,7 +3013,7 @@
     "bg": "#8f2f1f",
     "ink": "#f6e9cf",
     "font": "../../JORJ1989F07/games/dab-4k/fonts/caveat-latin-700-normal.woff2",
-    "size": 1.2
+    "size": 0.73
    },
    "hero": "../../JORJ1989F07/games/dab-4k/art/hero.jpg",
    "shots": [
@@ -3044,11 +3040,10 @@
    ],
    "about": [
     "Every page starts as a graphite drawing on paper. Wherever Dab goes, the drawing gives way to a real place: mossy stone, canvas awnings, wet harbour walls, snow under lamplight.",
-    "The levels, bosses and story are the ones from Dab and the Colourless Book. Every character, object, map and backdrop has been modelled again in 3D and drawn for screens up to 4K."
+    "The levels, bosses and story are the ones from Dab and the Colourless Book. Every character, object, map and backdrop has been modelled again in 3D."
    ],
    "features": [
     "20 levels and 5 bonus pages in 5 worlds",
-    "Pictures drawn for 4K screens",
     "Moving water, light and weather",
     "Resolution set by hand or by itself",
     "Remappable keys and assist options"
@@ -3081,7 +3076,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Pictures modelled and rendered in Blender. Lettering under the SIL Open Font License.",
-   "readme": "Dab's picture book again, with every page modelled in 3D and drawn for 4K screens"
+   "readme": "Dab's picture book again, with every page modelled in 3D"
   },
   {
    "id": "dead-mile",
@@ -3182,8 +3177,7 @@
     "Live rear-view mirror",
     "Shotgun and explosions",
     "4 runners with perks",
-    "43 missions",
-    "Up to 4K, adjusts itself to your computer"
+    "43 missions"
    ],
    "controls": [
     [
@@ -3511,10 +3505,10 @@
   },
   {
    "id": "desert-drift-4k",
-   "title": "Desert Drift 4K",
+   "title": "Desert Drift Remastered",
    "path": "../../JORJ1989F04/games/desert-drift-4k/index.html",
    "manual": "manuals/books/desert-drift-4k.txt",
-   "tagline": "Desert Drift in realistic 3D: five deserts, four cars and a lot of sideways, up to 4K.",
+   "tagline": "Desert Drift in realistic 3D: five deserts, four cars and a lot of sideways.",
    "kind": "game",
    "categories": [
     "Racing"
@@ -3556,7 +3550,7 @@
     "bg": "#8a3f1a",
     "ink": "#ffd48a",
     "font": "../../JORJ1989F04/games/desert-drift-4k/fonts/barlow-condensed-latin-800-italic.woff2",
-    "size": 1.35
+    "size": 1.09
    },
    "hero": "../../JORJ1989F04/games/desert-drift-4k/art/hero.jpg",
    "shots": [
@@ -3646,7 +3640,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). The Mirage GT is shaped from Car Concept by Eric Chadwick and Darmstadt Graphics Group (CC BY 4.0, changed). Photographed surfaces from Poly Haven and ambientCG (CC0). Leaves from EZ-Tree by Daniel Greenheck (MIT). The Barlow typeface is under the SIL Open Font License 1.1.",
-   "readme": "Desert Drift in realistic 3D: the same five tracks, four cars and drift trials, up to 4K"
+   "readme": "Desert Drift in realistic 3D: the same five tracks, four cars and drift trials"
   },
   {
    "id": "doing-time",
@@ -3794,10 +3788,10 @@
   },
   {
    "id": "doing-time-4k",
-   "title": "DoingTime 4K",
+   "title": "DoingTime Remastered",
    "path": "../../JORJ1989F05/games/doing-time-4k/index.html",
    "manual": "manuals/books/doing-time-4k.txt",
-   "tagline": "The same year inside, made real: five jails, a hundred neighbours and one long night, in 3D up to 4K.",
+   "tagline": "The same year inside, made real: five jails, a hundred neighbours and one long night, in 3D.",
    "kind": "game",
    "categories": [
     "Life sims"
@@ -3810,7 +3804,6 @@
     "Realistic"
    ],
    "keywords": [
-    "4K",
     "realistic",
     "remaster",
     "prison",
@@ -3838,7 +3831,8 @@
    "spine": {
     "bg": "#1c2026",
     "ink": "#f0a53c",
-    "font": "../../JORJ1989F05/games/acceptable-losses/fonts/saira-stencil-one-latin-400-normal.woff2"
+    "font": "../../JORJ1989F05/games/acceptable-losses/fonts/saira-stencil-one-latin-400-normal.woff2",
+    "size": 0.9
    },
    "hero": "../../JORJ1989F05/games/doing-time-4k/art/hero.jpg",
    "shots": [
@@ -4075,10 +4069,10 @@
   },
   {
    "id": "elk-river-bandit-4k",
-   "title": "Elk River Bandit 4K",
+   "title": "Elk River Bandit Remastered",
    "path": "../../JORJ1989F06/games/elk-river-bandit-4k/index.html",
    "manual": "manuals/books/elk-river-bandit-4k.txt",
-   "tagline": "The river heist again, with every map, animal and mossy log made real in 3D, up to 4K.",
+   "tagline": "The river heist again, with every map, animal and mossy log made real in 3D.",
    "kind": "game",
    "categories": [
     "Platformers",
@@ -4124,7 +4118,7 @@
     "bg": "#17261c",
     "ink": "#ffcf6a",
     "font": "../../JORJ1989F06/games/elk-river-bandit-4k/fonts/display.woff2",
-    "size": 1.25
+    "size": 1.03
    },
    "hero": "../../JORJ1989F06/games/elk-river-bandit-4k/art/hero.jpg",
    "shots": [
@@ -4216,7 +4210,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The animals, props, places, skies and water are made for the game. The people are made from MakeHuman data, and the photographed surfaces, scanned rocks and some plants are from Poly Haven and ambientCG (all CC0). Bark and some leaves from EZ-Tree by Daniel Greenheck (MIT). 3D graphics by three.js (MIT). Lettering: Sofia Sans, under the SIL Open Font License 1.1.",
-   "readme": "The river heist with every map, animal and object made real in 3D, up to 4K"
+   "readme": "The river heist with every map, animal and object made real in 3D"
   },
   {
    "id": "elk-river-harvest",
@@ -4765,7 +4759,6 @@
     "A camera with zoom, aperture, exposure, focus lock and extra lenses",
     "18 assignments from the picture desk",
     "Save your photographs as pictures",
-    "Up to 4K, with automatic detail",
     "Full controller support, in every menu",
     "Made for phones and tablets too, with lighter pictures",
     "Your guide and points are saved in your browser"
@@ -4853,7 +4846,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The animals, plants, skies, places, voices, music and sounds were made for this game. Ground, bark, snow and rock are photographs and scans from Poly Haven and ambientCG (CC0). 3D graphics by three.js (MIT). Lettering: Gloock and Familjen Grotesk, under the SIL Open Font License 1.1.",
-   "readme": "Ride through six fossil formations and photograph 20 lifelike prehistoric species, scored by a picture desk, up to 4K"
+   "readme": "Ride through six fossil formations and photograph 20 lifelike prehistoric species, scored by a picture desk"
   },
   {
    "id": "first-loaf",
@@ -4996,8 +4989,7 @@
     "Ramps, traffic and more than thirty kinds of obstacle",
     "Rain, snow, mist, dusk and one neon night",
     "Five upgrades in the bike shed",
-    "75 stars to collect",
-    "Up to 4K, with automatic resolution"
+    "75 stars to collect"
    ],
    "controls": [
     [
@@ -5531,7 +5523,7 @@
    ],
    "features": [
     "28 floors and a kart track",
-    "Realistic visuals, up to 4K",
+    "Realistic visuals",
     "Medals on every floor",
     "Five things to do on every floor",
     "Tickets and a prize counter",
@@ -5678,8 +5670,7 @@
     "Photo mode",
     "Race a ghost of your best run",
     "Goals page and music player",
-    "Colour-blind filters and speech read aloud",
-    "Up to 4K"
+    "Colour-blind filters and speech read aloud"
    ],
    "controls": [
     [
@@ -6105,7 +6096,7 @@
    "path": "../../JORJ1989F07/games/glazewick/index.html",
    "manual": "manuals/books/glazewick.txt",
    "exit": "own",
-   "tagline": "A midnight pottery studio where you paint in 4K, write tunes, make films and catch glow-bugs with a ribbon of light.",
+   "tagline": "A midnight pottery studio where you paint, write tunes, make films and catch glow-bugs with a ribbon of light.",
    "kind": "game",
    "categories": [
     "Art and animation",
@@ -6220,7 +6211,7 @@
     "When your hands need a rest, take the lantern outside. In Lantern Loop you draw rings of light around the glow-bugs, and keep the soot-moths off your ribbon."
    ],
    "features": [
-    "A 4K painting sheet with brushes, ink, spray, a palette knife, shapes, lettering, and cut and paste",
+    "A big, sharp painting sheet with brushes, ink, spray, a palette knife, shapes, lettering, and cut and paste",
     "64 paints and 18 materials, from gold leaf to moss, water and firefly glow",
     "42 stamps, and a tile maker for your own",
     "Five colouring pages, each with a finished picture to peek at",
@@ -7624,7 +7615,7 @@
   },
   {
    "id": "inkbound-4k",
-   "title": "Inkbound 4K",
+   "title": "Inkbound Remastered",
    "path": "../../JORJ1989F05/games/inkbound-4k/index.html",
    "manual": "manuals/books/inkbound-4k.txt",
    "tagline": "Draw your own platforms in wet, shining ink, through a sketchbook that has turned into real places.",
@@ -7669,7 +7660,8 @@
    "cover": "../../JORJ1989F05/games/inkbound-4k/art/cover.jpg",
    "spine": {
     "bg": "#18369c",
-    "ink": "#fbf4e4"
+    "ink": "#fbf4e4",
+    "size": 0.98
    },
    "hero": "../../JORJ1989F05/games/inkbound-4k/art/hero.jpg",
    "shots": [
@@ -7704,7 +7696,7 @@
    ],
    "about": [
     "Naught is a glossy drop of real ink now, and the notebook pages are places: an orchard, a thorn wood, a city drawn in blueprint blue, a cavern of neon crystal. Pencil sketches along the way turn real as you walk past them.",
-    "The pages, bosses, story and music are the ones from Inkbound. Every character, object, backdrop and map has been modelled again in 3D and drawn for screens up to 4K. Your lines shine while they are wet, and each of the twelve brushes leaves its own kind of mark.",
+    "The pages, bosses, story and music are the ones from Inkbound. Every character, object, backdrop and map has been modelled again in 3D. Your lines shine while they are wet, and each of the twelve brushes leaves its own kind of mark.",
     "Miss the pencil and paper? The 2D look on the title screen brings back the hand-drawn pages, just as sharp. Both looks share the same progress, so you can change your mind halfway through the story."
    ],
    "features": [
@@ -7712,7 +7704,6 @@
     "42 pages in 7 chapters",
     "7 bosses",
     "12 brushes that look like what they are",
-    "Pictures drawn for 4K screens",
     "Picture size set by hand or by itself",
     "Runaway and Daily run"
    ],
@@ -7769,7 +7760,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Made with Godot Engine (MIT). Pictures modelled and rendered in Blender. Lettering: Rubik Wet Paint, Caveat Brush and Patrick Hand (SIL Open Font License).",
-   "readme": "Inkbound again, with every page, creature and map modelled in 3D and drawn for 4K screens, and a 2D look that brings back the hand-drawn pages"
+   "readme": "Inkbound again, with every page, creature and map modelled in 3D, and a 2D look that brings back the hand-drawn pages"
   },
   {
    "id": "iron-perimeter",
@@ -7869,7 +7860,6 @@
     "Mars Outpost with upgrades",
     "5 difficulty levels",
     "Bosses up to a mothership",
-    "Draws at up to 4K",
     "Direct mouse aim and aim assist",
     "Controller vibration"
    ],
@@ -8456,7 +8446,6 @@
     "Breakable scenery",
     "Two players on one screen",
     "Three difficulties",
-    "Up to 4K, adjusts itself to your computer",
     "Works offline"
    ],
    "controls": [
@@ -9534,10 +9523,10 @@
   },
   {
    "id": "lockdown-4k",
-   "title": "LockDown 4K",
+   "title": "LockDown Remastered",
    "path": "../../JORJ1989F05/games/lockdown-4k/index.html",
    "manual": "manuals/books/lockdown-4k.txt",
-   "tagline": "The same siege winter, made real: every room, object, item and person modelled and lit in 3D, up to 4K.",
+   "tagline": "The same siege winter, made real: every room, object, item and person modelled and lit in 3D.",
    "kind": "game",
    "categories": [
     "Survival and horror"
@@ -9550,7 +9539,6 @@
     "Story"
    ],
    "keywords": [
-    "4K",
     "realistic",
     "remaster",
     "siege",
@@ -9580,7 +9568,7 @@
    "spine": {
     "bg": "#1d2233",
     "ink": "#ffc27a",
-    "size": 1.3
+    "size": 0.99
    },
    "hero": "../../JORJ1989F05/games/lockdown-4k/art/hero.jpg",
    "shots": [
@@ -9835,7 +9823,6 @@
     "Bird hunting with decoys, frog gigging, 18 wild plants, and snakes and spiders to look out for",
     "Eight needs to look after, from warmth to spirits",
     "Three levels of difficulty, and a free roam with no danger",
-    "Up to 4K, with automatic detail",
     "Full controller support, in every menu",
     "Works on phones and tablets, with lighter pictures",
     "Saves in your browser by itself"
@@ -9938,7 +9925,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The story, cabin, animals, hands, water, weather, sounds and interface were made for this game. Ground, bark, logs and wool are photographs from Poly Haven and ambientCG (CC0), and some leaves and rocks come from EZ-Tree (MIT). Hands and the hill people are shaped from MakeHuman data (CC0). 3D graphics by three.js (MIT). Lettering: Barlow and Kalam (SIL Open Font License).",
-   "readme": "First-person wilderness survival in a ten-by-ten cabin with a dog named Tick, through four seasons, up to 4K"
+   "readme": "First-person wilderness survival in a ten-by-ten cabin with a dog named Tick, through four seasons"
   },
   {
    "id": "manufacturing-point",
@@ -10175,7 +10162,7 @@
    "title": "Monsoon Orchid",
    "path": "../../JORJ1989F04/games/monsoon-orchid/index.html",
    "kind": "game",
-   "tagline": "Race a monsoon through 255 screens of remastered 4K cloud forest as a plush red panda botanist, with five giant bosses.",
+   "tagline": "Race a monsoon through 255 screens of cloud forest as a plush red panda botanist, with five giant bosses.",
    "added": "2026-12-25",
    "categories": [
     "More games"
@@ -10423,7 +10410,7 @@
   },
   {
    "id": "night-and-day-4k",
-   "title": "Night and Day 4K",
+   "title": "Night and Day Remastered",
    "path": "../../JORJ1989F05/games/night-and-day-4k/index.html",
    "manual": "manuals/books/night-and-day-4k.txt",
    "tagline": "All 96 levels again, in realistic 3D lands where the sun and moon really move.",
@@ -10466,7 +10453,8 @@
    "spine": {
     "bg": "#14182f",
     "ink": "#f0c25a",
-    "font": "../../JORJ1989F05/games/night-and-day-4k/fonts/caprasimo.woff2"
+    "font": "../../JORJ1989F05/games/night-and-day-4k/fonts/caprasimo.woff2",
+    "size": 0.81
    },
    "hero": "../../JORJ1989F05/games/night-and-day-4k/art/hero.jpg",
    "shots": [
@@ -10503,11 +10491,10 @@
     "Night and Day, rebuilt as a 3D world. All 24 lands are real places now: hills and forests, pagodas among the cherry trees, islands in the clouds, volcanoes, reefs, crystal caves and ice.",
     "The sun and moon cross the sky as the clock turns, and light and shadow follow them. When you switch, the new hour rolls out from where you stand with its own sky, stars and shadows, and for a moment both are on screen.",
     "The levels, jumps, rules and music are the ones from Night and Day, and so is your progress: both games share the same save. Lumi has fur now, and a lantern that throws real light.",
-    "It draws up to 4K and adjusts itself to your computer. Settings has the quality presets and the limit on sharpness."
+    "It adjusts itself to your computer. Settings has the quality presets and the limit on sharpness."
    ],
    "features": [
     "24 lands in realistic 3D",
-    "Up to 4K",
     "Moving sun, moon, light and shadow",
     "96 levels",
     "Rewind time",
@@ -10563,7 +10550,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Made with the Godot Engine (MIT) and three.js (MIT). Trees from EZ-Tree by Daniel Greenheck (MIT). Photographs and scans from Poly Haven and ambientCG (CC0). Lettering is Caprasimo and Alegreya Sans, under the SIL Open Font License.",
-   "readme": "Night and Day in realistic 3D: the same 96 levels and 25th Hour in 24 lands with a moving sun and moon, up to 4K"
+   "readme": "Night and Day in realistic 3D: the same 96 levels and 25th Hour in 24 lands with a moving sun and moon"
   },
   {
    "id": "night-keeper",
@@ -10810,7 +10797,7 @@
     "Real terrain, roads and buildings",
     "Six launch sites",
     "The real sun for the date and time",
-    "Stills in 4K"
+    "Still pictures"
    ],
    "controls": [
     [
@@ -10854,7 +10841,7 @@
      "N"
     ],
     [
-     "Time of day, 4K still, map",
+     "Time of day, still picture, map",
      "",
      "T, P, M"
     ],
@@ -11645,8 +11632,7 @@
     "Photo mode",
     "Race a ghost of your best run",
     "Goals page and music player",
-    "Colour-blind filters and speech read aloud",
-    "Up to 4K"
+    "Colour-blind filters and speech read aloud"
    ],
    "controls": [
     [
@@ -12077,10 +12063,10 @@
   },
   {
    "id": "pew-pew-4k",
-   "title": "Pew!-Pew! 4K",
+   "title": "Pew!-Pew! Remastered",
    "path": "../../JORJ1989F04/games/pew-pew-4k/index.html",
    "manual": "manuals/books/pew-pew-4k.txt",
-   "tagline": "Battle robots in realistic 3D, up to 4K. Fight in 115 arenas, or drop their wheels and race.",
+   "tagline": "Battle robots in realistic 3D. Fight in 115 arenas, or drop their wheels and race.",
    "kind": "game",
    "categories": [
     "Action and strategy",
@@ -12129,7 +12115,7 @@
     "bg": "#14171d",
     "ink": "#6fb6ff",
     "font": "../../JORJ1989F04/games/pew-pew-4k/fonts/display.woff2",
-    "size": 1.35
+    "size": 1.05
    },
    "hero": "../../JORJ1989F04/games/pew-pew-4k/art/hero.jpg",
    "shots": [
@@ -12263,7 +12249,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The robots, arenas, crowd, music and sounds are made in code. 3D graphics by three.js (MIT). Photographed surfaces and skies from Poly Haven and ambientCG (CC0). Leaves from EZ-Tree by Daniel Greenheck (MIT). The Saira typeface is under the SIL Open Font License 1.1.",
-   "readme": "Battle robots in realistic 3D, up to 4K: 115 arenas to fight in and ten courses to race on"
+   "readme": "Battle robots in realistic 3D: 115 arenas to fight in and ten courses to race on"
   },
   {
    "id": "play-something",
@@ -12597,7 +12583,7 @@
     "Menus in walnut, leather and brass",
     "46 adventures of 500 levels",
     "432 board tour",
-    "3D card tables with 61 decks, all sharp at 4K",
+    "3D card tables with 61 decks",
     "Jewels Game: 27 cut stones in 3D, 200 levels",
     "Mahjong Solitaire: 251 boards in 3D tiles",
     "Mancala in glass and carved wood",
@@ -12721,10 +12707,10 @@
   },
   {
    "id": "plush-valley-4k",
-   "title": "Plush Valley 4K",
+   "title": "Plush Valley Remastered",
    "path": "../../JORJ1989F07/games/plush-valley-4k/index.html",
    "manual": "manuals/books/plush-valley-4k.txt",
-   "tagline": "The felt-and-thread farm made real: fur, grass, water and weather in 3D, up to 4K.",
+   "tagline": "The felt-and-thread farm made real: fur, grass, water and weather in 3D.",
    "kind": "game",
    "categories": [
     "Life sims"
@@ -12737,7 +12723,6 @@
     "Realistic"
    ],
    "keywords": [
-    "4K",
     "realistic",
     "remaster",
     "3d",
@@ -12768,7 +12753,8 @@
    "spine": {
     "bg": "#4f7a3a",
     "ink": "#fff4df",
-    "font": "../../JORJ1989F07/games/plush-valley-4k/fonts/gluten-800.woff2"
+    "font": "../../JORJ1989F07/games/plush-valley-4k/fonts/gluten-800.woff2",
+    "size": 0.81
    },
    "hero": "../../JORJ1989F07/games/plush-valley-4k/art/hero.jpg",
    "shots": [
@@ -12883,7 +12869,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The plush cast, animals, buildings, furniture and items are modelled in code; music and sound are made in code. Photographed surfaces and some plants and rocks are from Poly Haven and ambientCG (CC0), and some leaves are from EZ-Tree (MIT). 3D by three.js (MIT). Lettering: Gluten, Nunito and Barlow Semi Condensed, under the SIL Open Font License.",
-   "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D, up to 4K"
+   "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D"
   },
   {
    "id": "plush-voltage",
@@ -13656,7 +13642,6 @@
     "Cars that crumple and lose parts",
     "Five camera views",
     "Eighteen filmed wrecks, from any camera",
-    "Up to 4K resolution",
     "Day, golden hour and night",
     "Works offline"
    ],
@@ -13932,12 +13917,12 @@
    ],
    "features": [
     "272 endless places in ten kinds",
-    "Draws in up to 4K, with shadows from the sun and light through the mist",
+    "Draws, with shadows from the sun and light through the mist",
     "Rain, snow, mist, wind and storms, four kinds of light or a day that passes",
     "Rainbows, moon phases, shooting stars and northern lights when you want them",
     "13 companions, 9 things to carry and 8 umbrellas",
     "Walk, run, cycle, glide, fly or sit, at seven heights from mouse to treetop",
-    "A camera with an album, 14 films, 8 drawn styles, postcards and 4K pictures",
+    "A camera with an album, 14 films, 8 drawn styles, postcards and sharp pictures",
     "A journal with 80 keepsakes, 31 badges, notes and favourites",
     "Nine guided tours, breathing exercises, and sleep and focus timers",
     "Real recordings of rain, thunder, rivers, wind, birds and footsteps, with soft music if you like"
@@ -14071,7 +14056,7 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering: National Park, under the SIL Open Font License. The places, weather and sounds are made in code.",
    "exit": "own",
-   "readme": "A quiet first-person walk through 272 places in up to 4K, from a rainy jungle river to a giant’s garden, a palace of ice and the edge of a black hole"
+   "readme": "A quiet first-person walk through 272 places, from a rainy jungle river to a giant’s garden, a palace of ice and the edge of a black hole"
   },
   {
    "id": "rally",
@@ -14789,7 +14774,7 @@
     "Replays with slow motion",
     "Thirty-three original songs",
     "Soft shadows, warm lamps and cool shade in every place",
-    "Every place rebuilt in close-up detail, up to 4K: light through dusty air, real leaves, wet reflections, shelves full of things",
+    "Every place rebuilt in close-up detail: light through dusty air, real leaves, wet reflections, shelves full of things",
     "Xbox, PlayStation and other controllers, with vibration and gentle steering",
     "Touch controls for iPhone and iPad, upright or sideways"
    ],
@@ -14995,7 +14980,7 @@
    "about": [
     "Seven lanterns burned under Mount Keld for nine hundred years, and last night they all went out. The old lamplighter went in to see why and did not come back. You are Wren Tully, his apprentice, with a small flame on your back and a long way to go down.",
     "Seven chapters run one below the other: an ice cave, a forest with no sun, halls of swinging weights, a flooded cistern, a court buried in sand, a foundry over lava, and something red and warm at the bottom. Climb ledges, push blocks, move the water, read the walls, and mind the floor.",
-    "Stone, snow, plants and statues are scanned from real ones, and Wren runs and swims with movements recorded from real people. It draws at up to 4K. That is heavy work for a graphics card, so by default it lowers the detail when it needs to."
+    "Stone, snow, plants and statues are scanned from real ones, and Wren runs and swims with movements recorded from real people. It draws at. That is heavy work for a graphics card, so by default it lowers the detail when it needs to."
    ],
    "features": [
     "7 chapters, 56 rooms",
@@ -15006,7 +14991,6 @@
     "Save lamps",
     "A map that fills in as you explore",
     "Three difficulty levels",
-    "Up to 4K",
     "Original music",
     "Works offline"
    ],
@@ -15495,7 +15479,7 @@
    ],
    "about": [
     "The humans are asleep and the toys have found the kitchen. Pick a plushie, grab whatever is lying about, and knock the stuffing out of everybody else. There are pans, eggs, a cake cannon and a rubber chicken, and the toaster takes sides.",
-    "Version 2 rebuilds the whole game in realistic 3D. Every toy has real fur, felt and stitching, and every room is a place with its own furniture, light and weather, in pictures up to 4K. The fights, story and saves are the same as before. The original cartoon look is still there, in Settings."
+    "Version 2 rebuilds the whole game in realistic 3D. Every toy has real fur, felt and stitching, and every room is a place with its own furniture, light and weather, in pictures. The fights, story and saves are the same as before. The original cartoon look is still there, in Settings."
    ],
    "features": [
     "109 rooms in realistic 3D",
@@ -15503,7 +15487,7 @@
     "Story with five chapters and five bosses",
     "Brawls, teams, survival, hot potato and more",
     "Up to four players on one screen",
-    "3D resolution up to 4K",
+    "3D resolution",
     "Wardrobe, stickers and a daily match",
     "Switch back to the original cartoon look any time"
    ],
@@ -16418,7 +16402,6 @@
     "Ride carts, whales, sails and a moth",
     "Six chases",
     "Music for every place",
-    "Up to 4K, with automatic resolution",
     "Saves at every lamp"
    ],
    "controls": [
@@ -17491,7 +17474,6 @@
     "4 companions",
     "7 keepers and 21 other foes",
     "6 side quests and 21 keepsakes",
-    "Up to 4K picture",
     "Relaxed, normal or sharp timing",
     "Works offline"
    ],
@@ -17576,7 +17558,6 @@
     "collecting",
     "realistic",
     "fur",
-    "4K",
     "offline",
     "rainhare",
     "hourmouse"
@@ -17662,7 +17643,7 @@
     "Real-looking fur, leaves, stone and storm clouds",
     "Snowball, kite, river and runaway rides",
     "Extra health, or no damage at all",
-    "Picture quality from Fastest to Ultra, 4K",
+    "Picture quality from Fastest to Ultra",
     "A separate save for each game",
     "Works offline"
    ],
@@ -18188,8 +18169,7 @@
     "Chases, puzzles and two boss rooms",
     "30 hatchlings to free",
     "Speedrun mode with splits",
-    "An original score that turns when you are hunted",
-    "Up to 4K, with automatic resolution"
+    "An original score that turns when you are hunted"
    ],
    "controls": [
     [
@@ -18340,7 +18320,6 @@
     "8 Lantern Halls, each with its own puzzle",
     "A full story, with more after the ending",
     "Day and night",
-    "Up to 4K, with detail settings",
     "Works offline"
    ],
    "controls": [
@@ -19322,11 +19301,11 @@
    ],
    "about": [
     "Washed ashore after a storm, you follow the story from first fire to rescue. Or skip the story and survive, build freely, or just farm.",
-    "Version 5 turns all 190 maps into real 3D places, from farm valleys and jungles to the Arctic, the Moon and Mars. The people are full human figures, all 50 kinds of animals have been remade, and the picture goes up to 4K. Old saves carry on, and the classic 2D look is one setting away.",
+    "Version 5 turns all 190 maps into real 3D places, from farm valleys and jungles to the Arctic, the Moon and Mars. The people are full human figures, all 50 kinds of animals have been remade, and the picture goes. Old saves carry on, and the classic 2D look is one setting away.",
     "5.1 brings a new start screen, where you choose a game, a place and a survivor and see each one in 3D before you begin, and a pause menu to match."
    ],
    "features": [
-    "Realistic 3D, up to 4K",
+    "Realistic 3D",
     "190 maps, from farms to Mars",
     "27-chapter story",
     "Survival, sandbox and farming modes",
@@ -19499,7 +19478,7 @@
    "about": [
     "In the night King Hush bottled the seven winds and locked them in seven keeps. Gourds, roots, shells and baskets woke up with nothing inside them but stolen breath. Rooi is a caracal with one breeze left, caught in the tufts of his ears, and he is going to let the rest of it out.",
     "Run, leap, dive, climb and swim through 75 stages in nine regions, from flower fields and crystal caves to rope bridges, a forest that turns you round, red canyons and islands above the clouds. Twenty-one stages have a second, hidden gate, so there are 96 ways out to find, and some of them open whole new paths on the map.",
-    "Fur, leaves, bark and stone are drawn from photographs and scans, with real shadows, mist and sunbeams, up to 4K. Auto keeps it smooth on slower machines, and Gentle mode takes the sting out for younger players."
+    "Fur, leaves, bark and stone are drawn from photographs and scans, with real shadows, mist and sunbeams. Auto keeps it smooth on slower machines, and Gentle mode takes the sting out for younger players."
    ],
    "features": [
     "75 stages in 9 regions, on one big map",
@@ -19511,7 +19490,7 @@
     "Four drums that wake sleeping stones all over the world",
     "Gentle mode with extra health and no end of lives",
     "Three save slots",
-    "Picture settings from Light to Full 4K",
+    "Picture settings from Light to Full",
     "Works offline"
    ],
    "controls": [
@@ -19693,7 +19672,6 @@
     "claymation",
     "pencil",
     "remaster",
-    "4K",
     "boss fights",
     "chase",
     "flying",
@@ -19774,7 +19752,7 @@
    "about": [
     "Zuzu is a honey badger, and she is not afraid of anything with a key in its back. In Zuzu and the Wind-Up Isles, Professor Thimble has turned every animal into a wind-up toy, and she sets off to pull the keys and find her little brother Pocket.",
     "Zuzu 2: The Moon Stood Still adds sliding, high jumps and body slams, snow, sewers, a snow hare to ride and a key that flies, as she gathers the fifteen cogs of a clockwork Moon. Zuzu 3: Honey in the Stars is the biggest: five rings of doors, 27 levels, river rides on a duck, bees, a works among the stars and five bosses between her and the stolen honey.",
-    "Nobody gets hurt: the key pops out and the animal runs home. Open every parcel in a level to earn its prism. Switch between five art styles at any time, including a Remaster look that draws at up to 4K."
+    "Nobody gets hurt: the key pops out and the animal runs home. Open every parcel in a level to earn its prism. Switch between five art styles at any time, including a Remaster look that draws at."
    ],
    "features": [
     "3 games, 68 levels",
@@ -19783,7 +19761,7 @@
     "Bonus rounds and hidden doors",
     "68 prisms, extra endings",
     "5 art styles, switch any time",
-    "Remaster look, up to 4K",
+    "Remaster look",
     "Birds, flags and wind-up toys beside every path",
     "Gentle mode",
     "Saves as you go"
@@ -24075,7 +24053,7 @@
    "title": "Mothglass",
    "path": "../../JORJ1989F09/games/mothglass/index.html",
    "kind": "game",
-   "tagline": "Roll a plush fox's lamp cart along the rail and shoot stained-glass moths that split in two and dive to the beat: five frozen 4K places, ten bosses, endless, boss rush, score attack and two players.",
+   "tagline": "Roll a plush fox's lamp cart along the rail and shoot stained-glass moths that split in two and dive to the beat: five frozen places, ten bosses, endless, boss rush, score attack and two players.",
    "added": "2026-12-25",
    "categories": [
     "More games"
@@ -24114,7 +24092,7 @@
    "title": "Headcam Simulators",
    "path": "../../JORJ1989F05/games/headcam-simulators/index.html",
    "kind": "game",
-   "tagline": "Ski, surf, fly, dive and fight fires through a helmet camera: 42 first-person simulators in realistic 3D, up to 4K.",
+   "tagline": "Ski, surf, fly, dive and fight fires through a helmet camera: 42 first-person simulators in realistic 3D.",
    "added": "2026-12-25",
    "categories": [
     "More games"
@@ -25026,6 +25004,83 @@
    ]
   },
   {
+   "id": "domes-of-coral",
+   "title": "Domes of Coral",
+   "path": "../../JORJ1989F08/games/domes-of-coral/index.html",
+   "manual": "manuals/books/domes-of-coral.txt",
+   "tagline": "Three guns, seven glass domes and a fleet of trawlers. Every light you lose stays dark until you win it back.",
+   "kind": "game",
+   "added": "2026-12-26",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Shooter",
+    "Arcade",
+    "3D",
+    "Plush",
+    "Boss Fights"
+   ],
+   "controls": [
+    [
+     "Left gun",
+     "X",
+     "J"
+    ],
+    [
+     "Center gun",
+     "Y",
+     "K"
+    ],
+    [
+     "Right gun",
+     "B",
+     "L"
+    ],
+    [
+     "Lean the lines",
+     "Left stick",
+     "A D"
+    ],
+    [
+     "Aim and fire",
+     "Right stick, RT",
+     "Mouse"
+    ],
+    [
+     "Call the whale",
+     "A",
+     "Space"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../../JORJ1989F08/games/domes-of-coral/art/cover.jpg",
+   "hero": "../../JORJ1989F08/games/domes-of-coral/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F08/games/domes-of-coral/art/shot1.jpg",
+     "The Marrowbone swings its anchor"
+    ],
+    [
+     "../../JORJ1989F08/games/domes-of-coral/art/shot2.jpg",
+     "The Reactor Dome beats, and the domes answer"
+    ],
+    [
+     "../../JORJ1989F08/games/domes-of-coral/art/shot3.jpg",
+     "Something large answers the whale call"
+    ],
+    [
+     "../../JORJ1989F08/games/domes-of-coral/art/shot4.jpg",
+     "Dot has news"
+    ]
+   ]
+  },
+  {
    "id": "walls-that-move",
    "title": "Walls That Move",
    "path": "../../JORJ1989F03/games/walls-that-move/index.html",
@@ -25196,83 +25251,6 @@
    "readme": "Build by day and defend by night in a realistic 3D wilderness, where quiet wooden neighbors keep moving your walls"
   },
   {
-   "id": "domes-of-coral",
-   "title": "Domes of Coral",
-   "path": "../../JORJ1989F08/games/domes-of-coral/index.html",
-   "manual": "manuals/books/domes-of-coral.txt",
-   "tagline": "Three guns, seven glass domes and a fleet of trawlers. Every light you lose stays dark until you win it back.",
-   "kind": "game",
-   "added": "2026-12-26",
-   "categories": [
-    "Arcade and collections"
-   ],
-   "tags": [
-    "Shooter",
-    "Arcade",
-    "3D",
-    "Plush",
-    "Boss Fights"
-   ],
-   "controls": [
-    [
-     "Left gun",
-     "X",
-     "J"
-    ],
-    [
-     "Center gun",
-     "Y",
-     "K"
-    ],
-    [
-     "Right gun",
-     "B",
-     "L"
-    ],
-    [
-     "Lean the lines",
-     "Left stick",
-     "A D"
-    ],
-    [
-     "Aim and fire",
-     "Right stick, RT",
-     "Mouse"
-    ],
-    [
-     "Call the whale",
-     "A",
-     "Space"
-    ],
-    [
-     "Pause",
-     "Menu",
-     "Esc"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../../JORJ1989F08/games/domes-of-coral/art/cover.jpg",
-   "hero": "../../JORJ1989F08/games/domes-of-coral/art/hero.jpg",
-   "shots": [
-    [
-     "../../JORJ1989F08/games/domes-of-coral/art/shot1.jpg",
-     "The Marrowbone swings its anchor"
-    ],
-    [
-     "../../JORJ1989F08/games/domes-of-coral/art/shot2.jpg",
-     "The Reactor Dome beats, and the domes answer"
-    ],
-    [
-     "../../JORJ1989F08/games/domes-of-coral/art/shot3.jpg",
-     "Something large answers the whale call"
-    ],
-    [
-     "../../JORJ1989F08/games/domes-of-coral/art/shot4.jpg",
-     "Dot has news"
-    ]
-   ]
-  },
-  {
    "id": "windmill-isles",
    "title": "Windmill Isles",
    "path": "../../JORJ1989F03/games/windmill-isles/index.html",
@@ -25393,74 +25371,6 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Models, textures, music and sound are original and made in code. 3D drawing uses three.js (MIT). Chakra Petch and Exo 2 are under the SIL Open Font License 1.1.",
    "readme": "Survival and building with beasts who choose to work beside you, on one island with five lands"
-  },
-  {
-   "id": "souffle-tower",
-   "title": "Soufflé Tower",
-   "path": "../../JORJ1989F08/games/souffle-tower/index.html",
-   "manual": "manuals/books/souffle-tower.txt",
-   "tagline": "Slide a wobbling stack of dishes under flaming soufflés while a furious plush chef throws them off a clock tower.",
-   "kind": "game",
-   "categories": [
-    "Arcade and collections"
-   ],
-   "tags": [
-    "Arcade",
-    "Reflexes",
-    "Multiplayer",
-    "3D",
-    "Plush"
-   ],
-   "keywords": [
-    "4k",
-    "catch",
-    "reflex",
-    "party",
-    "tower",
-    "chef",
-    "bakery",
-    "plush animals",
-    "controller",
-    "offline"
-   ],
-   "genres": [
-    "Arcade",
-    "Party"
-   ],
-   "added": "2026-12-26",
-   "input": [
-    "Mouse",
-    "Keyboard",
-    "Controller",
-    "Touch"
-   ],
-   "cover": "../../JORJ1989F08/games/souffle-tower/art/cover.jpg",
-   "spine": {
-    "bg": "#4a2f20",
-    "ink": "#fff4dc",
-    "font": "../../JORJ1989F08/games/souffle-tower/art/title.woff2",
-    "size": 0.95
-   },
-   "hero": "../../JORJ1989F08/games/souffle-tower/art/hero.jpg",
-   "shots": [
-    [
-     "../../JORJ1989F08/games/souffle-tower/art/shot1.jpg",
-     "The Courtyard, before he gets angry"
-    ],
-    [
-     "../../JORJ1989F08/games/souffle-tower/art/shot2.jpg",
-     "The Clock Face, in the rain"
-    ],
-    [
-     "../../JORJ1989F08/games/souffle-tower/art/shot3.jpg",
-     "The Banquet Hall"
-    ],
-    [
-     "../../JORJ1989F08/games/souffle-tower/art/shot4.jpg",
-     "Kitchen Cup, with two throwers at once"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr."
   }
  ]
 }
