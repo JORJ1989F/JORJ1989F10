@@ -39,6 +39,15 @@
       "size": 3028792
     },
     {
+      "id": "acceptable-losses-beta",
+      "name": "ACCEPTB",
+      "title": "Acceptable Losses Beta",
+      "path": "../JORJ1989F24/games/acceptable-losses-beta/index.html",
+      "readme": "The world ended over a software update. The remade war: 24 maps, real ground, and the same Gary.",
+      "added": "2026-12-26",
+      "size": 28156003
+    },
+    {
       "id": "amberdeep",
       "name": "AMBER",
       "title": "Amberdeep",

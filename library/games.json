@@ -711,6 +711,174 @@
    "credits": "Produced by Jack Orville Rose Jr. The soundtrack was written for the game. 3D graphics use three.js (MIT)."
   },
   {
+   "id": "acceptable-losses-beta",
+   "title": "Acceptable Losses Beta",
+   "path": "../../JORJ1989F24/games/acceptable-losses-beta/index.html",
+   "manual": "manuals/books/acceptable-losses-beta.txt",
+   "tagline": "The world ended over a software update. The remade war: 24 maps, real ground, and the same Gary.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy"
+   ],
+   "tags": [
+    "RTS",
+    "Strategy",
+    "3D",
+    "Comedy",
+    "Tanks"
+   ],
+   "keywords": [
+    "beta",
+    "remaster",
+    "4k",
+    "realistic",
+    "real-time strategy",
+    "rts",
+    "base building",
+    "tanks",
+    "vehicle design",
+    "comedy",
+    "apocalypse",
+    "space",
+    "skirmish"
+   ],
+   "genres": [
+    "Real-time strategy",
+    "Comedy"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Controller",
+    "Keyboard and mouse",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F24/games/acceptable-losses-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#4a4f2c",
+    "ink": "#f0e7c6",
+    "font": "../../JORJ1989F24/games/acceptable-losses-beta/fonts/saira-stencil-one-latin-400-normal.woff2"
+   },
+   "hero": "../../JORJ1989F24/games/acceptable-losses-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot7.jpg",
+     "Synergy Plaza, now with the marble it was promised"
+    ],
+    [
+     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot1.jpg",
+     "Gravel Flats: home, and it is on fire"
+    ],
+    [
+     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot4.jpg",
+     "Earthrise over the Sea Of Mediocrity"
+    ],
+    [
+     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot2.jpg",
+     "Cold Call Pass"
+    ],
+    [
+     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot3.jpg",
+     "Head office, seen from the lawn"
+    ],
+    [
+     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot5.jpg",
+     "Archipelago Of Regret: a beach holiday, with artillery"
+    ],
+    [
+     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot6.jpg",
+     "The Big Ditch on Mars, with an unfinished bridge"
+    ]
+   ],
+   "about": [
+    "Drill for oil, build a base and bolt together tanks that no engineer would sign for. Your adviser is DOLORES, who has asked for a transfer. Your opponent is Gary, who has a management style.",
+    "Fight a ten-mission campaign where your research, your designs and your best survivors come with you, or play skirmishes on ten maps. Then leave Earth for the Moon, Mars, Europa, Enceladus, Titan and Ganymede, each with its own rules, hazards and ways to win.",
+    "The Beta is the same war with a new look: photographed ground and rock, real water and oil, weather, moving cloud shadows, a landmark on every map and new menus. The rules, maps, missions and jokes are the original ones.",
+    "Every map has its own industrial soundtrack, which picks up when the shooting starts and again when headquarters is hit. The old lift music is still there, under Audio in the pause menu.",
+    "It asks how good the graphics should be before it downloads anything large. Quick is about 4 MB and suits phones and older laptops. It saves in this browser by itself, separately from the first game, and a save code moves your progress to another device."
+   ],
+   "features": [
+    "Ten-mission campaign",
+    "Ten skirmish maps",
+    "Six other worlds",
+    "Design your own vehicles",
+    "Three difficulties",
+    "Industrial soundtrack that follows the fighting",
+    "Saves by itself",
+    "24 remade maps",
+    "62 settings",
+    "Quick to 4K Ultra"
+   ],
+   "controls": [
+    [
+     "Move the camera",
+     "Left stick",
+     "Arrow keys or WASD"
+    ],
+    [
+     "Turn and zoom",
+     "Right stick",
+     "Q / E, + / - or mouse wheel"
+    ],
+    [
+     "Select",
+     "A, hold to sweep up a group",
+     "Left click or drag"
+    ],
+    [
+     "Move, attack, build or repair",
+     "X",
+     "Right click"
+    ],
+    [
+     "Attack-move",
+     "Y",
+     "A, then click"
+    ],
+    [
+     "Whole army / next idle truck",
+     "LB / RB",
+     "F / T"
+    ],
+    [
+     "Build, units, research",
+     "D-pad left / right / down",
+     "B, U, V"
+    ],
+    [
+     "Hide or show the bottom menu",
+     "Hide menu button, D-pad opens it",
+     "M"
+    ],
+    [
+     "Design a vehicle",
+     "View",
+     "G"
+    ],
+    [
+     "Save / call back a group",
+     "RT / LT + A, B, X or Y",
+     "Shift + 1 to 9 / 1 to 9"
+    ],
+    [
+     "Look at the latest disaster",
+     "Click right stick",
+     "Space"
+    ],
+    [
+     "Cancel",
+     "B",
+     "Esc"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Three.js, MIT License. Surfaces and rocks from Poly Haven and ambientCG, CC0. Barlow and Saira Stencil One fonts, SIL Open Font License."
+  },
+  {
    "id": "amberdeep",
    "title": "Amberdeep",
    "path": "../../JORJ1989F03/games/amberdeep/index.html",

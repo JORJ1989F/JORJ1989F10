@@ -152,7 +152,7 @@ window.PHONE_DECKS = (() => {
   'printlab': { noDeck: true, hide: '#m-toggle' },
   'printfarm': { noDeck: true },
   'manufacturing-point': { noDeck: true },
-  'acceptable-losses': { noDeck: true },
+  'acceptable-losses': { noDeck: true }, 'acceptable-losses-beta': { noDeck: true },
 
   /* ---------- from the older libraries ---------- */
   'elk-river-bandit': { noPad: true, keys: [['k:Space', 'Jump'], ['k:ArrowDown', 'Slide']], pause: 'k:Escape', hide: '#rotate' },
