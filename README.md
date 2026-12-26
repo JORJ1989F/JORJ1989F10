@@ -29,4 +29,12 @@ Every game in JORJ1989F01 to JORJ1989F09, and JORJ1989F11 to JORJ1989F13, was pa
 - `library/warm.js` starts a game's downloads when you point at its Play button.
 - `speed/repatch.mjs` puts the patches back after a game has been built again: `node speed/repatch.mjs ../JORJ1989F07/games/first-loaf`
 
+## Characters that stand out
+
+`games/shared/pop.js` in each games repo gives whatever moves more light, more color and a thin dark edge, and sets the scenery back a little. A new game gets it with `<script src="../shared/pop.js"></script>` as the first script in its page. The top of the file lists the settings.
+
+## Originals and remasters
+
+A game whose line in `library/games.json` has `"remadeAs": "the-new-id"` is put away in every view, because its remastered version is there. "Show originals" brings them back.
+
 Produced by Jack Orville Rose Jr
