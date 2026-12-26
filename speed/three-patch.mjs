@@ -1,0 +1,24 @@
+// Three speed-ups worked into any copy of three.js, minified or not. Safe to run twice.
+//  warm   the first time a scene is drawn, every shader needed for what the camera sees is started at once, so the graphics driver builds them side by side instead of one after another
+//  quiet  shader logs are not read back (each read makes the page wait for the graphics card)
+//  power  asks a laptop for its faster graphics chip
+export function patchThree(s){const did=[];if(/\/\*sp:warm\*\/|\.__sp=1/.test(s))return{s,did};
+ const at=s.indexOf('WebGLRenderer.render: camera is not');
+ if(at>0){const rx=/this\.render\s*=\s*function\s*\(\s*([\w$]+)\s*,\s*([\w$]+)\s*(?:,[^)]*)?\)\s*\{/g;let m,last=null;const from=Math.max(0,at-3000);rx.lastIndex=from;while((m=rx.exec(s))&&m.index<at)last=m;
+  if(last&&/this\.compileAsync\s*=\s*(?:async )?function/.test(s)){const[a,b]=[last[1],last[2]],p=last.index+last[0].length;
+   const code=`/*sp:warm*/if(${a}.isScene&&!${a}.__sp&&${a}.children.length>1){${a}.__sp=1;try{${a}.updateMatrixWorld();${b}.parent||${b}.updateMatrixWorld();const p=${b}.projectionMatrix.elements,v=${b}.matrixWorldInverse.elements,m=[],P=[];for(let c=0;c<4;c++)for(let r=0;r<4;r++)m[c*4+r]=p[r]*v[c*4]+p[r+4]*v[c*4+1]+p[r+8]*v[c*4+2]+p[r+12]*v[c*4+3];for(let i=0;i<6;i++){const k=i>>1,s=i&1?-1:1,a=m[3]+s*m[k],b=m[7]+s*m[k+4],c=m[11]+s*m[k+8],d=m[15]+s*m[k+12],l=Math.sqrt(a*a+b*b+c*c)||1;P.push([a/l,b/l,c/l,d/l])}const see=o=>{if(!o.layers.test(${b}.layers))return!1;if(!o.frustumCulled||o.isSprite)return!0;const g=o.geometry;if(!g)return!1;let s=o.boundingSphere;if(s===void 0){g.boundingSphere||g.computeBoundingSphere();s=g.boundingSphere}else if(s===null){o.computeBoundingSphere();s=o.boundingSphere}const e=o.matrixWorld.elements,q=s.center,x=e[0]*q.x+e[4]*q.y+e[8]*q.z+e[12],y=e[1]*q.x+e[5]*q.y+e[9]*q.z+e[13],z=e[2]*q.x+e[6]*q.y+e[10]*q.z+e[14],R=s.radius*Math.sqrt(Math.max(e[0]*e[0]+e[1]*e[1]+e[2]*e[2],e[4]*e[4]+e[5]*e[5]+e[6]*e[6],e[8]*e[8]+e[9]*e[9]+e[10]*e[10]));for(const n of P)if(n[0]*x+n[1]*y+n[2]*z+n[3]<-R)return!1;return!0};${a}.traverse=f=>${a}.traverseVisible(o=>{o.material&&see(o)&&f(o)});this.compile(${a},${b})}catch(_){}delete ${a}.traverse}`;
+   s=s.slice(0,p)+code+s.slice(p);did.push('warm')}}
+
+ s=s.replace(/!1\s*===\s*([\w$]+)\.getShaderParameter\(\s*([\w$]+)\s*,\s*35713\s*\)\s*&&\s*console\.error/g,(m)=>{did.push('quiet');return '!1&&console.error'});
+ s=s.replace(/checkShaderErrors(\s*):(\s*)(!0|true)/g,(m,x,y)=>{did.push('quiet');return `checkShaderErrors${x}:${y}${m.endsWith('true')?'false':'!1'}`});
+ s=s.replace(/(powerPreference\s*:\s*[\w$]+\s*=\s*)(["'`])default\2/g,(m,x,q)=>{did.push('power');return x+q+'high-performance'+q});
+ return{s,did}}
+//  decode pictures become graphics-card textures without stopping the page: the browser unpacks them on other processor cores first
+const HELP=`
+/*sp:tex*/var __spN=0,__spOk=typeof createImageBitmap==="function"&&typeof navigator!=="undefined"&&/Chrome\\//.test(navigator.userAgent);function __spTex(i,t,m,d){const p=q=>{t.image=q;t.needsUpdate=true;d()},u=i&&(i.currentSrc||i.src);if(!__spOk||!m||!(i.naturalWidth*i.naturalHeight>=2e5)||!/^https?:/.test(u)||/\\.svg/i.test(u))return p(i);const k="sp"+ ++__spN;m.itemStart(k);fetch(u,{cache:"force-cache",credentials:"same-origin"}).then(r=>r.ok?r.blob():Promise.reject()).then(b=>createImageBitmap(b,{imageOrientation:t.flipY?"flipY":"none",premultiplyAlpha:t.premultiplyAlpha?"premultiply":"none",colorSpaceConversion:"none"})).then(b=>{const o=t.onUpdate;t.onUpdate=function(x){t.onUpdate=o;t.image=i;o&&o.call(t,x)};p(b)},()=>p(i)).finally(()=>m.itemEnd(k))}
+`;
+export function patchTex(s){if(s.includes('__spTex')||/^\s*<!doctype/i.test(s)||/<\/script>\s*<\/body>/i.test(s.slice(-400)))return{s,did:[]};let n=0;
+ // new X(this.manager) ... .load(url, function(img){ T.image=img, T.needsUpdate=!0, cb!==void 0 && cb(T) }, ...)
+ const rx=/(new [\w$]+\(\s*this\.manager\s*\)(?:(?!new )[\s\S]){0,330}?\.load\(\s*[\w$]+\s*,\s*)(\(?function\s*\(\s*([\w$]+)\s*\)\s*\{\s*([\w$]+)\.image\s*=\s*\3\s*[,;]\s*\4\.needsUpdate\s*=\s*(?:!0|true)\s*[,;]?\s*((?:[\w$]+\s*!==\s*(?:void 0|undefined)\s*&&\s*|void 0\s*!==\s*[\w$]+\s*&&\s*|if\s*\(\s*[\w$]+\s*!==\s*undefined\s*\)\s*\{\s*|[\w$]+\s*&&\s*)([\w$]+)\s*\(\s*\4\s*\))\s*;?\s*\}?\s*\}\)?)/g;
+ s=s.replace(rx,(m,a,fn,img,T,cbx,cb)=>{n++;return `${a}((m,t,d)=>i=>__spTex(i,t,m,d))(this.manager,${T},()=>{${cb}&&${cb}(${T})})`});
+ if(n)s+=HELP;return{s,did:n?['decode']:[]}}
