@@ -149,23 +149,28 @@ async function build(g, B, host) {
     // A chapter that spills only a little onto a new page is set tighter instead.
     const free = lay(cls, title, blocks, head), count = pages.length; if (count - n < 2 || free < .5) return; undo(); lay(cls + ' snug', title, blocks, head); if (pages.length < count) return; undo(); lay(cls, title, blocks, head);
   };
+  // Takes the end off a long table or list until the rest of it fits, and gives back what was taken. Nothing happens if too little would be left.
+  const cut = box => {
+    const t = box.lastElementChild, isT = t.matches('table'); if (!isT && !t.matches('ul')) return null;
+    const from = isT ? t.tBodies[0] || t : t, items = isT ? t.rows : t.children, more = t.cloneNode(false), to = isT ? more.appendChild(document.createElement('tbody')) : more, keep = isT ? 4 : 3, least = isT ? 3 : 2;
+    while (items.length > keep && (over(box) || to.children.length < least)) to.prepend(items[items.length - 1]);
+    if (over(box) || to.children.length < least) { from.append(...to.children); return null; }
+    if (isT) to.prepend(t.rows[0].cloneNode(true)); return more;
+  };
   const lay = (cls, title, blocks, head) => {
     const story = cls.startsWith('story'); let p, box; const open = () => { p = add(mk(cls, '<div class="in"></div>')); box = p.firstChild; };
     const shut = box => { const room = left(box) - 14; if (room > 118 && fills.length) { const n = fills.shift(), w = box.clientWidth - (story ? 43 : 0), h = Math.min(room - (story ? 6 : 20), w * .72); box.insertAdjacentHTML('beforeend', `<figure class="fill" style="${story ? '' : `top:${box.clientHeight - room}px;bottom:auto`}"><img src="${path(g.shots[n][0])}" alt="${esc(g.shots[n][1])}" style="height:${h.toFixed(0)}px"><figcaption>${esc(g.shots[n][1])}</figcaption></figure>`); } };
     open(); marks.push({ title, page: pages.length - 1, p }); box.innerHTML = head.html; const h = box.querySelector('.ch span,.big span'); if (h) fit(h, box.clientWidth - (story ? 44 : 0));
     for (const u of units(pieces(blocks, g, B))) {
-      const room = left(box); let els = put(box, u);
+      const room = left(box); let els = put(box, u), rest = null;
       if (over(box) && box.children.length > els.length) {
-        const f = els.length === 1 && els[0].matches('.fig:not(.right)') && els[0].querySelector('img');
-        if (f && room > 135) { f.style.cssText = `aspect-ratio:auto;height:${(room - 44).toFixed(0)}px`; } else { els.forEach(e => e.remove()); shut(box); open(); box.append(...els); }
+        const f = els.length === 1 && els[0].matches('.fig:not(.right)') && els[0].querySelector('img'), long = els[els.length - 1];
+        if (f && room > 135) { f.style.cssText = `aspect-ratio:auto;height:${(room - 44).toFixed(0)}px`; }
+        else if (!(room > 190 && (long.matches('table') ? long.rows.length > 8 : long.matches('ul') && long.children.length > 6) && (rest = cut(box)))) { els.forEach(e => e.remove()); shut(box); open(); box.append(...els); }
       }
       note(els, p);
-      // A table taller than a page goes on to the next one, with its top row again.
-      for (let t = box.lastElementChild; t.matches('table') && over(box) && t.rows.length > 6; t = box.lastElementChild) {
-        const more = document.createElement('table'), body = more.createTBody(); more.className = t.className;
-        while (t.rows.length > 4 && (over(box) || body.rows.length < 3)) body.prepend(t.rows[t.rows.length - 1]);
-        body.prepend(t.rows[0].cloneNode(true)); open(); box.append(more);
-      }
+      // A table or a list taller than its page goes on to the next one, a table with its top row again.
+      while (rest || (over(box) && (rest = cut(box)))) { open(); box.append(rest); rest = null; }
     }
     const last = box; pend = () => shut(last); pend.box = cls === 'body' ? last : null; pend.page = p; return left(box) / box.clientHeight;
   };
