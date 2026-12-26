@@ -1064,13 +1064,22 @@
       "was": "PEW4K"
     },
     {
-      "id": "play-something",
-      "name": "PLAYSOME",
-      "title": "PlaySomething!",
-      "path": "../JORJ1989F02/games/play-something/index.html",
-      "readme": "263 games in one cupboard: cards, dice, chess, sudoku, word games, roulette, puzzles, quizzes, reflexes and a full arcade, on real-looking 3D tables, with menus in walnut and leather. Solitaire is played by dragging the cards.",
-      "added": "2026-12-25",
-      "size": 19926877
+     "id": "play-something-beta",
+     "name": "PLAYBETA",
+     "title": "PlaySomething! Beta",
+     "path": "../JORJ1989F19/games/play-something-beta/index.html",
+     "readme": "PlaySomething! Beta 0.9: the same 263 games, with the 15 arcade games rebuilt in 3D. Produced by Jack Orville Rose Jr.",
+     "added": "2026-12-26"
+    },
+    {
+     "id": "play-something",
+     "name": "PLAYSOME",
+     "title": "PlaySomething!",
+     "path": "../JORJ1989F02/games/play-something/index.html",
+     "readme": "263 games in one cupboard: cards, dice, chess, sudoku, word games, roulette, puzzles, quizzes, reflexes and a full arcade, on real-looking 3D tables, with menus in walnut and leather. Solitaire is played by dragging the cards.",
+     "added": "2026-12-25",
+     "size": 19926877,
+     "remadeAs": "play-something-beta"
     },
     {
       "id": "plush-bedlam-99",
