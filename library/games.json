@@ -15012,6 +15012,278 @@
    "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D"
   },
   {
+   "id": "plush-hill-beta",
+   "title": "Plush Hill Beta",
+   "path": "../../JORJ1989F27/games/plush-hill-beta/index.html",
+   "manual": "manuals/books/plush-hill-beta.txt",
+   "exit": "own",
+   "tagline": "One winter, one dog, ten feet by ten.",
+   "kind": "game",
+   "categories": [
+    "Survival and horror",
+    "Pets and animals"
+   ],
+   "tags": [
+    "Survival",
+    "Crafting",
+    "Hunting",
+    "3D",
+    "First-Person"
+   ],
+   "keywords": [
+    "beta",
+    "plush",
+    "stuffed animals",
+    "teddy bear",
+    "toys",
+    "cloth",
+    "quilt",
+    "buttons",
+    "fantasy",
+    "scary",
+    "wilderness",
+    "cabin",
+    "dog",
+    "tick",
+    "forest",
+    "mountains",
+    "lake",
+    "hunting",
+    "fishing",
+    "trapping",
+    "cooking",
+    "bow",
+    "axe",
+    "chopping wood",
+    "crafting",
+    "wolves",
+    "bear",
+    "deer",
+    "snow",
+    "winter",
+    "seasons",
+    "weather",
+    "first person",
+    "off grid",
+    "alone",
+    "3d",
+    "4k",
+    "free roam",
+    "building",
+    "shelter",
+    "horror",
+    "hill people",
+    "cave",
+    "ghost town",
+    "radio",
+    "torch",
+    "forge",
+    "multiple endings",
+    "garden",
+    "farm",
+    "canoe",
+    "handcar",
+    "geyser",
+    "birds",
+    "birdwatching",
+    "telescope",
+    "treehouse",
+    "waterfall",
+    "chickens",
+    "piano",
+    "horse",
+    "riding",
+    "flashbacks",
+    "story",
+    "dog rescue",
+    "ambush",
+    "green hill"
+   ],
+   "genres": [
+    "Survival",
+    "Life sim",
+    "Exploration"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F27/games/plush-hill-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#4a2f5a",
+    "ink": "#f8ecd4",
+    "font": "../../JORJ1989F27/games/plush-hill-beta/fonts/bagel-fat-one.woff2",
+    "size": 1.1
+   },
+   "hero": "../../JORJ1989F27/games/plush-hill-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F27/games/plush-hill-beta/art/shot1.jpg",
+     "Tick, and the ones on the hill"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-beta/art/shot2.jpg",
+     "Everyone here is stuffed, you included"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-beta/art/shot3.jpg",
+     "Keep the dog fed. Keep talking"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-beta/art/shot4.jpg",
+     "The Hollow after dark"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-beta/art/shot5.jpg",
+     "The mushrooms light up at night"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-beta/art/shot6.jpg",
+     "Five chapters, each with its own cut screen"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-beta/art/shot7.jpg",
+     "Ten feet by ten, in corduroy"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-beta/art/shot8.jpg",
+     "The mare in the first snow"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-beta/art/shot9.jpg",
+     "The Tolliver place, over the hill"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-beta/art/shot10.jpg",
+     "One winter, one dog"
+    ]
+   ],
+   "about": [
+    "Everything in this valley was sewn by somebody. You are a stuffed bear living alone in a ten-by-ten corduroy cabin, with a plush mare and a black and white dog named Tick. Winter is still coming.",
+    "It is Green Hill underneath: the same two valleys, 44 places, crafting, hunting, fishing, building and four endings, with the ground quilted, the creeks full of buttons and giant felt mushrooms that glow at night.",
+    "The hill people are still up there. The tall ones are hares, the little ones are mice, the big one is a bear with a button for an eye, and the Mother has horns. They are meant to be frightening, and you can leave them out.",
+    "It asks how good the picture should be before it downloads anything large. It keeps its own save, and Green Hill is still in the library."
+   ],
+   "features": [
+    "Every animal and hill person is its own hand-sculpted toy with deep fur",
+    "Five filmed cut screens, one for each chapter",
+    "Two quilted valleys and 44 places to find",
+    "Twenty-five things to build and 36 things to make by hand",
+    "Four seasons, four endings",
+    "22 picture settings and 20 sound settings",
+    "Quick to 4K Ultra",
+    "Keyboard, mouse, controller and touch",
+    "Saves by itself"
+   ],
+   "controls": [
+    [
+     "Walk",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Do what the prompt says",
+     "A, or X for the second one",
+     "E, or R for the second one"
+    ],
+    [
+     "Use what you are holding",
+     "RT",
+     "Left click"
+    ],
+    [
+     "Look closer",
+     "Hold LT",
+     "Hold right click"
+    ],
+    [
+     "Run",
+     "L3",
+     "Hold Shift"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Crouch",
+     "B",
+     "C"
+    ],
+    [
+     "Change tool",
+     "LB / RB",
+     "1 to 0, or the wheel"
+    ],
+    [
+     "Paddle, pump or haul",
+     "Left stick",
+     "W, with A and D to turn"
+    ],
+    [
+     "Lantern",
+     "R3",
+     "F"
+    ],
+    [
+     "Torch in paw",
+     "LB / RB",
+     "G"
+    ],
+    [
+     "Building notebook",
+     "In the pack",
+     "N"
+    ],
+    [
+     "Whistle for Tick",
+     "D-pad up",
+     "Q"
+    ],
+    [
+     "Tell Tick to stay",
+     "D-pad left",
+     "Z"
+    ],
+    [
+     "Send Tick to track",
+     "D-pad right",
+     "X"
+    ],
+    [
+     "Throw a stick for Tick",
+     "D-pad down",
+     "T"
+    ],
+    [
+     "Pack, making things, body, journal",
+     "Y",
+     "Tab"
+    ],
+    [
+     "Map",
+     "Back",
+     "M"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The toys, cloth, cabin, sounds and words were made for this game. Snow and one rock from Poly Haven and ambientCG (CC0), leaf shapes and two rocks from EZ-Tree (MIT), sleeves from MakeHuman data (CC0). 3D graphics by three.js (MIT). Lettering: Bagel Fat One, Barlow and Kalam (SIL Open Font License).",
+   "readme": "Green Hill sewn again from cloth: the same frightening survival game in two huge quilted valleys, where everyone is a stuffed animal. Hunt, fish, craft, build and mind the hill people."
+  },
+  {
    "id": "plush-valley-beta",
    "title": "Plush Valley Beta",
    "path": "../../JORJ1989F25/games/plush-valley-beta/index.html",
