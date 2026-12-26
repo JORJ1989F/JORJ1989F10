@@ -2967,7 +2967,8 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Lettering under the SIL Open Font License.",
-   "readme": "A drop of paint runs through a picture book and colours it back in"
+   "readme": "A drop of paint runs through a picture book and colours it back in",
+   "remadeAs": "dab-4k"
   },
   {
    "id": "dab-4k",
@@ -3501,7 +3502,8 @@
     "Keyboard, controller and touch"
    ],
    "credits": "Produced by Jack Orville Rose Jr. Made with the Godot Engine (MIT).",
-   "readme": "Slide a car across the dunes and spend the winnings in the garage"
+   "readme": "Slide a car across the dunes and spend the winnings in the garage",
+   "remadeAs": "desert-drift-4k"
   },
   {
    "id": "desert-drift-4k",
@@ -3784,7 +3786,8 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Built on the jail from LockDown. 3D graphics by three.js (MIT). Lettering: Barlow Semi Condensed and Saira Stencil One, under the SIL Open Font License. All characters are fictional.",
-   "exit": "own"
+   "exit": "own",
+   "remadeAs": "doing-time-4k"
   },
   {
    "id": "doing-time-4k",
@@ -4065,7 +4068,8 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Run, jump and spell your way down the river as a trash-loving raccoon"
+   "readme": "Run, jump and spell your way down the river as a trash-loving raccoon",
+   "remadeAs": "elk-river-bandit-4k"
   },
   {
    "id": "elk-river-bandit-4k",
@@ -7611,7 +7615,8 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. Made with Godot Engine (MIT). Lettering: Rubik Wet Paint, Caveat Brush and Patrick Hand (SIL Open Font License)."
+   "credits": "Produced by Jack Orville Rose Jr. Made with Godot Engine (MIT). Lettering: Rubik Wet Paint, Caveat Brush and Patrick Hand (SIL Open Font License).",
+   "remadeAs": "inkbound-4k"
   },
   {
    "id": "inkbound-4k",
@@ -9519,7 +9524,8 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. Art, animation, music and sound are made in code. Lettering: Sofia Sans and Vollkorn, under the SIL Open Font License. No real places, people or conflicts are depicted."
+   "credits": "Produced by Jack Orville Rose Jr. Art, animation, music and sound are made in code. Lettering: Sofia Sans and Vollkorn, under the SIL Open Font License. No real places, people or conflicts are depicted.",
+   "remadeAs": "lockdown-4k"
   },
   {
    "id": "lockdown-4k",
@@ -10406,7 +10412,8 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. Made with the Godot Engine (MIT). Lettering is Caprasimo and Alegreya Sans, under the SIL Open Font License."
+   "credits": "Produced by Jack Orville Rose Jr. Made with the Godot Engine (MIT). Lettering is Caprasimo and Alegreya Sans, under the SIL Open Font License.",
+   "remadeAs": "night-and-day-4k"
   },
   {
    "id": "night-and-day-4k",
@@ -12059,7 +12066,8 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "A neon arena shooter for one or two players"
+   "readme": "A neon arena shooter for one or two players",
+   "remadeAs": "pew-pew-4k"
   },
   {
    "id": "pew-pew-4k",
@@ -12703,7 +12711,8 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "A cozy farming story made of felt and thread"
+   "readme": "A cozy farming story made of felt and thread",
+   "remadeAs": "plush-valley-4k"
   },
   {
    "id": "plush-valley-4k",
