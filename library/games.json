@@ -11356,7 +11356,7 @@
    ],
    "about": [
     "Green Hill with everything you look at made again: lakes with waves that follow the wind, creeks that run over stones you could trip on, trees with roots, a forest floor of ferns and needles, and wood that has been out in the rain.",
-    "It is still being worked on. The story, rules, places and controls are the same as in Green Hill, and the two games keep separate saves.",
+    "This is a beta release. The story, rules, places and controls are the same as in Green Hill, and the two games keep separate saves.",
     "You live alone in a ten-by-ten log cabin above a mountain lake, with no road, no neighbors, a bay mare and a black and white dog named Tick. Start in any season. Snow is always coming, and everything you put by before then will matter in January.",
     "Fell trees and split them on the block, come up on deer from downwind and follow the blood afterward, set snares on the hare runs, fight a trout in without breaking the line, and cook it before it burns. Keep an eye on warmth, food, water, sleep and your spirits, which wear down as surely as the rest. Tick sits when you ask, tracks game, warns you of trouble and stands up to wolves.",
     "Go over the hill and there is a second valley as big as the first: Swift River, where everybody packed up one October and left. A red barn, a roadhouse, a summer camp, a mill, a geyser basin and a lake with an island. You can turn on the lights, ring the bells, pick the garden, paddle the canoe, pump the handcar, saw the planks and look at Saturn."
@@ -11493,7 +11493,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The story, cabin, animals, hands, water, weather, sounds and interface were made for this game. Ground, bark, logs and wool are photographs from Poly Haven and ambientCG (CC0), and some leaves and rocks come from EZ-Tree (MIT). Hands and the hill people are shaped from MakeHuman data (CC0). 3D graphics by three.js (MIT). Lettering: Barlow and Kalam (SIL Open Font License).",
-   "readme": "Green Hill with a rebuilt look, still being worked on: the same cabin, dog, two valleys and full year"
+   "readme": "Green Hill with a rebuilt look: the same cabin, dog, two valleys and full year"
   },
   {
    "id": "manufacturing-point",
