@@ -11,9 +11,23 @@ import pathlib, shutil, sys
 
 SITE = 'https://jorj1989f.github.io/JORJ1989F/'
 src, here = pathlib.Path(sys.argv[1]) / 'library', pathlib.Path(__file__).resolve().parent
-out = here / 'library'; shutil.rmtree(out, ignore_errors=True)
+out = here / 'library'
+# The long instruction books are written here, so this site's own manuals folder is kept. Only books it lacks are copied in.
+kept = here / '.manuals-kept'; shutil.rmtree(kept, ignore_errors=True)
+if (out / 'manuals').is_dir(): (out / 'manuals').rename(kept)
+shutil.rmtree(out, ignore_errors=True)
 shutil.rmtree(here / 'dos', ignore_errors=True); shutil.copytree(src.parent / 'dos', here / 'dos'); shutil.copy(src.parent / 'games.json', here / 'games.json')
 shutil.copytree(src, out, ignore=shutil.ignore_patterns('make-*.py', 'go.html', '__pycache__'))
+
+if kept.is_dir():
+    for b in (out / 'manuals/books').glob('*.txt'):
+        if not (kept / 'books' / b.name).exists(): shutil.copy(b, kept / 'books' / b.name)
+    shutil.rmtree(out / 'manuals'); kept.rename(out / 'manuals')
+import json
+j = json.loads((out / 'games.json').read_text(encoding='utf8'))
+for g in j['games']:
+    if not g.get('manual') and (out / 'manuals/books' / (g['id'] + '.txt')).exists(): g['manual'] = 'manuals/books/' + g['id'] + '.txt'
+(out / 'games.json').write_text(json.dumps(j, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
 
 def swap(name, *pairs):
     p = out / name; s = p.read_text(encoding='utf8')
@@ -29,7 +43,8 @@ for page in ('index.html', 'steam.html', 'arcade.html'):
     s = (out / page).read_text(encoding='utf8'); assert '<style>' in s; (out / page).write_text(s.replace('<style>', LIVE.format(''), 1), encoding='utf8')
 swap('index.html', DOS); swap('steam.html', DOS); swap('arcade/js/arcade.js', DOS)
 if SPINES[0] in (out / 'index.html').read_text(encoding='utf8'): swap('index.html', SPINES)
-s = (out / 'manuals/index.html').read_text(encoding='utf8'); i = s.index('<script'); (out / 'manuals/index.html').write_text(s[:i] + '<script src="../live.js"></script>\n' + s[i:], encoding='utf8')
+s = (out / 'manuals/index.html').read_text(encoding='utf8'); i = s.index('<script')
+if 'live.js' not in s: (out / 'manuals/index.html').write_text(s[:i] + '<script src="../live.js"></script>\n' + s[i:], encoding='utf8')
 
 (out / 'live.js').write_text('''// The games live in JORJ1989F01 to JORJ1989F09, and this site has its own list of them. When JORJ1989F, the front door, is
 // up, its list is read instead, so anything added there turns up here too. Without it everything here still works.
