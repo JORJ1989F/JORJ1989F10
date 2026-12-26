@@ -2022,6 +2022,15 @@
       "readme": "Defend a flying seed cabinet, then land and lower a basket on a cable to bring strange plush animals home in pairs before a red sun arrives: five worlds, ten landings, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-26",
       "size": 50243995
+    },
+    {
+      "id": "walls-that-move",
+      "name": "WALLS",
+      "title": "Walls That Move",
+      "path": "../JORJ1989F03/games/walls-that-move/index.html",
+      "readme": "Build by day and defend by night in a realistic 3D wilderness, where quiet wooden neighbors keep moving your walls",
+      "added": "2026-12-26",
+      "size": 89697759
     }
   ]
 }
