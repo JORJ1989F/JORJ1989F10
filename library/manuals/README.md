@@ -8,6 +8,7 @@ One booklet for each game and app. `index.html` shows them all, and `index.html?
 | `book.js` | Reads those files, lays out the pages and turns them |
 | `book.css` | Paper, type and colors |
 | `icons.js` | The drawings, by name |
+| `shots/my-game/` | Pictures taken for one booklet |
 
 Pages, page numbers and the contents list are worked out when a booklet opens. Controls, screenshots and captions come from `games.json`, so they stay up to date by themselves.
 
@@ -35,12 +36,15 @@ warn Contains flashing light.
 
 `/` in the logo starts a new line, and `//` starts the small line below it. `band` colors the cover, `frame` and `deep` the story pages. `save` is printed in red on page 1, `warn` in the box above it.
 
+Pictures made for the booklet go in `shots/my-game/`, and each gets a line in the settings: `pic title.webp The title screen`. After that `fig @title` puts it on a page. Pictures that no page asks for fill the gaps at the ends of chapters.
+
 Then the pages. A plain line is a paragraph.
 
 | Mark | What it makes |
 | --- | --- |
 | `= story Title` | Story pages in a colored frame |
 | `= quest Title` | The cream page about the aim of the game |
+| `= part Title @picture` | A full page that opens a new part of the book. A plain line below it goes on the page too |
 | `# Title` | A numbered chapter |
 | `## Title` | A black bar with a yellow square |
 | `### Title` | A centered bar with yellow dots |
@@ -53,11 +57,14 @@ Then the pages. A plain line is a paragraph.
 | `! text` | A green note |
 | `$ text` | A yellow box |
 | `\| a \| b \|` | A table row. The first row is the heading |
-| `fig 3` or `fig 3 right` | Screenshot 3, wide or beside the text. The first is 0 |
+| `fig 3`, `fig @name` or `fig 3 right` | Screenshot 3, wide or beside the text. The first is 0 |
 | `screen 0` | Screenshot 0 with numbered callouts |
 | `1 50,12 Name: text` | A callout, at 50% across and 12% down |
+| `~ text` | A box to tick |
 | `controls` | The controller picture and the list of controls |
 | `& Action: text` | A few more words about one of the controls |
+
+A book of more than 40 pages gets an index by itself, made from its headings and items.
 
 In place of an icon name, `s3:50,40,20` cuts a square out of screenshot 3, centered at 50% across and 40% down and 20% wide.
 

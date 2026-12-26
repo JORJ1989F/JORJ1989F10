@@ -2,7 +2,7 @@
 //  warm   the first time a scene is drawn, every shader needed for what the camera sees is started at once, so the graphics driver builds them side by side instead of one after another
 //  quiet  shader logs are not read back (each read makes the page wait for the graphics card)
 //  power  asks a laptop for its faster graphics chip
-export function patchThree(s){const did=[];if(/\/\*sp:warm\*\/|\.__sp=1/.test(s))return{s,did};
+export function patchThree(s){const did=[];if(/\/\*sp:warm\*\/|\.__sp=1/.test(s)){s=patchAhead(patchOnce(s,did),did);return{s,did}}
  const at=s.indexOf('WebGLRenderer.render: camera is not');
  if(at>0){const rx=/this\.render\s*=\s*function\s*\(\s*([\w$]+)\s*,\s*([\w$]+)\s*(?:,[^)]*)?\)\s*\{/g;let m,last=null;const from=Math.max(0,at-3000);rx.lastIndex=from;while((m=rx.exec(s))&&m.index<at)last=m;
   if(last&&/this\.compileAsync\s*=\s*(?:async )?function/.test(s)){const[a,b]=[last[1],last[2]],p=last.index+last[0].length;
@@ -12,7 +12,25 @@ export function patchThree(s){const did=[];if(/\/\*sp:warm\*\/|\.__sp=1/.test(s)
  s=s.replace(/!1\s*===\s*([\w$]+)\.getShaderParameter\(\s*([\w$]+)\s*,\s*35713\s*\)\s*&&\s*console\.error/g,(m)=>{did.push('quiet');return '!1&&console.error'});
  s=s.replace(/checkShaderErrors(\s*):(\s*)(!0|true)/g,(m,x,y)=>{did.push('quiet');return `checkShaderErrors${x}:${y}${m.endsWith('true')?'false':'!1'}`});
  s=s.replace(/(powerPreference\s*:\s*[\w$]+\s*=\s*)(["'`])default\2/g,(m,x,q)=>{did.push('power');return x+q+'high-performance'+q});
+ s=patchAhead(patchOnce(s,did),did);
  return{s,did}}
+//  once   a game that builds its shaders ahead of time used to build them for the screen, although it draws into a picture first, so every one was built twice.
+//         On pages that say so (window.__spTarget) they are built for the picture straight away
+export function patchOnce(s,did){if(s.includes('sp:once')||s.includes('.__spTarget'))return s;const at=s.indexOf('WebGLRenderer.render: camera is not');if(at<0)return s;
+ return s.replace(/(this\.compile\s*=\s*function\s*\(\s*([\w$]+)\s*,\s*([\w$]+)\s*,\s*([\w$]+)\s*=\s*null\s*\)\s*\{)/,(m,h,a,b,c)=>{did.push('once');return h+`/*sp:once*/if(globalThis.__spTarget&&this.getRenderTarget()===null){const g=this.getRenderTarget;this.getRenderTarget=()=>({isXRRenderTarget:!1,isWebGLRenderTarget:!0,textures:[],texture:{}});try{return this.compile(${a},${b},${c})}finally{this.getRenderTarget=g}}`})}
+//  ahead  the first time things come into view, all their shaders are started together, so the graphics driver can build them side by side.
+//         Without this three.js starts one, waits for it, draws, and only then starts the next
+export function patchAhead(s,did){if(s.includes('sp:ahead')||s.includes('patchAhead'))return s;const id='[\\w$]+';
+ const T='(?:!0|true)';const pm=new RegExp(`\\.forceSinglePass(?:\\s*===\\s*(?:!1|false))?\\s*\\)?\\s*[?{(]*\\s*(${id})\\.side\\s*=\\s*${id}\\s*[,;]\\s*\\1\\.needsUpdate\\s*=\\s*${T}\\s*[,;]\\s*(${id})\\(\\s*\\1\\s*,\\s*(${id})\\s*,\\s*(${id})\\s*\\)`,'g');const M=[...s.matchAll(pm)];
+ const sl=new RegExp(`(${id})\\.setupLights\\(([^()]*)\\)\\s*,(?=\\s*(${id})\\.isArrayCamera)`,'g');const S=[...s.matchAll(sl)];
+ const ro=new RegExp(`(function\\s+${id}\\(\\s*(${id})\\s*,\\s*(${id})\\s*,\\s*${id}\\s*\\)\\s*\\{)(?=\\s*(?:const|let|var)\\s+${id}\\s*=\\s*(?:\\3\\.isScene\\s*===\\s*${T}|${T}\\s*===\\s*\\3\\.isScene)\\s*\\?\\s*\\3\\.overrideMaterial\\s*:\\s*null\\s*;\\s*for)`,'g');const O=[...s.matchAll(ro)];
+ if(M.length!==1||S.length!==1||O.length!==1){did.push(`noahead(${M.length},${S.length},${O.length})`);return s}
+ const P=M[0][2],a=S[0].index,b=s.slice(Math.max(0,a-2600),a),F=[...b.matchAll(new RegExp(`(${id})\\.finish\\(\\)`,'g'))].pop(),H=[...b.matchAll(/this\.render\s*=\s*function\s*\(\s*([\w$]+)\s*,\s*([\w$]+)/g)].pop()||[...s.slice(Math.max(0,a-6000),a).matchAll(/this\.render\s*=\s*function\s*\(\s*([\w$]+)\s*,\s*([\w$]+)/g)].pop();
+ if(!F||!H){did.push(`noahead(${!!F},${!!H})`);return s}
+ const l=F[1],sc=H[1];
+ const fn=`/*sp:ahead*/function __spA(L,s){const r=__spR;if(!r||s.isScene&&s.overrideMaterial||r.localClippingEnabled||r.clippingPlanes.length||r.xr.isPresenting)return;const t=r.getRenderTarget()===null?8:0;let N=null;for(const l of L)for(let i=0;i<l.length;i++){const q=l[i],m=q.material,o=q.object;if(m.isNodeMaterial)continue;const k=1<<t+(o.isInstancedMesh?1:0)+(o.isSkinnedMesh?2:0)+(o.receiveShadow?4:0),w=m.__sk|0;if(!(w&k)){m.__sk=w|k;(N||(N=[])).push(q)}}if(N&&N.length>1)for(const q of N){const m=q.material,o=q.object;try{if(m.transparent===!0&&m.side===2&&m.forceSinglePass===!1){m.side=1;m.needsUpdate=!0;${P}(m,s,o);m.side=0;m.needsUpdate=!0;${P}(m,s,o);m.side=2}else ${P}(m,s,o)}catch(_){}}}var __spR;`;
+ let o=s.slice(0,a)+S[0][0]+`__spR=this,__spA([${l}.opaque,${l}.transmissive||[],${l}.transparent],${sc}),`+s.slice(a+S[0][0].length);
+ const m=[...o.matchAll(ro)][0];o=o.slice(0,m.index)+fn+m[1]+`__spA([${m[2]}],${m[3]});`+o.slice(m.index+m[0].length);did.push('ahead');return o}
 //  decode pictures become graphics-card textures without stopping the page: the browser unpacks them on other processor cores first
 const HELP=`
 /*sp:tex2*/var __spN=0,__spOk=typeof createImageBitmap==="function"&&typeof navigator!=="undefined"&&/Chrome\\//.test(navigator.userAgent);

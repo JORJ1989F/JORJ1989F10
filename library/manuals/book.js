@@ -11,25 +11,30 @@ const path = p => /^https?:/.test(p) ? p : ROOT + p;
 
 /* ---------- reading a booklet file ---------- */
 function parse(text) {
-  const b = { set: {}, story: null, quest: null, chapters: [], used: new Set() }; let at = null, sec = null;
-  const put = x => { sec = null; at.blocks.push(x); return x; }, shotNo = s => { const m = /^s?(\d+)/.exec(s); if (m) b.used.add(+m[1]); return m ? +m[1] : 0; };
+  const b = { set: {}, story: null, quest: null, chapters: [], pics: [], used: new Set() }; let at = null, sec = null;
+  // Pictures listed in the settings as `pic file.webp Caption` are known by their file name: fig @file
+  const NO = s => s[0] === '@' ? s : +s;
+  const put = x => { sec = null; at.blocks.push(x); return x; }, shotNo = s => { const m = /^s?(@[\w-]+|\d+)/.exec(s); if (m) b.used.add(NO(m[1])); return m ? NO(m[1]) : 0; };
   for (const raw of text.split(/\r?\n/)) {
     const line = raw.trim(); let m; if (!line || line.startsWith('//')) continue;
-    if (!at || (m = /^(= (story|quest)|# )/.exec(line))) {
+    if (!at || (m = /^(= (story|quest|part)|# )/.exec(line))) {
+      if (m = /^= part (.+?)(?: @([\w-]+))?$/.exec(line)) { b.chapters.push(at = { part: true, title: m[1], pic: m[2], blocks: [] }); if (m[2]) b.used.add('@' + m[2]); sec = null; continue; }
       if (m = /^= (story|quest) (.+)/.exec(line)) { at = b[m[1]] = { title: m[2], blocks: [] }; sec = null; continue; }
       if (m = /^# (.+)/.exec(line)) { b.chapters.push(at = { title: m[1], blocks: [] }); sec = null; continue; }
+      if (m = /^pic ([\w-]+)\.(\w+) (.+)/.exec(line)) { b.pics.push([m[1], m[2], m[3]]); continue; }
       if (m = /^(\w+) (.+)/.exec(line)) b.set[m[1]] = m[2]; continue;
     }
     if (m = /^## (.+)/.exec(line)) { sec = { t: 'sec', head: m[1], body: [] }; at.blocks.push(sec); }
     else if (m = /^### (.+)/.exec(line)) put({ t: 'mid', text: m[1] });
     else if (m = /^-- (.+)/.exec(line)) put({ t: 'rule', text: m[1] });
-    else if (m = /^([+*@]) (\S+) ([^:]+): (.+)/.exec(line)) { if (/^s\d/.test(m[2])) shotNo(m[2]); put({ t: 'item', k: m[1], pic: m[2], name: m[3], text: m[4] }); }
+    else if (m = /^([+*@]) (\S+) ([^:]+): (.+)/.exec(line)) { if (/^s[\d@]/.test(m[2])) shotNo(m[2]); put({ t: 'item', k: m[1], pic: m[2], name: m[3], text: m[4] }); }
     else if (m = /^! (.+)/.exec(line)) put({ t: 'note', text: m[1] });
     else if (m = /^\$ (.+)/.exec(line)) put({ t: 'gold', text: m[1] });
     else if (m = /^" (.+)/.exec(line)) { const l = at.blocks[at.blocks.length - 1]; if (l && l.t === 'verse') l.text.push(m[1]); else put({ t: 'verse', text: [m[1]] }); }
     else if (line[0] === '|') { const row = line.replace(/^\||\|$/g, '').split('|').map(x => x.trim()), l = at.blocks[at.blocks.length - 1]; if (l && l.t === 'table') l.rows.push(row); else put({ t: 'table', rows: [row] }); }
-    else if (m = /^fig (\d+)( right)?(?: (.+))?/.exec(line)) { b.used.add(+m[1]); const f = { t: 'fig', n: +m[1], right: !!m[2], cap: m[3] }; if (sec && m[2]) sec.body.unshift(f); else put(f); }
-    else if (m = /^screen (\d+)(?: (.+))?/.exec(line)) { b.used.add(+m[1]); put({ t: 'screen', n: +m[1], text: m[2] || 'This is the screen where the action takes place.', labels: [] }); }
+    else if (m = /^~ (.+)/.exec(line)) { const l = at.blocks[at.blocks.length - 1]; if (l && l.t === 'ticks' && l.rows.length < 26) l.rows.push(m[1]); else put({ t: 'ticks', rows: [m[1]] }); }
+    else if (m = /^fig (\d+|@[\w-]+)( right)?(?: (.+))?/.exec(line)) { b.used.add(NO(m[1])); const f = { t: 'fig', n: NO(m[1]), right: !!m[2], cap: m[3] }; if (sec && m[2]) sec.body.unshift(f); else put(f); }
+    else if (m = /^screen (\d+|@[\w-]+)(?: (.+))?/.exec(line)) { b.used.add(NO(m[1])); put({ t: 'screen', n: NO(m[1]), text: m[2] || 'This is the screen where the action takes place.', labels: [] }); }
     else if (m = /^(\d+) ([\d.]+),([\d.]+) ([^:]+): (.+)/.exec(line)) at.blocks[at.blocks.length - 1].labels.push({ n: m[1], x: +m[2], y: +m[3], name: m[4], text: m[5] });
     else if (/^controls$/.test(line)) put({ t: 'controls', say: {} });
     else if (m = /^& ([^:]+): (.+)/.exec(line)) { const c = at.blocks.find(x => x.t === 'controls'); if (c) c.say[m[1].toLowerCase()] = m[2]; }
@@ -81,14 +86,15 @@ function callouts(src, alt, labels) {
 /* ---------- turning blocks into printed pieces ---------- */
 function pieces(blocks, g, B) {
   const out = []; let flip = false;
-  const cap = f => f.cap || (g.shots[f.n] || [])[1] || '', shot = n => path((g.shots[n] || g.shots[0] || [g.hero])[0]);
-  const pic = p => { const m = /^s(\d+):([\d.]+),([\d.]+),([\d.]+)$/.exec(p); if (!m) return icon(p); const z = 100 / +m[4], x = +m[2], y = +m[3], hw = 50 / z, hh = hw * 16 / 9; return `<div style="overflow:hidden;aspect-ratio:1;border-radius:inherit;position:relative" class="crop"><img alt="" src="${shot(+m[1])}" style="position:absolute;width:${z * 100}%;aspect-ratio:16/9;height:auto;left:${-(x - hw) * z}%;top:${-(y - hh) * z * 9 / 16}%;max-width:none;border:0;border-radius:0"></div>`; };
+  const at = n => typeof n === 'string' ? g.named[n.slice(1)] ?? 0 : n, cap = f => f.cap || (g.shots[at(f.n)] || [])[1] || '', shot = n => path((g.shots[at(n)] || g.shots[0] || [g.hero])[0]);
+  const pic = p => { const m = /^s(\d+|@[\w-]+):([\d.]+),([\d.]+),([\d.]+)$/.exec(p); if (!m) return icon(p); const z = 100 / +m[4], x = +m[2], y = +m[3], hw = 50 / z, hh = hw * 16 / 9; return `<div style="overflow:hidden;aspect-ratio:1;border-radius:inherit;position:relative" class="crop"><img alt="" src="${shot(m[1][0] === '@' ? m[1] : +m[1])}" style="position:absolute;width:${z * 100}%;aspect-ratio:16/9;height:auto;left:${-(x - hw) * z}%;top:${-(y - hh) * z * 9 / 16}%;max-width:none;border:0;border-radius:0"></div>`; };
   const one = x => {
     switch (x.t) {
       case 'p': return `<p>${ink(x.text)}</p>`;
       case 'list': return `<ul>${x.rows.map(r => `<li>${ink(r)}</li>`).join('')}</ul>`;
       case 'fig': return `<figure class="fig${x.right ? ' right' : ''}"><img src="${shot(x.n)}" alt="${esc(cap(x))}">${x.right ? '' : `<figcaption>${esc(cap(x))}</figcaption>`}</figure>`;
       case 'sec': return `<div class="sec"><h3 class="bk">${ink(x.head)}</h3>${x.body.map(one).join('')}</div>`;
+      case 'ticks': return `<ul class="ticks">${x.rows.map(r => `<li>${ink(r)}</li>`).join('')}</ul>`;
       case 'mid': return `<h3 class="mid"><span>${ink(x.text)}</span></h3>`;
       case 'rule': return `<h3 class="ru"><span>${ink(x.text)}</span></h3>`;
       case 'note': return `<p class="note">${ink(x.text)}</p>`;
@@ -96,11 +102,11 @@ function pieces(blocks, g, B) {
       case 'verse': return `<p class="vs">${x.text.map(ink).join('<br>')}</p>`;
       case 'table': return `<table class="t">${x.rows.map((r, i) => `<tr>${r.map(c => i ? `<td>${ink(c)}</td>` : `<th>${ink(c)}</th>`).join('')}</tr>`).join('')}</table>`;
       case 'item': if (x.k === '@') { flip = !flip; return `<div class="cr${flip ? '' : ' alt'}"><div><h4>${ink(x.name)}</h4><p>${ink(x.text)}</p></div><div class="pic">${pic(x.pic)}</div></div>`; } return `<div class="it${x.k === '*' ? ' inv' : ''}"><div class="pic">${pic(x.pic)}</div><div><h4>${ink(x.name)}</h4><p>${ink(x.text)}</p></div></div>`;
-      case 'screen': return [`<div class="view"><p>${ink(x.text)}</p>${callouts(shot(x.n), (g.shots[x.n] || [])[1], x.labels)}</div>`, ...x.labels.map(l => `<div class="lab"><b><span class="dot">${l.n}</span>${ink(l.name)}</b><div>${ink(l.text)}</div></div>`)];
+      case 'screen': return [`<div class="view"><p>${ink(x.text)}</p>${callouts(shot(x.n), (g.shots[at(x.n)] || [])[1], x.labels)}</div>`, ...x.labels.map(l => `<div class="lab"><b><span class="dot">${l.n}</span>${ink(l.name)}</b><div>${ink(l.text)}</div></div>`)];
       case 'controls': return controls(g, x.say);
     } return '';
   };
-  for (const x of blocks) { const h = one(x), next = blocks[blocks.indexOf(x) + 1], glue = x.t === 'mid' || x.t === 'rule' || (x.t === 'p' && next && next.t === 'table'); for (const p of Array.isArray(h) ? h : [h]) out.push({ html: p, glue }); }
+  for (const x of blocks) { const h = one(x), next = blocks[blocks.indexOf(x) + 1], glue = x.t === 'mid' || x.t === 'rule' || (x.t === 'sec' && !x.body.length) || (x.t === 'p' && next && next.t === 'table'); for (const p of Array.isArray(h) ? h : [h]) out.push({ html: p, glue }); }
   return out;
 }
 
@@ -118,7 +124,8 @@ const SEAL = n => { let d = ''; for (let i = 0; i < 48; i++) { const a = i * Mat
 const list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' or ' + a[a.length - 1];
 
 async function build(g, B, host) {
-  g = { ...g, shots: g.shots && g.shots.length ? g.shots : [[g.hero || g.cover, g.title]] }; const S = B.set, pages = [], spare = g.shots.map((_, i) => i).filter(i => !B.used.has(i));
+  const S = B.set, pages = [], own = g.shots && g.shots.length ? g.shots : [[g.hero || g.cover, g.title]]; g = { ...g, named: Object.fromEntries(B.pics.map((p, i) => [p[0], own.length + i])), shots: [...own, ...B.pics.map(p => [`manuals/shots/${g.id}/${p[0]}.${p[1]}`, p[2]])] };
+  const spare = g.shots.map((_, i) => i).filter(i => !B.used.has(i) && !(i >= own.length && B.used.has('@' + B.pics[i - own.length][0])));
   const add = p => { pages.push(p); host.append(p); return p; };
   add(cover(g, S));
   add(mk('front', `<img src="${path(g.hero || g.shots[0][0])}" alt=""><div class="in"><div class="w red">${ink(S.warn || ('Please read this booklet before you ' + (g.kind === 'game' ? 'play' : 'begin') + ', and rest your eyes for a few minutes every hour.'))}</div><div class="w seal"><div>${SEAL(S.icon)}</div><div>${ink(S.seal || `This booklet belongs to ${g.title}, ${g.version ? 'version ' + g.version + '. It is' : 'and is'} filed in the library under ${(g.categories || ['Games']).join(' and ').toLowerCase()}, and works with ${list((g.input || ['Keyboard']).map(s => ({ Controller: 'a controller', Keyboard: 'a keyboard', Mouse: 'a mouse', Touch: 'touch', Wheel: 'a steering wheel', 'Keyboard and mouse': 'a keyboard and mouse', 'Mouse and keyboard': 'a mouse and keyboard', Microphone: 'a microphone', Guitar: 'a guitar', 'MIDI keyboard': 'a MIDI keyboard' }[s] || s.toLowerCase())))}.`)}</div></div><div class="veil"><p>Thank you for choosing <b>${esc(g.title)}</b> from J@ck's Projects.</p><p class="gr">Please read this instruction booklet ${g.kind === 'game' ? 'before your first game' : 'before you begin'}. Then keep it handy: the library opens it again whenever you need it.</p>${S.save ? `<p class="rd">${ink(S.save)}</p>` : ''}<p style="margin:2em 0 0;font-size:.82em">${esc(g.credits && g.credits.length < 170 ? g.credits : 'Produced by Jack Orville Rose Jr.')}</p></div></div>`));
@@ -142,32 +149,60 @@ async function build(g, B, host) {
     // A chapter that spills only a little onto a new page is set tighter instead.
     const free = lay(cls, title, blocks, head), count = pages.length; if (count - n < 2 || free < .5) return; undo(); lay(cls + ' snug', title, blocks, head); if (pages.length < count) return; undo(); lay(cls, title, blocks, head);
   };
+  // Takes the end off a long table or list until the rest of it fits, and gives back what was taken. Nothing happens if too little would be left.
+  const cut = box => {
+    const t = box.lastElementChild, isT = t.matches('table'); if (!isT && !t.matches('ul')) return null;
+    const from = isT ? t.tBodies[0] || t : t, items = isT ? t.rows : t.children, more = t.cloneNode(false), to = isT ? more.appendChild(document.createElement('tbody')) : more, keep = isT ? 4 : 3, least = isT ? 3 : 2;
+    while (items.length > keep && (over(box) || to.children.length < least)) to.prepend(items[items.length - 1]);
+    if (over(box) || to.children.length < least) { from.append(...to.children); return null; }
+    if (isT) to.prepend(t.rows[0].cloneNode(true)); return more;
+  };
   const lay = (cls, title, blocks, head) => {
     const story = cls.startsWith('story'); let p, box; const open = () => { p = add(mk(cls, '<div class="in"></div>')); box = p.firstChild; };
     const shut = box => { const room = left(box) - 14; if (room > 118 && fills.length) { const n = fills.shift(), w = box.clientWidth - (story ? 43 : 0), h = Math.min(room - (story ? 6 : 20), w * .72); box.insertAdjacentHTML('beforeend', `<figure class="fill" style="${story ? '' : `top:${box.clientHeight - room}px;bottom:auto`}"><img src="${path(g.shots[n][0])}" alt="${esc(g.shots[n][1])}" style="height:${h.toFixed(0)}px"><figcaption>${esc(g.shots[n][1])}</figcaption></figure>`); } };
     open(); marks.push({ title, page: pages.length - 1, p }); box.innerHTML = head.html; const h = box.querySelector('.ch span,.big span'); if (h) fit(h, box.clientWidth - (story ? 44 : 0));
     for (const u of units(pieces(blocks, g, B))) {
-      const room = left(box); let els = put(box, u);
+      const room = left(box); let els = put(box, u), rest = null;
       if (over(box) && box.children.length > els.length) {
-        const f = els.length === 1 && els[0].matches('.fig:not(.right)') && els[0].querySelector('img');
-        if (f && room > 135) { f.style.cssText = `aspect-ratio:auto;height:${(room - 44).toFixed(0)}px`; } else { els.forEach(e => e.remove()); shut(box); open(); box.append(...els); }
+        const f = els.length === 1 && els[0].matches('.fig:not(.right)') && els[0].querySelector('img'), long = els[els.length - 1];
+        if (f && room > 135) { f.style.cssText = `aspect-ratio:auto;height:${(room - 44).toFixed(0)}px`; }
+        else if (!(room > 190 && (long.matches('table') ? long.rows.length > 8 : long.matches('ul') && long.children.length > 6) && (rest = cut(box)))) { els.forEach(e => e.remove()); shut(box); open(); box.append(...els); }
       }
       note(els, p);
+      // A table or a list taller than its page goes on to the next one, a table with its top row again.
+      while (rest || (over(box) && (rest = cut(box)))) { open(); box.append(rest); rest = null; }
     }
     const last = box; pend = () => shut(last); pend.box = cls === 'body' ? last : null; pend.page = p; return left(box) / box.clientHeight;
   };
   if (S.frame) host.style.setProperty('--frame', S.frame); if (S.deep) host.style.setProperty('--deep', S.deep);
   if (B.story) flow('story', B.story.title, B.story.blocks, { html: `<h2 class="big"><span>${ink(B.story.title)}</span></h2>` });
   if (B.quest) flow('quest', B.quest.title, B.quest.blocks, { html: `<h2 class="ch"><span>${ink(B.quest.title)}</span></h2>` });
-  B.chapters.forEach((c, i) => flow('body', `${i + 1}. ${c.title}`, c.blocks, { html: `<h2 class="ch"><span>${i + 1}. ${ink(c.title)}</span></h2>` }));
+  let no = 0, partNo = 0;
+  for (const c of B.chapters) {
+    if (!c.part) { no++; flow('body', `${no}. ${c.title}`, c.blocks, { html: `<h2 class="ch"><span>${no}. ${ink(c.title)}</span></h2>` }); continue; }
+    close(); const n = c.pic ? g.named[c.pic] ?? 0 : (fills.shift() ?? 0), p = add(mk('part', `<img src="${path(g.shots[n][0])}" alt="${esc(g.shots[n][1] || '')}"><div class="tag"><b>PART ${++partNo}</b><h2>${ink(c.title)}</h2>${c.blocks.filter(b => b.t === 'p').map(b => `<p>${ink(b.text)}</p>`).join('')}</div>`)); marks.push({ part: true, title: c.title, page: pages.length - 1, p });
+  }
   close(); const credits = g.credits || '';
   if (credits.length >= 170 || S.credits) { const p = add(mk('plain', `<div class="in"><div class="war">CREDITS AND THANKS</div><p>${ink(S.credits || credits)}</p><p>This booklet is set in Bree Serif, Besley, Arimo and Fjalla One, under the SIL Open Font License 1.1.</p></div>`)); marks.push({ title: 'Credits and Thanks', page: pages.length - 1, p }); }
+  // A long book gets an index: every item, person and heading, with its pages.
+  const later = [], link = (p, cls, html) => { const a = document.createElement('a'); if (cls) a.className = cls; a.href = '#'; a.innerHTML = html; const n = a.querySelector('.n'); (Array.isArray(p) ? p : [p]).forEach((q, i) => later.push([a, n, q, i])); return a; };
+  if (pages.length > 40) {
+    const all = new Map(); pages.forEach(p => p.querySelectorAll('.it h4,.cr h4,.lab>b,.bk,.mid>span,.ctl b.a').forEach(e => { const t = (e.matches('.lab>b') ? e.lastChild.textContent : e.textContent).trim().replace(/^(Wave|Level|Boss|Stage|Lesson|Day|Chapter|Course|Track|Night|Mission|Step)( \d+)?: /, ''), k = t.toLowerCase(); if (t.length < 3 || t.length > 32 || !/^[\p{L}\d]/u.test(t) || /\?$|\d of \d+$|^(Wave|Level|Stage) \d+$|^(How to go about it|Use the place|The place in numbers|Hidden here|What to do|You)$/i.test(t)) return; if (!all.has(k)) all.set(k, { t: t[0].toUpperCase() + t.slice(1), p: [] }); const l = all.get(k).p; if (!l.includes(p) && l.length < 5) l.push(p); }));
+    const rows = [...all.values()].sort((a, b) => a.t.localeCompare(b.t, 'en', { numeric: true })); let col = null, box = null, side = 0, most = 4, last = '';
+    const fresh = () => { if (side % 2 === 0) { if (!most--) return false; const p = add(mk('index', `<div class="in"><h2 class="ch"><span>Index</span></h2><div class="cols"><div></div><div></div></div></div>`)); box = p.querySelector('.cols'); if (side === 0) marks.push({ title: 'Index', page: pages.length - 1, p }); } col = box.children[side++ % 2]; return true; };
+    if (rows.length > 12) { fresh(); for (const r of rows) { const L = /\d/.test(r.t[0]) ? '1–9' : r.t[0].normalize('NFD')[0].toUpperCase(), els = []; if (L !== last) { const h = document.createElement('h4'); h.textContent = L; els.push(h); } els.push(link(r.p, '', `<span>${esc(r.t)}</span><i></i><span class="n"></span>`)); col.append(...els); if (col.scrollHeight > col.clientHeight + 1) { els.forEach(e => e.remove()); if (!fresh()) break; col.append(...els); } last = L; } }
+  }
+  // The contents list can run over several pages. Parts and chapters always show, and smaller headings when there is room.
+  const t2 = (S.logo || '').split('//')[1]?.trim() || '', t1 = t2 && g.title.toLowerCase().endsWith(t2.toLowerCase()) ? g.title.slice(0, -t2.length).replace(/[\s·:-]+$/, '') : g.title, top = marks.filter(m => !m.sub), rows = marks.length <= 27 || (pages.length > 40 && marks.length <= 86) ? marks : top.length ? top : marks;
+  const card = (p, first) => { p.insertAdjacentHTML('beforeend', `<div class="box">${first ? `<h2>${esc(t1)}${t2 && t1 !== g.title ? `<br><span style="font-size:.7em">– ${esc(t2)} –</span>` : ''}</h2>` : ''}<h3>CONTENTS</h3></div>`); return p.lastElementChild; };
+  let box = card(toc, true), tocs = 1; const line = m => link(m.p, m.part ? 'pt' : m.sub ? 's' : '', `<span>${m.sub ? '• ' : ''}${esc(m.title)}</span><i></i><span class="n"></span>`);
   // Covers and inside pages have to come out even, so spare pages are for writing on.
-  while (pages.length % 2 === 0) { const p = add(mk('memo-p', '<div class="in"><h3 class="mid"><span>Notes</span></h3><div class="memo"></div></div>')); if (!marks.some(m => m.title === 'Notes')) marks.push({ title: 'Notes', page: pages.length - 1, p }); }
+  const put2 = m => { const a = line(m); box.append(a); if (box.scrollHeight > box.clientHeight + 1 || box.offsetHeight > 625) { a.remove(); const n = spare[tocs] ?? spare[0] ?? 0, p = mk('toc', `<img src="${path(g.shots[n][0])}" alt="">`); host.append(p); pages.splice(2 + tocs++, 0, p); box = card(p, false); box.append(a); } };
+  rows.forEach(put2);
+  while (pages.length % 2 === 0) { const p = add(mk('memo-p', '<div class="in"><h3 class="mid"><span>Notes</span></h3><div class="memo"></div></div>')); if (!marks.some(m => m.title === 'Notes')) { const m = { title: 'Notes', p }; marks.push(m); put2(m); } }
   add(mk('back', `<div class="brand"><b>J@CK'S PROJECTS</b><span>PLAYS IN YOUR BROWSER</span></div><span class="code">PRINTED ON YOUR SCREEN</span>`));
-  pages.forEach((p, i) => { p.id = 'p' + i; if (i && i < pages.length - 1) p.insertAdjacentHTML('beforeend', `<div class="no">${i}</div>`); });
-  const top = marks.filter(m => !m.sub), rows = marks.length <= 27 ? marks : marks.filter(m => !m.sub), t2 = (S.logo || '').split('//')[1]?.trim() || '', t1 = t2 && g.title.toLowerCase().endsWith(t2.toLowerCase()) ? g.title.slice(0, -t2.length).replace(/[\s·:-]+$/, '') : g.title;
-  toc.insertAdjacentHTML('beforeend', `<div class="box"><h2>${esc(t1)}${t2 && t1 !== g.title ? `<br><span style="font-size:.7em">– ${esc(t2)} –</span>` : ''}</h2><h3>CONTENTS</h3>${(top.length ? rows : marks).map(m => `<a href="#p${m.page}" data-go="${m.page}"${m.sub ? ' class="s"' : ''}><span>${m.sub ? '• ' : ''}${esc(m.title)}</span><i></i><span>${m.page}</span></a>`).join('')}</div>`);
+  pages.forEach((p, i) => { p.id = 'p' + i; if (i && i < pages.length - 1 && !p.matches('.part')) p.insertAdjacentHTML('beforeend', `<div class="no">${i}</div>`); });
+  for (const [a, n, p, i] of later) { const at = pages.indexOf(p); if (!i) { a.href = '#p' + at; a.dataset.go = at; n.textContent = at; } else n.textContent += ', ' + at; }
   host.querySelectorAll('.cover').forEach(c => c.fitLogo && c.fitLogo()); return pages;
 }
 

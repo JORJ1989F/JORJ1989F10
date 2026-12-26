@@ -6649,6 +6649,7 @@
   },
   {
    "id": "heron-knights",
+   "manual": "manuals/books/heron-knights.txt",
    "title": "Heron Knights",
    "path": "../../JORJ1989F06/games/heron-knights/index.html",
    "kind": "game",
@@ -7572,6 +7573,7 @@
   },
   {
    "id": "icebreaker-drift",
+   "manual": "manuals/books/icebreaker-drift.txt",
    "title": "Icebreaker Drift",
    "path": "../../JORJ1989F03/games/icebreaker-drift/index.html",
    "kind": "game",
@@ -10084,7 +10086,7 @@
   },
   {
    "id": "lodgepole",
-   "title": "Lodgepole",
+   "title": "Green Hill",
    "path": "../../JORJ1989F11/games/lodgepole/index.html",
    "manual": "manuals/books/lodgepole.txt",
    "exit": "own",
@@ -10159,7 +10161,7 @@
     "Life sim",
     "Exploration"
    ],
-   "version": "4.0",
+   "version": "4.5",
    "added": "2026-12-25",
    "input": [
     "Keyboard and mouse",
@@ -25135,6 +25137,7 @@
   },
   {
    "id": "mothglass",
+   "manual": "manuals/books/mothglass.txt",
    "title": "Mothglass",
    "path": "../../JORJ1989F09/games/mothglass/index.html",
    "kind": "game",
@@ -25209,6 +25212,7 @@
   },
   {
    "id": "lightning-rod",
+   "manual": "manuals/books/lightning-rod.txt",
    "title": "Lightning Rod",
    "path": "../../JORJ1989F02/games/lightning-rod/index.html",
    "kind": "game",
@@ -25945,6 +25949,7 @@
   },
   {
    "id": "amber-orchard",
+   "manual": "manuals/books/amber-orchard.txt",
    "title": "Amber Orchard",
    "path": "../../JORJ1989F08/games/amber-orchard/index.html",
    "kind": "game",
