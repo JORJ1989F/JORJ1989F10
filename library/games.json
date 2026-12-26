@@ -10073,7 +10073,7 @@
   },
   {
    "id": "lodgepole",
-   "title": "Lodgepole",
+   "title": "Green Hill",
    "path": "../../JORJ1989F11/games/lodgepole/index.html",
    "manual": "manuals/books/lodgepole.txt",
    "exit": "own",
@@ -10148,7 +10148,7 @@
     "Life sim",
     "Exploration"
    ],
-   "version": "4.3",
+   "version": "4.4",
    "added": "2026-12-25",
    "input": [
     "Keyboard and mouse",

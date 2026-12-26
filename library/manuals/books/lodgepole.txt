@@ -1,4 +1,4 @@
-logo LODGEPOLE
+logo GREEN HILL
 code lodgepole
 band #c9d3bd
 frame #2d4633
