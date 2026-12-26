@@ -1965,6 +1965,26 @@
       "size": 2877198
     },
     {
+      "id": "qms",
+      "name": "QMS",
+      "title": "QMS",
+      "path": "../JORJ1989F04/games/qms/index.html",
+      "readme": "Quality records for a whole shop, kept in your own browser.",
+      "kind": "app",
+      "added": "2026-12-26",
+      "size": 1060233
+    },
+    {
+      "id": "downloads",
+      "name": "DOWNLOAD",
+      "title": "Downloads",
+      "path": "../JORJ1989F10/downloads/index.html",
+      "readme": "Windows programs, phone app projects and two books to keep.",
+      "kind": "app",
+      "added": "2026-12-26",
+      "size": 349003
+    },
+    {
       "id": "emulatorjs",
       "name": "EMULATOR",
       "title": "EmulatorJS",
