@@ -2574,7 +2574,7 @@
   {
    "id": "chonk-and-slim-beta",
    "title": "Chonk & Slim vs. the Baddies Beta",
-   "path": "../../JORJ1989F26/games/chonk-and-slim-beta/index.html",
+   "path": "../../JORJ1989F10/games/chonk-and-slim-beta/index.html",
    "tagline": "The Beta: the same dinosaurs and the same fight, through nine places rebuilt one by one.",
    "kind": "game",
    "categories": [
@@ -2620,37 +2620,37 @@
     "Keyboard",
     "Controller"
    ],
-   "cover": "../../JORJ1989F26/games/chonk-and-slim-beta/art/cover.jpg",
+   "cover": "../../JORJ1989F10/games/chonk-and-slim-beta/art/cover.jpg",
    "spine": {
     "bg": "#1f625c",
     "ink": "#ffc933",
-    "font": "../../JORJ1989F26/games/chonk-and-slim-beta/fonts/titan-one-latin-400-normal.woff2",
+    "font": "../../JORJ1989F10/games/chonk-and-slim-beta/fonts/titan-one-latin-400-normal.woff2",
     "size": 0.9
    },
-   "hero": "../../JORJ1989F26/games/chonk-and-slim-beta/art/hero.jpg",
+   "hero": "../../JORJ1989F10/games/chonk-and-slim-beta/art/hero.jpg",
    "shots": [
     [
-     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot1.jpg",
+     "../../JORJ1989F10/games/chonk-and-slim-beta/art/shot1.jpg",
      "The forest trail on a frosty morning"
     ],
     [
-     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot2.jpg",
+     "../../JORJ1989F10/games/chonk-and-slim-beta/art/shot2.jpg",
      "Mushroom hollow"
     ],
     [
-     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot3.jpg",
+     "../../JORJ1989F10/games/chonk-and-slim-beta/art/shot3.jpg",
      "Cracked clay in Rammer gulch"
     ],
     [
-     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot4.jpg",
+     "../../JORJ1989F10/games/chonk-and-slim-beta/art/shot4.jpg",
      "Cinder's smoking clearing"
     ],
     [
-     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot5.jpg",
+     "../../JORJ1989F10/games/chonk-and-slim-beta/art/shot5.jpg",
      "In the red canyon"
     ],
     [
-     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot6.jpg",
+     "../../JORJ1989F10/games/chonk-and-slim-beta/art/shot6.jpg",
      "The last stand, on the old mosaic"
     ]
    ],

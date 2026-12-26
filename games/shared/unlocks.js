@@ -13,7 +13,8 @@
   window.GameKitLevels = {
     'liberty-95': { label: 'Start at any job', names: numbered('Job', 25), set: (S, i) => S.patch('liberty95-save', o => { o.mission = i; }, { cash: 125 }) },
     'neon-borough': { label: 'Start at any job', names: numbered('Job', 25), set: (S, i) => S.patch('neonborough-save', o => { o.mission = i; }, { money: 0 }) },
-    'chonk-and-slim': { label: 'Continue from any part', names: ['The forest', 'Mushroom hollow', 'Rammer gulch', 'Cinder in the clearing', 'The dunes', 'Red canyon', 'Brute pass', 'Pillar gate', 'The last stand'], set: (S, i) => S.patch('chonk-and-slim', o => { o.stage = i; }, {}) }
+    'chonk-and-slim': { label: 'Continue from any part', names: ['The forest', 'Mushroom hollow', 'Rammer gulch', 'Cinder in the clearing', 'The dunes', 'Red canyon', 'Brute pass', 'Pillar gate', 'The last stand'], set: (S, i) => S.patch('chonk-and-slim', o => { o.stage = i; }, {}) },
+    'chonk-and-slim-beta': { label: 'Continue from any part', names: ['The forest', 'Mushroom hollow', 'Rammer gulch', 'Cinder in the clearing', 'The dunes', 'Red canyon', 'Brute pass', 'Pillar gate', 'The last stand'], set: (S, i) => S.patch('chonk-and-slim-beta', o => { o.stage = i; }, {}) }
   };
   // Godot games: change the script inside the package as it loads. Each new text is the same length as the old one.
   const godot = (match, pairs) => () => {
