@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Prints the pictures for the virtual arcade: one sheet of covers, one of screens, one of lit signs.
 
-Run it from inside the library folder after adding games:
+The pictures are in the game repos, so JORJ1989F01 to JORJ1989F09 have to sit next to this
+repo's folder. Run it from inside the library folder after adding games:
     pip install playwright opencv-python-headless
     python3 make-arcade.py
 Anything added since the last run still gets a machine. Its pictures are then loaded one by one.
 Produced by Jack Orville Rose Jr.
 """
-import asyncio, base64, functools, http.server, json, threading
+import asyncio, base64, functools, http.server, json, pathlib, threading
 import cv2, numpy as np
 from playwright.async_api import async_playwright
 
@@ -29,7 +30,7 @@ async def signs():
     out = np.zeros((rows(n, MC) * MH, MC * MW, 3), np.uint8)
     class Quiet(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *a): pass
-    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory='..')); threading.Thread(target=srv.serve_forever, daemon=True).start(); base = f'http://127.0.0.1:{srv.server_port}/library/'
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory='../..')); threading.Thread(target=srv.serve_forever, daemon=True).start(); base = f'http://127.0.0.1:{srv.server_port}/{pathlib.Path('..').resolve().name}/library/'
     async with async_playwright() as p:
         b = await p.chromium.launch(); pg = await b.new_page(viewport={'width': MW, 'height': MH}); await pg.goto(base + 'manuals/README.md')
         await pg.set_content(f'<base href="{base}"><link rel="stylesheet" href="spines.css"><style>@font-face{{font-family:A;src:url(fonts/archivo.woff2);font-weight:100 900;font-stretch:62% 125%}}*{{margin:0}}body{{width:{MW}px;height:{MH}px;overflow:hidden;background:#000}}#i{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.62) saturate(1.25)}}#s{{position:absolute;inset:0;opacity:.45}}#t{{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;color:#fff;font-weight:800;font-stretch:112%;text-shadow:0 0 3px #000,0 3px 0 #000a,0 0 18px #000c}}</style><img id=i><div id=s></div><div id=t></div>')
