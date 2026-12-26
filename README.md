@@ -22,4 +22,11 @@ This site works by itself. It has its own copy of the library, the instruction b
 
 `python3 make.py ../JORJ1989F` refreshes the library, the DOS prompt and the list from a copy of that repository.
 
+## Speed
+
+Every game in JORJ1989F01 to JORJ1989F09, and JORJ1989F11 to JORJ1989F13, was patched to load faster. What was done to each one, with times before and after, is in the `SPEED.md` file of its repo.
+
+- `library/warm.js` starts a game's downloads when you point at its Play button.
+- `speed/repatch.mjs` puts the patches back after a game has been built again: `node speed/repatch.mjs ../JORJ1989F07/games/first-loaf`
+
 Produced by Jack Orville Rose Jr

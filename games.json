@@ -513,6 +513,15 @@
       "size": 22475223
     },
     {
+      "id": "hollow-woods-4k",
+      "name": "HOLLOW3D",
+      "title": "Hollow Woods Remastered",
+      "path": "../JORJ1989F11/games/hollow-woods-4k/index.html",
+      "readme": "Hollow Woods in 3D: a boy, a firefly and seventy-five levels in the dark",
+      "added": "2026-12-26",
+      "size": 40115199
+    },
+    {
       "id": "hollow-woods-2",
       "name": "HOLLOWII",
       "title": "Hollow Woods II",
@@ -694,6 +703,15 @@
       "size": 2771163
     },
     {
+      "id": "liberty-95-remastered",
+      "name": "LIBERT3D",
+      "title": "Liberty ’95 Remastered",
+      "path": "../JORJ1989F11/games/liberty-95-remastered/index.html",
+      "readme": "Liberty ’95 in realistic 3D: twenty-five jobs in a West Virginia river town",
+      "added": "2026-12-26",
+      "size": 41197521
+    },
+    {
       "id": "living-rough",
       "name": "LIVING",
       "title": "Living Rough",
@@ -736,9 +754,9 @@
       "name": "LODGE",
       "title": "Lodgepole",
       "path": "../JORJ1989F11/games/lodgepole/index.html",
-      "readme": "Live off grid in a ten-by-ten cabin with a dog named Tick. Hunt, fish, trap, cook, forge and build through four seasons, sleep under snow blocks or behind a palisade, and explore a valley with 26 places to find. Something lives on the hill, the radio knows about it, and there are four ways it can end. The hill people can be switched off.",
+      "readme": "Live off grid in a ten-by-ten cabin with a dog named Tick. Hunt, fish, trap, cook, garden, forge and build through four seasons, and explore two valleys with 43 places to find: a farm, a roadhouse, a summer camp, a geyser basin, a mill, a gorge and a ghost town. Paddle a canoe, run a handcar, ring the bells, keep hens. Something lives on the hill, and there are four ways it can end. The hill people can be switched off.",
       "added": "2026-12-25",
-      "size": 28232030
+      "size": 30575772
     },
     {
       "id": "manufacturing-point",
@@ -775,6 +793,15 @@
       "readme": "Taxi jobs and trouble in a neon harbor city, 1993",
       "added": "2026-12-25",
       "size": 450003
+    },
+    {
+      "id": "neon-borough-remastered",
+      "name": "NEON3D",
+      "title": "Neon Borough Remastered",
+      "path": "../JORJ1989F11/games/neon-borough-remastered/index.html",
+      "readme": "Neon Borough in realistic 3D: story jobs, a taxi and forty neighborhoods after dark",
+      "added": "2026-12-26",
+      "size": 40992011
     },
     {
       "id": "night-and-day",
@@ -1283,6 +1310,15 @@
       "readme": "Life inside the US justice system, from the courtroom to release, as a prisoner or as an officer.",
       "added": "2026-12-25",
       "size": 2000144
+    },
+    {
+      "id": "time-served-remastered",
+      "name": "SERVED3D",
+      "title": "Time Served Remastered",
+      "path": "../JORJ1989F11/games/time-served-remastered/index.html",
+      "readme": "Time Served in realistic 3D: court, cells, the yard and two uniforms",
+      "added": "2026-12-26",
+      "size": 2889151
     },
     {
       "id": "tis-the-season",

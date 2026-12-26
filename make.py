@@ -11,7 +11,7 @@ import pathlib, shutil, sys
 
 SITE = 'https://jorj1989f.github.io/JORJ1989F/'
 src, here = pathlib.Path(sys.argv[1]) / 'library', pathlib.Path(__file__).resolve().parent
-out = here / 'library'
+out = here / 'library'; warm = (out / 'warm.js').read_text(encoding='utf8')   # warm.js belongs to this site: it gives games a head start
 # The long instruction books are written here, so this site's own manuals folder is kept. Only books it lacks are copied in.
 kept = here / '.manuals-kept'; shutil.rmtree(kept, ignore_errors=True)
 if (out / 'manuals').is_dir(): (out / 'manuals').rename(kept)
@@ -28,6 +28,7 @@ j = json.loads((out / 'games.json').read_text(encoding='utf8'))
 for g in j['games']:
     if not g.get('manual') and (out / 'manuals/books' / (g['id'] + '.txt')).exists(): g['manual'] = 'manuals/books/' + g['id'] + '.txt'
 (out / 'games.json').write_text(json.dumps(j, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
+(out / 'warm.js').write_text(warm, encoding='utf8')
 
 def swap(name, *pairs):
     p = out / name; s = p.read_text(encoding='utf8')
@@ -36,12 +37,12 @@ def swap(name, *pairs):
         s = s.replace(a, b)
     p.write_text(s, encoding='utf8')
 
-LIVE = '<script src="{}live.js"></script>\n<style>'
+LIVE = '<script src="{}live.js"></script><script src="{}warm.js" defer></script>\n<style>'
 SPINES = ('<link rel="stylesheet" href="spines.css">', f'<link rel="stylesheet" href="{SITE}library/spines.css" onerror="this.onerror=null;this.href=\'spines.css\'">')
 DOS = ("location.href = '../index.html'", "location.href = '../dos/index.html'")   # index.html here is the arcade
 for page in ('index.html', 'steam.html', 'arcade.html'):
-    s = (out / page).read_text(encoding='utf8'); assert '<style>' in s; (out / page).write_text(s.replace('<style>', LIVE.format(''), 1), encoding='utf8')
-swap('index.html', DOS); swap('steam.html', DOS); swap('arcade/js/arcade.js', DOS)
+    s = (out / page).read_text(encoding='utf8'); assert '<style>' in s; (out / page).write_text(s.replace('<style>', LIVE.format('', ''), 1), encoding='utf8')
+swap('index.html', DOS); swap('steam.html', DOS); swap('arcade/js/arcade.js', DOS, ('function play(s) { const g = s.g; if (live) return;', 'function play(s) { const g = s.g; if (live) return; window.warmGame?.(g.path);'))
 if SPINES[0] in (out / 'index.html').read_text(encoding='utf8'): swap('index.html', SPINES)
 s = (out / 'manuals/index.html').read_text(encoding='utf8'); i = s.index('<script')
 if 'live.js' not in s: (out / 'manuals/index.html').write_text(s[:i] + '<script src="../live.js"></script>\n' + s[i:], encoding='utf8')

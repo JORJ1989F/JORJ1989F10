@@ -6911,7 +6911,137 @@
      "Escape or P"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. IM Fell English font by Igino Marini, SIL Open Font License."
+   "credits": "Produced by Jack Orville Rose Jr. IM Fell English font by Igino Marini, SIL Open Font License.",
+   "remadeAs": "hollow-woods-4k"
+  },
+  {
+   "id": "hollow-woods-4k",
+   "title": "Hollow Woods Remastered",
+   "path": "../../JORJ1989F11/games/hollow-woods-4k/index.html",
+   "manual": "manuals/books/hollow-woods-4k.txt",
+   "tagline": "Hollow Woods in 3D: a boy, a firefly and all seventy-five levels of the long way through the dark.",
+   "kind": "game",
+   "categories": [
+    "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "3D",
+    "Side-Scroller",
+    "Realistic",
+    "Spooky"
+   ],
+   "keywords": [
+    "4k",
+    "realistic",
+    "remaster",
+    "3d",
+    "dark forest",
+    "fog",
+    "firefly",
+    "boy",
+    "spooky",
+    "memories",
+    "endless chase",
+    "story"
+   ],
+   "genres": [
+    "Platformer",
+    "Adventure"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-26",
+   "input": [
+    "Controller",
+    "Keyboard",
+    "Mouse",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F11/games/hollow-woods-4k/art/cover.jpg",
+   "spine": {
+    "bg": "#22302a",
+    "ink": "#f0ead6",
+    "font": "../../JORJ1989F11/games/hollow-woods-4k/fonts/im-fell-english-latin-400-normal.woff2",
+    "size": 1.1
+   },
+   "hero": "../../JORJ1989F11/games/hollow-woods-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F11/games/hollow-woods-4k/art/shot1.jpg",
+     "Fog between the pines"
+    ],
+    [
+     "../../JORJ1989F11/games/hollow-woods-4k/art/shot2.jpg",
+     "Sliding down past the crystals in the Mines"
+    ],
+    [
+     "../../JORJ1989F11/games/hollow-woods-4k/art/shot3.jpg",
+     "Willows in the Marsh"
+    ],
+    [
+     "../../JORJ1989F11/games/hollow-woods-4k/art/shot4.jpg",
+     "The Foundry, with a shield on"
+    ],
+    [
+     "../../JORJ1989F11/games/hollow-woods-4k/art/shot5.jpg",
+     "Under the arches of the Citadel"
+    ],
+    [
+     "../../JORJ1989F11/games/hollow-woods-4k/art/shot6.jpg",
+     "Toadstools and floating rock in the Void"
+    ]
+   ],
+   "about": [
+    "Something hungry took the only light he had, so the boy went after it. Run, climb, swing and sneak through ten worlds, from the winter woods to a sky of floating ruins.",
+    "This is Hollow Woods rebuilt in three dimensions. The trees have bark, the ground has frost and moss on it, and lanterns light the fog around them. All seventy-five levels are here, stone for stone.",
+    "A firefly goes with you. Ask it to flare and saws, traps and boulders slow to a crawl. Each level hides three memories, and after the story there is the Long Night, one endless chase through every world."
+   ],
+   "features": [
+    "75 levels in ten worlds",
+    "225 hidden memories",
+    "The Long Night endless chase",
+    "Forgiving story mode or five lives",
+    "Picture settings from light to 4K"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "Arrow keys or A, D"
+    ],
+    [
+     "Jump, hold for higher",
+     "A",
+     "Space, Up or W"
+    ],
+    [
+     "Crouch",
+     "Stick down",
+     "Down or S"
+    ],
+    [
+     "Pull levers, drag crates and chains",
+     "Hold X",
+     "Hold E"
+    ],
+    [
+     "Firefly flare",
+     "Y",
+     "F or click"
+    ],
+    [
+     "Sneak",
+     "Push gently",
+     "Hold X"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Escape or P"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. IM Fell English font by Igino Marini, SIL Open Font License.",
+   "readme": "Hollow Woods in 3D: a boy, a firefly and seventy-five levels in the dark"
   },
   {
    "id": "hollow-woods-2",
@@ -9193,7 +9323,146 @@
     "16-bit look"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Taxi and delivery jobs around Charleston, West Virginia, in 1995"
+   "readme": "Taxi and delivery jobs around Charleston, West Virginia, in 1995",
+   "remadeAs": "liberty-95-remastered"
+  },
+  {
+   "id": "liberty-95-remastered",
+   "title": "Liberty ’95 Remastered",
+   "path": "../../JORJ1989F11/games/liberty-95-remastered/index.html",
+   "manual": "manuals/books/liberty-95-remastered.txt",
+   "tagline": "Liberty ’95 in realistic 3D: a West Virginia river town in the fall, and twenty-five favors.",
+   "kind": "game",
+   "categories": [
+    "Racing",
+    "Action and strategy"
+   ],
+   "tags": [
+    "Driving",
+    "Taxi",
+    "3D",
+    "Realistic",
+    "West Virginia"
+   ],
+   "keywords": [
+    "4k",
+    "realistic",
+    "remaster",
+    "3d",
+    "charleston",
+    "west virginia",
+    "capitol",
+    "river",
+    "taxi",
+    "delivery",
+    "police",
+    "1990s",
+    "open world",
+    "fall",
+    "autumn"
+   ],
+   "genres": [
+    "Driving",
+    "Open world"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F11/games/liberty-95-remastered/art/cover.jpg",
+   "spine": {
+    "bg": "#a5271f",
+    "ink": "#fff6dc",
+    "font": "../../JORJ1989F11/games/shared/city/fonts/oleo-script-700.woff2",
+    "size": 1.2
+   },
+   "hero": "../../JORJ1989F11/games/liberty-95-remastered/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F11/games/liberty-95-remastered/art/shot1.jpg",
+     "Over the river into downtown, with the Miss Elk at her mooring"
+    ],
+    [
+     "../../JORJ1989F11/games/liberty-95-remastered/art/shot2.jpg",
+     "Pumpkins at Capitol Market"
+    ],
+    [
+     "../../JORJ1989F11/games/liberty-95-remastered/art/shot3.jpg",
+     "Sunset along the river, with company"
+    ],
+    [
+     "../../JORJ1989F11/games/liberty-95-remastered/art/shot4.jpg",
+     "South Hills"
+    ],
+    [
+     "../../JORJ1989F11/games/liberty-95-remastered/art/shot5.jpg",
+     "Downtown after dark"
+    ]
+   ],
+   "about": [
+    "The city is yours. The parking is not. Take calls from Vinny Tuna and his friends, borrow a car, and carry questionable parcels around the Kanawha Valley in the fall of 1995.",
+    "This is Liberty ’95 rebuilt as a real place: a gold-domed Capitol, two rivers with seven bridges, a downtown, porches and picket fences, coal barges, and hills covered in red and orange trees.",
+    "The twenty-five jobs, their callers and their jokes are the ones you know. So are the taxi shift and the demo that plays itself. Look from behind the car, from the driver’s seat, or from above like the first game."
+   ],
+   "features": [
+    "25 jobs, a taxi shift and a demo",
+    "Eight districts, two rivers, seven bridges",
+    "Police heat you can outrun",
+    "Day, sunset, night and rain",
+    "Three cameras, pictures up to 3840 wide"
+   ],
+   "controls": [
+    [
+     "Drive or walk",
+     "Left stick",
+     "WASD or arrows"
+    ],
+    [
+     "Gas and brake",
+     "RT and LT",
+     "W and S"
+    ],
+    [
+     "Slide, or run",
+     "B or RB, held",
+     "Shift, held"
+    ],
+    [
+     "Get in or out",
+     "Y, or A on foot",
+     "E"
+    ],
+    [
+     "Talk",
+     "X",
+     "Space"
+    ],
+    [
+     "Horn",
+     "",
+     "H"
+    ],
+    [
+     "Look round",
+     "Right stick",
+     "Drag the picture"
+    ],
+    [
+     "Change the camera",
+     "R3",
+     "V"
+    ],
+    [
+     "Pause",
+     "Start",
+     "P"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "readme": "Liberty ’95 in realistic 3D: twenty-five jobs in a West Virginia river town"
   },
   {
    "id": "living-rough",
@@ -9738,14 +10007,26 @@
     "radio",
     "torch",
     "forge",
-    "multiple endings"
+    "multiple endings",
+    "garden",
+    "farm",
+    "canoe",
+    "handcar",
+    "geyser",
+    "birds",
+    "birdwatching",
+    "telescope",
+    "treehouse",
+    "waterfall",
+    "chickens",
+    "piano"
    ],
    "genres": [
     "Survival",
     "Life sim",
     "Exploration"
    ],
-   "version": "3.0",
+   "version": "4.0",
    "added": "2026-12-25",
    "input": [
     "Keyboard and mouse",
@@ -9764,6 +10045,42 @@
     [
      "../../JORJ1989F11/games/lodgepole/art/shot1.jpg",
      "Tick, who thinks this was all his idea"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot15.jpg",
+     "Tick rides up front"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot13.jpg",
+     "The Tolliver place, over the hill"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot14.jpg",
+     "Every plant is its own plant"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot16.jpg",
+     "The Kettles. Be there when it goes"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot18.jpg",
+     "There is a dry room behind the water"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot17.jpg",
+     "The handcar runs all the way to the quarry"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot19.jpg",
+     "Somebody built a house in one"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot20.jpg",
+     "You found the generator"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot21.jpg",
+     "The roadhouse in January"
     ],
     [
      "../../JORJ1989F11/games/lodgepole/art/shot2.jpg",
@@ -9813,27 +10130,34 @@
    "about": [
     "You live alone in a ten-by-ten log cabin above a mountain lake, with no road, no neighbors and a black and white dog named Tick. Start in any season. Snow is always coming, and everything you put by before then will matter in January.",
     "Fell trees and split them on the block, come up on deer from downwind and follow the blood afterward, set snares on the hare runs, fight a trout in without breaking the line, and cook it before it burns. Keep an eye on warmth, food, water, sleep and your spirits, which wear down as surely as the rest. Tick sits when you ask, tracks game, warns you of trouble and stands up to wolves.",
-    "Spring, summer, autumn and winter each change the whole valley, with sun, storms, fog and falling snow. If you only want to walk the dog, free roam takes away the hunger and lets you set the season, the hour and the weather.",
+    "Go over the hill and there is a second valley as big as the first: Swift River, where everybody packed up one October and left. A red barn, a roadhouse, a summer camp, a mill, a geyser basin and a lake with an island. You can turn on the lights, ring the bells, pick the garden, paddle the canoe, pump the handcar, saw the planks and look at Saturn.",
+    "Spring, summer, autumn and winter each change both valleys, with sun, storms, fog and falling snow. If you only want to walk the dog, free roam takes away the hunger and lets you set the season, the hour and the weather.",
     "There is also something on the hill. After a couple of nights somebody leaves you a radio, and a long story starts that runs through a dead town, a gorge, a lava tube and a place that is not on the map. It is frightening, it has four endings, and you can leave it out."
    ],
    "features": [
     "Four full seasons, each three to ten days long",
-    "Twenty-six places to find, from a hot spring to a ghost town and a lava tube",
+    "Two valleys, two square kilometers and 43 places to find",
     "The hill people, far too tall or far too small, and a story with four endings (optional)",
-    "Twenty-one things to build: shelters, palisades, traps, a garden, a forge",
+    "Twenty-five things to build: shelters, palisades, traps, a garden, a hen house, a forge",
     "Wounds you treat yourself, layered clothes, tools that dull, food that spoils, skills that grow",
     "Tick, a dog who comes, stays, tracks and fights beside you",
     "A cabin with a working stove, a bunk and a porch to stack with wood",
     "Fishing you have to fight for: four kinds of fish, a line that breaks, and ice to chop through",
     "Hunting with wind, scent, blood trails and a dog who can follow them",
     "Snares on hare runs and willow baskets in the creek",
-    "Food that browns, burns and smokes in front of you, with fourteen things to cook",
+    "Food that browns, burns and smokes in front of you, with more than thirty things to cook and brew",
     "Bird hunting with decoys, frog gigging, 18 wild plants, and snakes and spiders to look out for",
     "Eight needs to look after, from warmth to spirits",
     "Three levels of difficulty, and a free roam with no danger",
     "Full controller support, in every menu",
     "Works on phones and tablets, with lighter pictures",
-    "Saves in your browser by itself"
+    "Saves in your browser by itself",
+    "A garden you plant, weed and pick one plant at a time, with corn, tomatoes, beans, squash, potatoes and carrots",
+    "Things to ride: canoes, a railroad handcar, a basket on a wire, and two swings",
+    "Bells, pianos, a jukebox, a sawmill, a telescope, a windmill pump and dozens of other things that work when you use them",
+    "Twenty-five kinds of bird that perch, wade, dive, dance and flock, with their own voices, and a list to fill in",
+    "Hens to bring home, eggs, honey, apples and pie",
+    "Bells, pianos, a jukebox, a sawmill, a telescope, a windmill pump and dozens of other things that work when you use them"
    ],
    "controls": [
     [
@@ -9880,6 +10204,11 @@
      "Change tool",
      "LB / RB",
      "1 to 0, or the wheel"
+    ],
+    [
+     "Paddle, pump or haul",
+     "Left stick",
+     "W, with A and D to turn"
     ],
     [
      "Lantern",
@@ -9933,7 +10262,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The story, cabin, animals, hands, water, weather, sounds and interface were made for this game. Ground, bark, logs and wool are photographs from Poly Haven and ambientCG (CC0), and some leaves and rocks come from EZ-Tree (MIT). Hands and the hill people are shaped from MakeHuman data (CC0). 3D graphics by three.js (MIT). Lettering: Barlow and Kalam (SIL Open Font License).",
-   "readme": "First-person wilderness survival in a ten-by-ten cabin with a dog named Tick, through four seasons"
+   "readme": "First-person wilderness survival in a ten-by-ten cabin with a dog named Tick, across two valleys and four seasons"
   },
   {
    "id": "manufacturing-point",
@@ -10279,7 +10608,137 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Taxi jobs and trouble in a neon harbor city, 1993"
+   "readme": "Taxi jobs and trouble in a neon harbor city, 1993",
+   "remadeAs": "neon-borough-remastered"
+  },
+  {
+   "id": "neon-borough-remastered",
+   "title": "Neon Borough Remastered",
+   "path": "../../JORJ1989F11/games/neon-borough-remastered/index.html",
+   "manual": "manuals/books/neon-borough-remastered.txt",
+   "tagline": "Neon Borough in realistic 3D: one pigeon, a borrowed car and forty neighborhoods after dark.",
+   "kind": "game",
+   "categories": [
+    "Racing",
+    "Adventure"
+   ],
+   "tags": [
+    "Driving",
+    "Taxi",
+    "3D",
+    "Realistic",
+    "Police Chase"
+   ],
+   "keywords": [
+    "4k",
+    "realistic",
+    "remaster",
+    "3d",
+    "neon",
+    "taxi",
+    "city",
+    "1990s",
+    "open world",
+    "rain",
+    "night",
+    "pigeon"
+   ],
+   "genres": [
+    "Driving",
+    "Open world"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F11/games/neon-borough-remastered/art/cover.jpg",
+   "spine": {
+    "bg": "#0d1430",
+    "ink": "#62e4d4",
+    "font": "../../JORJ1989F11/games/shared/city/fonts/monoton.woff2"
+   },
+   "hero": "../../JORJ1989F11/games/neon-borough-remastered/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F11/games/neon-borough-remastered/art/shot1.jpg",
+     "Snow on the northern wharves"
+    ],
+    [
+     "../../JORJ1989F11/games/neon-borough-remastered/art/shot2.jpg",
+     "Rook, on foot for once"
+    ],
+    [
+     "../../JORJ1989F11/games/neon-borough-remastered/art/shot3.jpg",
+     "Rain, and every sign twice"
+    ],
+    [
+     "../../JORJ1989F11/games/neon-borough-remastered/art/shot4.jpg",
+     "Palms at the southern beaches"
+    ],
+    [
+     "../../JORJ1989F11/games/neon-borough-remastered/art/shot5.jpg",
+     "Along the harbor at sunset"
+    ]
+   ],
+   "about": [
+    "Baybell City, 1993. You are a pigeon in a red cap with a borrowed car, and Auntie Mags has a job for you. It was only going to be the one.",
+    "This is Neon Borough rebuilt as a real city. All forty neighborhoods stand up in 3D, with lit windows, wet streets, traffic lights that work, snow in the north and palms in the south.",
+    "The twenty-five story jobs, the taxi, the fifty city jobs and the friends who ring you up are all here. Look from behind the car, from the driver’s seat, or from above like the first game."
+   ],
+   "features": [
+    "25 story jobs and 50 taxi contracts",
+    "50 small jobs on the city board",
+    "40 neighborhoods in five regions",
+    "Night, rain, sunset and day",
+    "Three cameras, pictures up to 3840 wide"
+   ],
+   "controls": [
+    [
+     "Drive or walk",
+     "Left stick",
+     "WASD or arrows"
+    ],
+    [
+     "Gas and brake",
+     "RT and LT",
+     "W and S"
+    ],
+    [
+     "Slide, or run",
+     "B or RB, held",
+     "Shift, held"
+    ],
+    [
+     "Get in, get out, talk",
+     "Y, or A on foot",
+     "E or Space"
+    ],
+    [
+     "Look round",
+     "Right stick",
+     "Drag the picture"
+    ],
+    [
+     "City board",
+     "LB",
+     "J"
+    ],
+    [
+     "Change the camera",
+     "R3",
+     "V"
+    ],
+    [
+     "Pause",
+     "Start",
+     "P"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "readme": "Neon Borough in realistic 3D: story jobs, a taxi and forty neighborhoods after dark"
   },
   {
    "id": "night-and-day",
@@ -17290,7 +17749,143 @@
      "F4, F8"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT), kept in games/time-served/vendor/. All characters are fictional adults. State rules, prices and facility details are approximations, and none of it is legal advice."
+   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT), kept in games/time-served/vendor/. All characters are fictional adults. State rules, prices and facility details are approximations, and none of it is legal advice.",
+   "remadeAs": "time-served-remastered"
+  },
+  {
+   "id": "time-served-remastered",
+   "title": "Time Served Remastered",
+   "path": "../../JORJ1989F11/games/time-served-remastered/index.html",
+   "manual": "manuals/books/time-served-remastered.txt",
+   "tagline": "Time Served in realistic 3D: the courtroom, the cell and the yard, as a prisoner or as an officer.",
+   "kind": "game",
+   "categories": [
+    "Life sims"
+   ],
+   "tags": [
+    "Life Sim",
+    "Prison",
+    "Simulator",
+    "3D",
+    "Realistic"
+   ],
+   "keywords": [
+    "4k",
+    "realistic",
+    "remaster",
+    "3d",
+    "prison",
+    "jail",
+    "court",
+    "trial",
+    "justice system",
+    "officer",
+    "inmate",
+    "parole",
+    "daily challenge"
+   ],
+   "genres": [
+    "Simulation",
+    "Life sim"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F11/games/time-served-remastered/art/cover.jpg",
+   "spine": {
+    "bg": "#26343c",
+    "ink": "#f3efe2",
+    "font": "../../JORJ1989F11/games/time-served-remastered/fonts/public-sans.woff2"
+   },
+   "hero": "../../JORJ1989F11/games/time-served-remastered/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F11/games/time-served-remastered/art/shot1.jpg",
+     "The courtroom, with the jury in"
+    ],
+    [
+     "../../JORJ1989F11/games/time-served-remastered/art/shot2.jpg",
+     "Day 47 in the dayroom"
+    ],
+    [
+     "../../JORJ1989F11/games/time-served-remastered/art/shot3.jpg",
+     "Booking, and the board with your name"
+    ],
+    [
+     "../../JORJ1989F11/games/time-served-remastered/art/shot4.jpg",
+     "The yard in the afternoon"
+    ],
+    [
+     "../../JORJ1989F11/games/time-served-remastered/art/shot5.jpg",
+     "Chow at noon"
+    ]
+   ],
+   "about": [
+    "You are arrested, charged and taken through a randomized legal process: first appearance, bail, motions, a plea offer, trial and sentencing. Then you serve the time, day by day, on a real calendar.",
+    "This is Time Served rebuilt as a real place. The courtroom has a jury box and pews. The cells have bunks, a steel sink and a window that looks out on the fence. Doors slide open in the morning, and people sit down to eat, read and play cards.",
+    "Old penitentiaries have stone walls and barred fronts. Newer prisons, supermax units, campus camps and city jails each look like what they are, inside and out, by day and by night.",
+    "Or put on the other uniform. As a correctional officer you work shifts, run counts and rounds, answer requests, handle incidents and earn promotions."
+   ],
+   "features": [
+    "Prisoner and officer modes",
+    "50 states, 293 facilities in five styles",
+    "500 charges, 1,000 inmates",
+    "Ten furnished rooms, a courtroom and the grounds",
+    "125 camera views, pictures up to 3840 wide"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse or arrows"
+    ],
+    [
+     "Interact",
+     "A",
+     "E"
+    ],
+    [
+     "Sprint, crouch",
+     "RT, LT",
+     "Shift, X"
+    ],
+    [
+     "Change camera",
+     "LB, RB",
+     "V, [ and ]"
+    ],
+    [
+     "Go to a place",
+     "",
+     "Y"
+    ],
+    [
+     "Pause time",
+     "",
+     "Space"
+    ],
+    [
+     "Faster, slower",
+     "D-pad",
+     "+ and -"
+    ],
+    [
+     "Emotes, photo mode",
+     "LT with a face button",
+     "F4, F8"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. All characters are fictional adults. State rules, prices and facility details are approximations, and none of it is legal advice.",
+   "readme": "Time Served in realistic 3D: court, cells, the yard and two uniforms"
   },
   {
    "id": "tis-the-season",
