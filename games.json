@@ -1102,6 +1102,15 @@
       "was": "PLUSH4K"
     },
     {
+      "id": "plush-valley-beta",
+      "name": "PLUSHB",
+      "title": "Plush Valley Beta",
+      "path": "../JORJ1989F25/games/plush-valley-beta/index.html",
+      "readme": "The cozy farming story relit, with a graphics chooser from Quick to 4K Ultra",
+      "added": "2026-12-26",
+      "size": 43332392
+    },
+    {
       "id": "plush-voltage",
       "name": "PLUSH",
       "title": "Plush Voltage",
@@ -1216,6 +1225,15 @@
       "readme": "Nine games starring teddy bears and other plush animals: four on skateboards, three on snow, a downhill street race and a wrestling show, across giant, richly detailed places from the attic to the mountain tops.",
       "added": "2026-12-25",
       "size": 3257737
+    },
+    {
+      "id": "seamrippers-beta",
+      "name": "SEAMB",
+      "title": "Seamrippers Beta",
+      "path": "../JORJ1989F22/games/seamrippers-beta/index.html",
+      "readme": "The nine plush games again, as a remaster in progress",
+      "added": "2026-12-26",
+      "size": 22839011
     },
     {
       "id": "seven-lanterns",
