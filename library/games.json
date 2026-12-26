@@ -2572,6 +2572,162 @@
    "readme": "Two dinosaurs brawl through a forest and a desert to bring the boys home to Gran before bedtime"
   },
   {
+   "id": "chonk-and-slim-beta",
+   "title": "Chonk & Slim vs. the Baddies Beta",
+   "path": "../../JORJ1989F26/games/chonk-and-slim-beta/index.html",
+   "tagline": "The Beta: the same dinosaurs and the same fight, through nine places rebuilt one by one.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy"
+   ],
+   "tags": [
+    "Brawler",
+    "3D",
+    "Dinosaurs",
+    "Boss Fights",
+    "Adventure"
+   ],
+   "keywords": [
+    "dinosaur",
+    "dinosaurs",
+    "raptor",
+    "ankylosaurus",
+    "dragon",
+    "brawler",
+    "beat em up",
+    "fighting",
+    "boss fights",
+    "gran",
+    "superheroes",
+    "forest",
+    "desert",
+    "first person",
+    "top down",
+    "kids",
+    "endless",
+    "3D",
+    "4k",
+    "offline"
+   ],
+   "genres": [
+    "Brawler",
+    "Adventure"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Touch",
+    "Keyboard",
+    "Controller"
+   ],
+   "cover": "../../JORJ1989F26/games/chonk-and-slim-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#1f625c",
+    "ink": "#ffc933",
+    "font": "../../JORJ1989F26/games/chonk-and-slim-beta/fonts/titan-one-latin-400-normal.woff2",
+    "size": 0.9
+   },
+   "hero": "../../JORJ1989F26/games/chonk-and-slim-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot1.jpg",
+     "The forest trail on a frosty morning"
+    ],
+    [
+     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot2.jpg",
+     "Mushroom hollow"
+    ],
+    [
+     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot3.jpg",
+     "Cracked clay in Rammer gulch"
+    ],
+    [
+     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot4.jpg",
+     "Cinder's smoking clearing"
+    ],
+    [
+     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot5.jpg",
+     "In the red canyon"
+    ],
+    [
+     "../../JORJ1989F26/games/chonk-and-slim-beta/art/shot6.jpg",
+     "The last stand, on the old mosaic"
+    ]
+   ],
+   "about": [
+    "A Beta of Chonk & Slim vs. the Baddies. The story, the fighting and the music are the same, and the places are rebuilt.",
+    "Each of the nine parts of the trail now has its own ground, light, weather and landmarks, from a frosty forest by Gran's house to a smoking clearing and an old mosaic arena.",
+    "It keeps its own save and copies your progress from the original the first time you play. The original is still in the library."
+   ],
+   "features": [
+    "Nine places, each rebuilt",
+    "Play as either dinosaur, and swap any time",
+    "Top-down and first-person views",
+    "Boss fights with the Hunter and his red dragon",
+    "An endless fight"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "W A S D or arrows"
+    ],
+    [
+     "Fight",
+     "A",
+     "Space"
+    ],
+    [
+     "Roar or tail slap",
+     "X",
+     "K"
+    ],
+    [
+     "Slam or pounce",
+     "Y",
+     "L"
+    ],
+    [
+     "Rock or claw storm",
+     "RB",
+     "I"
+    ],
+    [
+     "Roll or dash",
+     "B",
+     "Shift"
+    ],
+    [
+     "Swap dinosaur",
+     "LB",
+     "Q"
+    ],
+    [
+     "Call Gran",
+     "LT",
+     "G"
+    ],
+    [
+     "Call the boys",
+     "RT",
+     "H"
+    ],
+    [
+     "Change view",
+     "Back",
+     "V"
+    ],
+    [
+     "Pause",
+     "Start",
+     "P or Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Its characters, places, story, music and sounds are original and made in code. 3D graphics by three.js (MIT). The Titan One and Grandstander typefaces are under the SIL Open Font License 1.1.",
+   "readme": "The Beta: the same brawl through nine rebuilt places, each with its own ground, light and landmarks",
+   "manual": "manuals/books/chonk-and-slim-beta.txt"
+  },
+  {
    "id": "cinderglaze",
    "title": "Cinderglaze",
    "path": "../../JORJ1989F08/games/cinderglaze/index.html",
