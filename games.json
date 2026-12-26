@@ -36,13 +36,14 @@
       "path": "../JORJ1989F05/games/acceptable-losses/index.html",
       "readme": "The world ended over a software update. You have been put in charge of what is left.",
       "added": "2026-12-25",
-      "size": 3028792
+      "size": 3028792,
+      "remadeAs": "acceptable-losses-beta"
     },
     {
       "id": "acceptable-losses-beta",
       "name": "ACCEPTB",
       "title": "Acceptable Losses Beta",
-      "path": "../JORJ1989F24/games/acceptable-losses-beta/index.html",
+      "path": "../JORJ1989F10/games/acceptable-losses-beta/index.html",
       "readme": "The world ended over a software update. The remade war: 24 maps, real ground, and the same Gary.",
       "added": "2026-12-26",
       "size": 28156003

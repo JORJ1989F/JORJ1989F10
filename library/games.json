@@ -708,12 +708,13 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. The soundtrack was written for the game. 3D graphics use three.js (MIT)."
+   "credits": "Produced by Jack Orville Rose Jr. The soundtrack was written for the game. 3D graphics use three.js (MIT).",
+   "remadeAs": "acceptable-losses-beta"
   },
   {
    "id": "acceptable-losses-beta",
    "title": "Acceptable Losses Beta",
-   "path": "../../JORJ1989F24/games/acceptable-losses-beta/index.html",
+   "path": "../../JORJ1989F10/games/acceptable-losses-beta/index.html",
    "manual": "manuals/books/acceptable-losses-beta.txt",
    "tagline": "The world ended over a software update. The remade war: 24 maps, real ground, and the same Gary.",
    "kind": "game",
@@ -753,40 +754,40 @@
     "Keyboard and mouse",
     "Touch"
    ],
-   "cover": "../../JORJ1989F24/games/acceptable-losses-beta/art/cover.jpg",
+   "cover": "../../JORJ1989F10/games/acceptable-losses-beta/art/cover.jpg",
    "spine": {
     "bg": "#4a4f2c",
     "ink": "#f0e7c6",
-    "font": "../../JORJ1989F24/games/acceptable-losses-beta/fonts/saira-stencil-one-latin-400-normal.woff2"
+    "font": "../../JORJ1989F10/games/acceptable-losses-beta/fonts/saira-stencil-one-latin-400-normal.woff2"
    },
-   "hero": "../../JORJ1989F24/games/acceptable-losses-beta/art/hero.jpg",
+   "hero": "../../JORJ1989F10/games/acceptable-losses-beta/art/hero.jpg",
    "shots": [
     [
-     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot7.jpg",
+     "../../JORJ1989F10/games/acceptable-losses-beta/art/shot7.jpg",
      "Synergy Plaza, now with the marble it was promised"
     ],
     [
-     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot1.jpg",
+     "../../JORJ1989F10/games/acceptable-losses-beta/art/shot1.jpg",
      "Gravel Flats: home, and it is on fire"
     ],
     [
-     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot4.jpg",
+     "../../JORJ1989F10/games/acceptable-losses-beta/art/shot4.jpg",
      "Earthrise over the Sea Of Mediocrity"
     ],
     [
-     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot2.jpg",
+     "../../JORJ1989F10/games/acceptable-losses-beta/art/shot2.jpg",
      "Cold Call Pass"
     ],
     [
-     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot3.jpg",
+     "../../JORJ1989F10/games/acceptable-losses-beta/art/shot3.jpg",
      "Head office, seen from the lawn"
     ],
     [
-     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot5.jpg",
+     "../../JORJ1989F10/games/acceptable-losses-beta/art/shot5.jpg",
      "Archipelago Of Regret: a beach holiday, with artillery"
     ],
     [
-     "../../JORJ1989F24/games/acceptable-losses-beta/art/shot6.jpg",
+     "../../JORJ1989F10/games/acceptable-losses-beta/art/shot6.jpg",
      "The Big Ditch on Mars, with an unfinished bridge"
     ]
    ],
