@@ -798,6 +798,15 @@
       "size": 33238120
     },
     {
+      "id": "lodgepole-beta",
+      "name": "LODGEB",
+      "title": "Green Hill Beta",
+      "path": "../JORJ1989F23/games/lodgepole-beta/index.html",
+      "readme": "Green Hill with a rebuilt look: new water, ground, forest floor and trees, weathered wood and soft shadows, across the same two valleys and a full year. Still being worked on.",
+      "added": "2026-12-26",
+      "size": 28616610
+    },
+    {
       "id": "manufacturing-point",
       "name": "MANUFACT",
       "title": "Manufacturing Point",

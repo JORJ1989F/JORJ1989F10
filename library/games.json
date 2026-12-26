@@ -10941,6 +10941,276 @@
    "readme": "First-person wilderness survival in a ten-by-ten cabin with a dog named Tick, a mare and somebody on the hill, across two valleys and four seasons"
   },
   {
+   "id": "lodgepole-beta",
+   "title": "Green Hill Beta",
+   "path": "../../JORJ1989F23/games/lodgepole-beta/index.html",
+   "manual": "manuals/books/lodgepole-beta.txt",
+   "exit": "own",
+   "tagline": "One winter, one dog, ten feet by ten. Now with a rebuilt valley to do it in.",
+   "kind": "game",
+   "categories": [
+    "Survival and horror",
+    "Pets and animals"
+   ],
+   "tags": [
+    "Survival",
+    "Crafting",
+    "Hunting",
+    "3D",
+    "First-Person"
+   ],
+   "keywords": [
+    "beta",
+    "remaster",
+    "wilderness",
+    "cabin",
+    "dog",
+    "tick",
+    "forest",
+    "mountains",
+    "lake",
+    "hunting",
+    "fishing",
+    "trapping",
+    "cooking",
+    "bow",
+    "axe",
+    "chopping wood",
+    "crafting",
+    "wolves",
+    "bear",
+    "deer",
+    "snow",
+    "winter",
+    "seasons",
+    "weather",
+    "first person",
+    "off grid",
+    "alone",
+    "realistic",
+    "3d",
+    "4k",
+    "free roam",
+    "building",
+    "shelter",
+    "horror",
+    "hill people",
+    "cave",
+    "ghost town",
+    "radio",
+    "torch",
+    "forge",
+    "multiple endings",
+    "garden",
+    "farm",
+    "canoe",
+    "handcar",
+    "geyser",
+    "birds",
+    "birdwatching",
+    "telescope",
+    "treehouse",
+    "waterfall",
+    "chickens",
+    "piano",
+    "horse",
+    "riding",
+    "flashbacks",
+    "story",
+    "dog rescue",
+    "coal mine",
+    "ambush",
+    "green hill",
+    "lodgepole"
+   ],
+   "genres": [
+    "Survival",
+    "Life sim",
+    "Exploration"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F23/games/lodgepole-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#2d4633",
+    "ink": "#f2f1e8",
+    "font": "../../JORJ1989F23/games/lodgepole-beta/fonts/barlow-condensed-latin-700-normal.woff2",
+    "size": 1.2
+   },
+   "hero": "../../JORJ1989F23/games/lodgepole-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F23/games/lodgepole-beta/art/shot1.jpg",
+     "Home, and the mare who came with the first winter"
+    ],
+    [
+     "../../JORJ1989F23/games/lodgepole-beta/art/shot2.jpg",
+     "The falls on Cold Creek"
+    ],
+    [
+     "../../JORJ1989F23/games/lodgepole-beta/art/shot3.jpg",
+     "Roots, ferns and a floor of needles"
+    ],
+    [
+     "../../JORJ1989F23/games/lodgepole-beta/art/shot4.jpg",
+     "Thunder Falls, over the hill"
+    ],
+    [
+     "../../JORJ1989F23/games/lodgepole-beta/art/shot5.jpg",
+     "The fire lookout, late in the day"
+    ],
+    [
+     "../../JORJ1989F23/games/lodgepole-beta/art/shot6.jpg",
+     "The first clear morning after the snow"
+    ]
+   ],
+   "about": [
+    "Green Hill with everything you look at made again: lakes with waves that follow the wind, creeks that run over stones you could trip on, trees with roots, a forest floor of ferns and needles, and wood that has been out in the rain.",
+    "It is still being worked on. The story, rules, places and controls are the same as in Green Hill, and the two games keep separate saves.",
+    "You live alone in a ten-by-ten log cabin above a mountain lake, with no road, no neighbors, a bay mare and a black and white dog named Tick. Start in any season. Snow is always coming, and everything you put by before then will matter in January.",
+    "Fell trees and split them on the block, come up on deer from downwind and follow the blood afterward, set snares on the hare runs, fight a trout in without breaking the line, and cook it before it burns. Keep an eye on warmth, food, water, sleep and your spirits, which wear down as surely as the rest. Tick sits when you ask, tracks game, warns you of trouble and stands up to wolves.",
+    "Go over the hill and there is a second valley as big as the first: Swift River, where everybody packed up one October and left. A red barn, a roadhouse, a summer camp, a mill, a geyser basin and a lake with an island. You can turn on the lights, ring the bells, pick the garden, paddle the canoe, pump the handcar, saw the planks and look at Saturn."
+   ],
+   "features": [
+    "A year up to 365 days long, with its own weather and something of its own in every month",
+    "Two valleys, two square kilometers and 44 places to find",
+    "The hill people, far too tall or far too small, and a story with four endings (optional)",
+    "Let days, weeks or a month go by, living on the food and firewood you put up",
+    "Tick is taken on the third night: signs to follow, and more than one way to get him back",
+    "Memories you walk around in, from the cubicle to the cabin, with a journal that keeps them",
+    "A mare to lead, ride, feed and load up, and a first winter to get her through",
+    "A coal runoff where nothing lives, except in the shack",
+    "Twenty-five things to build: shelters, palisades, traps, a garden, a hen house, a forge",
+    "Wounds you treat yourself, layered clothes, tools that dull, food that spoils, skills that grow",
+    "Tick, a dog who comes, stays, tracks and fights beside you",
+    "A cabin with a working stove, a bunk and a porch to stack with wood",
+    "Fishing you have to fight for: four kinds of fish, a line that breaks, and ice to chop through",
+    "Hunting with wind, scent, blood trails and a dog who can follow them",
+    "Snares on hare runs and willow baskets in the creek",
+    "Food that browns, burns and smokes in front of you, with more than thirty things to cook and brew",
+    "Bird hunting with decoys, frog gigging, 18 wild plants, and snakes and spiders to look out for",
+    "Eight needs to look after, from warmth to spirits",
+    "Three levels of difficulty, and a free roam with no danger",
+    "Full controller support, in every menu",
+    "Works on phones and tablets, with lighter pictures",
+    "Saves in your browser by itself",
+    "A garden you plant, weed and pick one plant at a time, with corn, tomatoes, beans, squash, potatoes and carrots",
+    "Things to ride: canoes, a railroad handcar, a basket on a wire, and two swings",
+    "Twenty-five kinds of bird that perch, wade, dive, dance and flock, with their own voices, and a list to fill in",
+    "Hens to bring home, eggs, honey, apples and pie",
+    "Bells, pianos, a jukebox, a sawmill, a telescope, a windmill pump and dozens of other things that work when you use them"
+   ],
+   "controls": [
+    [
+     "Walk",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Do what the prompt says",
+     "A, or X for the second one",
+     "E, or R for the second one"
+    ],
+    [
+     "Use what you are holding",
+     "RT",
+     "Left click"
+    ],
+    [
+     "Look closer",
+     "Hold LT",
+     "Hold right click"
+    ],
+    [
+     "Run",
+     "L3",
+     "Hold Shift"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Crouch",
+     "B",
+     "C"
+    ],
+    [
+     "Change tool",
+     "LB / RB",
+     "1 to 0, or the wheel"
+    ],
+    [
+     "Paddle, pump or haul",
+     "Left stick",
+     "W, with A and D to turn"
+    ],
+    [
+     "Lantern",
+     "R3",
+     "F"
+    ],
+    [
+     "Torch in hand",
+     "LB / RB",
+     "G"
+    ],
+    [
+     "Building notebook",
+     "In the pack",
+     "N"
+    ],
+    [
+     "Whistle for Tick",
+     "D-pad up",
+     "Q"
+    ],
+    [
+     "Tell Tick to stay",
+     "D-pad left",
+     "Z"
+    ],
+    [
+     "Send Tick to track",
+     "D-pad right",
+     "X"
+    ],
+    [
+     "Throw a stick for Tick",
+     "D-pad down",
+     "T"
+    ],
+    [
+     "Pack, making things, body, journal",
+     "Y",
+     "Tab"
+    ],
+    [
+     "Map",
+     "Back",
+     "M"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The story, cabin, animals, hands, water, weather, sounds and interface were made for this game. Ground, bark, logs and wool are photographs from Poly Haven and ambientCG (CC0), and some leaves and rocks come from EZ-Tree (MIT). Hands and the hill people are shaped from MakeHuman data (CC0). 3D graphics by three.js (MIT). Lettering: Barlow and Kalam (SIL Open Font License).",
+   "readme": "Green Hill with a rebuilt look, still being worked on: the same cabin, dog, two valleys and full year"
+  },
+  {
    "id": "manufacturing-point",
    "title": "Manufacturing Point",
    "path": "../../JORJ1989F02/games/manufacturing-point/index.html",
