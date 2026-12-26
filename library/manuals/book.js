@@ -160,6 +160,12 @@ async function build(g, B, host) {
         if (f && room > 135) { f.style.cssText = `aspect-ratio:auto;height:${(room - 44).toFixed(0)}px`; } else { els.forEach(e => e.remove()); shut(box); open(); box.append(...els); }
       }
       note(els, p);
+      // A table taller than a page goes on to the next one, with its top row again.
+      for (let t = box.lastElementChild; t.matches('table') && over(box) && t.rows.length > 6; t = box.lastElementChild) {
+        const more = document.createElement('table'), body = more.createTBody(); more.className = t.className;
+        while (t.rows.length > 4 && (over(box) || body.rows.length < 3)) body.prepend(t.rows[t.rows.length - 1]);
+        body.prepend(t.rows[0].cloneNode(true)); open(); box.append(more);
+      }
     }
     const last = box; pend = () => shut(last); pend.box = cls === 'body' ? last : null; pend.page = p; return left(box) / box.clientHeight;
   };
@@ -176,7 +182,7 @@ async function build(g, B, host) {
   // A long book gets an index: every item, person and heading, with its pages.
   const later = [], link = (p, cls, html) => { const a = document.createElement('a'); if (cls) a.className = cls; a.href = '#'; a.innerHTML = html; const n = a.querySelector('.n'); (Array.isArray(p) ? p : [p]).forEach((q, i) => later.push([a, n, q, i])); return a; };
   if (pages.length > 40) {
-    const all = new Map(); pages.forEach(p => p.querySelectorAll('.it h4,.cr h4,.lab>b,.bk,.mid>span,.ctl b.a').forEach(e => { const t = (e.matches('.lab>b') ? e.lastChild.textContent : e.textContent).trim().replace(/^(Wave|Level|Boss|Stage|Lesson|Day|Chapter|Course|Track|Night|Mission|Step)( \d+)?: /, ''), k = t.toLowerCase(); if (t.length < 3 || t.length > 32 || !/^[\p{L}\d]/u.test(t)) return; if (!all.has(k)) all.set(k, { t: t[0].toUpperCase() + t.slice(1), p: [] }); const l = all.get(k).p; if (!l.includes(p) && l.length < 5) l.push(p); }));
+    const all = new Map(); pages.forEach(p => p.querySelectorAll('.it h4,.cr h4,.lab>b,.bk,.mid>span,.ctl b.a').forEach(e => { const t = (e.matches('.lab>b') ? e.lastChild.textContent : e.textContent).trim().replace(/^(Wave|Level|Boss|Stage|Lesson|Day|Chapter|Course|Track|Night|Mission|Step)( \d+)?: /, ''), k = t.toLowerCase(); if (t.length < 3 || t.length > 32 || !/^[\p{L}\d]/u.test(t) || /\?$|\d of \d+$|^(Wave|Level|Stage) \d+$|^(How to go about it|Use the place|The place in numbers|Hidden here|What to do|You)$/i.test(t)) return; if (!all.has(k)) all.set(k, { t: t[0].toUpperCase() + t.slice(1), p: [] }); const l = all.get(k).p; if (!l.includes(p) && l.length < 5) l.push(p); }));
     const rows = [...all.values()].sort((a, b) => a.t.localeCompare(b.t, 'en', { numeric: true })); let col = null, box = null, side = 0, most = 4, last = '';
     const fresh = () => { if (side % 2 === 0) { if (!most--) return false; const p = add(mk('index', `<div class="in"><h2 class="ch"><span>Index</span></h2><div class="cols"><div></div><div></div></div></div>`)); box = p.querySelector('.cols'); if (side === 0) marks.push({ title: 'Index', page: pages.length - 1, p }); } col = box.children[side++ % 2]; return true; };
     if (rows.length > 12) { fresh(); for (const r of rows) { const L = /\d/.test(r.t[0]) ? '1–9' : r.t[0].normalize('NFD')[0].toUpperCase(), els = []; if (L !== last) { const h = document.createElement('h4'); h.textContent = L; els.push(h); } els.push(link(r.p, '', `<span>${esc(r.t)}</span><i></i><span class="n"></span>`)); col.append(...els); if (col.scrollHeight > col.clientHeight + 1) { els.forEach(e => e.remove()); if (!fresh()) break; col.append(...els); } last = L; } }

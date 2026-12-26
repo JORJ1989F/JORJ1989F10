@@ -739,19 +739,19 @@ The story goes round again by night, and after that in a storm. Things get quick
 You have three continues in the story and in boss rush. A continue keeps you where you are, and your score starts over.
 # Kinds of Dust
 Dust is for pests. You choose one before you fly.
-+ bolt Dust: Straight and quick Yours from the start.
-+ fan Fan: Three darts, short reach Yours to start with once you have cleared Outer Grove.
-+ hammer Needle: Slow, heavy, goes through Yours to start with once you have cleared Resin Wall.
-+ target Burrs: They find the pests for you Yours to start with once you have cleared Hollow Tree.
++ bolt Dust: Straight and quick. Yours from the start.
++ fan Fan: Three darts, short reach. Yours to start with once you have cleared Outer Grove.
++ hammer Needle: Slow, heavy, goes through. Yours to start with once you have cleared Resin Wall.
++ target Burrs: They find the pests for you. Yours to start with once you have cleared Hollow Tree.
 ! None of them hurts a heart. If you hear a ping, that is what you are doing.
 # A Charm for the Journey
 You can carry one on each flight. Meeting goals opens more of them.
-* spare Nothing: Just wings Yours from the start.
-* tooth Sweet tooth: A full seed takes a quarter less amber Opens at 3 goals.
-* needle Thorn: Seeds drill twice as deep Opens at 7 goals.
-* bell Little bell: You hear the heart beat sooner Opens at 12 goals.
-* flower Patch: One free bump in every place Opens at 18 goals.
-* moon Moonlight: Moonflowers last twice as long Opens at 25 goals.
+* spare Nothing: Just wings. Yours from the start.
+* tooth Sweet tooth: A full seed takes a quarter less amber. Opens at 3 goals.
+* needle Thorn: Seeds drill twice as deep. Opens at 7 goals.
+* bell Little bell: You hear the heart beat sooner. Opens at 12 goals.
+* flower Patch: One free bump in every place. Opens at 18 goals.
+* moon Moonlight: Moonflowers last twice as long. Opens at 25 goals.
 ! No charm is best. Take the one that covers what you are worst at.
 # Points
 fig @z4w3

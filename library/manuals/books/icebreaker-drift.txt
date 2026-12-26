@@ -8,6 +8,7 @@ save The game saves by itself at every wave. There are three saves, and each kee
 warn This game has bright flashes and a shaking picture. Both can be turned down in Settings.
 pic m-goals.webp Goals
 pic m-loadout.webp Modes and loadout
+pic m-scores.webp High scores
 pic m-settings.webp Settings: Picture
 pic m-settings2.webp Settings: Controls
 pic m-settings3.webp Settings: Help
@@ -140,10 +141,10 @@ Hold it sideways. Slide on the left to turn. On the right are the big button for
 Choose two players in the loadout. Player two uses the arrow keys, {Enter} to cut and the right {Shift} to jump, or a second controller. You share one set of ships and one chain.
 # What Is on the Screen
 screen @z0-6 The middle of a wave.
-1 12,8 Score: Points, already multiplied by your chain.
-2 50,8 Chain: How many things you have broken in a row, and what it multiplies by.
-3 88,8 Ships: How many you have left.
-4 50,50 You: The dot in the middle of the ship is the only part that can be hit.
+1 6,6 Score: Points, already multiplied by your chain.
+2 95,6 Chain: How many things you have broken in a row, and what it multiplies by.
+3 4,88 Ships: How many you have left.
+4 50,36 You: The dot in the middle of the ship is the only part that can be hit.
 - **Edge markers** point to things just outside the picture.
 - **A colored line** across the screen is where a shot is about to go.
 - **The radio** is Tull, mostly. Listen to him. He has done this before.
@@ -728,6 +729,15 @@ Paint changes nothing but how you feel about it.
 | Brick | Break 1,500 things with drift shots |
 | Midnight | Cut 10,000 rocks |
 | Custard | Scoop up 60 plush crew |
+# Saves and Scores
+fig @m-slots
+There are three saves, each with a four-letter name of its own.
+- The game saves at every wave. You never have to remember to do it.
+- Each save keeps one backup, in case something goes wrong with the first.
+- Every save has its own goals, paint and cutters.
+- **Save and leave**, in the pause menu, brings you back to the same wave.
+fig @m-scores
+There is a table of high scores for each of the four modes. It shows how far you got, how hard you were playing, and whether you did it on one credit.
 # Settings
 fig @m-settings
 ## Picture
@@ -815,6 +825,39 @@ There are 60. Play earns them. Nothing is sold.
 ~ Score 1,000,000 in one run
 ~ Score 5,000,000 in one run
 ~ Fly for 10 hours
+# How to Fight a Boss
+fig @z0-boss
+Every one of the five comes in three parts, with a short pause between.
+- **Look first.** For ten seconds do not shoot at all. Fly round it and see what it does.
+- **Find the soft bit.** Armor rings when you hit it and does not break. Lamps, tips, guns and pins do.
+- **Keep a jump.** Each part begins with something new, and a jump forgives not knowing.
+- **Pick up what drops.** A fresh cutter level is worth more here than anywhere.
+- **Drift past it.** Go by at an angle with your nose turned in, firing. Then come round again.
+$ A boss does not run out of patience. You are allowed to take your time.
+# Playing for Points
+fig @z4-4
+Getting home is one thing. Getting home with a big number is another.
+- The chain is everything. At 120 links each small rock is worth over 2,000.
+- Break big rocks into small ones, then take the small ones in one sweep.
+- Fly fast past things you do not need to hit. Shaves pay on their own.
+- A last-second save pays as well, and more with a long chain.
+- A geode full of small rocks, cut behind a prism, adds a great many links at once.
+- Hard and Brutal send more rocks, and more rocks are more links.
+| Small rock, worth | |
+| With no chain | 130 |
+| At 40 links | 780 |
+| At 120 links | 2,080 |
+# Your First Hour
+fig @z1-in
+Nobody opens the lane on the first evening. Here is a fair way to go about it.
+| When | Try to |
+| First ten minutes | Reach the rest in the Outer Ring |
+| Twenty | Beat Krell once |
+| Half an hour | Break three lamps on the Toll Gate |
+| Three quarters | See the Blue Shards |
+| An hour | Use a jump on purpose, late, and grin |
+- You can start in any place you have reached, so nothing is lost.
+- If a wave beats you three times, go and play Score Attack for three minutes. It clears the head.
 # If You Are Stuck
 fig @z2-1
 - **You keep hitting rocks.** You are going too fast. Short bursts, and turn round to brake.
@@ -828,6 +871,36 @@ fig @z2-1
 | No sound | Click or press a key once. Browsers keep quiet until you do |
 | The controller does nothing | Press a button on it. The browser only notices it then |
 | My game is gone | Use the same browser on the same device. Private windows forget everything |
+# A Plan for the First Week
+fig @z2-in
+| Day | Try |
+| 1 | The Outer Ring on Easy, up to the Toll Gate |
+| 2 | The Outer Ring again, on Normal |
+| 3 | Blue Shards. Watch what a prism does to one shot |
+| 4 | Score Attack, three times. Write the scores down |
+| 5 | Wreck Cluster, for the clamps and cables |
+| 6 | Gas Veil. Light the clouds. Do not sit in them |
+| 7 | Moon Core, and home |
+- You can start in any place you have reached, so a bad evening costs you nothing.
+- Same course every time in Score Attack. That makes it the honest way to see whether you are getting better.
+# Questions
+fig @z4-in
+## Why does the ship keep going when I let go?
+There is nothing out there to stop it. Turn round and thrust the other way.
+## Can I stop dead?
+Nearly. Short bursts against the way you are going. Or turn on **Ship slows by itself** in Settings, under Help.
+## Which cutter is best?
+The one you already have, once it is at level three or four. Picking up the same one again makes it stronger.
+## Does a continue cost me anything?
+Half your score. You stay exactly where you were.
+## Can two of us play?
+Yes, on one screen. Choose Two under Players in the loadout.
+## I only have one good hand. Can I play?
+Yes. Turn on **Cut by itself** and steer with the mouse.
+## Can I have fewer flashes?
+Settings, Picture. Flashes and screen shake each have a slider of their own.
+## What happens at the end?
+You bring her home. Then you can do it again, an eighth faster.
 # Words to Know
 | Word | Meaning |
 | Brink | Time slowing down just before you are hit |
