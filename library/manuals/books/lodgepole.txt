@@ -12,7 +12,7 @@ It is government land. Nobody gave you leave to build here, so you built small. 
 That was a few years back. Now there is the cabin, and the lake, and a black and white dog named Tick who thinks this was all his idea.
 The aspens will turn. Then it will snow. Everything you do before that, you will be glad of in January.
 = quest Get Through One Winter
-fig 1 right
+fig 10 right
 Lay in wood, food and warm clothes while the days are long. Keep the stove lit and the dog fed when they are not.
 There is a journal in your pack with a short list of what to do next. Nobody will hurry you through it except the weather.
 $ New to this? Start in summer, on Gentle. Winter is the hard way in.
@@ -48,7 +48,7 @@ Eight bars, in the corner of the picture. They stay faint while they are fine.
 - **Cabin fever** comes of staying in too long. You will have to sleep outside to shake it.
 ! These are game rules, not medicine. The plants in here are not advice.
 # Wood
-fig 2 right
+fig 12 right
 - Take the axe to a tree until it falls. Stand to one side.
 - Cut the fallen trunk into logs.
 - Carry logs to the chopping block in the yard and split them.
@@ -68,7 +68,7 @@ Your pole is in your pack from the first morning, with a few grubs. There are mo
 $ Sunrise and sunset are best. In winter, chop a hole in the ice first.
 A spear works in the shallows too, and a willow basket staked in the creek fishes by itself.
 # Building
-fig 8
+fig 17
 Open the notebook, mark a thing out on the ground, then carry the pieces to it a few at a time.
 | To | Build |
 | Sleep out | Lean-to, debris hut, snow shelter, bough bed |
@@ -104,29 +104,59 @@ He is not a pet so much as a partner with opinions.
 - **Feed him** dog food, raw meat, fish or dried meat. A hungry dog is a slow one.
 - **When he goes stiff,** look where he is looking.
 He will fight wolves for you. If he goes down, get to him with a bandage.
+# The Third Night
+fig 23 right
+Shut the door. It will not help, but shut it.
+On the third night somebody comes for the dog. In the morning there is a collar, and there are five signs to follow, each one farther up than the last. Take your time over them. Bring a light, and something he likes to eat.
+- **Look at the ground,** and then look at the trees at about the height of your own head. Somebody tall has been along here.
+- **Whistle.** Listen to what whistles back.
+- There is a hard way to get him back and an easy one. The easy one takes longer.
+! With the hill people switched off he only wanders, and he is easier to find.
+# The Mare
+fig 21
+You also have a horse. She has not told you her name.
+- **Lead her** with the halter, or **get up** and ride. W walks, hold Run to canter.
+- She carries what you cannot. Stand next to her and you can carry forty kilograms more.
+- **Feed her** a carrot, an apple, corn or greens, and see what that does for the two of you.
+- She does not care for ice. She is right about that.
+$ In the first winter keep an ear out for her at night.
+# What You Remember
+fig 28
+Some nights you dream, and you are in it. You can walk around. There was a cubicle, and then there was a bed you worked in, and then there was mail you did not open. There was a bridge. There was a truck. And there was a summer when you and the dog built a cabin, and you will build it again, one log at a time.
+They come back in order. Your journal keeps them under **What you remember**, and you can walk through any of them again. **Skip this memory** is in the pause menu.
+$ Notice what fits you in those rooms and what does not.
 # What Else Lives Here
-fig 5
+fig 14
 - **Deer** graze in the meadows and run when they hear or smell you.
 - **Hares** go white in winter.
 - **Wolves** come in the dark, and for raw meat. They will not come close to a fire.
 - **The bear** keeps to itself and sleeps through winter. If it stands up, back away slowly.
 - **Rattlesnakes** sun themselves on rock and warn you first. Black widows do not.
 # The Ones on the Hill
-fig 11 right
+fig 18 right
 Some nights there is somebody at the edge of the trees. They come in two sizes, much too big and much too small.
 - The tall ones do not move while you are looking at them.
 - The little ones come in threes, for food and shiny things.
 - The big one cannot turn quickly. Put something between you.
 - None of them like a fire, a torch or a flare.
 $ On the second evening look at your own front door. After dark, turn on what you find there.
-It is a long story and there are four ways it can end. After any of them you can go on living here.
+It is a long story and there are four ways it can end. After any of them you can go on living here, and there is one more thing to find out. It will be left on your porch.
 # Farther Out
-fig 9
-Forty-three places are out there, in two valleys, and your map starts nearly empty.
+fig 19
+Forty-four places are out there, in two valleys, and your map starts nearly empty.
 - **Harrow** was a town. Go in the daytime.
 - **The gorge** has fixed ropes down to the bottom. Tick finds his own way round.
 - **Below ground** take a light, go softly, and do not whistle.
 - **The drowned wood, the burn, the old radio station.** Look in everything.
+# The Runoff
+fig 30
+There used to be a coal company up north of the lake. It left in 1921 and it did not take its water with it.
+Nothing grows there. The ground is black, the ponds are orange, and the heap has been on fire inside for a hundred years. It is the first question mark on your map.
+- **Do not drink it.** Do not stand in it either.
+- **There is a shack,** and there is smoke coming out of the pipe. If you walk up to it they will all come out at once.
+- Look behind you, too. Look at the water.
+- They stop where the grass starts.
+$ If you get the door to yourself there is a strongbox. There is good coal in the tipped-over cart, and it burns twice as long as wood.
 # Over the Hill
 fig 2 right
 The road does not stop at the old truck. It goes up, and over, and down into Swift River country, which is as big as the valley you know. Everybody there left in October of 1962. Almost everybody.

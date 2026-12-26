@@ -10154,14 +10154,23 @@
     "treehouse",
     "waterfall",
     "chickens",
-    "piano"
+    "piano",
+    "horse",
+    "riding",
+    "flashbacks",
+    "story",
+    "dog rescue",
+    "coal mine",
+    "ambush",
+    "green hill",
+    "lodgepole"
    ],
    "genres": [
     "Survival",
     "Life sim",
     "Exploration"
    ],
-   "version": "5.1",
+   "version": "5.2",
    "added": "2026-12-25",
    "input": [
     "Keyboard and mouse",
@@ -10260,19 +10269,64 @@
     [
      "../../JORJ1989F11/games/lodgepole/art/shot12.jpg",
      "Two and a half hours of light"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot22.jpg",
+     "She has not told you her name"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot23.jpg",
+     "The mare knows the way home"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot24.jpg",
+     "Look at the trees at about the height of your own head"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot25.jpg",
+     "She was right about the ice"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot26.jpg",
+     "Row 9. You had a plant"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot27.jpg",
+     "You kept him dry, mostly"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot28.jpg",
+     "No road past the washout"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot29.jpg",
+     "The summer you built it"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot30.jpg",
+     "The runoff. Do not drink it"
+    ],
+    [
+     "../../JORJ1989F11/games/lodgepole/art/shot31.jpg",
+     "You walked up to the shack"
     ]
    ],
    "about": [
-    "You live alone in a ten-by-ten log cabin above a mountain lake, with no road, no neighbors and a black and white dog named Tick. Start in any season. Snow is always coming, and everything you put by before then will matter in January.",
+    "You live alone in a ten-by-ten log cabin above a mountain lake, with no road, no neighbors, a bay mare and a black and white dog named Tick. Start in any season. Snow is always coming, and everything you put by before then will matter in January.",
     "Fell trees and split them on the block, come up on deer from downwind and follow the blood afterward, set snares on the hare runs, fight a trout in without breaking the line, and cook it before it burns. Keep an eye on warmth, food, water, sleep and your spirits, which wear down as surely as the rest. Tick sits when you ask, tracks game, warns you of trouble and stands up to wolves.",
     "Go over the hill and there is a second valley as big as the first: Swift River, where everybody packed up one October and left. A red barn, a roadhouse, a summer camp, a mill, a geyser basin and a lake with an island. You can turn on the lights, ring the bells, pick the garden, paddle the canoe, pump the handcar, saw the planks and look at Saturn.",
     "Spring, summer, autumn and winter each change both valleys, with sun, storms, fog and falling snow. If you only want to walk the dog, free roam takes away the hunger and lets you set the season, the hour and the weather.",
-    "There is also something on the hill. After a couple of nights somebody leaves you a radio, and a long story starts that runs through a dead town, a gorge, a lava tube and a place that is not on the map. It is frightening, it has four endings, and you can leave it out."
+    "There is also something on the hill. On the third night it comes for the dog, and you go up and get him back. After that somebody leaves you a radio, and a long story starts that runs through a dead town, a gorge, a lava tube and a place that is not on the map. It is frightening, it has four endings, and there is something left to find out after any of them. You can leave the hill people out.",
+    "Some nights you dream, and you can walk around in it: the cubicle, the bed you worked from, the mail you did not open, the bridge, the truck, and the summer you and Tick built the cabin. You build it again, log by log."
    ],
    "features": [
     "Four full seasons, each three to ten days long",
-    "Two valleys, two square kilometers and 43 places to find",
+    "Two valleys, two square kilometers and 44 places to find",
     "The hill people, far too tall or far too small, and a story with four endings (optional)",
+    "Tick is taken on the third night: signs to follow, and more than one way to get him back",
+    "Memories you walk around in, from the cubicle to the cabin, with a journal that keeps them",
+    "A mare to lead, ride, feed and load up, and a first winter to get her through",
+    "A coal runoff where nothing lives, except in the shack",
     "Twenty-five things to build: shelters, palisades, traps, a garden, a hen house, a forge",
     "Wounds you treat yourself, layered clothes, tools that dull, food that spoils, skills that grow",
     "Tick, a dog who comes, stays, tracks and fights beside you",
@@ -10289,7 +10343,6 @@
     "Saves in your browser by itself",
     "A garden you plant, weed and pick one plant at a time, with corn, tomatoes, beans, squash, potatoes and carrots",
     "Things to ride: canoes, a railroad handcar, a basket on a wire, and two swings",
-    "Bells, pianos, a jukebox, a sawmill, a telescope, a windmill pump and dozens of other things that work when you use them",
     "Twenty-five kinds of bird that perch, wade, dive, dance and flock, with their own voices, and a list to fill in",
     "Hens to bring home, eggs, honey, apples and pie",
     "Bells, pianos, a jukebox, a sawmill, a telescope, a windmill pump and dozens of other things that work when you use them"
@@ -10397,7 +10450,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The story, cabin, animals, hands, water, weather, sounds and interface were made for this game. Ground, bark, logs and wool are photographs from Poly Haven and ambientCG (CC0), and some leaves and rocks come from EZ-Tree (MIT). Hands and the hill people are shaped from MakeHuman data (CC0). 3D graphics by three.js (MIT). Lettering: Barlow and Kalam (SIL Open Font License).",
-   "readme": "First-person wilderness survival in a ten-by-ten cabin with a dog named Tick, across two valleys and four seasons"
+   "readme": "First-person wilderness survival in a ten-by-ten cabin with a dog named Tick, a mare and somebody on the hill, across two valleys and four seasons"
   },
   {
    "id": "manufacturing-point",
