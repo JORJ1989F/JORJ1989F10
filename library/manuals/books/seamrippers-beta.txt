@@ -1,4 +1,4 @@
-logo SEAM / RIPPERS Beta
+logo SEAM / RIPPERS // Beta
 code smrb
 band #ffcd2e
 frame #24447a
