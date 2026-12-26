@@ -7443,6 +7443,7 @@
   },
   {
    "id": "icebreaker-drift",
+   "manual": "manuals/books/icebreaker-drift.txt",
    "title": "Icebreaker Drift",
    "path": "../../JORJ1989F03/games/icebreaker-drift/index.html",
    "kind": "game",
@@ -24259,6 +24260,7 @@
   },
   {
    "id": "mothglass",
+   "manual": "manuals/books/mothglass.txt",
    "title": "Mothglass",
    "path": "../../JORJ1989F09/games/mothglass/index.html",
    "kind": "game",
@@ -24333,6 +24335,7 @@
   },
   {
    "id": "lightning-rod",
+   "manual": "manuals/books/lightning-rod.txt",
    "title": "Lightning Rod",
    "path": "../../JORJ1989F02/games/lightning-rod/index.html",
    "kind": "game",
@@ -25069,6 +25072,7 @@
   },
   {
    "id": "amber-orchard",
+   "manual": "manuals/books/amber-orchard.txt",
    "title": "Amber Orchard",
    "path": "../../JORJ1989F08/games/amber-orchard/index.html",
    "kind": "game",
