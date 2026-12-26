@@ -10161,7 +10161,7 @@
     "Life sim",
     "Exploration"
    ],
-   "version": "4.5",
+   "version": "5.1",
    "added": "2026-12-25",
    "input": [
     "Keyboard and mouse",
@@ -25010,6 +25010,164 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "readme": "See whether a new location is ready for your quality system"
+  },
+  {
+   "id": "qms",
+   "title": "QMS",
+   "path": "../../JORJ1989F04/games/qms/index.html",
+   "tagline": "Quality records for a whole shop, kept in your own browser.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Money and business"
+   ],
+   "tags": [
+    "Quality",
+    "Audits",
+    "Business",
+    "Reports",
+    "Tools"
+   ],
+   "keywords": [
+    "quality management system",
+    "iso 9001",
+    "corrective action",
+    "capa",
+    "nonconformance",
+    "calibration",
+    "training",
+    "risk register",
+    "supplier",
+    "document control"
+   ],
+   "genres": [
+    "Quality",
+    "Business"
+   ],
+   "added": "2026-12-26",
+   "input": [
+    "Mouse",
+    "Keyboard",
+    "Touch",
+    "Controller"
+   ],
+   "cover": "../../JORJ1989F04/games/qms/art/cover.jpg",
+   "spine": {
+    "bg": "#1b64be",
+    "ink": "#ffffff"
+   },
+   "hero": "../../JORJ1989F04/games/qms/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F04/games/qms/art/shot1.jpg",
+     "The dashboard, with the demonstration company loaded"
+    ],
+    [
+     "../../JORJ1989F04/games/qms/art/shot2.jpg",
+     "Corrective actions"
+    ],
+    [
+     "../../JORJ1989F04/games/qms/art/shot3.jpg",
+     "The risk register"
+    ],
+    [
+     "../../JORJ1989F04/games/qms/art/shot4.jpg",
+     "Reports"
+    ],
+    [
+     "../../JORJ1989F04/games/qms/art/shot5.jpg",
+     "Internal audits"
+    ]
+   ],
+   "about": [
+    "A quality management system that runs in the browser with no network connection. Corrective actions, nonconformances, risks, documents, training, calibration, suppliers and audits are linked to one another.",
+    "Your records stay in this browser on this computer, so download a backup from its Data page regularly. A demonstration company is included to look around in."
+   ],
+   "features": [
+    "Corrective actions and nonconformances",
+    "Risk register and quality objectives",
+    "Documents and training records",
+    "Calibration and inspection",
+    "Suppliers, audits and management reviews",
+    "Backup and restore"
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "readme": "Quality records for a whole shop, kept in your own browser"
+  },
+  {
+   "id": "downloads",
+   "title": "Downloads",
+   "path": "../../JORJ1989F10/downloads/index.html",
+   "tagline": "Windows programs, phone app projects and two books to keep.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Music"
+   ],
+   "tags": [
+    "Tools",
+    "Guitar",
+    "Recording",
+    "Drums",
+    "Business"
+   ],
+   "keywords": [
+    "windows",
+    "install",
+    "exe",
+    "android",
+    "iphone",
+    "mac",
+    "linux",
+    "zip",
+    "pdf",
+    "tabforge",
+    "easymix",
+    "grooveforge",
+    "strumdrum",
+    "riffbacker",
+    "fretlab",
+    "forge erp"
+   ],
+   "genres": [
+    "Tools",
+    "Music"
+   ],
+   "added": "2026-12-26",
+   "input": [
+    "Mouse",
+    "Keyboard",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F10/downloads/art/cover.jpg",
+   "spine": {
+    "bg": "#ff5a3c",
+    "ink": "#1b0c08"
+   },
+   "hero": "../../JORJ1989F10/downloads/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F10/downloads/art/shot1.jpg",
+     "Windows programs"
+    ],
+    [
+     "../../JORJ1989F10/downloads/art/shot2.jpg",
+     "More programs, phone projects and books"
+    ]
+   ],
+   "about": [
+    "The programs that run outside the browser: TabForge X, EasyMix Studio, GrooveForge, StrumDrum Studio, RiffBacker Studio, FretLab and more, with Android and iPhone projects and two books.",
+    "Big files arrive in parts. The page joins them and checks each one before saving."
+   ],
+   "features": [
+    "Ten Windows programs",
+    "Music Toolkit for Windows, Mac and Linux",
+    "Forge ERP, which needs Python",
+    "Android and iPhone projects",
+    "Two reference books"
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "readme": "Windows programs, phone app projects and two books to keep"
   },
   {
    "id": "emulatorjs",

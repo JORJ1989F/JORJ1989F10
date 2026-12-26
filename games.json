@@ -767,7 +767,7 @@
       "path": "../JORJ1989F11/games/lodgepole/index.html",
       "readme": "Live off grid in a ten-by-ten cabin with a dog named Tick. Hunt, fish, trap, cook, garden, forge and build through four seasons, and explore two valleys with 43 places to find: a farm, a roadhouse, a summer camp, a geyser basin, a mill, a gorge and a ghost town. Paddle a canoe, run a handcar, ring the bells, keep hens. Something lives on the hill, and there are four ways it can end. The hill people can be switched off.",
       "added": "2026-12-25",
-      "size": 31100023
+      "size": 31178530
     },
     {
       "id": "manufacturing-point",
@@ -1963,6 +1963,26 @@
       "kind": "app",
       "added": "2026-12-25",
       "size": 2877198
+    },
+    {
+      "id": "qms",
+      "name": "QMS",
+      "title": "QMS",
+      "path": "../JORJ1989F04/games/qms/index.html",
+      "readme": "Quality records for a whole shop, kept in your own browser.",
+      "kind": "app",
+      "added": "2026-12-26",
+      "size": 1060233
+    },
+    {
+      "id": "downloads",
+      "name": "DOWNLOAD",
+      "title": "Downloads",
+      "path": "../JORJ1989F10/downloads/index.html",
+      "readme": "Windows programs, phone app projects and two books to keep.",
+      "kind": "app",
+      "added": "2026-12-26",
+      "size": 349003
     },
     {
       "id": "emulatorjs",

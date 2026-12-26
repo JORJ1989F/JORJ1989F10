@@ -22,6 +22,11 @@ This site works by itself. It has its own copy of the library, the instruction b
 
 `python3 make.py ../JORJ1989F` refreshes the library, the DOS prompt and the list from a copy of that repository.
 
+## Downloads and the old sites
+
+- `downloads/` is a page with the Windows programs, phone projects and books. The files are on the `downloads` branches of JORJ1989F14 and JORJ1989F15.
+- The old site jackrose2029/bk is kept whole on the `old-bk` branch of JORJ1989F16. Its leftover data, and the old pages of JackRoseJr/start, are on the `old-bk-data` branch of JORJ1989F17.
+
 ## Speed
 
 Every game in JORJ1989F01 to JORJ1989F09, and JORJ1989F11 to JORJ1989F13, was patched to load faster. What was done to each one, with times before and after, is in the `SPEED.md` file of its repo.
