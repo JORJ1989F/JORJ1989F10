@@ -2049,6 +2049,15 @@
       "readme": "Survival and building with beasts who choose to work beside you, on one island with five lands",
       "added": "2026-12-26",
       "size": 5388493
+    },
+    {
+      "id": "souffle-tower",
+      "name": "SOUFFLE",
+      "title": "Soufflé Tower",
+      "path": "../JORJ1989F08/games/souffle-tower/index.html",
+      "readme": "A plush red panda catches flaming soufflés thrown off a clock tower by a furious plush chef: five places, eight speeds, 24 quick events, one to four players, up to 4K.",
+      "added": "2026-12-26",
+      "size": 37238429
     }
   ]
 }
