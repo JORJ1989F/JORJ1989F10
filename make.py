@@ -11,7 +11,7 @@ import pathlib, shutil, sys
 SITE = 'https://jorj1989f.github.io/JORJ1989F/'
 src, here = pathlib.Path(sys.argv[1]) / 'library', pathlib.Path(__file__).resolve().parent
 out = here / 'library'; shutil.rmtree(out, ignore_errors=True)
-shutil.copytree(src, out, ignore=shutil.ignore_patterns('make-*.py', '__pycache__'))
+shutil.copytree(src, out, ignore=shutil.ignore_patterns('make-*.py', 'go.html', '__pycache__'))
 
 def swap(name, *pairs):
     p = out / name; s = p.read_text(encoding='utf8')
