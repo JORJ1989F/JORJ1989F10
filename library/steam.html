@@ -260,7 +260,7 @@ function wake() { if (live && (live.quiet || live.book)) return; $('leave').clas
 $('leave').addEventListener('click', leave); $('stage').addEventListener('mousemove', wake);
 addEventListener('message', e => { if (live && e.source === live.f.contentWindow && e.data && e.data.type === 'library:exit') leave(); else if (live && e.source === live.f.contentWindow && e.data && e.data.type === 'library:back') { live.quiet = e.data.show === false; if (live.quiet) { clearTimeout(hush); $('leave').classList.add('dim'); } } });
 addEventListener('pagehide', count); window.libraryPlaying = () => !!live;
-$('dos').addEventListener('click', () => { if (parent !== window && new URLSearchParams(location.search).get('library') === 'dos') parent.postMessage({ type: 'library:exit' }, '*'); else location.href = 'https://jorj1989f.github.io/JORJ1989F/index.html'; });
+$('dos').addEventListener('click', () => { if (parent !== window && new URLSearchParams(location.search).get('library') === 'dos') parent.postMessage({ type: 'library:exit' }, '*'); else location.href = '../dos/index.html'; });
 for (const a of document.querySelectorAll('#views a[data-to]')) a.href += location.search;
 
 /* ---------- clicks ---------- */

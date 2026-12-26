@@ -16,8 +16,10 @@ Each game and app has five tags, such as RPG, RTS, Rally Racing, Wrestling, 3D, 
 
 ## Where the games are
 
-The games themselves stay in [JORJ1989F/JORJ1989F](https://github.com/JORJ1989F/JORJ1989F), because together they are about 5 GB and a GitHub site should stay under 1 GB. This site opens them from there, so keep that repository and its site switched on. Games added there show up here by themselves, and saves, favorites and play time are shared between the two.
+The games are in nine repos, [JORJ1989F01](https://github.com/JORJ1989F/JORJ1989F01) to [JORJ1989F09](https://github.com/JORJ1989F/JORJ1989F09), because together they are about 7 GB and each repo should stay under 1 GB. This site opens them from there, so all nine need their Pages switched on too. `games.json` says which repo each game is in.
 
-`python3 make.py ../JORJ1989F` refreshes the look of the library from a copy of that repository.
+This site works by itself. It has its own copy of the library, the instruction books and the DOS prompt (`dos/`). When [JORJ1989F](https://github.com/JORJ1989F/JORJ1989F), the front door, is up as well, its list is read first, so games added there show up here by themselves. Saves, favorites and play time are shared between them.
+
+`python3 make.py ../JORJ1989F` refreshes the library, the DOS prompt and the list from a copy of that repository.
 
 Produced by Jack Orville Rose Jr
