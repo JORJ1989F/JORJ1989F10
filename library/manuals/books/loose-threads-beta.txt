@@ -24,6 +24,9 @@ Cross seven places, three stages each. Clear a stretch, then walk on up the scre
 | Grab, then punch or throw | Y | L |
 | Spin, costs a little health | RB | I |
 ## Hints
-- Break crates for snacks, buttons and tools.
+- Smash things on the street for snacks, buttons and tools.
+- Grab by a chair, crate or barrel to lift it, then Punch to swing or throw.
+- Red fizz kegs burst and take their neighbours with them.
+- When the road flashes, jump or move out of the way.
 - Spin when you are crowded.
 - A mark over a head means a blow is coming. Step aside.
