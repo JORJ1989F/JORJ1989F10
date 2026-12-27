@@ -18549,12 +18549,13 @@
     "The sixth, Cold Paws, is a winter tour for eight riders. Each of eight rounds opens with a big jump or a half pipe, and where you finish there is where you start the race. Points add up to a podium.",
     "The seventh, Peak Season, has five mountains and a six-event tournament on each: boarder cross, slopestyle, half pipe, big air, slalom and downhill. String tricks into combos, shove your rivals, and spend a meter of puff on a burst of speed.",
     "The eighth, Loose Wheels, is a downhill street race for eight on skateboards, roller skates and scooters. Six streets run from a harbour to a castle. Ride through hoops, shove whoever is beside you, and spend your winnings in the workshop.",
-    "The ninth is Plush Bedlam '99, a wrestling game with the same toys and 170 more. It opens from the title screen.",
-    "This is a beta: the same nine games with a stitched title, photographed wood, stone, tarmac and snow, new light, fur, trees and mountains, and steadier riding. Plush Bedlam '99 is still the first version. The first Seamrippers is on the shelf next to it, and the two keep separate saves."
+    "The ninth is Plush Bedlam '99 Beta, a wrestling game with the same toys and 170 more. It opens from the title screen.",
+    "This is a beta: the same nine games with a title screen that shows all nine, photographed wood, stone, tarmac and snow, new light, fur, trees and mountains, and slightly bigger riders. Skating has been reworked: boards turn and jump more readily, and riders bounce off walls and each other instead of falling over or passing through. The wrestling has solid, squashy toys and new grapple controls. The first Seamrippers is on the shelf next to it, and the two keep separate saves."
    ],
    "features": [
     "Twelve plush riders with real-looking fur",
-    "Nine games, chosen on the title screen",
+    "Solid riders who squash, wobble and bounce off each other",
+    "Nine games, all shown on the title screen",
     "Thirty-three places, twelve of them competitions",
     "186 goals, twenty-nine boards and two hidden riders",
     "Dreams that change while you skate them",
@@ -18576,7 +18577,7 @@
     "Soft shadows, warm lamps and cool shade in every place",
     "Every place rebuilt in close-up detail: light through dusty air, real leaves, wet reflections, shelves full of things",
     "Xbox, PlayStation and other controllers, with vibration and gentle steering",
-    "Touch controls for iPhone and iPad, upright or sideways"
+    "Touch controls for Android, iPhone and iPad, upright or sideways"
    ],
    "controls": [
     [
@@ -29357,6 +29358,164 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Its toys, places, art, music and sounds are original and made in code. Walls, floors and some furniture use photographed materials and scans from Poly Haven and ambientCG (CC0 1.0). 3D drawing uses three.js (MIT). The Anton and Barlow Condensed typefaces are under the SIL Open Font License 1.1, and Permanent Marker is under the Apache License 2.0.",
    "readme": "Late-1990s arcade wrestling where all 192 brawlers are stuffed animals, led by the Seamrippers toys"
+  },
+  {
+   "id": "plush-bedlam-beta",
+   "title": "Plush Bedlam '99 Beta",
+   "path": "../../JORJ1989F10/games/plush-bedlam-beta/index.html",
+   "manual": "manuals/books/plush-bedlam-beta.txt",
+   "exit": "own",
+   "tagline": "The plush wrestling game, reworked: stuffed animals with solid, squashy bodies, and a new lock-up for every grapple.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy"
+   ],
+   "tags": [
+    "Wrestling",
+    "Fighting",
+    "3D",
+    "Plush",
+    "Multiplayer"
+   ],
+   "keywords": [
+    "wrestling",
+    "plush",
+    "teddy bear",
+    "stuffed animals",
+    "cute",
+    "fighting",
+    "brawler",
+    "tables",
+    "ladders",
+    "cage",
+    "weapons",
+    "1990s",
+    "retro",
+    "two players",
+    "create a toy",
+    "season",
+    "offline",
+    "giants",
+    "combos",
+    "taunts",
+    "beta",
+    "physics",
+    "remaster",
+    "grapple"
+   ],
+   "genres": [
+    "Wrestling",
+    "Fighting"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F10/games/plush-bedlam-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#7a1440",
+    "ink": "#ffd23a",
+    "font": "../../JORJ1989F10/games/plush-bedlam-beta/fonts/anton.woff2",
+    "size": 1.05
+   },
+   "hero": "../../JORJ1989F10/games/plush-bedlam-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F10/games/plush-bedlam-beta/art/shot1.jpg",
+     "Biscuit gets Juniper up on his shoulders"
+    ],
+    [
+     "../../JORJ1989F10/games/plush-bedlam-beta/art/shot2.jpg",
+     "Biscuit and Tuba lock up"
+    ],
+    [
+     "../../JORJ1989F10/games/plush-bedlam-beta/art/shot5.jpg",
+     "Four in the ring, one of them having a lie down"
+    ],
+    [
+     "../../JORJ1989F10/games/plush-bedlam-beta/art/shot4.jpg",
+     "Clover holds Biscuit upside down"
+    ]
+   ],
+   "about": [
+    "This is a beta of Plush Bedlam '99: the same 192 stuffed animals, matches, arenas and weapons, with new plush physics and new grapple controls. The first version is on the shelf next to it. This one starts from the saves you already have there, and keeps its own after that.",
+    "The toys are solid now. They press into each other and dent, bounce off, and wobble afterwards. Arms close round whoever is being held, and a dropped toy flops like one.",
+    "Press Grapple to lock up. The four throws you can do from there are drawn on the screen, laid out the way the stick points. Pick one and press Grapple again, or knee, whip or let go. If somebody has hold of you, keep tapping Counter to fight out.",
+    "Everything else is here: 98 kinds of match, two seasons, the title run, The Tape, and a workshop for sewing your own toy from 57 animals. One or two players."
+   ],
+   "features": [
+    "Solid, squashy toys that dent, bounce and wobble",
+    "Lock-ups, with the throws drawn on the screen",
+    "Knees, whips and finishers straight from a hold",
+    "Bigger heads and bodies",
+    "192 stuffed-animal brawlers in 14 crews",
+    "Stuffing flies and squeakers squeak",
+    "Different moves for every toy, listed on the pause screen",
+    "98 match types",
+    "29 arenas, 60 backstage rooms",
+    "Over 500 weapons",
+    "2 seasons, a title run and The Tape",
+    "Sew your own toy",
+    "2 players",
+    "Lighter picture settings for Android phones"
+   ],
+   "controls": [
+    [
+     "Move, run",
+     "Left stick or D-pad, R1 or R2",
+     "W A S D, Shift"
+    ],
+    [
+     "Strike",
+     "X",
+     "J"
+    ],
+    [
+     "Lock up, throw a weapon",
+     "B",
+     "K"
+    ],
+    [
+     "In a lock-up: throw",
+     "Stick, then B",
+     "W A S D, then K"
+    ],
+    [
+     "In a lock-up: knee, whip, let go",
+     "X, A, Y",
+     "J, I, L"
+    ],
+    [
+     "Counter",
+     "Y",
+     "L"
+    ],
+    [
+     "Pin, climb, pick up a weapon",
+     "A",
+     "I"
+    ],
+    [
+     "Finisher, or Overkill at three marks",
+     "L1",
+     "Space"
+    ],
+    [
+     "Taunt, with a direction for more",
+     "Select",
+     "U or O"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Its toys, places, art, music and sounds are original and made in code. Walls, floors and some furniture use photographed materials and scans from Poly Haven and ambientCG (CC0 1.0). 3D drawing uses three.js (MIT). The Anton and Barlow Condensed typefaces are under the SIL Open Font License 1.1, and Permanent Marker is under the Apache License 2.0.",
+   "readme": "The plush wrestling game again, with solid squashy toys and new grapple controls"
   },
   {
    "id": "kitefur",

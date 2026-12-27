@@ -149,6 +149,8 @@ window.PHONE_DECKS = (() => {
   'updraft': { view: ['k:KeyC'], move: 'stick', keys: [['A', 'Shoot'], ['B', 'Pass'], ['RT', 'Turbo'], ['LB', 'Spin']], play: '#hud', menu: '.scr', hide: '#pads,#pz' },
   'bedlam-99': { move: 'stick', keys: [['X', 'Strike'], ['B', 'Grapple'], ['A', 'Pin'], ['Y', 'Counter'], ['LB', 'Finisher'], ['RB', 'Run']], more: [['SELECT', 'Taunt']], menu: '.scr.on', hide: '#stk,#tb,#tp' },
   'plush-bedlam-99': { move: 'stick', keys: [['X', 'Strike'], ['B', 'Grapple'], ['A', 'Pin'], ['Y', 'Counter'], ['LB', 'Finisher'], ['RB', 'Run']], more: [['SELECT', 'Taunt']], menu: '.scr.on', hide: '#stk,#tb,#tp' },
+  'plush-bedlam-beta': { move: 'stick', keys: [['X', 'Strike'], ['B', 'Grapple'], ['A', 'Pin'], ['Y', 'Counter'], ['LB', 'Finish'], ['RB', 'Run']], more: [['SELECT', 'Taunt']], menu: '.scr.on', hide: '#stk,#tb,#tp',
+    css: '@media(orientation:portrait){#tie{bottom:calc(var(--phone-b) + 34px)!important}}@media(orientation:landscape){#tie{left:50%!important}}' },
   'lantern-lode': { move: 'four', dpad: true, keys: [['A', 'Turn'], ['UP', 'Drop'], ['LB', 'Stash'], ['X', 'Blast']], more: [['Y', 'Autopilot']], play: '#hud', menu: '.screen', hide: '#tools,#pad' },
 
   /* ---------- workshops ---------- */

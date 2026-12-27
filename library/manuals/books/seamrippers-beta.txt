@@ -41,11 +41,12 @@ Xbox, PlayStation, Switch and most other controllers work, by cable or Bluetooth
 - The right stick looks round. View, or {V} on a keyboard, moves the camera nearer or further.
 - Vibration can be switched off in Options.
 - Connect two controllers for two players.
-## iPhone and iPad
+## Android, iPhone and iPad
 - Put your left thumb down anywhere on the left. The stick appears under it.
 - Slide your right thumb from one button to the next without lifting it.
 - Swipe the picture to look round.
-- For full screen, open the game in Safari, press Share, then Add to Home Screen.
+- For full screen on an iPhone or iPad, open the game in Safari, press Share, then Add to Home Screen.
+- If the game feels slow, it lowers its own picture quality a little to keep up.
 # Playing
 ## Building a combo
 Every trick you do before rolling away is added together, then multiplied by how many there were. Doing the same trick again and again is worth less each time.
@@ -63,7 +64,8 @@ Every trick you do before rolling away is added together, then multiplied by how
 ## How it rides
 - Every floor feels different. Carpet grips and slows you, marble and enamel are quick and run wide, snow and ice drift.
 - Land a little crooked and you slide straight again. Land right across and you fall.
-- Ride or fly into a wall, a box, a bench or a rail with any speed and you are knocked over. Brush past at a slant and you only slide along it. Jump over it, or hold grind to land on it.
+- Ride into a wall, a box, a bench or a rail and you squash against it and bounce off. Hit it flat out and you are knocked over. Brush past at a slant and you only slide along it. Jump over it, or hold grind to land on it.
+- Other riders are solid too. Bump one and you both bounce off.
 - The edge of a rug or a book knocks the wheels and costs a little speed.
 - Stacks, skittles, cans and balls can be ridden through. They never slow you down.
 ## Fully fluffed
@@ -90,7 +92,7 @@ Every rider has two moves nobody else can do, in every game. Press flip and grab
 | The Moth | Moth to a flame | Dust off |
 ## Coming apart
 fig 0 right
-Land sideways, land mid-flip or hit a wall too fast and you lose the combo and some stuffing. You tumble until you stop, then get up where you are.
+Land sideways, land mid-flip or hit a wall flat out and you lose the combo and some stuffing. You tumble until you stop, then get up where you are.
 # The Riders
 @ paw Biscuit: Teddy bear. Good at everything, best at balance.
 @ paw Clover: Lop rabbit. The highest jump in the toy chest.
@@ -334,5 +336,5 @@ fig 51
 - **The metro**, down the up escalator and along the line.
 - **Old market**, all cobbles, awnings and washing.
 - **Castle mile**, off the battlements and out of the gate.
-# Seamrippers 9: Plush Bedlam '99
-The last box on the title screen is a wrestling game. The skate park toys are in it, and 170 others. It has its own book, under Plush Bedlam '99, and its own Moves page in the title and pause menus. Choose Back to Seamrippers in its menu to come home.
+# Seamrippers 9: Plush Bedlam '99 Beta
+The last hoop on the title screen is a wrestling game. The skate park toys are in it, and 170 others. It has its own book, under Plush Bedlam '99 Beta, and its own Moves page in the title and pause menus. Choose Back to Seamrippers in its menu to come home.

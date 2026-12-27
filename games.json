@@ -1122,6 +1122,15 @@
       "size": 9786536
     },
     {
+      "id": "plush-bedlam-beta",
+      "name": "PBEDB",
+      "title": "Plush Bedlam '99 Beta",
+      "path": "../JORJ1989F10/games/plush-bedlam-beta/index.html",
+      "readme": "The plush wrestling game again, with solid squashy toys and new grapple controls",
+      "added": "2026-12-26",
+      "size": 9290510
+    },
+    {
       "id": "plush-valley",
       "name": "PLUSVALL",
       "title": "Plush Valley",
@@ -1293,7 +1302,7 @@
       "path": "../JORJ1989F10/games/seamrippers-beta/index.html",
       "readme": "The nine plush games again, as a remaster in progress",
       "added": "2026-12-26",
-      "size": 20904870
+      "size": 21103475
     },
     {
       "id": "seven-lanterns",
