@@ -257,6 +257,17 @@
       "readme": "Outrun a zombie horde through 58 zones, while more of them come at you head-on.",
       "added": "2026-12-25",
       "size": 18905956
+,
+      "remadeAs": "dead-mile-beta"
+    },
+    {
+      "id": "dead-mile-beta",
+      "name": "DEADB",
+      "title": "Dead Mile Beta",
+      "path": "../JORJ1989F18/games/dead-mile-beta/index.html",
+      "readme": "Outrun a horde of stuffed toys through 58 zones as a plush fox, bear, rabbit or raccoon, with a new soundtrack and graphics from Quick to 4K Ultra.",
+      "added": "2026-12-26",
+      "size": 22787611
     },
     {
       "id": "deep-current",

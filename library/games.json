@@ -3807,7 +3807,137 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT), kept in games/dead-mile/vendor/. Lettering is Overpass (SIL Open Font License 1.1). Its runners and zombies are shaped, dressed and given skin and hair from MakeHuman (CC0 1.0). Its ground and walls use photographs from Poly Haven and ambientCG (CC0 1.0). The places, props, music and sounds are made in code by the game."
+   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT), kept in games/dead-mile/vendor/. Lettering is Overpass (SIL Open Font License 1.1). Its runners and zombies are shaped, dressed and given skin and hair from MakeHuman (CC0 1.0). Its ground and walls use photographs from Poly Haven and ambientCG (CC0 1.0). The places, props, music and sounds are made in code by the game.",
+   "remadeAs": "dead-mile-beta"
+  },
+  {
+   "id": "dead-mile-beta",
+   "title": "Dead Mile Beta",
+   "path": "../../JORJ1989F18/games/dead-mile-beta/index.html",
+   "manual": "manuals/books/dead-mile-beta.txt",
+   "tagline": "Outrun a horde of stuffed toys through 58 zones, as a plush fox, bear, rabbit or raccoon.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy"
+   ],
+   "tags": [
+    "Endless Runner",
+    "Shooter",
+    "3D",
+    "Plush",
+    "Zombies"
+   ],
+   "keywords": [
+    "beta",
+    "remaster",
+    "plush",
+    "stuffed toys",
+    "zombies",
+    "endless runner",
+    "running",
+    "shotgun",
+    "horde",
+    "missions",
+    "fox",
+    "bear",
+    "rabbit",
+    "raccoon",
+    "3d"
+   ],
+   "genres": [
+    "Endless runner",
+    "Action"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Controller",
+    "Keyboard and mouse",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F18/games/dead-mile-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#0b6b43",
+    "ink": "#ffffff",
+    "font": "../../JORJ1989F18/games/dead-mile-beta/fonts/overpass-latin-800-normal.woff2"
+   },
+   "hero": "../../JORJ1989F18/games/dead-mile-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F18/games/dead-mile-beta/art/shot1.jpg",
+     "Downtown at dusk: Mara the fox and the stuffed horde"
+    ],
+    [
+     "../../JORJ1989F18/games/dead-mile-beta/art/shot2.jpg",
+     "The view while running, the dead coming down the road"
+    ],
+    [
+     "../../JORJ1989F18/games/dead-mile-beta/art/shot3.jpg",
+     "Walt the raccoon at night"
+    ],
+    [
+     "../../JORJ1989F18/games/dead-mile-beta/art/shot4.jpg",
+     "The four runners"
+    ],
+    [
+     "../../JORJ1989F18/games/dead-mile-beta/art/shot5.jpg",
+     "The eight kinds of dead, bulldog brute in the middle"
+    ],
+    [
+     "../../JORJ1989F18/games/dead-mile-beta/art/shot6.jpg",
+     "Dex the bear, close behind"
+    ]
+   ],
+   "about": [
+    "This is the whole of Dead Mile again, with a cast of stuffed toys. Mara the fox, Dex the bear, Ines the rabbit and Walt the raccoon run from a horde of plush cats, mice, goats, sheep, poodles, badgers, monkeys and bulldog brutes, each with loose stitches, patches and one ear that has lost its stuffing. Every toy stands on the skeleton of the person it replaces, so every jump, slide and stumble works exactly as before.",
+    "Before it loads you pick Quick, Medium, High, 4K Ultra or Auto, each with a picture. The 58 zones, the mirror, the shotgun, the missions and the numbers are the ones you know. A new soundtrack has a theme for each kind of road and a heavier layer when the horde is close, and the first version’s music is still there as Classic. Progress from the first version comes along the first time, and the old save stays as it was."
+   ],
+   "features": [
+    "A plush cast on the original skeletons",
+    "Five graphics levels, picked before anything large downloads",
+    "28 graphics and 23 sound settings",
+    "A new soundtrack, with the classic one kept",
+    "Sound captions, a danger alarm and a high-visibility mode",
+    "58 zones, 4 runners, 43 missions"
+   ],
+   "controls": [
+    [
+     "Change lane, turn",
+     "Left stick or D-pad",
+     "Left / Right or A / D"
+    ],
+    [
+     "Jump",
+     "A",
+     "Up, W or Space"
+    ],
+    [
+     "Slide",
+     "B",
+     "Down or S"
+    ],
+    [
+     "Shoot",
+     "RB or RT",
+     "F or click"
+    ],
+    [
+     "Adrenaline",
+     "X or LT",
+     "E or Shift"
+    ],
+    [
+     "Look back",
+     "Y or LB",
+     "Q"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The plush cast, the soundtrack and the pictures of the Beta are made in code. 3D graphics by three.js (MIT), kept in games/dead-mile-beta/vendor/. Lettering is Overpass (SIL Open Font License 1.1). Its ground and walls use photographs from Poly Haven and ambientCG (CC0 1.0). The places, props and sounds are made in code by the game."
   },
   {
    "id": "deep-current",
