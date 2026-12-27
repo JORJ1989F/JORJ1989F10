@@ -47,6 +47,8 @@ Xbox, PlayStation, Switch and most other controllers work, by cable or Bluetooth
 - Swipe the picture to look round.
 - For full screen on an iPhone or iPad, open the game in Safari, press Share, then Add to Home Screen.
 - If the game feels slow, it lowers its own picture quality a little to keep up.
+## If it still runs slowly
+Open Options, then Picture while playing, and choose **One third of the screen, centered**. The game is shown smaller, in the middle of the page. There is a third as much to draw, so it runs faster. Menus stay full size.
 # Playing
 ## Building a combo
 Every trick you do before rolling away is added together, then multiplied by how many there were. Doing the same trick again and again is worth less each time.
@@ -90,6 +92,7 @@ Every rider has two moves nobody else can do, in every game. Press flip and grab
 | Eucalypta | Snooze button | Hammock |
 | Old Threadbare | Loose thread | Rocking chair |
 | The Moth | Moth to a flame | Dust off |
+$ The plush on the toy shelf have two of their own as well. Each rider's page names them.
 ## Coming apart
 fig 0 right
 Land sideways, land mid-flip or hit a wall flat out and you lose the combo and some stuffing. You tumble until you stop, then get up where you are.
@@ -105,6 +108,15 @@ Land sideways, land mid-flip or hit a wall flat out and you lose the combo and s
 @ paw Waffles: Spaniel. Jumps, runs, repeats.
 @ paw Eucalypta: Koala. Slow to start, a long time in the air.
 $ Two more riders are waiting to be stitched. One wants three gold medals. The other wants every patch.
+## The toy shelf
+fig 6
+There are 326 more plush on the shelf, from house cats to trilobites, and all of them can ride from the start. Each has a story, a stance, two specials and two signature moves.
+- Press **All 338 riders** on the rider page to open the shelf. The snow and street games say 339, because of a snowman.
+- Choose a group, such as Birds or Dinosaurs. Or type an animal or a name in the box.
+- Point at a plush to see it on its board. Press it to choose it.
+- **Surprise me** picks one for you.
+- {Q} and {E} change group on a keyboard. The shoulder buttons do it on a controller.
+They race and compete against you too, so look who is on the start line.
 # The Places
 fig 3
 - **The attic**, where everybody starts.

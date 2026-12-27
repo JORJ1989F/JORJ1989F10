@@ -19139,7 +19139,10 @@
     "3D",
     "offline",
     "beta",
-    "remaster"
+    "remaster",
+    "animals",
+    "character select",
+    "one-third view"
    ],
    "genres": [
     "Sports",
@@ -19184,11 +19187,16 @@
     [
      "../../JORJ1989F10/games/seamrippers-beta/art/shot6.jpg",
      "Harbour hill in Loose Wheels"
+    ],
+    [
+     "../../JORJ1989F10/games/seamrippers-beta/art/shot7.jpg",
+     "The toy shelf, with 338 riders to choose from"
     ]
    ],
    "about": [
     "The house is asleep and the toys are not. Pick a plush, set up a board, and skate the attic, the kitchen worktop, an empty bathtub, a toy shop, a snowy garden and a grand piano, all at the size of a teddy bear.",
     "String flips, grabs, grinds, stalls, wallrides and manuals into one long combo, fill the tape measure, and pull off a special trick with your fur standing on end. Land it badly and you lose the combo and some stuffing.",
+    "Ride as any of 338 plush: the first crew of twelve, and 326 more on the toy shelf. A house cat with a staff of two, a pigeon with a war record, a woolly mammoth who never admitted he was warm. Each has two moves nobody else can do.",
     "The first game has thirty-six patches to earn, with new levels, boards, stat points and riders to open. Three judged competitions have medals, and two can play side by side.",
     "In the second game, Lost Luggage, the toys fall off the roof rack and have to skate home. Eight new places have ten goals each or a competition: moving belts in a baggage hall, a dinosaur to grind, a pinball machine to bounce around in and a night train. Goals and loose change pay for boards, stats and special tricks, and there is a plush maker and a room builder.",
     "In the third game, Sleepwalking, everybody is back in bed and skating in their dreams. Switch on three night lights and the dream changes while you ride: night falls on the clouds, a page turns in a pop-up book, a house rolls over. Ride rising air, glide on a blanket, revert out of a ramp to keep a combo going, and race the ghost of your own best run.",
@@ -19201,7 +19209,8 @@
     "This is a beta: the same nine games with a title screen that shows all nine, photographed wood, stone, tarmac and snow, new light, fur, trees and mountains, and slightly bigger riders. Skating has been reworked: boards turn and jump more readily, and riders bounce off walls and each other instead of falling over or passing through. The wrestling has solid, squashy toys and new grapple controls. The first Seamrippers is on the shelf next to it, and the two keep separate saves."
    ],
    "features": [
-    "Twelve plush riders with real-looking fur",
+    "338 plush riders with real-looking fur, from house cats to trilobites",
+    "A toy shelf that sorts every rider into groups, with a search box",
     "Solid riders who squash, wobble and bounce off each other",
     "Nine games, all shown on the title screen",
     "Thirty-three places, twelve of them competitions",
@@ -19225,7 +19234,8 @@
     "Soft shadows, warm lamps and cool shade in every place",
     "Every place rebuilt in close-up detail: light through dusty air, real leaves, wet reflections, shelves full of things",
     "Xbox, PlayStation and other controllers, with vibration and gentle steering",
-    "Touch controls for Android, iPhone and iPad, upright or sideways"
+    "Touch controls for Android, iPhone and iPad, upright or sideways",
+    "A one-third view, centered on the page, for computers that run it slowly"
    ],
    "controls": [
     [
@@ -30886,7 +30896,8 @@
     "2 seasons, a title run and The Tape",
     "Sew your own toy",
     "2 players",
-    "Lighter picture settings for Android phones"
+    "Lighter picture settings for Android phones",
+    "A one-third view, centered on the page, for computers that run it slowly"
    ],
    "controls": [
     [

@@ -36,6 +36,8 @@ screen 6
 5 85,6 The other one: The same, the other way about.
 6 28,42 Referee: Counts. Does not judge.
 7 82,55 Fire: Not decoration.
+## If it runs slowly
+Open Options and set Picture in a match to **One third, centered**. The match is shown smaller, in the middle of the page. There is a third as much to draw, so it runs faster. Menus stay full size.
 # Using the Controller
 controls
 & Counter: Tap it just before you are hit or grabbed. In a hold, keep tapping it to fight out.
