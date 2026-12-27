@@ -32201,12 +32201,18 @@
     "toys",
     "seamrippers",
     "maker",
-    "avatar"
+    "avatar",
+    "godot",
+    "obj",
+    "glb",
+    "3d model",
+    "export",
+    "animation"
    ],
    "genres": [
     "Design"
    ],
-   "version": "1.0",
+   "version": "1.1",
    "added": "2026-12-27",
    "input": [
     "Mouse",
@@ -32245,7 +32251,10 @@
     "Lock any part while you roll the rest",
     "Turn the plush round and get a wave",
     "A toy box for up to 24 plush",
-    "Save as a picture or a recipe file"
+    "Save as a picture or a recipe file",
+    "Ten animations to play and scrub",
+    "Godot-ready model with skeleton and animations (.glb)",
+    "OBJ models and JPG pictures of every pose"
    ],
    "controls": [
     [
