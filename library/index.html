@@ -244,9 +244,10 @@ const inCat = g => (!state.tag || tags(g).includes(state.tag)) && (!state.cat ||
 
 const newest = (a, b) => String(b.added || '').localeCompare(a.added || ''), ORDER = { name: byName, recent: (a, b) => (rec(b.id).last - rec(a.id).last) || newest(a, b), time: (a, b) => rec(b.id).secs - rec(a.id).secs || byName(a, b), added: newest };
 // Apps, then games. By name each splits into letters; the other orders are one run with favorites in front.
+// A game with "top" in games.json goes above all of them, on a shelf of its own (1 before 2).
 function sections() {
-  const all = state.games.filter(g => inCat(g) && matches(g));
-  return KINDS.map(([k, name]) => { const l = all.filter(g => kindOf(g) === k).sort(state.sort === 'name' ? byName : (a, b) => rec(b.id).fav - rec(a.id).fav || ORDER[state.sort](a, b)), groups = []; for (const g of l) { const t = state.sort === 'name' ? letter(g) : ''; if (!groups.length || groups[groups.length - 1][0] !== t) groups.push([t, []]); groups[groups.length - 1][1].push(g); } return { k, name, n: l.length, groups }; }).filter(s => s.n);
+  const all = state.games.filter(g => inCat(g) && matches(g)), up = all.filter(g => g.top).sort((a, b) => a.top - b.top);
+  return [...(up.length ? [{ k: 'top', name: 'Pinned', n: up.length, groups: [['', up]] }] : []), ...KINDS.map(([k, name]) => { const l = all.filter(g => !g.top && kindOf(g) === k).sort(state.sort === 'name' ? byName : (a, b) => rec(b.id).fav - rec(a.id).fav || ORDER[state.sort](a, b)), groups = []; for (const g of l) { const t = state.sort === 'name' ? letter(g) : ''; if (!groups.length || groups[groups.length - 1][0] !== t) groups.push([t, []]); groups[groups.length - 1][1].push(g); } return { k, name, n: l.length, groups }; })].filter(s => s.n);
 }
 
 const playBtn = g => HOSTED && g.claude ? `<a class="play" data-ext="${esc(g.id)}" href="${esc(g.claude)}" target="_blank" rel="noopener">${ICON}${esc(g.action || 'Play')}</a>` : `<button class="play" data-play="${esc(g.id)}">${ICON}${esc(g.action || 'Play')}</button>`;

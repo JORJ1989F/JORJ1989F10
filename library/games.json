@@ -15008,6 +15008,7 @@
   },
   {
    "id": "play-something-beta",
+   "top": 1,
    "title": "PlaySomething! Beta",
    "path": "../../JORJ1989F19/games/play-something-beta/index.html",
    "manual": "manuals/books/play-something.txt",
@@ -15390,6 +15391,7 @@
   },
   {
    "id": "play-something",
+   "top": 2,
    "title": "PlaySomething!",
    "path": "../../JORJ1989F02/games/play-something/index.html",
    "manual": "manuals/books/play-something.txt",
