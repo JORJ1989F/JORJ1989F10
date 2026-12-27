@@ -2485,10 +2485,10 @@
     },
     {
       "id": "plush-limbs",
-      "name": "PLUSHLIM",
-      "title": "Plush Limb Builder",
+      "name": "PLUSHBLD",
+      "title": "Plush Builder",
       "path": "../JORJ1989F28/plush-limbs/index.html",
-      "readme": "Plush hands, feet, wings, fins, tails and claws for 326 animals: drag any toe to pose it, recolor it, and save it as a 4K picture or a 3D file",
+      "readme": "Whole plush animals to pose, recolor and take into your own games: 326 of them, with bodies, paws, wings, fins and tails that all move",
       "added": "2026-12-27",
       "size": 1500000
     }

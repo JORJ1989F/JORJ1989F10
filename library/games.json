@@ -32273,9 +32273,9 @@
   },
   {
    "id": "plush-limbs",
-   "title": "Plush Limb Builder",
+   "title": "Plush Builder",
    "path": "../../JORJ1989F28/plush-limbs/index.html",
-   "tagline": "326 animals, and every toe moves.",
+   "tagline": "326 whole animals, and every toe moves.",
    "kind": "app",
    "action": "Open",
    "categories": [
@@ -32304,12 +32304,15 @@
     "obj",
     "godot",
     "three.js",
-    "game parts"
+    "game parts",
+    "bodies",
+    "animals",
+    "whole animals"
    ],
    "genres": [
     "Design"
    ],
-   "version": "1.0",
+   "version": "1.1",
    "added": "2026-12-27",
    "input": [
     "Mouse",
@@ -32327,28 +32330,28 @@
    "shots": [
     [
      "../../JORJ1989F28/plush-limbs/art/shot1.jpg",
-     "A house cat curls one toe"
+     "A house cat swings its tail"
     ],
     [
      "../../JORJ1989F28/plush-limbs/art/shot2.jpg",
-     "A chimpanzee hand"
+     "A triceratops"
     ],
     [
      "../../JORJ1989F28/plush-limbs/art/shot3.jpg",
-     "An octopus arm"
+     "An octopus with all eight arms"
     ],
     [
      "../../JORJ1989F28/plush-limbs/art/shot4.jpg",
-     "A scarlet macaw wing"
+     "A peacock with its fan up"
     ]
    ],
    "about": [
-    "Pick one of 326 animals and move its plush paw, hand, hoof, wing, fin, tail or claw. Every toe, finger and claw bends by itself.",
-    "Recolor the fur and pads, play a wiggle, then save a 4K picture or take the model into your own game."
+    "Pick one of 326 animals and move any part of it: chest, tail, wings, or one toe at a time.",
+    "Recolor the fur, play a wiggle, then save a 4K picture or take the model into your own game."
    ],
    "features": [
-    "326 animals, from house cats to trilobites",
-    "Left and right hands and feet, plus tails, fins, claws and shells",
+    "326 whole animals, from house cats to trilobites",
+    "Look at the whole plush, the body or one limb",
     "Curl, spread and twist every joint",
     "New colors that keep the stripes and spots",
     "Save as a 4K picture, GLB or OBJ",
@@ -32372,7 +32375,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering: Fredoka, under the SIL Open Font License.",
-   "readme": "Plush hands, feet, wings, fins, tails and claws for 326 animals: drag any toe to pose it, recolor it, and save it as a 4K picture or a 3D file"
+   "readme": "Whole plush animals to pose, recolor and take into your own games: 326 of them, with bodies, paws, wings, fins and tails that all move"
   }
  ]
 }
