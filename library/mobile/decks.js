@@ -164,6 +164,7 @@ window.PHONE_DECKS = (() => {
   'printfarm': { noDeck: true },
   'manufacturing-point': { noDeck: true },
   'loose-threads-beta': { noDeck: true },
+  'homerow-post-beta': { noDeck: true }, // has its own typing keyboard, and its menus and graphics choice work by touch
   'acceptable-losses': { noDeck: true }, 'acceptable-losses-beta': { noDeck: true },
   'amber-orchard-beta': { noDeck: true }, // draws its own thumb stick and two drops, and its own menus work by touch
   'amberdeep-beta': { noDeck: true }, // draws its own pump button and takes swipes, and its own menus and graphics choice work by touch

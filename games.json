@@ -2464,6 +2464,15 @@
       "readme": "A black hole drops you into another universe, where you race anti-gravity ships to survive: six stages, plus five free universes with 25 giant areas, in up to 4K",
       "added": "2026-12-27",
       "size": 3553423
+    },
+    {
+      "id": "homerow-post-beta",
+      "name": "HOMEROWB",
+      "title": "Homerow Post Beta",
+      "path": "../JORJ1989F26/games/homerow-post-beta/index.html",
+      "readme": "A plush typing game: 24 lessons, picture shows to watch and six mini-games teach touch typing in a town made of paper and pencils, in up to 4K",
+      "added": "2026-12-27",
+      "size": 3257500
     }
   ]
 }

@@ -1,0 +1,70 @@
+logo HOMEROW / POST / BETA
+code hpb
+band #f2b01e
+frame #17594f
+deep #0d3a34
+icon letter
+save The game saves by itself in this browser, for up to six typists. Change typist has a save code that carries your progress to another device.
+= story The Night the Letters Went
+It happened in the night. The wind got under the letters on every sign in Homerow, and pulled.
+By morning nobody knew which door was the bakery. Dot went to the wrong one twice, on purpose.
+There is only one thing for it. Somebody will have to type them all back.
+" "One key at a time, and all the fingers doing their share."
+" Ms. Clementine Thimble"
+= quest Give Homerow Its Letters Back
+fig 0 right
+Learn the keys two at a time over twenty-four lessons. Each new letter goes back up on the post office sign.
+When every key is yours, read the Charter of Homerow to the whole town.
+$ You will never need to look down again. That is the real prize.
+# Before You Start
+The first page asks how good the graphics should be, before the game is fetched.
+| Choice | Who it is for |
+| Quick | Phones, tablets and older laptops |
+| Medium | Ordinary laptops |
+| High | A desktop with a graphics card |
+| 4K Ultra | A strong graphics card and a large screen |
+| Auto | Not sure? Take this one |
+Every choice downloads the same small game. The town is drawn on your own machine.
+## Never typed before?
+Choose **I am brand new**. You start with F and J, the two keys with a bump.
+## Typed a bit?
+Choose **Try the short letter**. Four lines, and Ms. Thimble works out where you should begin.
+# How a Lesson Goes
+- Watch a short **picture show**. Pause it with {Enter}, skip it with {Esc}.
+- Type **four sheets**. The marked letter is the next one, and the thimble shows which finger.
+- Get your **report**. One star for finishing, two for 92% right, three for 97% at your chosen speed.
+! A wrong key does not move you on. Find the right one and carry on.
+# Keys and Buttons
+controls
+On a phone or tablet the keyboard is on the screen, coloured by finger. Its size and place are in Settings.
+# The Six Mini-Games
+fig 1
+| Game | Good for |
+| Parcel Rush | Accuracy. Type the label before the parcel rolls away |
+| Paper Regatta | Speed. Your typing is the wind |
+| Order Up | Whole phrases. Customers have only so much patience |
+| Star Catcher | Quick eyes. Catch words before they touch the grass |
+| The Night Mail | Numbers and marks. Hook each bag as it goes by |
+| Town Band | Rhythm. One key to a beat |
+Each comes at three speeds: Gentle, Steady and Brisk.
+fig 2 right
+In Parcel Rush, Order Up, Star Catcher and the Night Mail, the first letter you type picks the word.
+# The Practice Room
+- **My tricky keys** makes words from the keys you find hardest.
+- **Letters from the town** has nine letters from people you will meet.
+- **Speed test** runs for one, two or five minutes.
+- **Your own text** types out anything you paste in.
+- **Metronome** keeps you even.
+# Who Lives Here
+@ pencil Ms. Clementine Thimble: A red panda. Teaches. Hums when she thinks you have gone.
+@ letter Dot: A mouse with a very large bag.
+@ cake Barnaby Crumb: A bear, and a baker. Would like his blue dish back.
+@ star Odile: An owl. Counts the stars and gets a different number.
+@ boat Captain Salt: A walrus. Undefeated, by his own account.
+@ drum Tumble: A raccoon. Was nowhere near the sign.
+@ bell Quill: A hedgehog of few words.
+# Hints
+~ Slow is smooth. Speed turns up by itself.
+~ If you get lost, feel for the bumps on F and J.
+~ Ten minutes a day beats one long Sunday.
+~ Hold Shift with the hand that is not typing the letter.

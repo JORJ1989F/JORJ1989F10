@@ -32052,6 +32052,130 @@
    "credits": "Produced by Jack Orville Rose Jr. Ships, places, skies, music and sound are all made in code. 3D graphics by three.js (MIT). Lettering: Saira, under the SIL Open Font License.",
    "readme": "A black hole drops you into another universe, where you race anti-gravity ships to survive: six stages, plus five free universes with 25 giant areas, in up to 4K",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "homerow-post-beta",
+   "title": "Homerow Post Beta",
+   "path": "../../JORJ1989F26/games/homerow-post-beta/index.html",
+   "manual": "manuals/books/homerow-post-beta.txt",
+   "tagline": "The wind has taken every letter in town. Type them back.",
+   "kind": "game",
+   "categories": [
+    "Educational"
+   ],
+   "tags": [
+    "Educational",
+    "Lessons",
+    "3D",
+    "Plush",
+    "Mini-Games"
+   ],
+   "keywords": [
+    "typing",
+    "touch typing",
+    "keyboard",
+    "learn to type",
+    "words per minute",
+    "wpm",
+    "school",
+    "teacher",
+    "red panda",
+    "post office",
+    "letters",
+    "practice",
+    "speed test",
+    "rhythm",
+    "cozy",
+    "kids",
+    "4k"
+   ],
+   "genres": [
+    "Educational",
+    "Arcade"
+   ],
+   "version": "0.9",
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard",
+    "Touch",
+    "Controller"
+   ],
+   "cover": "../../JORJ1989F26/games/homerow-post-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#17594f",
+    "ink": "#fff6df",
+    "font": "../../JORJ1989F26/games/homerow-post-beta/fonts/alfa.woff2",
+    "size": 1.0
+   },
+   "hero": "../../JORJ1989F26/games/homerow-post-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F26/games/homerow-post-beta/art/shot1.jpg",
+     "A lesson, with paws showing which finger to use"
+    ],
+    [
+     "../../JORJ1989F26/games/homerow-post-beta/art/shot2.jpg",
+     "Parcel Rush on Stamp Street"
+    ],
+    [
+     "../../JORJ1989F26/games/homerow-post-beta/art/shot3.jpg",
+     "Racing Captain Salt in the Paper Regatta"
+    ],
+    [
+     "../../JORJ1989F26/games/homerow-post-beta/art/shot4.jpg",
+     "Order Up at Crumb & Comma"
+    ],
+    [
+     "../../JORJ1989F26/games/homerow-post-beta/art/shot5.jpg",
+     "Catching stars on Paperclip Hill"
+    ],
+    [
+     "../../JORJ1989F26/games/homerow-post-beta/art/shot6.jpg",
+     "Hooking bags from the Night Mail"
+    ]
+   ],
+   "about": [
+    "In the night, the wind blew the letters off every sign in Homerow. Ms. Clementine Thimble, a red panda in round spectacles, will teach you to type them back, two keys at a time.",
+    "Twenty-four lessons run from F and J to the whole keyboard. Each starts with a short show to watch, where plush paws in coloured thimbles show which finger goes where. A sheet never asks for a key you have not been taught.",
+    "Six mini-games train different things: stamping parcels, racing paper boats, taking orders, catching stars, hooking mailbags from a train, and keeping time in the town band. Your record shows your speed on every key, and words are picked to help with the hard ones."
+   ],
+   "features": [
+    "24 lessons, from two keys to all of them",
+    "Picture shows to watch, pause and replay",
+    "Six typing mini-games with three speeds each",
+    "A short letter that finds where you should start",
+    "Practice on your own hardest keys, speed tests and your own text",
+    "Quick to 4K Ultra"
+   ],
+   "controls": [
+    [
+     "Type",
+     "Stick and A",
+     "The keys"
+    ],
+    [
+     "Rub out",
+     "B or X",
+     "Backspace"
+    ],
+    [
+     "Find the next key",
+     "RB",
+     ""
+    ],
+    [
+     "Start again",
+     "View",
+     "Tab"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The town, characters, lessons, music and sound are all made for this game. 3D graphics by three.js (MIT). Lettering: Alfa Slab One, Zilla Slab and Courier Prime, under the SIL Open Font License.",
+   "readme": "A plush typing game: 24 lessons, picture shows to watch and six mini-games teach touch typing in a town made of paper and pencils, in up to 4K"
   }
  ]
 }
