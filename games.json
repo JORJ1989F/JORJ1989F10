@@ -2473,6 +2473,15 @@
       "readme": "A plush typing game: 24 lessons, picture shows to watch and six mini-games teach touch typing in a town made of paper and pencils, in up to 4K",
       "added": "2026-12-27",
       "size": 3257500
+    },
+    {
+      "id": "plush-generator",
+      "name": "PLUSHGEN",
+      "title": "Seamrippers Plush Generator",
+      "path": "../JORJ1989F26/games/plush-generator/index.html",
+      "readme": "Sew your own Seamrippers-style plush: mix ears, faces, tails, colors, fur and clothes, then save a picture of it",
+      "added": "2026-12-27",
+      "size": 3351839
     }
   ]
 }

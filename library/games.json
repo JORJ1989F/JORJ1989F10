@@ -32176,6 +32176,91 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. The town, characters, lessons, music and sound are all made for this game. 3D graphics by three.js (MIT). Lettering: Alfa Slab One, Zilla Slab and Courier Prime, under the SIL Open Font License.",
    "readme": "A plush typing game: 24 lessons, picture shows to watch and six mini-games teach touch typing in a town made of paper and pencils, in up to 4K"
+  },
+  {
+   "id": "plush-generator",
+   "title": "Seamrippers Plush Generator",
+   "path": "../../JORJ1989F26/games/plush-generator/index.html",
+   "tagline": "Pick the ears, pick the fur, sew a new friend.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Art and animation"
+   ],
+   "tags": [
+    "Creative",
+    "3D",
+    "Plush"
+   ],
+   "keywords": [
+    "plush",
+    "generator",
+    "character creator",
+    "teddy bear",
+    "stuffed animals",
+    "toys",
+    "seamrippers",
+    "maker",
+    "avatar"
+   ],
+   "genres": [
+    "Design"
+   ],
+   "version": "1.0",
+   "added": "2026-12-27",
+   "input": [
+    "Mouse",
+    "Touch",
+    "Keyboard"
+   ],
+   "cover": "../../JORJ1989F26/games/plush-generator/art/cover.jpg",
+   "spine": {
+    "bg": "#a5362f",
+    "ink": "#ffcd2e",
+    "font": "../../JORJ1989F10/games/seamrippers-beta/fonts/bagel-fat-one.woff2",
+    "size": 1
+   },
+   "hero": "../../JORJ1989F26/games/plush-generator/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F26/games/plush-generator/art/shot1.jpg",
+     "A honey bear fresh off the sewing table"
+    ],
+    [
+     "../../JORJ1989F26/games/plush-generator/art/shot2.jpg",
+     "A fox with a bandana"
+    ],
+    [
+     "../../JORJ1989F26/games/plush-generator/art/shot3.jpg",
+     "A mint lop rabbit"
+    ]
+   ],
+   "about": [
+    "Make new plush in the style of the Seamrippers cast, with the same soft fur. Press one button for a surprise, or choose every part yourself.",
+    "Keep the parts you like and sew again. Store favorites in the toy box, and save a picture or a recipe of any plush."
+   ],
+   "features": [
+    "Random plush with a name and a short story",
+    "Ears, faces, tails, body shapes, colors, patterns, fur, eyes and clothes",
+    "Lock any part while you roll the rest",
+    "Turn the plush round and get a wave",
+    "A toy box for up to 24 plush",
+    "Save as a picture or a recipe file"
+   ],
+   "controls": [
+    [
+     "Turn the plush",
+     "",
+     "Drag"
+    ],
+    [
+     "Wave",
+     "",
+     "Click or tap"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Made from the Seamrippers plush. 3D graphics by three.js (MIT); fabric photos CC0.",
+   "readme": "Sew your own Seamrippers-style plush: mix ears, faces, tails, colors, fur and clothes, then save a picture of it"
   }
  ]
 }
