@@ -92,7 +92,17 @@
       "path": "../JORJ1989F09/games/apex-rally-x/index.html",
       "readme": "Seven rally games in one: over 11,200 stages and real roads, 505 vehicles, police chases, a garage and a county quilt.",
       "added": "2026-12-25",
-      "size": 150756767
+      "size": 150756767,
+      "remadeAs": "apex-rally-x-beta"
+    },
+    {
+      "id": "apex-rally-x-beta",
+      "name": "APEXXB",
+      "title": "Apex Rally X Beta",
+      "path": "../JORJ1989F40/games/apex-rally-x-beta/index.html",
+      "readme": "Seven rally games in one, remade: photographed ground, a light plan and a landmark in all 56 places, and a new soundtrack. Version 0.9, playable, with some parts still being proven.",
+      "added": "2026-12-27",
+      "size": 169114126
     },
     {
       "id": "aurora-hauler",
