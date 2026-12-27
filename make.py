@@ -37,7 +37,7 @@ def swap(name, *pairs):
         s = s.replace(a, b)
     p.write_text(s, encoding='utf8')
 
-LIVE = '<script src="{}live.js"></script><script src="{}warm.js" defer></script>\n<style>'
+LIVE = '<script src="{}live.js"></script><script src="../plush/plush.js"></script><script src="{}warm.js" defer></script>\n<style>'
 SPINES = ('<link rel="stylesheet" href="spines.css">', f'<link rel="stylesheet" href="{SITE}library/spines.css" onerror="this.onerror=null;this.href=\'spines.css\'">')
 DOS = ("location.href = '../index.html'", "location.href = '../dos/index.html'")   # index.html here is the arcade
 for page in ('index.html', 'steam.html', 'arcade.html'):

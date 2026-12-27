@@ -1,0 +1,112 @@
+{
+ "ids": [
+  "amber-orchard",
+  "amber-orchard-beta",
+  "amberdeep",
+  "amberdeep-beta",
+  "aurora-hauler",
+  "bronze-hill-clans",
+  "cathedral-of-light",
+  "crumpet-squadron",
+  "crumpet-squadron-beta",
+  "dead-mile-beta",
+  "domes-of-coral",
+  "farm-beta",
+  "foundry-nine",
+  "four-islands-flying-club",
+  "glasshouse-bloom",
+  "goose-gate",
+  "gorge-nurse",
+  "harbor-battery",
+  "heron-knights",
+  "icebreaker-drift",
+  "ironbeam-rescue",
+  "last-ferry-signal",
+  "liberty-95-4k",
+  "liberty-95-4k-beta",
+  "liberty-95-remastered",
+  "liberty-95-remastered-beta",
+  "lightning-rod",
+  "lock-and-barrel",
+  "loose-threads-beta",
+  "millrace",
+  "monsoon-orchid",
+  "mothglass",
+  "neon-borough-4k",
+  "neon-borough-4k-beta",
+  "neon-borough-remastered",
+  "neon-borough-remastered-beta",
+  "one-headlight-pass",
+  "plush-bedlam-99",
+  "plush-bedlam-beta",
+  "plush-hill-beta",
+  "plush-valley",
+  "plush-valley-4k",
+  "plush-valley-beta",
+  "plush-voltage",
+  "plush-voltage-4k",
+  "post-beta",
+  "ridge-runner-nine",
+  "seamrippers",
+  "seamrippers-beta",
+  "seedship-meridian",
+  "six-lantern-towns",
+  "souffle-tower",
+  "stuffing-showdown",
+  "stuffing-showdown-beta",
+  "sunless-atlas",
+  "the-quiet-crown",
+  "threadbare",
+  "threadbare-4k",
+  "time-served-remastered",
+  "time-served-remastered-beta",
+  "volcano-resort",
+  "volcano-ring-1974",
+  "workbench-war"
+ ],
+ "shots": [
+  "plush-valley-beta",
+  "seamrippers-beta",
+  "dead-mile-beta",
+  "foundry-nine",
+  "goose-gate",
+  "souffle-tower",
+  "volcano-resort",
+  "stuffing-showdown"
+ ],
+ "entry": {
+  "top": 3,
+  "title": "Plush Games",
+  "action": "Open",
+  "tagline": "One shelf for all {n} games with plush toys as characters: bears, foxes, geese, badgers and a great deal of stuffing.",
+  "categories": [
+   "Arcade and collections"
+  ],
+  "tags": [
+   "Plush",
+   "Collection",
+   "Cozy",
+   "3D"
+  ],
+  "genres": [
+   "Collection"
+  ],
+  "cover": "art/cover.jpg",
+  "hero": "art/hero.jpg",
+  "spine": {
+   "bg": "#e8574a",
+   "ink": "#fff3dc"
+  },
+  "about": [
+   "Every game in the library with plush toys as its characters stands on this shelf, from farming in Plush Valley to skateboarding bears, a goose race and a horde of stuffed zombies.",
+   "Open it to see only the plush games, in whichever view you are in. All games, at the top, takes you back to the whole library."
+  ],
+  "input": [
+   "Controller",
+   "Keyboard",
+   "Touch"
+  ],
+  "added": "2026-12-27",
+  "credits": "Produced by Jack Orville Rose Jr."
+ }
+}

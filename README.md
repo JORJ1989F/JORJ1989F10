@@ -30,6 +30,13 @@ This site works by itself. It has its own copy of the library, the instruction b
 - The mascots are the arcade's own cut-outs from each game (`library/arcade/assets/cast.webp`). A game without one uses the game it was made from, or a cut-out in `floors/art/`.
 - It lives outside `library/`, so `make.py` leaves it alone and puts its link back in every view.
 
+## Plush Games
+
+Every game with plush toys as its characters is behind one entry, **Plush Games**. Opening it shows only those games, in whichever view you are in: Steam, Shelf, Arcade or Floors. **All games** goes back. The games themselves stay in their own repos.
+
+- `plush/games.json` lists them. A game with the tag `Plush` joins by itself.
+- `plush/plush.js` does the sorting, right after `library/live.js`. `make.py` puts it back when the library is refreshed.
+
 ## Downloads and the old sites
 
 - `downloads/` is a page with the Windows programs, phone projects and books. The files are on the `downloads` branches of JORJ1989F14 and JORJ1989F15.

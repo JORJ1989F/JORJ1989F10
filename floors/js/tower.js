@@ -82,7 +82,7 @@ function act(e) {
 // ------------------------------------------------------------------ playing a game from its floor
 let tick = 0, backTo = null;
 function play(g) {
-  if (live) return; backTo = { ...me }; $('fade').classList.add('on');
+  if (live) return; if (g.page === 'full') { location.href = g.path; return; } backTo = { ...me }; $('fade').classList.add('on');
   setTimeout(() => { const f = document.createElement('iframe'); f.allow = 'gamepad; fullscreen; autoplay'; f.title = g.title; f.src = g.path + (g.path.includes('?') ? '&' : '?') + 'library'; f.addEventListener('load', () => { $('wait').hidden = true; f.focus(); }); $('wait').hidden = false; $('wait').textContent = 'Starting ' + g.title; $('stage').prepend(f); $('stage').hidden = false; $('leave').hidden = g.exit === 'own'; document.title = g.title; live = { f, id: g.id, t: Date.now() }; rec(g.id).runs++; rec(g.id).last = Date.now(); save(); clearInterval(tick); tick = setInterval(count, 5000); }, 240);
 }
 function count() { if (!live) return; const n = Date.now(); if (!document.hidden) rec(live.id).secs += Math.min(10, (n - live.t) / 1000); live.t = n; rec(live.id).last = n; save(); }
