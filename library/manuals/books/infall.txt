@@ -1,0 +1,70 @@
+logo INFALL
+code infl
+band #e8c9a0
+frame #7a4a24
+deep #2a1408
+icon rocket
+save Your run, best lap on each stage, ship and settings are kept in this browser.
+warn Contains bright, fast-moving light. Motion blur and camera shake can be switched off in Settings.
+= story Day 211
+A long-range survey is mostly waiting. You fly, you listen, and nothing answers.
+On the two hundred and eleventh day the stars ahead of you begin to bend.
+You turn the ship round. You give it everything. The engines agree with you and the numbers do not.
+There is wreckage in the stream, and other lights falling beside yours. Then there is no up any more, and then there is another sky.
+-- The Far Side
+People live here. All of them came the same way, and the thing that brought them is still hungry. So they race. Whoever comes last is what it is given.
+= quest Survive Six Stages
+fig 0
+Finish each stage above the cut. Twelve ships start. The slowest two of every race are taken back up into the black hole, which everyone here calls the Horizon.
+$ In the last stage there are two ships left, and only one way out.
+# Before You Start
+The first page asks how good the graphics should be, before anything heavy loads.
+| Level | For |
+| Quick | Phones, older laptops, Intel graphics |
+| Balanced | Most laptops and new phones |
+| High | A gaming laptop or desktop |
+| 4K Ultra | A strong graphics card. Draws 3840 by 2160 |
+You can change it in Settings, where the resolution has its own row.
+## If it will not start
+A page saying the browser has turned 3D graphics off means just that, and for every site. Close every browser window and open it again.
+# Ways to Play
+| Choice | What it is |
+| Fly into the black hole | The whole story: the fall, the passage, then all six stages |
+| Continue | Picks your run up at the stage you reached |
+| Single race | Any stage, with a full grid |
+| Time trial | Any stage, alone, against your own best lap |
+# The Fall
+fig 5 right
+You keep some control all the way down. Steer round the wreckage. In the passage, hold the centre: the walls burn.
+! Seen it already? Press Skip, or [A], or {Enter}.
+# Flying the Ship
+controls
+& Boost: Burns energy. Best saved for a straight, or for the last two hundred metres.
+& Slide: Moves you sideways without turning. Use it with the steering in the same direction for tight corners.
+& Camera: Behind, close behind, and from the nose.
+# Reading the Road
+- **Arrow pads** throw you forward and cost nothing.
+- **Green lanes** refill energy and mend the hull while you are on them.
+- Sit **behind a rival** and the air does some of the work.
+- **Walls** take hull and speed. A wreck costs about two seconds.
+- Loops, rolls and jumps hold you to the road by themselves. Keep steering.
+# Choosing a Ship
+| Ship | Character |
+| Pilgrim | Balanced, and forgiving in every corner |
+| Needle | The fastest in a straight line, with a thin skin |
+| Anvil | Shrugs off walls. Slow to change its mind |
+| Martlet | Turns like thought. Runs out of speed on a long road |
+Eight paint jobs are in the Hangar. They do not make it faster, whatever anyone says.
+# The Six Stages
+| Stage | What to expect |
+| Breaker's Ring | Ice and wreckage above a ringed giant. One loop, one roll, one jump |
+| Red Shelf | Canyon walls and a low sun |
+| Blue Hollow | A glacier under the aurora, and a wet road |
+| Undertow City | Rain, towers, and the tightest corners |
+| Cinder Maw | A live volcano, with the road above the lava |
+| The Rim | The last orbit. Three laps, two loops |
+# Hints
+~ Turn before the corner, not in it.
+~ Just above the cut is as good as first, until the last stage.
+~ If the cut number turns red, you are the meal.
+~ Settings has Steering help. There is no shame in it.

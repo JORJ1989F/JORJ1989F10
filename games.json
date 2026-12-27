@@ -2447,6 +2447,15 @@
       "readme": "A plush street brawler: four toys, 42 stages and sixteen kinds of baddie, comic-book fight effects and fifteen bosses, for one or two players",
       "added": "2026-12-26",
       "size": 21595108
+    },
+    {
+      "id": "infall",
+      "name": "INFALL",
+      "title": "Infall",
+      "path": "../JORJ1989F21/games/infall/index.html",
+      "readme": "A black hole drops you into another universe, where you race anti-gravity ships through six stages to survive, in up to 4K",
+      "added": "2026-12-27",
+      "size": 2891147
     }
   ]
 }

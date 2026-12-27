@@ -31712,6 +31712,147 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Toys, places, story, music and sound are made in code. Surfaces from Poly Haven and ambientCG (CC0) and from this library. 3D by three.js (MIT). Lettering: Gluten and Nunito, under the SIL Open Font License.",
    "readme": "A new plush street brawler with 42 stages and sixteen kinds of baddie, comic-book fight effects and fifteen bosses"
+  },
+  {
+   "id": "infall",
+   "title": "Infall",
+   "exit": "own",
+   "path": "../../JORJ1989F21/games/infall/index.html",
+   "manual": "manuals/books/infall.txt",
+   "tagline": "Fall through a black hole, then race for your life on the far side of it.",
+   "kind": "game",
+   "categories": [
+    "Racing"
+   ],
+   "tags": [
+    "Racing",
+    "3D",
+    "Realistic",
+    "Space",
+    "Championship"
+   ],
+   "keywords": [
+    "black hole",
+    "space",
+    "spaceship",
+    "flight",
+    "anti-gravity",
+    "hover",
+    "futuristic",
+    "sci-fi",
+    "survival",
+    "loops",
+    "boost",
+    "time trial",
+    "4k",
+    "realistic",
+    "volcano",
+    "city",
+    "glacier",
+    "canyon"
+   ],
+   "genres": [
+    "Racing",
+    "Sci-fi"
+   ],
+   "version": "1.0",
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F21/games/infall/art/cover.jpg",
+   "spine": {
+    "bg": "#120b08",
+    "ink": "#f4efe6",
+    "font": "../../JORJ1989F21/games/infall/fonts/saira-condensed-latin-800-normal.woff2",
+    "size": 1.2
+   },
+   "hero": "../../JORJ1989F21/games/infall/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F21/games/infall/art/shot1.jpg",
+     "Breaker's Ring, above a ringed giant"
+    ],
+    [
+     "../../JORJ1989F21/games/infall/art/shot2.jpg",
+     "Over a boost pad on Red Shelf"
+    ],
+    [
+     "../../JORJ1989F21/games/infall/art/shot3.jpg",
+     "A green lane in Blue Hollow, under the aurora"
+    ],
+    [
+     "../../JORJ1989F21/games/infall/art/shot4.jpg",
+     "Rain in Undertow City"
+    ],
+    [
+     "../../JORJ1989F21/games/infall/art/shot5.jpg",
+     "The road above the lava in Cinder Maw"
+    ],
+    [
+     "../../JORJ1989F21/games/infall/art/shot6.jpg",
+     "The Rim, last orbit before the Horizon"
+    ]
+   ],
+   "about": [
+    "You are a long way from anywhere when the stars ahead begin to bend. Fly the fall yourself, steer through the wreckage and the passage, and come out under another sky.",
+    "On the far side, twelve ships race anti-gravity roads through a ring of ice, a canyon, a glacier, a drowned city, a live volcano and the edge of the black hole itself. The slowest of every race are taken back up into it, until two are left.",
+    "The black hole is traced ray by ray, so its light bends the way it really would. The first page asks how good the graphics should be, from Quick for phones to 4K Ultra for big screens, before anything heavy loads."
+   ],
+   "features": [
+    "A playable fall into a black hole",
+    "Six stages with loops, rolls, jumps and tunnels",
+    "Eleven rivals, and a cut that takes the slowest",
+    "Four ships and eight paint jobs",
+    "Survival run, single race and time trial",
+    "Quick to 4K Ultra"
+   ],
+   "controls": [
+    [
+     "Steer",
+     "Left stick",
+     "A / D"
+    ],
+    [
+     "Thrust",
+     "RT",
+     "W"
+    ],
+    [
+     "Brake",
+     "LT",
+     "S"
+    ],
+    [
+     "Boost",
+     "A",
+     "Space"
+    ],
+    [
+     "Slide",
+     "Right stick",
+     "Q / E"
+    ],
+    [
+     "Camera",
+     "Y",
+     "C"
+    ],
+    [
+     "Full screen",
+     "",
+     "F"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Ships, places, skies, music and sound are all made in code. 3D graphics by three.js (MIT). Lettering: Saira, under the SIL Open Font License.",
+   "readme": "A black hole drops you into another universe, where you race anti-gravity ships through six stages to survive, in up to 4K"
   }
  ]
 }

@@ -167,6 +167,7 @@ window.PHONE_DECKS = (() => {
   'acceptable-losses': { noDeck: true }, 'acceptable-losses-beta': { noDeck: true },
   'amber-orchard-beta': { noDeck: true }, // draws its own thumb stick and two drops, and its own menus work by touch
   'amberdeep-beta': { noDeck: true }, // draws its own pump button and takes swipes, and its own menus and graphics choice work by touch
+  'infall': { noDeck: true }, // draws its own steering pad, boost and brake, and its menus and graphics choice work by touch
   'crumpet-squadron-beta': { noDeck: true }, // draws its own stick, fire, bomb and slow buttons, and its own menus and graphics choice work by touch
 
   /* ---------- from the older libraries ---------- */
