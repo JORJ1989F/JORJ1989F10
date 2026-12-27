@@ -31,7 +31,7 @@ A page saying the browser has turned 3D graphics off means just that, and for ev
 | Choice | What it is |
 | Fly into the black hole | The whole story: the fall, the passage, then all six stages |
 | Continue | Picks your run up at the stage you reached |
-| Single race | Any stage, with a full grid |
+| Universes | Any area you like, with a full grid, or survive a whole universe in a row |
 | Time trial | Any stage, alone, against your own best lap |
 # The Fall
 fig 5 right
@@ -63,6 +63,49 @@ Eight paint jobs are in the Hangar. They do not make it faster, whatever anyone 
 | Undertow City | Rain, towers, and the tightest corners |
 | Cinder Maw | A live volcano, with the road above the lava |
 | The Rim | The last orbit. Three laps, two loops |
+# The Free Universes
+Five universes, 25 areas, nothing to unlock and nothing to pay. Open Universes on the title page.
+Everything in them is far too big, and most of it has not noticed you. On the last lap, some of it does.
+## The Sleepers
+Giants lie across the land, so old that forests grew on them.
+| Area | Where |
+| The Palm | Across an open hand |
+| Collarbone Pass | A canyon of skin and stone |
+| The Beard | A forest of hanging rope |
+| The Ear | Down the spiral |
+| The Brow | The summit |
+## The Chain
+Something enormous was tied down here, and every link is a city block.
+| Area | Where |
+| First Link | Where the chain meets the ground |
+| The Anchor | A hook sunk through a mountain range |
+| Rust Falls | Below the broken link |
+| The Lock | Through the keyhole |
+| The Collar | The end of the chain |
+## The War That Stopped
+Two armies of colossal machines, frozen mid-swing.
+| Area | Where |
+| Shield Wall | Along the front line |
+| The Fallen | A town in a helmet |
+| Spear Forest | Where the volley landed |
+| The Duel | Under the crossed blades |
+| The General | At the feet of the one who gave the order |
+## The Migration
+Creatures as big as countries, walking.
+| Area | Where |
+| The Herd | Between the legs |
+| Saddle City | On the back of one of them |
+| Underbelly | A living ceiling |
+| The Calf | Beside the small one |
+| The Bones | Where they all go |
+## The Giant's House
+An ordinary home, impossibly large. You are smaller than dust.
+| Area | Where |
+| The Floor | Under the table |
+| The Hearth | Before the fire |
+| The Shelf | Between the books |
+| The Window | On the sill, in the rain |
+| The Stairs | At the foot of the stairs |
 # Hints
 ~ Turn before the corner, not in it.
 ~ Just above the cut is as good as first, until the last stage.

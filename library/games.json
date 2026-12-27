@@ -31921,13 +31921,17 @@
     "volcano",
     "city",
     "glacier",
-    "canyon"
+    "canyon",
+    "giant",
+    "colossal",
+    "universes",
+    "dlc"
    ],
    "genres": [
     "Racing",
     "Sci-fi"
    ],
-   "version": "1.0",
+   "version": "1.5",
    "added": "2026-12-27",
    "input": [
     "Keyboard",
@@ -31966,19 +31970,41 @@
     [
      "../../JORJ1989F21/games/infall/art/shot6.jpg",
      "The Rim, last orbit before the Horizon"
+    ],
+    [
+     "../../JORJ1989F21/games/infall/art/shot7.jpg",
+     "The Sleepers: the lake was an eyelid"
+    ],
+    [
+     "../../JORJ1989F21/games/infall/art/shot8.jpg",
+     "The Chain: a road through the first link"
+    ],
+    [
+     "../../JORJ1989F21/games/infall/art/shot9.jpg",
+     "The War That Stopped: a town round a fallen helmet"
+    ],
+    [
+     "../../JORJ1989F21/games/infall/art/shot10.jpg",
+     "The Migration: between the legs of the herd"
+    ],
+    [
+     "../../JORJ1989F21/games/infall/art/shot11.jpg",
+     "The Giant's House: racing before the fire"
     ]
    ],
    "about": [
     "You are a long way from anywhere when the stars ahead begin to bend. Fly the fall yourself, steer through the wreckage and the passage, and come out under another sky.",
     "On the far side, twelve ships race anti-gravity roads through a ring of ice, a canyon, a glacier, a drowned city, a live volcano and the edge of the black hole itself. The slowest of every race are taken back up into it, until two are left.",
+    "The free universes are built to make you feel small. Five of them, 25 areas, all open from the start: The Sleepers, The Chain, The War That Stopped, The Migration and The Giant's House. Race any area, run it against the clock, or survive a whole universe in a row.",
     "The black hole is traced ray by ray, so its light bends the way it really would. The first page asks how good the graphics should be, from Quick for phones to 4K Ultra for big screens, before anything heavy loads."
    ],
    "features": [
     "A playable fall into a black hole",
     "Six stages with loops, rolls, jumps and tunnels",
+    "Five free universes with 25 giant areas, all unlocked",
     "Eleven rivals, and a cut that takes the slowest",
     "Four ships and eight paint jobs",
-    "Survival run, single race and time trial",
+    "Survival runs, single races and time trials",
     "Quick to 4K Ultra"
    ],
    "controls": [
@@ -32024,7 +32050,8 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Ships, places, skies, music and sound are all made in code. 3D graphics by three.js (MIT). Lettering: Saira, under the SIL Open Font License.",
-   "readme": "A black hole drops you into another universe, where you race anti-gravity ships through six stages to survive, in up to 4K"
+   "readme": "A black hole drops you into another universe, where you race anti-gravity ships to survive: six stages, plus five free universes with 25 giant areas, in up to 4K",
+   "updated": "2026-12-27"
   }
  ]
 }
