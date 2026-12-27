@@ -131,7 +131,7 @@ fig 3
 # Competitions
 Three heats of one minute, and the best two count. The judges like a high score and a lot of different tricks. They do not like falls.
 # Two Players
-fig 7
+fig 0
 + star Score duel: Two minutes on a split screen. The highest score wins.
 + star Patchwork: Trick on a ramp or rail to claim it in your color. Outscore the other rider to steal it.
 + star Unravel: Take turns. Beat the last combo or lose a stitch. Lose five and you come apart.
@@ -348,5 +348,25 @@ fig 51
 - **The metro**, down the up escalator and along the line.
 - **Old market**, all cobbles, awnings and washing.
 - **Castle mile**, off the battlements and out of the gate.
+# Seamrippers 1B
+fig 7
+The second hoop on the title screen. There are 326 animals in it, each with a skate park of its own, and Field Expert Bev, the cow, goes first.
+- **Demo** shows every trick in slow motion and says how to do it. Press any trick button to take over.
+- **Play** hands you the board. Ollie, flip, grab and grind are on the same buttons as in the other skateboarding games.
+- **Meet** brings the animal close. Drag to look all the way round, and try 148 moves in eight moods.
+- **Cast** finds any animal by name.
+- **Small view** shows the game on a third of the page, which runs faster.
+- **Change game** goes back to the ten hoops.
+| Do this | Keyboard | Controller |
+| Steer | Left and Right | Stick |
+| Ollie | Space | A |
+| Flip | J | X |
+| Grab | K | B |
+| Grind, beside a rail | L | Y |
+| Slow down, then stand still | Down | Stick down |
+| Change animal | Arrows on the screen | LB and RB |
+| Demo, Play or Meet | Top of the screen | LT and RT |
+| Open the cast | Top of the screen | View |
+$ Ride straight up a wall for big air. Hold left or right as you leave it for a 540.
 # Seamrippers 9: Plush Bedlam '99 Beta
 The last hoop on the title screen is a wrestling game. The skate park toys are in it, and 170 others. It has its own book, under Plush Bedlam '99 Beta, and its own Moves page in the title and pause menus. Choose Back to Seamrippers in its menu to come home.

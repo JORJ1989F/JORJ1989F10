@@ -19067,7 +19067,7 @@
    "path": "../../JORJ1989F10/games/seamrippers-beta/index.html",
    "manual": "manuals/books/seamrippers-beta.txt",
    "exit": "own",
-   "tagline": "Nine plush games in one box: four on skateboards, three on snow, a downhill street race and a wrestling ring. Stuffed animals, giant places and a lot of loose stuffing.",
+   "tagline": "Ten plush games in one box: five on skateboards, three on snow, a downhill street race and a wrestling ring. Stuffed animals, giant places and a lot of loose stuffing.",
    "kind": "game",
    "categories": [
     "Arcade and collections",
@@ -19142,7 +19142,10 @@
     "remaster",
     "animals",
     "character select",
-    "one-third view"
+    "one-third view",
+    "Seamrippers 1B",
+    "Field Expert Bev",
+    "cow"
    ],
    "genres": [
     "Sports",
@@ -19191,6 +19194,10 @@
     [
      "../../JORJ1989F10/games/seamrippers-beta/art/shot7.jpg",
      "The toy shelf, with 338 riders to choose from"
+    ],
+    [
+     "../../JORJ1989F10/games/seamrippers-beta/art/shot8.jpg",
+     "Field Expert Bev in Seamrippers 1B"
     ]
    ],
    "about": [
@@ -19198,6 +19205,7 @@
     "String flips, grabs, grinds, stalls, wallrides and manuals into one long combo, fill the tape measure, and pull off a special trick with your fur standing on end. Land it badly and you lose the combo and some stuffing.",
     "Ride as any of 338 plush: the first crew of twelve, and 326 more on the toy shelf. A house cat with a staff of two, a pigeon with a war record, a woolly mammoth who never admitted he was warm. Each has two moves nobody else can do.",
     "The first game has thirty-six patches to earn, with new levels, boards, stat points and riders to open. Three judged competitions have medals, and two can play side by side.",
+    "Seamrippers 1B gives each of 326 animals a skate park of its own, with its own sign, props and story. Field Expert Bev, the cow, goes first and shows every trick in slow motion. Then take the board yourself, or meet any animal close up and try 148 moves in eight moods.",
     "In the second game, Lost Luggage, the toys fall off the roof rack and have to skate home. Eight new places have ten goals each or a competition: moving belts in a baggage hall, a dinosaur to grind, a pinball machine to bounce around in and a night train. Goals and loose change pay for boards, stats and special tricks, and there is a plush maker and a room builder.",
     "In the third game, Sleepwalking, everybody is back in bed and skating in their dreams. Switch on three night lights and the dream changes while you ride: night falls on the clouds, a page turns in a pop-up book, a house rolls over. Ride rising air, glide on a blanket, revert out of a ramp to keep a combo going, and race the ghost of your own best run.",
     "In the fourth game, Hung Out to Dry, a gust takes the toys off the washing line and they skate home through real weather. Half way through a run the storm arrives: the ground gets wet and quick, drains blow, fences come down and lightning switches a dark fair back on. Hang from lines, cross over the top of ramps, push off walls and come down by umbrella. Goals earn experience, and each rank makes every plush better.",
@@ -19206,13 +19214,14 @@
     "The seventh, Peak Season, has five mountains and a six-event tournament on each: boarder cross, slopestyle, half pipe, big air, slalom and downhill. String tricks into combos, shove your rivals, and spend a meter of puff on a burst of speed.",
     "The eighth, Loose Wheels, is a downhill street race for eight on skateboards, roller skates and scooters. Six streets run from a harbour to a castle. Ride through hoops, shove whoever is beside you, and spend your winnings in the workshop.",
     "The ninth is Plush Bedlam '99 Beta, a wrestling game with the same toys and 170 more. It opens from the title screen.",
-    "This is a beta: the same nine games with a title screen that shows all nine, photographed wood, stone, tarmac and snow, new light, fur, trees and mountains, and slightly bigger riders. Skating has been reworked: boards turn and jump more readily, and riders bounce off walls and each other instead of falling over or passing through. The wrestling has solid, squashy toys and new grapple controls. The first Seamrippers is on the shelf next to it, and the two keep separate saves."
+    "This is a beta: the same nine games and a new one, 1B, with a title screen that shows all ten, photographed wood, stone, tarmac and snow, new light, fur, trees and mountains, and slightly bigger riders. Skating has been reworked: boards turn and jump more readily, and riders bounce off walls and each other instead of falling over or passing through. The wrestling has solid, squashy toys and new grapple controls. The first Seamrippers is on the shelf next to it, and the two keep separate saves."
    ],
    "features": [
     "338 plush riders with real-looking fur, from house cats to trilobites",
     "A toy shelf that sorts every rider into groups, with a search box",
     "Solid riders who squash, wobble and bounce off each other",
-    "Nine games, all shown on the title screen",
+    "Ten games, all shown on the title screen",
+    "Seamrippers 1B: 326 animals, a skate park for each, and every trick in slow motion",
     "Thirty-three places, twelve of them competitions",
     "186 goals, twenty-nine boards and two hidden riders",
     "Dreams that change while you skate them",
@@ -19330,7 +19339,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. An original game in the style of late 1990s skateboarding games. Its riders, places, music and sounds were made for it. It carries its own copy of three.js (MIT) and the Bagel Fat One and Hanken Grotesk typefaces (SIL Open Font License 1.1).",
-   "readme": "The nine plush games again, as a remaster in progress"
+   "readme": "Ten plush games in one, as a remaster in progress"
   },
   {
    "id": "seamwreckers-beta",
