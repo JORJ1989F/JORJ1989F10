@@ -19323,6 +19323,178 @@
    "readme": "The nine plush games again, as a remaster in progress"
   },
   {
+   "id": "seamwreckers-beta",
+   "title": "Seamwreckers Beta",
+   "path": "../../JORJ1989F24/games/seamwreckers-beta/index.html",
+   "manual": "manuals/books/seamwreckers-beta.txt",
+   "exit": "own",
+   "tagline": "The Seamrippers toys woke up wrong. They fight in the dark in cars they built, and the last light burning wins.",
+   "kind": "game",
+   "categories": [
+    "Arcade and collections",
+    "Racing"
+   ],
+   "tags": [
+    "Racing",
+    "3D",
+    "Plush"
+   ],
+   "keywords": [
+    "car combat",
+    "cars",
+    "driving",
+    "arena",
+    "battle",
+    "weapons",
+    "demolition",
+    "horror",
+    "scary",
+    "spooky",
+    "haunted",
+    "night",
+    "dark",
+    "plush",
+    "teddy bear",
+    "stuffed animals",
+    "toys",
+    "two players",
+    "split screen",
+    "boss",
+    "attic",
+    "cellar",
+    "hospital",
+    "garden",
+    "3D",
+    "offline",
+    "beta",
+    "seamrippers"
+   ],
+   "genres": [
+    "Arcade",
+    "Racing"
+   ],
+   "version": "0.9",
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F24/games/seamwreckers-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#1d1216",
+    "ink": "#ffb14a",
+    "font": "../../JORJ1989F24/games/seamwreckers-beta/fonts/skranji-latin-400-normal.woff2",
+    "size": 1
+   },
+   "hero": "../../JORJ1989F24/games/seamwreckers-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F24/games/seamwreckers-beta/art/shot1.jpg",
+     "Button Row, where the curtains move"
+    ],
+    [
+     "../../JORJ1989F24/games/seamwreckers-beta/art/shot2.jpg",
+     "The Drowned Garden, in the rain"
+    ],
+    [
+     "../../JORJ1989F24/games/seamwreckers-beta/art/shot3.jpg",
+     "Old Threadbare waits in the attic"
+    ],
+    [
+     "../../JORJ1989F24/games/seamwreckers-beta/art/shot4.jpg",
+     "The Toys’ Hospital"
+    ],
+    [
+     "../../JORJ1989F24/games/seamwreckers-beta/art/shot5.jpg",
+     "The Coal Cellar"
+    ],
+    [
+     "../../JORJ1989F24/games/seamwreckers-beta/art/shot6.jpg",
+     "The start screen"
+    ]
+   ],
+   "about": [
+    "The clocks go back once a year, and one hour happens twice. The second time, it belongs to whatever the toys are afraid of. Twelve plush toys climbed off one bed with their eyes open, went down to the cellar and built cars.",
+    "Every car runs on a night light. Each time one is wrecked, a lamp in the arena goes out with it. Turn your headlights off and rivals lose you in the dark. The Lint does not.",
+    "Five arenas, twelve drivers with a special each, eleven weapons and a boss who only feels it under a lamp. Play the story, one arena at a time, or two players on one screen."
+   ],
+   "features": [
+    "Five arenas, from a coal cellar to a haunted attic",
+    "Lamps that go out for good as cars are wrecked",
+    "Twelve drivers, each with a car and a special of their own",
+    "Eleven weapons, from threaded needles to a hot iron",
+    "A boss at the end of the story",
+    "Two players on one screen",
+    "Four graphics levels, up to 4K, and an automatic one",
+    "Buttons you can change, and a save code",
+    "Touch controls, upright or sideways"
+   ],
+   "controls": [
+    [
+     "Go and brake",
+     "RT and LT",
+     "W and S"
+    ],
+    [
+     "Steer",
+     "Left stick or D-pad",
+     "A and D"
+    ],
+    [
+     "Turbo",
+     "RB",
+     "Shift"
+    ],
+    [
+     "Slide round corners",
+     "B",
+     "Space"
+    ],
+    [
+     "Pins",
+     "X",
+     "J"
+    ],
+    [
+     "Weapon",
+     "A",
+     "K"
+    ],
+    [
+     "Special",
+     "Y",
+     "L"
+    ],
+    [
+     "Hop",
+     "LB",
+     "I"
+    ],
+    [
+     "Change weapon",
+     "D-pad down",
+     "E"
+    ],
+    [
+     "Headlights",
+     "D-pad up",
+     "T"
+    ],
+    [
+     "Look behind",
+     "R3",
+     "B"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr"
+  },
+  {
    "id": "seven-lanterns",
    "title": "Seven Lanterns",
    "path": "../../JORJ1989F09/games/seven-lanterns/index.html",

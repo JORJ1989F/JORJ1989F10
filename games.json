@@ -266,8 +266,7 @@
       "path": "../JORJ1989F05/games/dead-mile/index.html",
       "readme": "Outrun a zombie horde through 58 zones, while more of them come at you head-on.",
       "added": "2026-12-25",
-      "size": 18905956
-,
+      "size": 18905956,
       "remadeAs": "dead-mile-beta"
     },
     {
@@ -1135,24 +1134,24 @@
       "was": "PEW4K"
     },
     {
-     "id": "play-something-beta",
-     "top": 1,
-     "name": "PLAYBETA",
-     "title": "PlaySomething! Beta",
-     "path": "../JORJ1989F19/games/play-something-beta/index.html",
-     "readme": "PlaySomething! Beta 0.9: the same 263 games, with the 15 arcade games rebuilt in 3D. Produced by Jack Orville Rose Jr.",
-     "added": "2026-12-26"
+      "id": "play-something-beta",
+      "top": 1,
+      "name": "PLAYBETA",
+      "title": "PlaySomething! Beta",
+      "path": "../JORJ1989F19/games/play-something-beta/index.html",
+      "readme": "PlaySomething! Beta 0.9: the same 263 games, with the 15 arcade games rebuilt in 3D. Produced by Jack Orville Rose Jr.",
+      "added": "2026-12-26"
     },
     {
-     "id": "play-something",
-     "top": 2,
-     "name": "PLAYSOME",
-     "title": "PlaySomething!",
-     "path": "../JORJ1989F02/games/play-something/index.html",
-     "readme": "263 games in one cupboard: cards, dice, chess, sudoku, word games, roulette, puzzles, quizzes, reflexes and a full arcade, on real-looking 3D tables, with menus in walnut and leather. Solitaire is played by dragging the cards.",
-     "added": "2026-12-25",
-     "size": 19926877,
-     "remadeAs": "play-something-beta"
+      "id": "play-something",
+      "top": 2,
+      "name": "PLAYSOME",
+      "title": "PlaySomething!",
+      "path": "../JORJ1989F02/games/play-something/index.html",
+      "readme": "263 games in one cupboard: cards, dice, chess, sudoku, word games, roulette, puzzles, quizzes, reflexes and a full arcade, on real-looking 3D tables, with menus in walnut and leather. Solitaire is played by dragging the cards.",
+      "added": "2026-12-25",
+      "size": 19926877,
+      "remadeAs": "play-something-beta"
     },
     {
       "id": "plush-bedlam-99",
@@ -1355,6 +1354,15 @@
       "readme": "The nine plush games again, as a remaster in progress",
       "added": "2026-12-26",
       "size": 21103475
+    },
+    {
+      "id": "seamwreckers-beta",
+      "name": "SEAMW",
+      "title": "Seamwreckers Beta",
+      "path": "../JORJ1989F24/games/seamwreckers-beta/index.html",
+      "readme": "Haunted plush toys fight in cars they built, in the dark: five arenas, twelve drivers and one boss, for one or two players",
+      "added": "2026-12-27",
+      "size": 14579158
     },
     {
       "id": "seven-lanterns",

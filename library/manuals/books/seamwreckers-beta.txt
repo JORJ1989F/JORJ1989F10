@@ -1,0 +1,28 @@
+logo SEAM / WRECKERS // Beta
+code smwb
+band #ffb14a
+frame #3a1a16
+deep #160c10
+icon paw
+save The game saves by itself in this browser. Save code, on the first menu, moves it to another one.
+warn Contains flashing light, quick movement and camera shake. All three can be turned down in Settings.
+= story The Hour That Happens Twice
+The clocks go back once a year, and one hour happens twice. The first time, it belongs to the house. The second time, it belongs to whatever the toys are afraid of.
+Tonight twelve toys climbed off one bed with their eyes open and nobody behind them. They went down to the cellar and built cars.
+Every car runs on a night light. When the light goes out, so do you.
+= quest Be the Last Light Burning
+Wreck every rival before your own light goes out. Each wreck puts out a lamp in the arena, so the room gets darker as you win.
+The story is five arenas long, and something is waiting in the attic at the end of it. Finish it and he will drive for you.
+$ Turn your headlights off and rivals lose you in the dark. The Lint does not.
+# Viewing the Screen
+Your light is the lamp at the bottom left, with your spares beside it. The burning fuse under it is your turbo.
+Rivals are at the top left. The lamps still lit are at the top. The hoop at the top right is the map, with you in the middle.
+Your weapon is at the bottom right, and the bar above it fills until your special is ready.
+# Using the Controller
+controls
+& Pins: Endless. Good for finishing somebody off.
+& Weapon: What you picked up. Swap changes to the next one.
+& Special: Every driver has one of their own. Wait for the bar to fill.
+& Hop: Jumps over tacks and shock waves.
+! Hitting a wall at speed costs you light.
+$ Every button can be changed in Settings.
