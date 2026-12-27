@@ -32387,6 +32387,106 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering: Fredoka, under the SIL Open Font License.",
    "readme": "Whole plush animals for your own games: 326 of them, with faces, bodies, paws, wings, fins and tails that all move, and 1,184 animations to play on any of them"
+  },
+  {
+   "id": "learn-to-draw",
+   "title": "Learn to Draw",
+   "path": "../../JORJ1989F01/games/learn-to-draw/index.html",
+   "tagline": "One line, then two, then three, until it is a lion.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Art and animation",
+    "Learning and reference"
+   ],
+   "tags": [
+    "Drawing",
+    "Creative",
+    "Lessons",
+    "Animals",
+    "2D"
+   ],
+   "keywords": [
+    "drawing",
+    "draw",
+    "sketch",
+    "step by step",
+    "how to draw",
+    "tutorial",
+    "tracing",
+    "flowers",
+    "animals",
+    "landscapes",
+    "kids",
+    "pencil"
+   ],
+   "genres": [
+    "Drawing",
+    "Lessons"
+   ],
+   "version": "1.0",
+   "added": "2026-12-27",
+   "input": [
+    "Mouse",
+    "Touch",
+    "Keyboard"
+   ],
+   "cover": "../../JORJ1989F01/games/learn-to-draw/art/cover.jpg",
+   "spine": {
+    "bg": "#f8bccd",
+    "ink": "#12382a",
+    "font": "../../JORJ1989F01/games/learn-to-draw/fonts/caprasimo-latin-400-normal.woff2"
+   },
+   "hero": "../../JORJ1989F01/games/learn-to-draw/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F01/games/learn-to-draw/art/shot1.jpg",
+     "An octopus, on its sixth arm"
+    ],
+    [
+     "../../JORJ1989F01/games/learn-to-draw/art/shot2.jpg",
+     "A finished lighthouse, colored in"
+    ],
+    [
+     "../../JORJ1989F01/games/learn-to-draw/art/shot3.jpg",
+     "A rose, petal by petal"
+    ],
+    [
+     "../../JORJ1989F01/games/learn-to-draw/art/shot4.jpg",
+     "Some of the 326 animals"
+    ]
+   ],
+   "about": [
+    "Pick a picture and a pencil draws it for you, one step at a time. Watch it, or go back and forward at your own pace and copy each line onto paper.",
+    "Start with a five-line hill and work up to a peacock."
+   ],
+   "features": [
+    "200 flowers, simple and detailed",
+    "326 animals, each in five versions",
+    "500 landscapes of 5 to 24 lines",
+    "Draw on top with a finger, pen or mouse",
+    "Four levels, from very easy to detailed",
+    "Remembers what you have finished"
+   ],
+   "controls": [
+    [
+     "Next or previous step",
+     "",
+     "Right or Left arrow"
+    ],
+    [
+     "Play or pause",
+     "",
+     "Space"
+    ],
+    [
+     "Draw on top",
+     "",
+     "Drag on the page"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Lettering: Caprasimo and Figtree, under the SIL Open Font License.",
+   "readme": "Learn to draw one line at a time: 200 flowers, 326 animals in five versions each, and 500 landscapes"
   }
  ]
 }

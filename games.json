@@ -2491,6 +2491,15 @@
       "readme": "Whole plush animals for your own games: 326 of them, with faces, bodies, paws, wings, fins and tails that all move, and 1,184 animations to play on any of them",
       "added": "2026-12-27",
       "size": 1500000
+    },
+    {
+      "id": "learn-to-draw",
+      "name": "DRAW",
+      "title": "Learn to Draw",
+      "path": "../JORJ1989F01/games/learn-to-draw/index.html",
+      "readme": "Learn to draw one line at a time: 200 flowers, 326 animals in five versions each, and 500 landscapes",
+      "added": "2026-12-27",
+      "size": 1606168
     }
   ]
 }
