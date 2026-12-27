@@ -2,8 +2,8 @@
 
 Every game and app, in three views, and a floor for every game:
 
-- **Arcade**: a 3D hall with a machine for every game and a desk for every app. Walk up and play. The site opens here.
-- **Steam**: banners, screenshots and a list down the side.
+- **Arcade**: a 3D hall with a machine for every game and a desk for every app. Walk up and play.
+- **Steam**: banners, screenshots and a list down the side. The site opens here.
 - **Shelf**: every one as a box on a shelf.
 
 Each game and app has five tags, such as RPG, RTS, Rally Racing, Wrestling, 3D, 2D or Pixel Art. Click a tag to see everything else that has it. In the arcade, a glowing marker floats over each matching machine.
