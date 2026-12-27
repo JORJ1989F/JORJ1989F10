@@ -2482,6 +2482,15 @@
       "readme": "Sew your own Seamrippers-style plush: mix ears, faces, tails, colors, fur and clothes, then save a picture of it",
       "added": "2026-12-27",
       "size": 3351839
+    },
+    {
+      "id": "plush-limbs",
+      "name": "PLUSHLIM",
+      "title": "Plush Limb Builder",
+      "path": "../JORJ1989F28/plush-limbs/index.html",
+      "readme": "Plush hands, feet, wings, fins, tails and claws for 326 animals: drag any toe to pose it, recolor it, and save it as a 4K picture or a 3D file",
+      "added": "2026-12-27",
+      "size": 1500000
     }
   ]
 }

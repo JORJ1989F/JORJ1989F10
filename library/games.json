@@ -32270,6 +32270,109 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Made from the Seamrippers plush. 3D graphics by three.js (MIT); fabric photos CC0.",
    "readme": "Sew your own Seamrippers-style plush: mix ears, faces, tails, colors, fur and clothes, then save a picture of it"
+  },
+  {
+   "id": "plush-limbs",
+   "title": "Plush Limb Builder",
+   "path": "../../JORJ1989F28/plush-limbs/index.html",
+   "tagline": "326 animals, and every toe moves.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Art and animation"
+   ],
+   "tags": [
+    "Creative",
+    "3D",
+    "Plush"
+   ],
+   "keywords": [
+    "plush",
+    "paws",
+    "hands",
+    "feet",
+    "claws",
+    "hooves",
+    "wings",
+    "tails",
+    "stuffed animals",
+    "toys",
+    "builder",
+    "3d models",
+    "rigged",
+    "glb",
+    "obj",
+    "godot",
+    "three.js",
+    "game parts"
+   ],
+   "genres": [
+    "Design"
+   ],
+   "version": "1.0",
+   "added": "2026-12-27",
+   "input": [
+    "Mouse",
+    "Touch",
+    "Keyboard"
+   ],
+   "cover": "../../JORJ1989F28/plush-limbs/art/cover.jpg",
+   "spine": {
+    "bg": "#d6402b",
+    "ink": "#fff8ef",
+    "font": "../../JORJ1989F10/games/seamrippers-beta/fonts/bagel-fat-one.woff2",
+    "size": 1
+   },
+   "hero": "../../JORJ1989F28/plush-limbs/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F28/plush-limbs/art/shot1.jpg",
+     "A house cat curls one toe"
+    ],
+    [
+     "../../JORJ1989F28/plush-limbs/art/shot2.jpg",
+     "A chimpanzee hand"
+    ],
+    [
+     "../../JORJ1989F28/plush-limbs/art/shot3.jpg",
+     "An octopus arm"
+    ],
+    [
+     "../../JORJ1989F28/plush-limbs/art/shot4.jpg",
+     "A scarlet macaw wing"
+    ]
+   ],
+   "about": [
+    "Pick one of 326 animals and move its plush paw, hand, hoof, wing, fin, tail or claw. Every toe, finger and claw bends by itself.",
+    "Recolor the fur and pads, play a wiggle, then save a 4K picture or take the model into your own game."
+   ],
+   "features": [
+    "326 animals, from house cats to trilobites",
+    "Left and right hands and feet, plus tails, fins, claws and shells",
+    "Curl, spread and twist every joint",
+    "New colors that keep the stripes and spots",
+    "Save as a 4K picture, GLB or OBJ",
+    "Ready for HTML games and Godot"
+   ],
+   "controls": [
+    [
+     "Move a toe or joint",
+     "",
+     "Drag it"
+    ],
+    [
+     "Look around",
+     "",
+     "Drag the background"
+    ],
+    [
+     "Zoom",
+     "",
+     "Mouse wheel"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering: Fredoka, under the SIL Open Font License.",
+   "readme": "Plush hands, feet, wings, fins, tails and claws for 326 animals: drag any toe to pose it, recolor it, and save it as a 4K picture or a 3D file"
   }
  ]
 }
