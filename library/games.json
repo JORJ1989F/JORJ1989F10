@@ -29780,6 +29780,132 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Models, textures, music and sound are original and made in code. 3D drawing uses three.js (MIT). Chakra Petch and Exo 2 are under the SIL Open Font License 1.1.",
    "readme": "Survival and building with beasts who choose to work beside you, on one island with five lands"
+  },
+  {
+   "id": "loose-threads-beta",
+   "title": "Loose Threads Beta",
+   "path": "../../JORJ1989F29/games/loose-threads-beta/index.html",
+   "manual": "manuals/books/loose-threads-beta.txt",
+   "tagline": "Four plush friends punch their way across town to stop it coming unstitched.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy"
+   ],
+   "tags": [
+    "Beat 'em up",
+    "3D",
+    "Plush",
+    "Co-op",
+    "Arcade"
+   ],
+   "keywords": [
+    "brawler",
+    "beat em up",
+    "3d",
+    "plush",
+    "co-op",
+    "local multiplayer",
+    "bosses",
+    "street fighting",
+    "felt",
+    "animals"
+   ],
+   "genres": [
+    "Beat 'em up",
+    "Action"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F29/games/loose-threads-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#a8382c",
+    "ink": "#fff4df",
+    "font": "../../JORJ1989F29/games/loose-threads-beta/fonts/gluten-800.woff2",
+    "size": 0.81
+   },
+   "hero": "../../JORJ1989F29/games/loose-threads-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F29/games/loose-threads-beta/art/shot1.jpg",
+     "A scrap on Market Street"
+    ],
+    [
+     "../../JORJ1989F29/games/loose-threads-beta/art/shot2.jpg",
+     "The lobby of Spool Tower"
+    ],
+    [
+     "../../JORJ1989F29/games/loose-threads-beta/art/shot3.jpg",
+     "Two players in Lantern Park"
+    ],
+    [
+     "../../JORJ1989F29/games/loose-threads-beta/art/shot4.jpg",
+     "Trouble on Ribbon Quay"
+    ],
+    [
+     "../../JORJ1989F29/games/loose-threads-beta/art/shot5.jpg",
+     "Dr. Mothwell on the cocoon roof"
+    ],
+    [
+     "../../JORJ1989F29/games/loose-threads-beta/art/shot6.jpg",
+     "Captain Buttress in the top office"
+    ]
+   ],
+   "about": [
+    "Somebody is pulling the one long thread that holds Buttonbury together. Four plush friends walk and brawl through seven places, from Spool Tower to the Mothworks, breaking crates, picking up brooms and frying pans, and facing eight bosses.",
+    "Before it loads you pick one of five levels, from Quick for phones to 4K Ultra for big screens. Title, loading and story pages are sewn like Plush Valley Beta's."
+   ],
+   "features": [
+    "Four toys with their own speed and strength",
+    "21 stages in seven places, eight bosses",
+    "Combos, jump kicks, grabs, throws and five weapons",
+    "Two players on one screen",
+    "Three difficulty levels and save codes",
+    "Five graphics levels, picked before anything large downloads"
+   ],
+   "controls": [
+    [
+     "Walk",
+     "Left stick",
+     "WASD"
+    ],
+    [
+     "Punch / use",
+     "X",
+     "J"
+    ],
+    [
+     "Kick / throw",
+     "B",
+     "K"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Grab / drop",
+     "Y",
+     "L"
+    ],
+    [
+     "Spin attack",
+     "RB",
+     "I"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Toys, places, story, music and sound are made in code. Surfaces from Poly Haven and ambientCG (CC0) and from this library. 3D by three.js (MIT). Lettering: Gluten and Nunito, under the SIL Open Font License.",
+   "readme": "A new plush street brawler with 21 stages and eight bosses"
   }
  ]
 }

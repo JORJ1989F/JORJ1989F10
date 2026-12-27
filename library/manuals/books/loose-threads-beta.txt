@@ -1,0 +1,29 @@
+logo LOOSE / THREADS / BETA
+code thrdsb
+band #a8382c
+frame #2f7a6a
+deep #5a1c16
+icon needle
+save The game saves when you clear a stage, in this browser. A save code carries your progress to another device.
+= story One Very Long Thread
+Buttonbury is sewn together by one very long thread. Somebody is pulling it, and this morning the post office lost a whole wall.
+Gran Purl says it is Dr. Mothwell. His vans are parked at Spool Tower.
+= quest Follow the Thread
+Cross seven places, three stages each. Clear a stretch, then walk on up the screen. A boss waits at the end of each place.
+# Your Toys
+| Toy | Good at |
+| Pip the fox | A bit of everything |
+| Juno the bunny | Speed and kicks |
+| Bruno the bear | Strength and staying up |
+| Tilda the badger | Reach and tools |
+# Moves
+| Move | Controller | Keys |
+| Punch, three in a row | X | J |
+| Kick | B | K |
+| Jump, then punch | A | Space |
+| Grab, then punch or throw | Y | L |
+| Spin, costs a little health | RB | I |
+## Hints
+- Break crates for snacks, buttons and tools.
+- Spin when you are crowded.
+- A mark over a head means a blow is coming. Step aside.

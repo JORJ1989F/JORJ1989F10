@@ -159,6 +159,7 @@ window.PHONE_DECKS = (() => {
   'printlab': { noDeck: true, hide: '#m-toggle' },
   'printfarm': { noDeck: true },
   'manufacturing-point': { noDeck: true },
+  'loose-threads-beta': { noDeck: true },
   'acceptable-losses': { noDeck: true }, 'acceptable-losses-beta': { noDeck: true },
   'amber-orchard-beta': { noDeck: true }, // draws its own thumb stick and two drops, and its own menus work by touch
 
