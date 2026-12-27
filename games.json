@@ -358,7 +358,17 @@
       "path": "../JORJ1989F03/games/farm/index.html",
       "readme": "A farming life in a storybook valley: 38 crops, animals, fishing, a 40-floor mine, festivals, 51 neighbours and a table to fill",
       "added": "2026-12-25",
-      "size": 4588897
+      "size": 4588897,
+      "remadeAs": "farm-beta"
+    },
+    {
+      "id": "farm-beta",
+      "name": "FARMB",
+      "title": "Farm Beta",
+      "path": "../JORJ1989F29/games/farm-beta/index.html",
+      "readme": "The farming life in a storybook valley, as a Beta: the plush cast from Post Beta and five picture levels from Quick to 4K Ultra",
+      "added": "2026-12-27",
+      "size": 4609029
     },
     {
       "id": "fernlight",
@@ -1154,7 +1164,17 @@
       "path": "../JORJ1989F03/games/post/index.html",
       "readme": "A storybook role-playing adventure about a postwoman, 38 levels and one very late letter",
       "added": "2026-12-25",
-      "size": 319752332
+      "size": 319752332,
+      "remadeAs": "post-beta"
+    },
+    {
+      "id": "post-beta",
+      "name": "POSTB",
+      "title": "Post Beta",
+      "path": "../JORJ1989F29/games/post-beta/index.html",
+      "readme": "The storybook adventure about one very late letter, as a Beta: a plush cast of stuffed animals and five picture levels from Quick to 4K Ultra",
+      "added": "2026-12-27",
+      "size": 314355024
     },
     {
       "id": "printfarm",
