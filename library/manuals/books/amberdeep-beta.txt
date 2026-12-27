@@ -1,0 +1,106 @@
+logo AMBER / DEEP / BETA
+code amberdb
+band #e5ac3f
+frame #6b4316
+deep #2a1608
+icon lantern
+save The game saves itself after every maze, in its own saves. The first time it opens it brings in your progress from the first Amberdeep, which stays as it was.
+warn This game has lightning in the storm loop and a shaking picture. Both can be turned down in Settings, under Access.
+pic title.webp The title screen
+pic m-choose.webp Picking a graphics level before loading
+pic m-settings.webp Settings, in six tabs
+pic m-sound.webp The sound test
+pic m-pad.webp The controller test
+= story Grandpa's Drawing
+Hob Tarn is a badger and a surveyor, and he has a drawing his grandpa made of a lake of amber, deep under the garden.
+He has a shovel, a helmet with a lamp on it, and a hose for puffing things up.
+Between Hob and the lake there are six moles. They cannot see a thing. They hear everything.
+-- Who is who
+@ paw Hob Tarn: Plush badger, surveyor. To see the lake.
+@ flower Posy: Plush hedgehog. Somebody to share a pot of tea with.
+@ ping Nettle: Mole. Runs straight at the last sound you made.
+@ target Bramble: Mole. Runs to where you will be, four cells ahead.
+@ shield Truffle: Mole. Guards one patch and chases only inside it.
+@ bolt Pip: Mole. Wanders, then sprints at any loud noise.
+@ fire Cinder: Mole. Walks exactly where you walked, five seconds late.
+@ pickaxe Old Burdock: Mole. Ignores tunnels and digs a straight line to you.
+= what What Beta Means
+This is the whole game: every maze, mole, scene and number. What is new is the light, the sound and what you can set.
++ lantern Light: A fill light and a rim light give the plush cast shape, Hob's lamp makes a warm pool in daylight too, and everyone has a soft shadow underneath.
++ star Before it loads: Pick Quick, Medium, High, 4K Ultra or Auto. Each shows a picture and how much it downloads.
++ gear Settings: 33 for the picture and 24 for sound, in six tabs, each with a line saying what it does.
++ notes Music: The lantern band, a new soundtrack of banjo, accordion, tuba, glockenspiel, kalimba and whistle.
+$ The first version's music is still there: Settings, Sound, Soundtrack, Classic.
+= quest Find the Lake
+fig 0 right
+Dig down through five places to the amber lake. In each maze take every **sample** or send every **mole** home.
+Moles are blind and hunt by sound. So make a noise, and be somewhere else when they arrive.
+$ Your aim: 35 mazes, 3 bonus stages with Posy, and the victory lap to the lake.
+~ Garden Topsoil
+~ Clay Beds
+~ Fossil Shelf
+~ Amber Vein
+~ Hot Rock
+~ The Lake
+= part Learning the Ropes @title
+The controls, the screen, and your first maze.
+# Picking a Graphics Level
+fig @m-choose
+Before anything large downloads, the game asks how it should look.
++ star 4K Ultra: Every detail, soft shadows and 8x smoothing, up to 3840 x 2160.
++ star High: Sharp textures and soft shadows at 1440p.
++ star Medium: The full look at 1080p, with simpler shadows.
++ star Quick: Half-size soil pictures and cheap shadows. The same light and mood, and about half the download.
++ star Auto: Starts where the game recommends and changes between mazes when needed.
+! Tick Don't ask again to skip this next time. Settings, Display, Ask at start brings it back.
+# Controls
+| Do this | Keys | Controller | Touch |
+| Walk and dig | Arrows or {W} {A} {S} {D} | Stick or D-pad | Swipe |
+| Pump a mole, or thump | {Space} | [A] | Big button |
+| Restart the maze | {R} | | Pause menu |
+| Pause | {Esc} | Menu | II |
+| Settings tabs | {Q} and {E} | [LB] and [RB] | Tap a tab |
+! Every key and button can be changed under Settings, Controls.
+# How to Dig
+- Walk into soil and Hob digs through it.
+- {Space} next to nothing thumps the ground. Every mole within eleven cells comes running.
+- Dig up under a stone and Hob holds it on his helmet for a few seconds. Thump, wait for company, step aside.
+- Hold {Space} facing a mole to puff it up. A puffed mole drifts off and comes back once wearing a patch.
+- A sunstone turns the hunt around: touch the moles while the maze is gold.
+- Moles cannot hear you in the four corner lamps, but each lamp burns for only six seconds.
+# The Soils
+| Soil | What it does |
+| Loam | Quick and fairly quiet |
+| Gravel | Loud, and pours down behind you |
+| Clay | Slow and muffled, and closes again unless there is timber |
+| Shale | Splits fast sideways and slowly up and down |
+| Amber | Slippery once dug: you slide to the next wall |
+| Basalt | Slow and loud |
+| Ash | Fast and silent |
+| Root | Only Hob can cut it |
+| Bone | Nobody can dig it, and some of it moves |
+= part Settings @m-settings
+Six tabs, each with a line saying what the setting does.
+# Display and Detail
+fig @m-settings
+Graphics level sets every detail together. Change one by hand and it says Custom. Settings marked Level follow the graphics level until you change them.
+- Display: resolution, automatic resolution, frame rate limit, full screen, anti-aliasing, brightness, contrast, color strength, darker corners, film grain and sharpening.
+- Detail: texture detail and sharpness, fur, soil, view distance, grass, fog, particles, weather, shadows, soft shadow edges, ambient occlusion, reflections and glow.
+# Sound and Mixer
+fig @m-sound
+- Sound: master, music, effects, surroundings, menus, footsteps, warnings and digging, mute, the soundtrack, music that follows the danger, music while paused, crossfade and the last lantern alarm.
+- Mixer: mono, stereo width, balance, night mode, bass, treble and cave echo.
+! Mixer, Sound test plays every tune, layer by layer, and every sound.
+# Controls and Access
+fig @m-pad
+- Controls: keep walking, hold to pump, vibration, the corner pad, every key, and the controller test.
+- Access: color vision, high visibility, larger text, close camera, mole signs, screen shake, flash softening, gentle effects, sound captions, on-screen sound cues, hints, ghosts, story scenes and difficulty.
+= part More Ways to Dig @title
+# After the Lake
+The expedition loops again at night and then in a storm, faster each time.
++ map Endless Dig: Shuffled and mirrored mazes, faster each time.
++ lantern One lantern: The expedition with a single life.
++ pencil Maze editor: Paint soil, tunnels, stones and moles, then play it.
++ book Field books: Three save books, each with its own stars and scores.
++ medal Goals and wardrobe: 26 goals, 420 stars, 8 outfits and 5 buried relics.
+$ Produced by Jack Orville Rose Jr

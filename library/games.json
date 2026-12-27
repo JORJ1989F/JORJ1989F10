@@ -916,7 +916,110 @@
      "../../JORJ1989F03/games/amberdeep/art/shot4.jpg",
      "Six blind moles between a badger and an amber lake"
     ]
-   ]
+   ],
+   "remadeAs": "amberdeep-beta"
+  },
+  {
+   "id": "amberdeep-beta",
+   "title": "Amberdeep Beta",
+   "path": "../../JORJ1989F16/games/amberdeep-beta/index.html",
+   "manual": "manuals/books/amberdeep-beta.txt",
+   "tagline": "Tunnel through clay, bone and glowing amber as a plush badger, with new light and a new lantern-band soundtrack.",
+   "kind": "game",
+   "categories": [
+    "More games"
+   ],
+   "tags": [
+    "Arcade",
+    "Maze",
+    "3D",
+    "Plush",
+    "Underground"
+   ],
+   "keywords": [
+    "beta",
+    "remaster",
+    "4k",
+    "3d",
+    "plush",
+    "badger",
+    "moles",
+    "digging",
+    "maze",
+    "amber",
+    "underground",
+    "editor"
+   ],
+   "version": "0.9",
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F16/games/amberdeep-beta/art/cover.jpg",
+   "hero": "../../JORJ1989F16/games/amberdeep-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F16/games/amberdeep-beta/art/shot1.jpg",
+     "Wheelbarrow Dip in the garden"
+    ],
+    [
+     "../../JORJ1989F16/games/amberdeep-beta/art/shot2.jpg",
+     "The Squeeze in the clay beds"
+    ],
+    [
+     "../../JORJ1989F16/games/amberdeep-beta/art/shot3.jpg",
+     "Rolling Ammonite on the fossil shelf"
+    ],
+    [
+     "../../JORJ1989F16/games/amberdeep-beta/art/shot4.jpg",
+     "Lantern Low inside the amber"
+    ],
+    [
+     "../../JORJ1989F16/games/amberdeep-beta/art/shot5.jpg",
+     "Slow Pour above the magma"
+    ],
+    [
+     "../../JORJ1989F16/games/amberdeep-beta/art/shot6.jpg",
+     "Root Cellar on the night loop"
+    ]
+   ],
+   "about": [
+    "This is the whole of Amberdeep again: the same 35 mazes, six blind moles, bonus stages with Posy, scenes and numbers. What is new is the light, the sound and what you can set.",
+    "A fill light and a rim light give the plush cast shape, Hob's helmet lamp makes a warm pool in daylight too, everyone has a soft shadow underneath, and the tunnels have deeper shade. Before it loads you pick Quick, Medium, High, 4K Ultra or Auto, each with a picture and its download size. A new lantern-band soundtrack plays in every place, and the first version's music is still there as Classic. Progress from the first version comes along the first time, and the old saves stay as they were."
+   ],
+   "features": [
+    "New light: fill, rim, helmet lamp and contact shadows",
+    "Five graphics levels, picked before anything large downloads",
+    "33 graphics and 24 sound settings in six tabs",
+    "A new soundtrack, with the classic one kept",
+    "Sound captions, warning cues, color vision and high-visibility modes",
+    "Sound test and controller test"
+   ],
+   "controls": [
+    [
+     "Walk and dig",
+     "Left stick",
+     "Arrows or WASD"
+    ],
+    [
+     "Pump or thump",
+     "A",
+     "Space"
+    ],
+    [
+     "Restart the maze",
+     "",
+     "R"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Game, plush cast, music and sounds made for Amberdeep; the Beta's lantern-band soundtrack is made in code. Photographed surfaces and plants: Poly Haven (CC0). 3D by three.js (MIT). Lettering: Bungee and Rubik, under the SIL Open Font License."
   },
   {
    "id": "apex-rally",
