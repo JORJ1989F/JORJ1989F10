@@ -516,7 +516,17 @@
       "path": "../JORJ1989F05/games/glimmer-tide/index.html",
       "readme": "Carry a lantern over a dark sea",
       "added": "2026-12-25",
-      "size": 197370
+      "size": 197370,
+      "remadeAs": "glimmer-tide-4k"
+    },
+    {
+      "id": "glimmer-tide-4k",
+      "name": "GLIMMR4K",
+      "title": "Glimmer Tide Remastered",
+      "path": "../JORJ1989F20/games/glimmer-tide-4k/index.html",
+      "readme": "Carry a lantern over a dark sea, redrawn in 3D.",
+      "added": "2026-12-27",
+      "size": 6660012
     },
     {
       "id": "gorge-nurse",
@@ -598,7 +608,17 @@
       "path": "../JORJ1989F06/games/hollow-woods-2/index.html",
       "readme": "Fifty levels, each torn in two, with another world on the far side.",
       "added": "2026-12-25",
-      "size": 16276631
+      "size": 16276631,
+      "remadeAs": "hollow-woods-2-4k"
+    },
+    {
+      "id": "hollow-woods-2-4k",
+      "name": "HWII4K",
+      "title": "Hollow Woods II Remastered",
+      "path": "../JORJ1989F15/games/hollow-woods-2-4k/index.html",
+      "readme": "Hollow Woods II redrawn in 3D: fifty levels, each torn in two, with another world on the far side.",
+      "added": "2026-12-27",
+      "size": 34797409
     },
     {
       "id": "hollowbrook-library",
@@ -690,7 +710,17 @@
       "path": "../JORJ1989F08/games/kart-kingdom/index.html",
       "readme": "Race, drift and throw things round eight tracks",
       "added": "2026-12-25",
-      "size": 1742859
+      "size": 1742859,
+      "remadeAs": "kart-kingdom-4k"
+    },
+    {
+      "id": "kart-kingdom-4k",
+      "name": "KART4K",
+      "title": "Kart Kingdom Remastered",
+      "path": "../JORJ1989F14/games/kart-kingdom-4k/index.html",
+      "readme": "Eight racers, eight tracks, drifting and items, in 3D.",
+      "added": "2026-12-27",
+      "size": 18873025
     },
     {
       "id": "kept",
@@ -1188,7 +1218,17 @@
       "path": "../JORJ1989F03/games/plush-voltage/index.html",
       "readme": "Get a teddy bear through mazes of live wire full of haywire stuffed animals, where the ducks want to know about grapes.",
       "added": "2026-12-25",
-      "size": 7513135
+      "size": 7513135,
+      "remadeAs": "plush-voltage-4k"
+    },
+    {
+      "id": "plush-voltage-4k",
+      "name": "PLUSHV4K",
+      "title": "Plush Voltage Remastered",
+      "path": "../JORJ1989F19/games/plush-voltage-4k/index.html",
+      "readme": "Get a teddy bear through mazes of live wire full of haywire stuffed animals, redrawn in 3D.",
+      "added": "2026-12-27",
+      "size": 4035943
     },
     {
       "id": "pocket-paws",
@@ -1359,7 +1399,17 @@
       "path": "../JORJ1989F05/games/stuffing-showdown/index.html",
       "readme": "Plush toys brawl in 109 realistic 3D kitchens and stranger places",
       "added": "2026-12-25",
-      "size": 69541328
+      "size": 69541328,
+      "remadeAs": "stuffing-showdown-beta"
+    },
+    {
+      "id": "stuffing-showdown-beta",
+      "name": "STUFFB",
+      "title": "Stuffing Showdown Beta",
+      "path": "../JORJ1989F29/games/stuffing-showdown-beta/index.html",
+      "readme": "Plush toys brawl in 109 realistic 3D arenas. Version 0.9, playable, still being built.",
+      "added": "2026-12-27",
+      "size": 91830403
     },
     {
       "id": "sunday-driver",
@@ -1431,7 +1481,17 @@
       "path": "../JORJ1989F07/games/listening-dark/index.html",
       "readme": "A bat finds its lost colony by echo, in caves where every sound is heard",
       "added": "2026-12-25",
-      "size": 1299736
+      "size": 1299736,
+      "remadeAs": "listening-dark-4k"
+    },
+    {
+      "id": "listening-dark-4k",
+      "name": "LISTEN4K",
+      "title": "The Listening Dark Remastered",
+      "path": "../JORJ1989F18/games/listening-dark-4k/index.html",
+      "readme": "A stealth game played by sound: call into the dark, read the echoes, and slip past what hears you.",
+      "added": "2026-12-27",
+      "size": 12021883
     },
     {
       "id": "the-quiet-crown",
@@ -1458,7 +1518,17 @@
       "path": "../JORJ1989F03/games/unrung-bell/index.html",
       "readme": "A cozy 16-bit adventure across a valley and its silent twin, with 14 levels and four art styles",
       "added": "2026-12-25",
-      "size": 64962445
+      "size": 64962445,
+      "remadeAs": "unrung-bell-4k"
+    },
+    {
+      "id": "unrung-bell-4k",
+      "name": "UNRUNG4K",
+      "title": "The Unrung Bell Remastered",
+      "path": "../JORJ1989F17/games/unrung-bell-4k/index.html",
+      "readme": "A cozy adventure across a valley and its silent twin, redrawn in 3D.",
+      "added": "2026-12-27",
+      "size": 23638991
     },
     {
       "id": "threadbare",
@@ -1467,7 +1537,17 @@
       "path": "../JORJ1989F04/games/threadbare/index.html",
       "readme": "A lost rag rabbit climbs a house of thirty hidden kingdoms to get home",
       "added": "2026-12-25",
-      "size": 653672
+      "size": 653672,
+      "remadeAs": "threadbare-4k"
+    },
+    {
+      "id": "threadbare-4k",
+      "name": "THREAD4K",
+      "title": "Threadbare Remastered",
+      "path": "../JORJ1989F16/games/threadbare-4k/index.html",
+      "readme": "A lost rag rabbit climbs a house of thirty hidden kingdoms to get home, redrawn in 3D.",
+      "added": "2026-12-27",
+      "size": 4346999
     },
     {
       "id": "tide-of-cinders",
@@ -1493,7 +1573,17 @@
       "path": "../JORJ1989F02/games/tidewright/index.html",
       "readme": "Keep a lighthouse lamp burning through the night",
       "added": "2026-12-25",
-      "size": 322905
+      "size": 322905,
+      "remadeAs": "tidewright-4k"
+    },
+    {
+      "id": "tidewright-4k",
+      "name": "TIDEW4K",
+      "title": "Tidewright Remastered",
+      "path": "../JORJ1989F20/games/tidewright-4k/index.html",
+      "readme": "Keep a lighthouse lamp burning through the night, redrawn in 3D.",
+      "added": "2026-12-27",
+      "size": 6378944
     },
     {
       "id": "time-served",

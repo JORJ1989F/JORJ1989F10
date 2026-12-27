@@ -7431,7 +7431,100 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Carry a lantern over a dark sea"
+   "readme": "Carry a lantern over a dark sea",
+   "remadeAs": "glimmer-tide-4k"
+  },
+  {
+   "id": "glimmer-tide-4k",
+   "title": "Glimmer Tide Remastered",
+   "path": "../../JORJ1989F20/games/glimmer-tide-4k/index.html",
+   "tagline": "Carry a lantern over a dark sea, redrawn in 3D.",
+   "kind": "game",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Arcade",
+    "3D",
+    "Ocean",
+    "Lanterns",
+    "Night"
+   ],
+   "keywords": [
+    "lantern",
+    "sea",
+    "night",
+    "oil",
+    "dark",
+    "4k",
+    "remaster",
+    "3d"
+   ],
+   "genres": [
+    "Arcade"
+   ],
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#0b2740",
+    "ink": "#cfe6ff",
+    "font": "../library/fonts/spectral-latin-600-normal.woff2"
+   },
+   "about": [
+    "The remastered edition of Glimmer Tide, redrawn in 3D and up to 4K. The original stays as it was.",
+    "Your light draws in the good things and burns your oil. Hold it bright, let it go dim, and get across."
+   ],
+   "features": [
+    "One light to look after",
+    "Levels and high scores",
+    "Keyboard, controller and touch"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "Arrows or WASD"
+    ],
+    [
+     "Light",
+     "A or RT",
+     "Space or Shift, held"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The full list is in LICENSES.txt beside the game.",
+   "version": "1.0.0",
+   "cover": "../../JORJ1989F20/games/glimmer-tide-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F20/games/glimmer-tide-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot1.jpg",
+     "Lanterns over the sunken village"
+    ],
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot2.jpg",
+     "The night sea from above"
+    ],
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot3.jpg",
+     "Through the ice floes"
+    ],
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot4.jpg",
+     "Rocks and spirits"
+    ],
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot5.jpg",
+     "Green lights in the deep"
+    ],
+    [
+     "../../JORJ1989F20/games/glimmer-tide-4k/art/shot6.jpg",
+     "The title screen"
+    ]
+   ]
   },
   {
    "id": "gorge-nurse",
@@ -8391,7 +8484,147 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Lettering: IM FELL Double Pica by Igino Marini, under the SIL Open Font License.",
-   "exit": "own"
+   "exit": "own",
+   "remadeAs": "hollow-woods-2-4k"
+  },
+  {
+   "id": "hollow-woods-2-4k",
+   "title": "Hollow Woods II Remastered",
+   "path": "../../JORJ1989F15/games/hollow-woods-2-4k/index.html",
+   "tagline": "Hollow Woods II redrawn in 3D: fifty levels, each torn in two, with another world on the far side.",
+   "kind": "game",
+   "categories": [
+    "Platformers"
+   ],
+   "tags": [
+    "Puzzle Platformer",
+    "Platformer",
+    "3D",
+    "Side-Scroller"
+   ],
+   "keywords": [
+    "dark forest",
+    "silhouette",
+    "fireflies",
+    "two worlds",
+    "puzzle",
+    "endless runner",
+    "sequel",
+    "medals",
+    "offline",
+    "4k",
+    "remaster",
+    "3d"
+   ],
+   "genres": [
+    "Platformer",
+    "Puzzle"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#5b3a56",
+    "ink": "#f6e2ea",
+    "font": "../../JORJ1989F15/games/hollow-woods-2-4k/fonts/im-fell-double-pica-latin-400-normal.woff2",
+    "size": 1.15
+   },
+   "about": [
+    "The remastered edition of Hollow Woods II, redrawn in 3D and up to 4K. The original stays as it was.",
+    "A boy with a scarf walks through five dark overworlds. Halfway through every level the world tears open, and the rest of it happens somewhere else: an orchard growing out of the sky, a sea of static, a country made of paper.",
+    "Push crates, pull levers, ride lifts, swing on vines and creep past things that are asleep. Saws, crushers, spikes and monsters are outlined in white, and a lantern lights at every checkpoint.",
+    "Go back for the rest. There are 200 fireflies to find, three medals on every level, six scarves to earn and the ghost of your best run to race."
+   ],
+   "features": [
+    "50 levels in ten worlds",
+    "200 fireflies",
+    "150 medals",
+    "Ghost of your best run",
+    "Endless Runner with 25 maps",
+    "Six story scenes",
+    "Works offline"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "A / D"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Run",
+     "Stick all the way, or B",
+     "X, or double tap"
+    ],
+    [
+     "Grab, pull, use a lever",
+     "X",
+     "E or Shift"
+    ],
+    [
+     "Climb",
+     "Stick up, down",
+     "W / S"
+    ],
+    [
+     "Crouch, slide",
+     "Stick down",
+     "S"
+    ],
+    [
+     "Zoom",
+     "",
+     "Z"
+    ],
+    [
+     "Mute",
+     "",
+     "M"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Lettering: IM FELL Double Pica by Igino Marini, under the SIL Open Font License. The full list is in LICENSES.txt beside the game.",
+   "manual": "manuals/books/hollow-woods-2-4k.txt",
+   "cover": "../../JORJ1989F15/games/hollow-woods-2-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F15/games/hollow-woods-2-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot1.jpg",
+     "Lightning over the foggy woods"
+    ],
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot2.jpg",
+     "A red tear in a cave"
+    ],
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot3.jpg",
+     "Stone arches in the mist"
+    ],
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot4.jpg",
+     "The Static Sea"
+    ],
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot5.jpg",
+     "Snow and ice"
+    ],
+    [
+     "../../JORJ1989F15/games/hollow-woods-2-4k/art/shot6.jpg",
+     "Climbing a hill in the rain"
+    ]
+   ]
   },
   {
    "id": "hollowbrook-library",
@@ -9320,7 +9553,95 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Race, drift and throw things round eight tracks"
+   "readme": "Race, drift and throw things round eight tracks",
+   "remadeAs": "kart-kingdom-4k"
+  },
+  {
+   "id": "kart-kingdom-4k",
+   "title": "Kart Kingdom Remastered",
+   "path": "../../JORJ1989F14/games/kart-kingdom-4k/index.html",
+   "tagline": "Eight racers, eight tracks, drifting and items, in 3D.",
+   "kind": "game",
+   "categories": [
+    "Racing"
+   ],
+   "tags": [
+    "Kart Racing",
+    "Racing",
+    "Top-Down",
+    "3D",
+    "Arcade"
+   ],
+   "keywords": [
+    "karts",
+    "items",
+    "drifting",
+    "arcade",
+    "4k",
+    "remaster",
+    "3d"
+   ],
+   "genres": [
+    "Racing",
+    "Karts"
+   ],
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#2d2a86",
+    "ink": "#ffd21f",
+    "font": "../../JORJ1989F07/games/play-along/fonts/bungee-400-normal.woff2"
+   },
+   "about": [
+    "The remastered edition of Kart Kingdom, redrawn in 3D and up to 4K. The original stays as it was.",
+    "A top-down kart racer. Drift the corners, use your items at the right moment and rule the kingdom."
+   ],
+   "features": [
+    "Eight tracks",
+    "Items and drifting",
+    "Keyboard, controller and touch"
+   ],
+   "controls": [
+    [
+     "Steer",
+     "Left stick or D-pad",
+     "Arrows"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The full list is in LICENSES.txt beside the game.",
+   "version": "1.0.0",
+   "cover": "../../JORJ1989F14/games/kart-kingdom-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F14/games/kart-kingdom-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot1.jpg",
+     "The pack bunched up on the meadow track"
+    ],
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot2.jpg",
+     "Palm trees and sea on the beach track"
+    ],
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot3.jpg",
+     "The neon city at night"
+    ],
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot4.jpg",
+     "Racing through the snow"
+    ],
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot5.jpg",
+     "A shield on the lava track"
+    ],
+    [
+     "../../JORJ1989F14/games/kart-kingdom-4k/art/shot6.jpg",
+     "Drifting past the castle"
+    ]
+   ]
   },
   {
    "id": "kept",
@@ -16590,7 +16911,144 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. An original game in the style of early 1980s maze shooters. Its toys, mazes, music and sounds were made for it.",
-   "cover": "../../JORJ1989F03/games/plush-voltage/art/cover.jpg"
+   "cover": "../../JORJ1989F03/games/plush-voltage/art/cover.jpg",
+   "remadeAs": "plush-voltage-4k"
+  },
+  {
+   "id": "plush-voltage-4k",
+   "title": "Plush Voltage Remastered",
+   "path": "../../JORJ1989F19/games/plush-voltage-4k/index.html",
+   "tagline": "Get a teddy bear through mazes of live wire full of haywire stuffed animals, redrawn in 3D.",
+   "kind": "game",
+   "categories": [
+    "Arcade and collections",
+    "Action and strategy"
+   ],
+   "tags": [
+    "Shooter",
+    "Maze",
+    "Arcade",
+    "Top-Down",
+    "Plush"
+   ],
+   "keywords": [
+    "teddy",
+    "teddy bear",
+    "plush",
+    "stuffed animals",
+    "toys",
+    "maze",
+    "electric",
+    "shooter",
+    "vacuum",
+    "duck",
+    "fox",
+    "bunny",
+    "frog",
+    "pig",
+    "turtle",
+    "cat",
+    "elephant",
+    "arcade",
+    "retro",
+    "classic",
+    "high score",
+    "kids",
+    "4k",
+    "offline",
+    "remaster",
+    "3d"
+   ],
+   "genres": [
+    "Arcade",
+    "Shooter"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#2b1650",
+    "ink": "#ffd36b",
+    "font": "../../JORJ1989F01/games/shared/hubfonts/archivo-black-latin-400-normal.woff2",
+    "size": 1
+   },
+   "about": [
+    "The remastered edition of Plush Voltage, redrawn in 3D and up to 4K. The original stays as it was.",
+    "A power surge has sent the toy workshop's stuffed animals haywire, and Biscuit the bear has a cork blaster. Cross maze after maze of live wire, pop what you can, and get out by any open side.",
+    "Plushies are not careful. They walk into walls, bump into each other and hit each other with their own shots, and every one that pops counts for you, however it happens.",
+    "Stay too long and the Gobbler, a runaway vacuum cleaner, comes in after you. It floats over walls and it gets much quicker once the room is empty."
+   ],
+   "features": [
+    "12 game variations",
+    "Eight kinds of plush animal, a new one every maze",
+    "A new maze every time you leave",
+    "Extra-stuffed toys that take two hits",
+    "Wrap-around shots through the side doors",
+    "A vacuum cleaner that will not leave you alone",
+    "Best score kept for each game",
+    "4K, 1440p or 1080p"
+   ],
+   "controls": [
+    [
+     "Walk",
+     "Left stick or D-pad",
+     "W A S D or arrows"
+    ],
+    [
+     "Fire, standing still",
+     "A, X, RB or RT",
+     "Space, J or Z"
+    ],
+    [
+     "Aim and fire",
+     "Right stick",
+     "Fire with a direction held"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "P or Esc"
+    ],
+    [
+     "Full screen",
+     "",
+     "F"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. An original game in the style of early 1980s maze shooters. Its toys, mazes, music and sounds were made for it. The full list is in LICENSES.txt beside the game.",
+   "manual": "manuals/books/plush-voltage-4k.txt",
+   "cover": "../../JORJ1989F19/games/plush-voltage-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F19/games/plush-voltage-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot1.jpg",
+     "Ducks in a maze of live wire"
+    ],
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot2.jpg",
+     "The title screen"
+    ],
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot3.jpg",
+     "Foxes, and fifty points"
+    ],
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot4.jpg",
+     "Frogs in the star maze"
+    ],
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot5.jpg",
+     "The bear and the robot"
+    ],
+    [
+     "../../JORJ1989F19/games/plush-voltage-4k/art/shot6.jpg",
+     "A maze of foxes"
+    ]
+   ]
   },
   {
    "id": "pocket-paws",
@@ -19526,7 +19984,146 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Surfaces are from Poly Haven and ambientCG (CC0). Full notes are in games/stuffing-showdown/CREDITS.md.",
-   "readme": "Plush toys brawl in 109 realistic 3D kitchens and stranger places"
+   "readme": "Plush toys brawl in 109 realistic 3D kitchens and stranger places",
+   "remadeAs": "stuffing-showdown-beta"
+  },
+  {
+   "id": "stuffing-showdown-beta",
+   "title": "Stuffing Showdown Beta",
+   "path": "../../JORJ1989F29/games/stuffing-showdown-beta/index.html",
+   "tagline": "Plush toys brawl in 109 realistic 3D arenas. Version 0.9, playable, still being built.",
+   "kind": "game",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Brawler",
+    "Party Game",
+    "3D",
+    "Plush",
+    "Multiplayer"
+   ],
+   "keywords": [
+    "plush",
+    "toys",
+    "brawler",
+    "fighting",
+    "party",
+    "multiplayer",
+    "co-op",
+    "food fight",
+    "kitchen",
+    "cooking",
+    "thanksgiving",
+    "3d",
+    "4k",
+    "realistic",
+    "offline",
+    "beta",
+    "remaster"
+   ],
+   "genres": [
+    "Party",
+    "Brawler"
+   ],
+   "version": "0.9",
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#17776f",
+    "ink": "#ffc94d",
+    "font": "../../JORJ1989F03/games/platformer-62/fonts/lilita-one-latin-400-normal.woff2"
+   },
+   "about": [
+    "The Beta of Stuffing Showdown, still being built: the toys, modes and story are the first game's, with new walls and buildings in every arena, a new logo and new sound. Its own saves are kept apart.",
+    "The humans are asleep and the toys have found the kitchen. Pick a plushie, grab whatever is lying about, and knock the stuffing out of everybody else. There are pans, eggs, a cake cannon and a rubber chicken, and the toaster takes sides.",
+    "Version 2 rebuilds the whole game in realistic 3D. Every toy has real fur, felt and stitching, and every room is a place with its own furniture, light and weather, in pictures. The fights, story and saves are the same as before. The original cartoon look is still there, in Settings."
+   ],
+   "features": [
+    "109 rooms in realistic 3D",
+    "Over 60 plushies, fruits and vegetables",
+    "Story with five chapters and five bosses",
+    "Brawls, teams, survival, hot potato and more",
+    "Up to four players on one screen",
+    "3D resolution",
+    "Wardrobe, stickers and a daily match",
+    "Switch back to the original cartoon look any time"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick or D-pad",
+     "WASD or arrows"
+    ],
+    [
+     "Bonk",
+     "A",
+     "Space"
+    ],
+    [
+     "Dash",
+     "X or RT",
+     "K or Shift"
+    ],
+    [
+     "Grab and throw",
+     "B",
+     "L or E"
+    ],
+    [
+     "Special move",
+     "Y or LT",
+     "Q"
+    ],
+    [
+     "Taunt",
+     "LB or RB",
+     "T"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ],
+    [
+     "Sound on or off",
+     "",
+     "M"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Surfaces are from Poly Haven and ambientCG (CC0). Full notes are in games/stuffing-showdown/CREDITS.md. The full list is in LICENSES.txt beside the game.",
+   "cover": "../../JORJ1989F29/games/stuffing-showdown-beta/art/logo.webp",
+   "hero": "../../JORJ1989F29/games/stuffing-showdown-beta/art/menu.webp",
+   "shots": [
+    [
+     "../../JORJ1989F29/games/stuffing-showdown-beta/art/rooms/airplane.webp",
+     "The airplane"
+    ],
+    [
+     "../../JORJ1989F29/games/stuffing-showdown-beta/art/rooms/arcade.webp",
+     "The arcade"
+    ],
+    [
+     "../../JORJ1989F29/games/stuffing-showdown-beta/art/rooms/bakery.webp",
+     "The bakery"
+    ],
+    [
+     "../../JORJ1989F29/games/stuffing-showdown-beta/art/rooms/attic.webp",
+     "The attic"
+    ],
+    [
+     "../../JORJ1989F29/games/stuffing-showdown-beta/art/rooms/alien.webp",
+     "The alien ship"
+    ],
+    [
+     "../../JORJ1989F29/games/stuffing-showdown-beta/art/rooms/bbq.webp",
+     "The barbecue"
+    ]
+   ]
   },
   {
    "id": "sunday-driver",
@@ -20538,7 +21135,126 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Lettering under the SIL Open Font License.",
    "exit": "own",
-   "readme": "A bat finds its lost colony by echo, in caves where every sound is heard"
+   "readme": "A bat finds its lost colony by echo, in caves where every sound is heard",
+   "remadeAs": "listening-dark-4k"
+  },
+  {
+   "id": "listening-dark-4k",
+   "title": "The Listening Dark Remastered",
+   "path": "../../JORJ1989F18/games/listening-dark-4k/index.html",
+   "tagline": "A stealth game played by sound: call into the dark, read the echoes, and slip past what hears you.",
+   "kind": "game",
+   "categories": [
+    "Adventure"
+   ],
+   "tags": [
+    "Stealth",
+    "Adventure",
+    "3D",
+    "Animals",
+    "Underground"
+   ],
+   "keywords": [
+    "bat",
+    "cave",
+    "echolocation",
+    "sound",
+    "stealth",
+    "underground",
+    "headphones",
+    "daily cave",
+    "story",
+    "4k",
+    "remaster",
+    "3d"
+   ],
+   "genres": [
+    "Adventure",
+    "Stealth"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#1b2536",
+    "ink": "#c9dcf0",
+    "font": "../../JORJ1989F18/games/listening-dark-4k/fonts/crimsonpro-400.woff",
+    "size": 1.15
+   },
+   "about": [
+    "The remastered edition of The Listening Dark, redrawn in 3D and up to 4K. The original stays as it was.",
+    "Call and the cave appears for a second, drawn by the sound as it passes. A short chirp is quiet and close. A held call reaches far and wakes whatever is listening. What you see is where things were, not where they are.",
+    "Follow the story down to find the six who were lost, or play Descent, a new cave each day, or an endless run. Gather violet shards to open the way, slip past hunters that go where they last heard something, and mend a wing with moths."
+   ],
+   "features": [
+    "Echo that paints the cave",
+    "Story in seven chapters",
+    "A shared cave each day",
+    "Endless descent",
+    "Lost verses to find",
+    "Best with headphones"
+   ],
+   "controls": [
+    [
+     "Fly",
+     "Left stick",
+     "W A S D or arrows"
+    ],
+    [
+     "Call, hold to call farther",
+     "A or RT",
+     "Space or click"
+    ],
+    [
+     "Glide silently",
+     "LB or LT",
+     "Shift"
+    ],
+    [
+     "Dart",
+     "B, X or RB",
+     "E or right click"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Lettering under the SIL Open Font License. The full list is in LICENSES.txt beside the game.",
+   "manual": "manuals/books/listening-dark-4k.txt",
+   "cover": "../../JORJ1989F18/games/listening-dark-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F18/games/listening-dark-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot1.jpg",
+     "Purple crystal caves"
+    ],
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot2.jpg",
+     "A cave lake lit by an echo"
+    ],
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot3.jpg",
+     "Pale stone caves"
+    ],
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot4.jpg",
+     "Sandstone tunnels"
+    ],
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot5.jpg",
+     "A mossy cave"
+    ],
+    [
+     "../../JORJ1989F18/games/listening-dark-4k/art/shot6.jpg",
+     "A bright chamber"
+    ]
+   ]
   },
   {
    "id": "the-quiet-crown",
@@ -20813,7 +21529,150 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Its characters, places, art and sounds are original and made in code. The music is The Unrung Bell soundtrack, 120 recorded pieces, with the earlier music made in code as a choice in Options. The Jersey 15 typeface is under the SIL Open Font License 1.1.",
-   "readme": "A cozy 16-bit adventure across a valley and its silent twin, with 14 levels and four art styles"
+   "readme": "A cozy 16-bit adventure across a valley and its silent twin, with 14 levels and four art styles",
+   "remadeAs": "unrung-bell-4k"
+  },
+  {
+   "id": "unrung-bell-4k",
+   "title": "The Unrung Bell Remastered",
+   "path": "../../JORJ1989F17/games/unrung-bell-4k/index.html",
+   "tagline": "A cozy adventure across a valley and its silent twin, redrawn in 3D.",
+   "kind": "game",
+   "categories": [
+    "Adventure"
+   ],
+   "tags": [
+    "Adventure",
+    "Pixel Art",
+    "3D",
+    "Top-Down",
+    "Boss Fights"
+   ],
+   "keywords": [
+    "pixel art",
+    "16-bit",
+    "retro",
+    "hand-drawn",
+    "dungeons",
+    "two worlds",
+    "boss fights",
+    "puzzles",
+    "cozy",
+    "autumn",
+    "music",
+    "art styles",
+    "top-down",
+    "offline",
+    "4k",
+    "remaster",
+    "3d"
+   ],
+   "genres": [
+    "Action adventure",
+    "Pixel art"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#43286e",
+    "ink": "#ffcf5a",
+    "size": 1.1
+   },
+   "about": [
+    "The remastered edition of The Unrung Bell, redrawn in 3D and up to 4K. The original stays as it was.",
+    "Carrow Vale has two sides. One is a bright autumn valley of cottages, woods and desert. The other is the Hush, the same valley with the sound and colour gone out of it. Strike your tuning fork there and ripples of sound bring the colour back for a moment.",
+    "Cross between the two worlds, clear fourteen levels, collect tools and learn a melody one note at a time. Each level ends in a boss, and there are houses to visit, shops, and heart shards hidden all over the valley."
+   ],
+   "features": [
+    "14 levels, 14 bosses",
+    "Two worlds",
+    "15 tools",
+    "24 heart shards",
+    "Its own music for every place, level and boss",
+    "Boss practice",
+    "Gentle damage option"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick or D-pad",
+     "W A S D or arrows"
+    ],
+    [
+     "Strike, hold for a spin",
+     "X",
+     "Space or J"
+    ],
+    [
+     "Roll, dash",
+     "B",
+     "Shift or K"
+    ],
+    [
+     "Talk, open, lift",
+     "A",
+     "E, L or Enter"
+    ],
+    [
+     "Tools 1 to 4",
+     "L1, L2, click left stick, click right stick",
+     "1, 2, 3, 4"
+    ],
+    [
+     "Drink a tonic",
+     "Y",
+     "Q"
+    ],
+    [
+     "Change art style",
+     "R1 next, R2 back",
+     "F"
+    ],
+    [
+     "Gear, map, options",
+     "Select, Start",
+     "G, M, Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Its characters, places, art and sounds are original and made in code. The music is The Unrung Bell soundtrack, 120 recorded pieces, with the earlier music made in code as a choice in Options. The Jersey 15 typeface is under the SIL Open Font License 1.1. The full list is in LICENSES.txt beside the game.",
+   "manual": "manuals/books/unrung-bell-4k.txt",
+   "cover": "../../JORJ1989F17/games/unrung-bell-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F17/games/unrung-bell-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot1.jpg",
+     "The village green in autumn"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot2.jpg",
+     "The Weathercock"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot3.jpg",
+     "The great bell"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot4.jpg",
+     "A stone courtyard"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot5.jpg",
+     "The castle gate"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot6.jpg",
+     "The Gutter Choir"
+    ],
+    [
+     "../../JORJ1989F17/games/unrung-bell-4k/art/shot7.jpg",
+     "A pond in the woods"
+    ]
+   ]
   },
   {
    "id": "threadbare",
@@ -20991,7 +21850,131 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Lettering under the SIL Open Font License.",
-   "readme": "A lost rag rabbit climbs a house of thirty hidden kingdoms to get home"
+   "readme": "A lost rag rabbit climbs a house of thirty hidden kingdoms to get home",
+   "remadeAs": "threadbare-4k"
+  },
+  {
+   "id": "threadbare-4k",
+   "title": "Threadbare Remastered",
+   "path": "../../JORJ1989F16/games/threadbare-4k/index.html",
+   "tagline": "A lost rag rabbit climbs a house of thirty hidden kingdoms to get home, redrawn in 3D.",
+   "kind": "game",
+   "categories": [
+    "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "3D",
+    "Side-Scroller",
+    "Boss Fights"
+   ],
+   "keywords": [
+    "rabbit",
+    "stuffed toy",
+    "sewing",
+    "silhouette",
+    "boss fights",
+    "kingdoms",
+    "hand-drawn",
+    "story",
+    "4k",
+    "remaster",
+    "3d"
+   ],
+   "genres": [
+    "Platformer",
+    "Adventure"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#5f7086",
+    "ink": "#fff7e4",
+    "font": "../../JORJ1989F16/games/threadbare-4k/fonts/almendra-latin-700-normal.woff2",
+    "size": 1.15
+   },
+   "about": [
+    "The remastered edition of Threadbare, redrawn in 3D and up to 4K. The original stays as it was.",
+    "Patch fell through the floorboards. Far above there is one gold window, and between here and there are thirty kingdoms, each with its own rules about who belongs.",
+    "Run, slide, toss and hide through them, collect the pieces of the Long Seam, and be home before the lamp goes out. The sky, the light and the picture were redone for this version."
+   ],
+   "features": [
+    "Thirty kingdoms",
+    "A boss for each one",
+    "Sewing box upgrades"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Slide, dash",
+     "",
+     "S, Shift"
+    ],
+    [
+     "Use",
+     "",
+     "E"
+    ],
+    [
+     "Toss",
+     "",
+     "F"
+    ],
+    [
+     "Mend",
+     "",
+     "H"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Lettering under the SIL Open Font License. The full list is in LICENSES.txt beside the game.",
+   "manual": "manuals/books/threadbare-4k.txt",
+   "cover": "../../JORJ1989F16/games/threadbare-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F16/games/threadbare-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot1.jpg",
+     "A patchwork town by candlelight"
+    ],
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot2.jpg",
+     "Spools and swings in the pink room"
+    ],
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot3.jpg",
+     "Felt houses under button moons"
+    ],
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot4.jpg",
+     "A lantern-lit stage"
+    ],
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot5.jpg",
+     "A candle catches: stitches restored"
+    ],
+    [
+     "../../JORJ1989F16/games/threadbare-4k/art/shot6.jpg",
+     "A sewing-box land in brown and gold"
+    ]
+   ]
   },
   {
    "id": "tide-of-cinders",
@@ -21143,7 +22126,88 @@
     "Best with headphones"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Keep a lighthouse lamp burning through the night"
+   "readme": "Keep a lighthouse lamp burning through the night",
+   "remadeAs": "tidewright-4k"
+  },
+  {
+   "id": "tidewright-4k",
+   "title": "Tidewright Remastered",
+   "path": "../../JORJ1989F20/games/tidewright-4k/index.html",
+   "tagline": "Keep a lighthouse lamp burning through the night, redrawn in 3D.",
+   "kind": "game",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Arcade",
+    "3D",
+    "Ocean",
+    "Night",
+    "Lanterns"
+   ],
+   "keywords": [
+    "lighthouse",
+    "lamp",
+    "waves",
+    "night",
+    "storm",
+    "4k",
+    "remaster",
+    "3d"
+   ],
+   "genres": [
+    "Arcade"
+   ],
+   "added": "2026-12-27",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "spine": {
+    "bg": "#10233d",
+    "ink": "#f0a24a",
+    "font": "../library/fonts/spectral-latin-600-normal.woff2"
+   },
+   "about": [
+    "The remastered edition of Tidewright, redrawn in 3D and up to 4K. The original stays as it was.",
+    "The lamp has to stay lit until morning, and the night keeps sending more. Turn the beam on it."
+   ],
+   "features": [
+    "Wave after wave",
+    "One lamp to keep lit",
+    "Best with headphones"
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The full list is in LICENSES.txt beside the game.",
+   "version": "1.0.0",
+   "cover": "../../JORJ1989F20/games/tidewright-4k/art/cover.jpg",
+   "hero": "../../JORJ1989F20/games/tidewright-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot1.jpg",
+     "The lamp from above"
+    ],
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot2.jpg",
+     "The title screen"
+    ],
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot3.jpg",
+     "The lighthouse, close up"
+    ],
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot4.jpg",
+     "Sea ice by night"
+    ],
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot5.jpg",
+     "The beam in a ring of light"
+    ],
+    [
+     "../../JORJ1989F20/games/tidewright-4k/art/shot6.jpg",
+     "Wave 3 cleared"
+    ]
+   ]
   },
   {
    "id": "time-served",
