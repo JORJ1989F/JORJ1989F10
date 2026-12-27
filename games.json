@@ -2253,7 +2253,17 @@
       "path": "../JORJ1989F05/games/crumpet-squadron/index.html",
       "readme": "A comic flying war over a slice of strudel, fought entirely by plush toys. Fly side-on through twelve 3D countries and 96 missions, up to 4K, and blow up nearly everything.",
       "added": "2026-12-26",
-      "size": 31717465
+      "size": 31717465,
+      "remadeAs": "crumpet-squadron-beta"
+    },
+    {
+      "id": "crumpet-squadron-beta",
+      "name": "CRUMPB",
+      "title": "Crumpet Squadron Beta",
+      "path": "../JORJ1989F28/games/crumpet-squadron-beta/index.html",
+      "readme": "A comic flying war over a slice of strudel, fought entirely by plush toys. The remade war: 12 countries and 96 missions, with new light, new menus, a new band and four levels up to 4K.",
+      "added": "2026-12-26",
+      "size": 38440436
     },
     {
       "id": "millrace",

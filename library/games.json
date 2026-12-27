@@ -28823,6 +28823,166 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The cast, planes, places, words, music and sounds were made for this game. Photographed surfaces are from Poly Haven and ambientCG (CC0), leaf pictures from EZ-Tree (MIT). 3D graphics by three.js.",
+   "exit": "own",
+   "remadeAs": "crumpet-squadron-beta"
+  },
+  {
+   "id": "crumpet-squadron-beta",
+   "title": "Crumpet Squadron Beta",
+   "path": "../../JORJ1989F28/games/crumpet-squadron-beta/index.html",
+   "manual": "manuals/books/crumpet-squadron-beta.txt",
+   "tagline": "The remade flying war over a slice of strudel, with new light, new menus and a brass band.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy",
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Shooter",
+    "Flight",
+    "Side-Scroller",
+    "Plush",
+    "Comedy"
+   ],
+   "keywords": [
+    "biplane",
+    "flying",
+    "planes",
+    "pilot",
+    "dogfight",
+    "bombs",
+    "explosions",
+    "side-on",
+    "retro",
+    "1994",
+    "plush",
+    "bear",
+    "zeppelin",
+    "missions",
+    "campaign",
+    "4K",
+    "comedy",
+    "beta",
+    "remaster"
+   ],
+   "genres": [
+    "Action",
+    "Comedy",
+    "Arcade shooter"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Controller",
+    "Keyboard",
+    "Mouse",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F28/games/crumpet-squadron-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#15305a",
+    "ink": "#f7f2e4",
+    "font": "../../JORJ1989F28/games/crumpet-squadron-beta/fonts/shrikhand.woff2",
+    "size": 1.05
+   },
+   "hero": "../../JORJ1989F28/games/crumpet-squadron-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F28/games/crumpet-squadron-beta/art/shot1.jpg",
+     "The Long Cow of Buttermere, cut in the chalk"
+    ],
+    [
+     "../../JORJ1989F28/games/crumpet-squadron-beta/art/shot2.jpg",
+     "The Great Tabby and the pyramids"
+    ],
+    [
+     "../../JORJ1989F28/games/crumpet-squadron-beta/art/shot3.jpg",
+     "Smogworth at sunset"
+    ],
+    [
+     "../../JORJ1989F28/games/crumpet-squadron-beta/art/shot4.jpg",
+     "A teapot above the clouds"
+    ],
+    [
+     "../../JORJ1989F28/games/crumpet-squadron-beta/art/shot5.jpg",
+     "The cuckoo clock in the mountains"
+    ],
+    [
+     "../../JORJ1989F28/games/crumpet-squadron-beta/art/shot6.jpg",
+     "The aqueduct outside the Capital"
+    ],
+    [
+     "../../JORJ1989F28/games/crumpet-squadron-beta/art/shot7.jpg",
+     "Leaflets over the tulips"
+    ],
+    [
+     "../../JORJ1989F28/games/crumpet-squadron-beta/art/shot8.jpg",
+     "The canyon, late and red"
+    ]
+   ],
+   "about": [
+    "This is the whole of Crumpet Squadron again: the same 12 countries, 96 missions, 12 rivals and rules. What is new is how it looks, how it sounds and what you can set.",
+    "Every country has its own light, weather, landmark and airfield. There is a chalk cow, a clock with a real cuckoo, a sphinx who is a cat and a town of lit windows. The menus are painted planks, biscuit tins and a cork board. A small brass and wind band plays 18 new tunes that change with the danger, and the first version's music is still there as Classic.",
+    "Before it loads you pick Quick, Medium, High, 4K Ultra or Auto, each with a picture and its download size. Pilots from the first version come along the first time, and the old save stays as it was."
+   ],
+   "features": [
+    "96 missions, 12 countries",
+    "A landmark and an airfield for every country",
+    "Four graphics levels and Auto, picked before anything large downloads",
+    "32 graphics and 24 sound settings",
+    "18 new tunes, with the classic ones kept",
+    "Keys and buttons can all be changed",
+    "Color vision, high visibility and calm modes",
+    "Sound test and controller test"
+   ],
+   "controls": [
+    [
+     "Climb, dive",
+     "D-pad up and down",
+     "Up and Down, or W and S"
+    ],
+    [
+     "Faster, or turn round",
+     "D-pad left and right",
+     "Left and Right, or A and D"
+    ],
+    [
+     "Steer straight to a direction",
+     "Left stick",
+     "Mouse, if picked in Options"
+    ],
+    [
+     "Guns",
+     "A or RT",
+     "Space"
+    ],
+    [
+     "Bomb",
+     "X or B",
+     "Enter or B"
+    ],
+    [
+     "Slow down",
+     "LT",
+     "Shift"
+    ],
+    [
+     "Finish here, once orders are done",
+     "View",
+     "H"
+    ],
+    [
+     "1994 look",
+     "Y",
+     "V"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc or P"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The cast, planes, places, words, music and noises were made for this game. Instruments: VSCO 2 Community Edition by Versilian Studios (CC0). Photographed surfaces: Poly Haven and ambientCG (CC0). Leaf pictures: EZ-Tree (MIT). 3D graphics by three.js (MIT).",
    "exit": "own"
   },
   {
