@@ -8,8 +8,9 @@ save The game saves when you clear a stage, in this browser. A save code carries
 = story One Very Long Thread
 Buttonbury is sewn together by one very long thread. Somebody is pulling it, and this morning the post office lost a whole wall.
 Gran Purl says it is Dr. Mothwell. His vans are parked at Spool Tower.
+In part two, every button in town goes missing.
 = quest Follow the Thread
-Cross seven places, three stages each. Clear a stretch, then walk on up the screen. A boss waits at the end of each place.
+Cross fourteen places, three stages each, in two parts. Clear a stretch, then walk on up the screen. A boss waits at the end of each place.
 # Your Toys
 | Toy | Good at |
 | Pip the fox | A bit of everything |
