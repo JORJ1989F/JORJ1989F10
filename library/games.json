@@ -28781,7 +28781,112 @@
      "../../JORJ1989F08/games/amber-orchard/art/shot4.jpg",
      "Nine hundred miles for breakfast"
     ]
-   ]
+   ],
+   "remadeAs": "amber-orchard-beta"
+  },
+  {
+   "id": "amber-orchard-beta",
+   "title": "Amber Orchard Beta",
+   "path": "../../JORJ1989F19/games/amber-orchard-beta/index.html",
+   "manual": "manuals/books/amber-orchard-beta.txt",
+   "tagline": "Chew tunnels through living amber as a plush hawk moth, in an orchard rebuilt in real 3D.",
+   "kind": "game",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Shooter",
+    "Arcade",
+    "3D",
+    "Plush",
+    "Boss Fights"
+   ],
+   "keywords": [
+    "beta",
+    "remaster",
+    "3d",
+    "plush",
+    "moth",
+    "amber",
+    "orchard",
+    "shooter",
+    "arcade",
+    "boss fights",
+    "two players",
+    "endless",
+    "boss rush"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F19/games/amber-orchard-beta/art/cover.jpg",
+   "hero": "../../JORJ1989F19/games/amber-orchard-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F19/games/amber-orchard-beta/art/shot1.jpg",
+     "A wall breaks open in the Outer Grove"
+    ],
+    [
+     "../../JORJ1989F19/games/amber-orchard-beta/art/shot2.jpg",
+     "The Weevil in the Hollow Tree"
+    ],
+    [
+     "../../JORJ1989F19/games/amber-orchard-beta/art/shot3.jpg",
+     "Rings inside rings in the Root Core"
+    ],
+    [
+     "../../JORJ1989F19/games/amber-orchard-beta/art/shot4.jpg",
+     "The Frost Fan over the clouds"
+    ],
+    [
+     "../../JORJ1989F19/games/amber-orchard-beta/art/shot5.jpg",
+     "The Grader in the long grass"
+    ],
+    [
+     "../../JORJ1989F19/games/amber-orchard-beta/art/shot6.jpg",
+     "The Resin Wall and its rocks"
+    ]
+   ],
+   "about": [
+    "This is the whole of Amber Orchard again, with the world around it rebuilt in real 3D. Thousands of blades of grass bend in the wind of the Outer Grove, apple trees grow from rules and drop their leaves, the Hollow Tree has a plank floor and lanterns that light the wood, the Root Core has wet stone and glowing pools, and Blossom Sky floats over a sea of soft cloud.",
+    "Before it loads you pick Quick, Medium, High, 4K Ultra or Auto, each with a picture. The walls, pests, bosses, jokes and numbers are the ones you know. A new orchard-band soundtrack arranges the same tunes, and the first version's music is still there as Classic. Progress from the first version comes along the first time, and the old saves stay as they were."
+   ],
+   "features": [
+    "Five places rebuilt in real 3D around the same game",
+    "Five graphics levels, picked before anything large downloads",
+    "26 graphics and 23 sound settings",
+    "A new soundtrack, with the classic one kept",
+    "Sound captions, warning cues and a high-visibility mode",
+    "Story, endless, boss rush, score attack, practice and two players"
+   ],
+   "controls": [
+    [
+     "Fly",
+     "Left stick",
+     "Arrows or WASD"
+    ],
+    [
+     "Fire dust",
+     "A",
+     "Space"
+    ],
+    [
+     "Launch the seed",
+     "X",
+     "K"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The plush cast, machines, places and the 3D world of the Beta are made in code; music and sound are made in code. Some photographed surfaces in the first version's backdrops are from Poly Haven (CC0). 3D by three.js (MIT). Lettering: Cinzel and Alegreya Sans, under the SIL Open Font License."
   },
   {
    "id": "volcano-resort",

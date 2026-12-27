@@ -2184,7 +2184,17 @@
       "path": "../JORJ1989F08/games/amber-orchard/index.html",
       "readme": "Chew tunnels through living amber as a plush hawk moth, charge a seed and launch it at the machine heart inside: five places, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-25",
-      "size": 23822130
+      "size": 23822130,
+      "remadeAs": "amber-orchard-beta"
+    },
+    {
+      "id": "amber-orchard-beta",
+      "name": "ORCHARDB",
+      "title": "Amber Orchard Beta",
+      "path": "../JORJ1989F19/games/amber-orchard-beta/index.html",
+      "readme": "Chew tunnels through living amber as a plush hawk moth, in five places rebuilt in real 3D: new grass, trees, roots, clouds and lanterns, a new soundtrack, and five levels from Quick to 4K Ultra.",
+      "added": "2026-12-26",
+      "size": 43338385
     },
     {
       "id": "volcano-resort",
