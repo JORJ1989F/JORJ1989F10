@@ -5363,7 +5363,7 @@
    "path": "../../JORJ1989F29/games/farm-beta/index.html",
    "manual": "manuals/books/farm-beta.txt",
    "exit": "own",
-   "tagline": "The weedy farm at the end of the lane again, with Post Beta's plush cast and five picture levels from Quick to 4K Ultra.",
+   "tagline": "The weedy farm at the end of the lane again, with five picture levels from Quick to 4K Ultra and a whistle that turns the neighbours and the valley to plush.",
    "kind": "game",
    "categories": [
     "Life sims"
@@ -5463,10 +5463,10 @@
     "Dig, plant and water 38 crops through four seasons. Raise hens, cows, sheep, llamas and one peacock too many. Fish by the hour and the weather, dig forty floors down for ore, cook, make jam, cheese and cloth, and have a barn built. Rain waters the field for you, snow settles on the roofs, and something small is after your cabbages.",
     "Fifty-one people live in the valley. They have jobs, birthdays, favourite things and somewhere to be at three in the afternoon. Bring them presents, keep your promises, dance badly at the Topiary Ball, and perhaps marry one of them. Friends will come with you for the day, which is as well, because the mine has teeth. Fights take turns, and a well-timed press makes every hit and block count.",
     "In the square there is a long table with ten empty places. Lay a place and a road opens: to a desert, a town that moves, a palace in the clouds. Lay all ten, and winter's last supper is one you will remember.",
-    "This is a Beta. Its neighbours come from Post Beta, so they are turning into stuffed animals as Post Beta's are made. Before the game loads you pick a picture level, from Quick for phones to 4K Ultra for big screens. Farms from Farm come along the first time without being changed."
+    "This is a Beta. It opens with the neighbours you know. Blow the whistle beside the Bag and those with a plush counterpart from Post Beta turn into stuffed animals, and the valley turns to felt and patchwork with them. Before the game loads you pick a picture level, from Quick for phones to 4K Ultra for big screens. Farms from Farm come along the first time without being changed."
    ],
    "features": [
-    "Neighbours made as plush animals",
+    "A whistle that swaps in plush neighbours and a felt world",
     "38 crops and six fruit trees",
     "Four seasons, with weather, day and night",
     "18 places to visit",
@@ -5529,7 +5529,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Beta version. Its characters, places, story, art and sounds are original and made in code. It shares its cast, creatures, engine and recorded music with Post, and needs the games/post-beta folder beside it. 3D drawing uses three.js (MIT). The Shrikhand, Cabin, Hammersmith One and La Belle Aurore typefaces are under the SIL Open Font License 1.1.",
-   "readme": "The farming life in a storybook valley, as a Beta: the plush cast from Post Beta and five picture levels from Quick to 4K Ultra"
+   "readme": "The farming life in a storybook valley, as a Beta: five picture levels and a whistle that swaps in a plush cast from Quick to 4K Ultra"
   },
   {
    "id": "fernlight",
@@ -16655,7 +16655,7 @@
    "path": "../../JORJ1989F29/games/post-beta/index.html",
    "manual": "manuals/books/post-beta.txt",
    "exit": "own",
-   "tagline": "The storybook role-playing adventure again, with a cast of plush animals and five picture levels from Quick to 4K Ultra.",
+   "tagline": "The storybook role-playing adventure again, with five picture levels from Quick to 4K Ultra and a whistle that turns the cast and the world to plush.",
    "kind": "game",
    "categories": [
     "Adventure"
@@ -16748,10 +16748,10 @@
     "Walk and jump through 38 levels: a keep, a forest that hums, a mine, an opera house, a sunken ship, a volcano and the clouds. Slip past the guards on their rounds, ride a mine cart, race snails, and pick up friends on the way: four who are part of the story, and ten more who will come along if you ask. Every place has its own weather: rain and thunder on the ridge, snow over the pass, sleet on the cliffs, fog on the farms and smoke in the mountain.",
     "Fights take turns, but your hands stay busy. Press as the ring closes and your hit lands with a postmark; do it again to block. A boss's strength is a strip of stamps, and when every one is cancelled it is beaten.",
     "Everybody grows. Levels bring knacks to learn on three paths, and twice on the round each hero changes into somebody new, with a new look, new strength and a bigger weapon.",
-    "This is a Beta. Every person in the valley is being remade as a stuffed animal, with seams, button eyes and soft fur: Posy is a red fox, Iola Fenn a white hare. Before the game loads you pick a picture level, from Quick for phones to 4K Ultra for big screens. The story, levels, fights and music are the ones you know, and saves from Post come along the first time without being changed."
+    "This is a Beta. It opens with the cast you know. Blow the whistle beside the Bag and 32 of them turn into stuffed animals, with seams, button eyes and soft fur (Posy is a red fox, Iola Fenn a white hare), and the valley turns to felt and patchwork with them. Blow it again to bring everyone back. Before the game loads you pick a picture level, from Quick for phones to 4K Ultra for big screens. The story, levels, fights and music are the ones you know, and saves from Post come along the first time without being changed."
    ],
    "features": [
-    "A plush cast of stuffed animals",
+    "A whistle that swaps in a plush cast and a felt world",
     "38 levels",
     "15 heroes, three to a fight",
     "Heroes evolve into new forms",
@@ -16798,7 +16798,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Beta version. Its characters, places, story, art and sounds are original and made in code. The music is the Post soundtrack, 128 recorded pieces, and the title theme, \"The Lantern Road\". 3D drawing uses three.js (MIT). The Hammersmith One, Cabin and La Belle Aurore typefaces are under the SIL Open Font License 1.1.",
-   "readme": "The storybook adventure about one very late letter, as a Beta: a plush cast of stuffed animals and five picture levels from Quick to 4K Ultra"
+   "readme": "The storybook adventure about one very late letter, as a Beta: five picture levels and a whistle that swaps in a plush cast from Quick to 4K Ultra"
   },
   {
    "id": "printfarm",

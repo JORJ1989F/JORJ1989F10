@@ -21,7 +21,7 @@ Lay a place, and a road opens. Lay all ten, and then come to the square on the t
 $ There is no hurry. There is no last day, and the farm will not be taken away. Grow a pumpkin.
 # This Beta
 Farm Beta is the whole of Farm, being remastered.
-- **Plush neighbours.** The valley's people come from Post Beta, so they are turning into stuffed animals as Post Beta's are made.
+- **The cast whistle.** The farm opens with the neighbours you know. Blow the whistle beside the Bag, or press H, and those with a plush counterpart turn into stuffed animals, and the valley turns to felt with them. Blow it again to bring everyone back.
 - **Picture levels.** Before the game loads, choose Quick, Medium, High, 4K Ultra or Auto. Settings, Picture changes it later.
 - **Saves.** The Beta keeps its own saves. The first time it opens, it copies your farm from Farm, and Farm's own save is left as it was.
 # Before You Begin
