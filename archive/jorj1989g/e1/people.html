@@ -7,9 +7,15 @@
 <label>Weather <select id="wx"><option value="60">Mild 60°F</option><option value="85">Hot 85°F</option><option value="30">Cold 30°F</option><option value="r">Rain 55°F</option></select></label><br>
 <label>Animation <select id="an"><option>mixed</option><option>idle</option><option>walk</option><option>run</option><option>talk</option><option>wave</option><option>phone</option><option>text</option><option>sit</option></select></label><br>
 <button id="rs">🎲 New 100</button> <span id="st"></span></div><div id="info"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="people.js"></script>
-<script>
-const rd=new THREE.WebGLRenderer({antialias:true});rd.setPixelRatio(Math.min(2,devicePixelRatio));rd.setSize(innerWidth,innerHeight);rd.outputEncoding=THREE.sRGBEncoding;rd.shadowMap.enabled=true;document.body.appendChild(rd.domElement);
+<script src="../../../../JORJ1989F09/games/elk-river-harvest/people.js"></script>
+<script type="module">
+import * as T from '../../../vendor/three/build/three.module.js';
+// this page was written for r128: keep its colours and light strengths on the newer three.js
+T.ColorManagement.enabled=false;
+const old=Base=>class extends Base{constructor(...a){super(...a);this.intensity*=Math.PI;}};
+const THREE=window.THREE={...T,DirectionalLight:old(T.DirectionalLight),HemisphereLight:old(T.HemisphereLight)};
+HUM.material().map.colorSpace=T.SRGBColorSpace;
+const rd=new THREE.WebGLRenderer({antialias:true});rd.setPixelRatio(Math.min(2,devicePixelRatio));rd.setSize(innerWidth,innerHeight);rd.shadowMap.enabled=true;document.body.appendChild(rd.domElement);
 const sc=new THREE.Scene();sc.background=new THREE.Color(0x9fb7c9);sc.fog=new THREE.Fog(0x9fb7c9,30,70);sc.add(new THREE.HemisphereLight(0xdfeaff,0x5a4a3a,.7));
 const sun=new THREE.DirectionalLight(0xfff2dd,.95);sun.position.set(-12,20,-8);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-20,right:20,top:20,bottom:-20});sc.add(sun);
 const gr=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.MeshLambertMaterial({color:0x5f7a45}));gr.rotation.x=-Math.PI/2;gr.receiveShadow=true;sc.add(gr);
