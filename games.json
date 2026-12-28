@@ -2494,12 +2494,12 @@
     },
     {
       "id": "learn-to-draw",
-      "name": "DRAW",
-      "title": "Learn to Draw",
+      "name": "HARMONY",
+      "title": "Harmony Draws Everything",
       "path": "../JORJ1989F01/games/learn-to-draw/index.html",
-      "readme": "Learn to draw one line at a time: 5,236 drawings, 326 animals in five versions each, 500 landscapes, and 5,938 symbols and letters",
+      "readme": "Learn to draw one line at a time: 17,804 drawings of animals, flowers, leaves, people, mandalas, letters and more",
       "added": "2026-12-27",
-      "size": 12418483
+      "size": 26014758
     }
   ]
 }

@@ -32399,9 +32399,9 @@
   },
   {
    "id": "learn-to-draw",
-   "title": "Learn to Draw",
+   "title": "Harmony Draws Everything",
    "path": "../../JORJ1989F01/games/learn-to-draw/index.html",
-   "tagline": "One line, then two, then three, until it is a lion.",
+   "tagline": "17,804 drawings, one line at a time, and every line plays a note.",
    "kind": "app",
    "action": "Open",
    "categories": [
@@ -32416,6 +32416,12 @@
     "2D"
    ],
    "keywords": [
+    "harmony",
+    "learn to draw",
+    "mandalas",
+    "wildflowers",
+    "leaves",
+    "letters",
     "drawing",
     "draw",
     "sketch",
@@ -32433,7 +32439,7 @@
     "Drawing",
     "Lessons"
    ],
-   "version": "1.0",
+   "version": "2.0",
    "added": "2026-12-27",
    "input": [
     "Mouse",
@@ -32442,41 +32448,45 @@
    ],
    "cover": "../../JORJ1989F01/games/learn-to-draw/art/cover.jpg",
    "spine": {
-    "bg": "#f8bccd",
-    "ink": "#12382a",
-    "font": "../../JORJ1989F01/games/learn-to-draw/fonts/caprasimo-latin-400-normal.woff2"
+    "bg": "#84e8a8",
+    "ink": "#1b1c24",
+    "font": "../../JORJ1989F01/games/learn-to-draw/fonts/shantell-sans-latin.woff2"
    },
    "hero": "../../JORJ1989F01/games/learn-to-draw/art/hero.jpg",
    "shots": [
     [
      "../../JORJ1989F01/games/learn-to-draw/art/shot1.jpg",
-     "An octopus, on its sixth arm"
+     "A lion, two thirds done"
     ],
     [
      "../../JORJ1989F01/games/learn-to-draw/art/shot2.jpg",
-     "A finished lighthouse, colored in"
+     "A finished kangaroo paw floods the page with its colour"
     ],
     [
      "../../JORJ1989F01/games/learn-to-draw/art/shot3.jpg",
-     "A rose, petal by petal"
+     "A sunflower, petal by petal"
     ],
     [
      "../../JORJ1989F01/games/learn-to-draw/art/shot4.jpg",
-     "Some of the 326 animals"
+     "Twenty-five packs to choose from"
     ],
-    ["../../JORJ1989F01/games/learn-to-draw/art/shot5.jpg", "An owl in stained glass"],
-    ["../../JORJ1989F01/games/learn-to-draw/art/shot6.jpg", "Symbols and letters"]
+    [
+     "../../JORJ1989F01/games/learn-to-draw/art/shot5.jpg",
+     "An owl in stained glass"
+    ],
+    [
+     "../../JORJ1989F01/games/learn-to-draw/art/shot6.jpg",
+     "Some of the 2,000 mandalas"
+    ]
    ],
    "about": [
-    "Pick a picture and a pencil draws it for you, one step at a time. Watch it, or go back and forward at your own pace and copy each line onto paper.",
-    "Start with a five-line hill and work up to a peacock."
+    "Pick a picture and Harmony draws it for you, one line at a time. Watch, or go back and forward at your own pace and copy each line onto paper.",
+    "The page takes its colours from the drawing. When the last line is down, the picture's own colour floods in, and the notes each line played come together in a chord."
    ],
    "features": [
-    "5,236 drawings, including 500 wildflowers and 500 leaves",
+    "17,804 drawings, from two lines to portraits",
     "326 animals, each in five versions",
-    "500 landscapes of 5 to 24 lines",
-        "500 stained glass windows",
-        "5,938 symbols and letters",
+    "A note for every line, and a key for every colour",
     "Draw on top with a finger, pen or mouse",
     "Four levels, from very easy to detailed",
     "Remembers what you have finished"
@@ -32498,8 +32508,8 @@
      "Drag on the page"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. Lettering: Caprasimo and Figtree, under the SIL Open Font License.",
-   "readme": "Learn to draw one line at a time: 5,236 drawings, 326 animals in five versions each, 500 landscapes, and 5,938 symbols and letters"
+   "credits": "Produced by Jack Orville Rose Jr. Lettering: Shantell Sans, under the SIL Open Font License.",
+   "readme": "Learn to draw one line at a time: 17,804 drawings of animals, flowers, leaves, people, mandalas, letters and more"
   }
  ]
 }
