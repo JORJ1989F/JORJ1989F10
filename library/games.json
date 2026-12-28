@@ -32463,16 +32463,20 @@
     [
      "../../JORJ1989F01/games/learn-to-draw/art/shot4.jpg",
      "Some of the 326 animals"
-    ]
+    ],
+    ["../../JORJ1989F01/games/learn-to-draw/art/shot5.jpg", "An owl in stained glass"],
+    ["../../JORJ1989F01/games/learn-to-draw/art/shot6.jpg", "Symbols and letters"]
    ],
    "about": [
     "Pick a picture and a pencil draws it for you, one step at a time. Watch it, or go back and forward at your own pace and copy each line onto paper.",
     "Start with a five-line hill and work up to a peacock."
    ],
    "features": [
-    "200 flowers, simple and detailed",
+    "3,236 drawings, from two lines to portraits",
     "326 animals, each in five versions",
     "500 landscapes of 5 to 24 lines",
+        "500 stained glass windows",
+        "5,938 symbols and letters",
     "Draw on top with a finger, pen or mouse",
     "Four levels, from very easy to detailed",
     "Remembers what you have finished"
@@ -32495,7 +32499,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Lettering: Caprasimo and Figtree, under the SIL Open Font License.",
-   "readme": "Learn to draw one line at a time: 200 flowers, 326 animals in five versions each, and 500 landscapes"
+   "readme": "Learn to draw one line at a time: 3,236 drawings, 326 animals in five versions each, 500 landscapes, and 5,938 symbols and letters"
   }
  ]
 }
