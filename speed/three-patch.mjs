@@ -2,18 +2,31 @@
 //  warm   the first time a scene is drawn, every shader needed for what the camera sees is started at once, so the graphics driver builds them side by side instead of one after another
 //  quiet  shader logs are not read back (each read makes the page wait for the graphics card)
 //  power  asks a laptop for its faster graphics chip
-export function patchThree(s){const did=[];if(/\/\*sp:warm\*\/|\.__sp=1/.test(s)){s=patchAhead(patchOnce(s,did),did);return{s,did}}
+export function patchThree(s){const did=[];if(/\/\*sp:warm\*\/|\.__sp=1/.test(s)){s=patchAhead(patchOnce(patchTidy(mendWarm(s,did),did),did),did);return{s,did}}
  const at=s.indexOf('WebGLRenderer.render: camera is not');
  if(at>0){const rx=/this\.render\s*=\s*function\s*\(\s*([\w$]+)\s*,\s*([\w$]+)\s*(?:,[^)]*)?\)\s*\{/g;let m,last=null;const from=Math.max(0,at-3000);rx.lastIndex=from;while((m=rx.exec(s))&&m.index<at)last=m;
   if(last&&/this\.compileAsync\s*=\s*(?:async )?function/.test(s)){const[a,b]=[last[1],last[2]],p=last.index+last[0].length;
-   const code=`/*sp:warm*/if(${a}.isScene&&!${a}.__sp&&${a}.children.length>1){${a}.__sp=1;try{${a}.updateMatrixWorld();${b}.parent||${b}.updateMatrixWorld();const p=${b}.projectionMatrix.elements,v=${b}.matrixWorldInverse.elements,m=[],P=[];for(let c=0;c<4;c++)for(let r=0;r<4;r++)m[c*4+r]=p[r]*v[c*4]+p[r+4]*v[c*4+1]+p[r+8]*v[c*4+2]+p[r+12]*v[c*4+3];for(let i=0;i<6;i++){const k=i>>1,s=i&1?-1:1,a=m[3]+s*m[k],b=m[7]+s*m[k+4],c=m[11]+s*m[k+8],d=m[15]+s*m[k+12],l=Math.sqrt(a*a+b*b+c*c)||1;P.push([a/l,b/l,c/l,d/l])}const see=o=>{if(!o.layers.test(${b}.layers))return!1;if(!o.frustumCulled||o.isSprite)return!0;const g=o.geometry;if(!g)return!1;let s=o.boundingSphere;if(s===void 0){g.boundingSphere||g.computeBoundingSphere();s=g.boundingSphere}else if(s===null){o.computeBoundingSphere();s=o.boundingSphere}const e=o.matrixWorld.elements,q=s.center,x=e[0]*q.x+e[4]*q.y+e[8]*q.z+e[12],y=e[1]*q.x+e[5]*q.y+e[9]*q.z+e[13],z=e[2]*q.x+e[6]*q.y+e[10]*q.z+e[14],R=s.radius*Math.sqrt(Math.max(e[0]*e[0]+e[1]*e[1]+e[2]*e[2],e[4]*e[4]+e[5]*e[5]+e[6]*e[6],e[8]*e[8]+e[9]*e[9]+e[10]*e[10]));for(const n of P)if(n[0]*x+n[1]*y+n[2]*z+n[3]<-R)return!1;return!0};${a}.traverse=f=>${a}.traverseVisible(o=>{o.material&&see(o)&&f(o)});this.compile(${a},${b})}catch(_){}delete ${a}.traverse}`;
+   const code=warm(a,b);
    s=s.slice(0,p)+code+s.slice(p);did.push('warm')}}
 
  s=s.replace(/!1\s*===\s*([\w$]+)\.getShaderParameter\(\s*([\w$]+)\s*,\s*35713\s*\)\s*&&\s*console\.error/g,(m)=>{did.push('quiet');return '!1&&console.error'});
  s=s.replace(/checkShaderErrors(\s*):(\s*)(!0|true)/g,(m,x,y)=>{did.push('quiet');return `checkShaderErrors${x}:${y}${m.endsWith('true')?'false':'!1'}`});
  s=s.replace(/(powerPreference\s*:\s*[\w$]+\s*=\s*)(["'`])default\2/g,(m,x,q)=>{did.push('power');return x+q+'high-performance'+q});
- s=patchAhead(patchOnce(s,did),did);
+ s=patchAhead(patchOnce(patchTidy(s,did),did),did);
  return{s,did}}
+//  the warm code itself, for a render(a,b). It works on two names of its own (__sc the scene, __cm the camera).
+//  It used to use a and b directly, and in many copies one of them was hidden by a name used further in ("e", "v" or "P"):
+//  it then failed every time without a word, and three.js kept hold of every scene it had failed on
+const warm=(a,b)=>`/*sp:warm*/if(${a}.isScene&&!${a}.__sp&&${a}.children.length>1){const __sc=${a},__cm=${b};__sc.__sp=1;try{__sc.updateMatrixWorld();__cm.parent||__cm.updateMatrixWorld();const p=__cm.projectionMatrix.elements,v=__cm.matrixWorldInverse.elements,m=[],P=[];for(let c=0;c<4;c++)for(let r=0;r<4;r++)m[c*4+r]=p[r]*v[c*4]+p[r+4]*v[c*4+1]+p[r+8]*v[c*4+2]+p[r+12]*v[c*4+3];for(let i=0;i<6;i++){const k=i>>1,s=i&1?-1:1,a=m[3]+s*m[k],b=m[7]+s*m[k+4],c=m[11]+s*m[k+8],d=m[15]+s*m[k+12],l=Math.sqrt(a*a+b*b+c*c)||1;P.push([a/l,b/l,c/l,d/l])}const see=o=>{if(!o.layers.test(__cm.layers))return!1;if(!o.frustumCulled||o.isSprite)return!0;const g=o.geometry;if(!g)return!1;let s=o.boundingSphere;if(s===void 0){g.boundingSphere||g.computeBoundingSphere();s=g.boundingSphere}else if(s===null){o.computeBoundingSphere();s=o.boundingSphere}const e=o.matrixWorld.elements,q=s.center,x=e[0]*q.x+e[4]*q.y+e[8]*q.z+e[12],y=e[1]*q.x+e[5]*q.y+e[9]*q.z+e[13],z=e[2]*q.x+e[6]*q.y+e[10]*q.z+e[14],R=s.radius*Math.sqrt(Math.max(e[0]*e[0]+e[1]*e[1]+e[2]*e[2],e[4]*e[4]+e[5]*e[5]+e[6]*e[6],e[8]*e[8]+e[9]*e[9]+e[10]*e[10]));for(const n of P)if(n[0]*x+n[1]*y+n[2]*z+n[3]<-R)return!1;return!0};__sc.traverse=f=>__sc.traverseVisible(o=>{o.material&&see(o)&&f(o)});this.compile(__sc,__cm)}catch(_){}delete __sc.traverse}`;
+//  mend   puts the present warm code in place of an older one whose names clash. One that works is left as it is
+export function mendWarm(s,did){let o='',at=0,n=0;for(const m of s.matchAll(/\/\*sp:warm\*\/if\(([\w$]+)\.isScene&&!\1\.__sp&&/g)){const a=m[1],end='delete '+a+'.traverse}',q=s.indexOf(end,m.index);if(q<0||q-m.index>4000)continue;const w=s.slice(m.index,q+end.length),b=(w.match(/\.layers\.test\(([\w$]+)\.layers\)/)||[])[1];
+  if(!b||!(/^(?:p|v|m|P|see)$/.test(a)||/^(?:p|v|m|P|see|e|g|s|q|x|y|z|R|o)$/.test(b)))continue;o+=s.slice(at,m.index)+warm(a,b);at=q+end.length;n++}
+ if(n)did.push('mended');return n?o+s.slice(at):s}
+//  tidy   if getting shaders ready ever fails part way, three.js still lets go of the scene
+export function patchTidy(s,did){const at=s.search(/this\.compile\s*=\s*function/);if(at<0||at>s.length)return s;const to=s.indexOf('this.compileAsync',at);if(to<0||to-at>4000)return s;const c=s.slice(at,to);if(/finally\{[^{}]*\.pop\(\)/.test(c))return s;
+ const m=[...c.matchAll(/return ([\w$]+)\.traverse\(/g)].pop();if(!m)return s;let i=m.index+m[0].length,d=1;for(;i<c.length&&d;i++)d+=c[i]==='('?1:c[i]===')'?-1:0;
+ const r=/^,((?:[^{}]*?)\.pop\(\)[^{}]*?),([\w$]+)\}/.exec(c.slice(i));if(d||!r)return s;did.push('tidy');
+ return s.slice(0,at+m.index)+'try{'+c.slice(m.index+7,i)+'}finally{'+r[1]+'}return '+r[2]+'}'+s.slice(at+i+r[0].length)}
 //  once   a game that builds its shaders ahead of time used to build them for the screen, although it draws into a picture first, so every one was built twice.
 //         On pages that say so (window.__spTarget) they are built for the picture straight away
 export function patchOnce(s,did){if(s.includes('sp:once')||s.includes('.__spTarget'))return s;const at=s.indexOf('WebGLRenderer.render: camera is not');if(at<0)return s;
