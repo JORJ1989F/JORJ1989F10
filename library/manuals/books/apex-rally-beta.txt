@@ -25,11 +25,16 @@ Choose **Stage** for a single run, or **Season** for four or eight rallies. A se
 | Japan | Narrow tarmac in the trees |
 | Iceland | Black sand and lava |
 Chile and Sardinia make ten. There are also real roads from eleven maps.
+## Reading the map
+The stage page draws the road from above, with a square for every kilometre and the climb below it. Drag along it to see the road at that spot.
+## Driving help
+The Car page has Driving help: Off, Some or A lot. It starts on Some, which catches a slide and eases spinning or locked wheels. Off leaves everything to you.
 ## Choosing a car
 There are 135, from top rally cars to vans and tractors. If the game runs slowly, turn on the Light versions.
 # Choosing the Picture
 The first page asks how the game should look, before it downloads anything large.
 | Level | For |
+| 4K, no effects | The start on a computer. Sharp and plain. About 9 MB |
 | Quick | Phones, older laptops, Intel graphics. About 3 MB |
 | Medium | Most laptops and new phones. About 3 MB |
 | High | A gaming laptop or desktop. About 9 MB |
@@ -40,13 +45,12 @@ Tick **Don't ask again** and it starts straight away next time. Settings, Graphi
 Settings, Accessibility has High visibility, three colour-vision filters, larger text and readouts, and less shake and flashing.
 # Viewing the Screen
 screen 2
-1 50,7 Stage clock: Your time. The small number is how far you are ahead or behind.
+1 51,7 Stage clock: Your time. The small number is how far you are ahead or behind.
 2 5,7 Position: Your place in the field, and the gap to the next driver.
-3 7,41 This corner: Direction and number, called out before you get there.
-4 7,52 Next corner: The one after. LONG and OPENS mean what they say.
-5 92,12 Map: The whole stage.
-6 77,88 Tyres: And your brakes and damage.
-7 90,91 Speed and gear: The lights fill as the engine revs.
+3 6,45 Next corner: Direction and number, called out before you get there.
+4 94,13 Map: The whole stage.
+5 77,94 Tyres: And your brakes and damage.
+6 92,91 Speed and gear: The lights fill as the engine revs.
 # Using the Controller
 controls
 & Handbrake: For hairpins. Pull, wait, throttle.

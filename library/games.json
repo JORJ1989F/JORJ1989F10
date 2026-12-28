@@ -1171,7 +1171,7 @@
   {
    "id": "apex-rally-beta",
    "title": "Apex Rally Beta",
-   "path": "../../JORJ1989F21/games/apex-rally-beta/index.html",
+   "path": "../../JORJ1989F32/games/apex-rally-beta/index.html",
    "manual": "manuals/books/apex-rally-beta.txt",
    "tagline": "Twenty-five rallies, eleven rivals and 135 vehicles, remade with photographed ground, new woods and a landmark at every rally.",
    "kind": "game",
@@ -1207,52 +1207,56 @@
     "Racing",
     "Rally"
    ],
-   "version": "0.9",
+   "version": "0.10",
    "added": "2026-12-26",
    "input": [
     "Controller",
     "Keyboard",
     "Touch"
    ],
-   "cover": "../../JORJ1989F21/games/apex-rally-beta/art/cover.jpg",
+   "cover": "../../JORJ1989F32/games/apex-rally-beta/art/cover.jpg",
    "spine": {
-    "bg": "#17181a",
-    "ink": "#ff5a1f",
-    "font": "../../JORJ1989F21/games/apex-rally-beta/fonts/barlow-condensed-latin-700-normal.woff2",
+    "bg": "#d3222a",
+    "ink": "#ffffff",
+    "font": "../../JORJ1989F32/games/apex-rally-beta/fonts/barlow-condensed-latin-700-normal.woff2",
     "size": 1.2
    },
-   "hero": "../../JORJ1989F21/games/apex-rally-beta/art/hero.jpg",
+   "hero": "../../JORJ1989F32/games/apex-rally-beta/art/hero.jpg",
    "shots": [
     [
-     "../../JORJ1989F21/games/apex-rally-beta/art/shot1.jpg",
+     "../../JORJ1989F32/games/apex-rally-beta/art/shot1.jpg",
      "Dust and a low sun in Finland"
     ],
     [
-     "../../JORJ1989F21/games/apex-rally-beta/art/shot2.jpg",
+     "../../JORJ1989F32/games/apex-rally-beta/art/shot2.jpg",
      "The village above the Monte Carlo road"
     ],
     [
-     "../../JORJ1989F21/games/apex-rally-beta/art/shot3.jpg",
-     "Pace notes, clock and map on a tarmac stage in Japan"
+     "../../JORJ1989F32/games/apex-rally-beta/art/shot3.jpg",
+     "Pace notes, clock and map on the rough stone of Greece"
     ],
     [
-     "../../JORJ1989F21/games/apex-rally-beta/art/shot4.jpg",
+     "../../JORJ1989F32/games/apex-rally-beta/art/shot4.jpg",
      "Balloons and baobabs in Kenya"
     ],
     [
-     "../../JORJ1989F21/games/apex-rally-beta/art/shot5.jpg",
+     "../../JORJ1989F32/games/apex-rally-beta/art/shot5.jpg",
      "Snow and the ice hall in Sweden"
     ],
     [
-     "../../JORJ1989F21/games/apex-rally-beta/art/shot6.jpg",
+     "../../JORJ1989F32/games/apex-rally-beta/art/shot6.jpg",
      "Black sand and the glaciers of Iceland"
+    ],
+    [
+     "../../JORJ1989F32/games/apex-rally-beta/art/shot7.jpg",
+     "The map of a stage, and the road beside it"
     ]
    ],
    "about": [
     "Drive special stages in ten rallies, from Monte Carlo's mountain tarmac to Kenya's red gravel, plus real roads from fifteen more maps. A co-driver reads the road ahead.",
     "Eleven rivals set times on every stage. Run a season of four or eight rallies, scored on points, and pick it up again whenever you like.",
-    "The Beta is the same game with a new look: photographed ground, road and rock, new trees and grass, a light plan and a landmark for every rally, and new menus made like a rally road book. The driving, the stages, the times and the 135 vehicles are the original ones.",
-    "It asks how good the graphics should be before it downloads anything large. Quick is about 3 MB and suits phones and older laptops. Best times, ghosts and the season are copied over from Apex Rally on the first start, and its own save stays as it is."
+    "The Beta is the same game with a new look: photographed ground, road and rock, new trees and grass, a light plan and a landmark for every rally, and a map of every stage drawn from its own ground. Driving help can be off, some or a lot; off is the original driving.",
+    "It asks how good the graphics should be before it downloads anything large. A computer starts at 4K with no effects, about 9 MB; Quick is about 3 MB and suits phones and older laptops. Best times, ghosts and the season are copied over from Apex Rally on the first start, and its own save stays as it is."
    ],
    "features": [
     "Championship and rivals",
@@ -1264,6 +1268,8 @@
     "Snow, storms, fog and night",
     "Every button and key can be moved",
     "High visibility and colour-vision settings",
+    "A map of every stage",
+    "Driving help",
     "Quick to 4K Ultra"
    ],
    "controls": [
