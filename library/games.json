@@ -32401,7 +32401,7 @@
    "id": "learn-to-draw",
    "title": "Harmony Draws Everything",
    "path": "../../JORJ1989F01/games/learn-to-draw/index.html",
-   "tagline": "24,130 drawings, one line at a time, and every line plays a note.",
+   "tagline": "34,130 drawings, one line at a time, and every line plays a note.",
    "kind": "app",
    "action": "Open",
    "categories": [
@@ -32484,7 +32484,7 @@
     "The page takes its colours from the drawing. When the last line is down, the picture's own colour floods in, and the notes each line played come together in a chord."
    ],
    "features": [
-    "24,130 drawings, from two lines to portraits",
+    "34,130 drawings, from two lines to portraits",
     "326 animals, each in five versions",
     "A note for every line, and a key for every colour",
     "Draw on top with a finger, pen or mouse",
@@ -32509,7 +32509,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Lettering: Shantell Sans, under the SIL Open Font License.",
-   "readme": "Learn to draw one line at a time: 24,130 drawings of animals, flowers, leaves, people, mandalas, letters and more"
+   "readme": "Learn to draw one line at a time: 34,130 drawings of animals, flowers, leaves, people, mandalas, letters and more"
   }
  ]
 }
