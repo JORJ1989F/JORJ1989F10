@@ -109,6 +109,7 @@ A yellow warning names what is coming and what to do. An arrow points to the nea
 # Picture and Speed
 The game opens in a window a little bigger than a third of the screen, so your graphics card can stay cool. Click outside it, or press F, to fill the browser. Settings has more sizes.
 Settings also has the resolution, from 720p to 4K, and three levels of detail. Auto finds the best your graphics card can keep up with.
+**Keep play smooth** is on to begin with. When a lot is happening, the scene is drawn a little smaller and enlarged with its edges kept sharp, so it keeps moving. Turn it off if you would rather have every dot, every time.
 The camera button takes a photo at 3840 by 2160, whatever the game is running at.
 # Hints
 ~ Knock out the ground floor and the rest follows.

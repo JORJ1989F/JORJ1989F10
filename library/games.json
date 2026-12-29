@@ -32560,7 +32560,7 @@
     "Simulation",
     "Survival"
    ],
-   "version": "3.0",
+   "version": "3.1",
    "added": "2026-12-29",
    "input": [
     "Keyboard and mouse",
@@ -32644,6 +32644,7 @@
     "Four power levels, and any number of disasters at once",
     "Buildings that break floor by floor, and water that really flows",
     "Survive: ten rounds on foot, and ten challenges",
+    "Keep play smooth: holds the frame rate in busy moments and keeps edges sharp",
     "Opens in a small window to go easy on the graphics card, and goes up to 4K"
    ],
    "controls": [
