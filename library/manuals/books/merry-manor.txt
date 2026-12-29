@@ -1,0 +1,81 @@
+logo MERRY / MANOR // A Christmas light walk-through
+code mmnr
+band #c8102e
+frame #1f5a3a
+deep #0a0f22
+icon bulb
+save Your settings are kept in this browser. The tour starts at the front yard each time.
+warn Contains twinkling, chasing and flashing lights. Calm lights in the menu steadies them.
+= story Enter If You Dare
+The sign over the roof says it in a thousand warm bulbs: enter if you dare. Somebody has added three words underneath in green.
+To be jolly.
+It is a haunted house, but nothing in it wants to scare you. Every room is dark until you step in. Then the lights come on, one string after another. In the ballroom the fans start as well, and everything that was lying flat on the floor stands up and waves.
+-- Keep going
+The front door is only the start. Behind the house there is a gate, and behind the gate there are stables, a post office, a railway, a beach that has no business being there, and a lake.
+= quest See Every Light
+fig 0
+There is nothing to win and nothing to lose. Ride the sleigh tour from the front yard to the lake, or get off and walk it at your own speed. Eighteen scenes are waiting.
+$ Stop in a doorway for a moment. Each scene lights up in its own order, and it is worth watching.
+# Before You Start
+Press {Esc} or the ☰ button for the menu.
+| Setting | What it changes |
+| Resolution | Auto, 4K, 1440p, 1080p or 720p. Auto looks for the sharpest picture your computer can keep smooth |
+| Light glow | How far the bulbs bloom |
+| Music and Sounds | The music box, and the fans, chimes and whooshes |
+| Look speed | How fast the view turns |
+| Full screen | Fills the screen. {F} does the same |
+| Calm lights | Slows the twinkling and chasing |
+| Realism | Moonlight shadows and live reflections. Switch it off on a slower computer |
+| Jump to a scene | Goes straight to any of the eighteen |
+! Sound starts with your first click, tap or key. Browsers do not let a page play before that.
+# Getting Around
+controls
+& Walk: Moving while on the tour gets you off the sleigh.
+& Tour on or off: Getting back on picks the tour up from where you are standing.
+& Map: The strip of colored blocks at the side is the whole route. The arrow is you.
+On a phone or tablet, drag the left side of the screen to walk and the right side to look. The ▶ button starts and stops the tour.
+# The Sleigh Tour
+fig 1 right
+The tour glides through every scene in order and looks at the best parts for you. Drag or move the mouse to look around while it goes.
+- The whole tour takes about five and a half minutes.
+- At the lake it stops for a while, then fades and begins again.
+- **Restart the show** in the menu puts every room back in the dark.
+= part The House @4
+Eight scenes, from the gate to the back door.
+# Through the Front Door
++ house The Front Yard: Candy cane arches, a roof full of icicle lights, and the first inflatables.
++ bulb Tunnel of Lights: Hoops of bulbs that chase you all the way down.
++ fan The Blow-Up Ballroom: They are asleep until you come in. Listen for the fans.
++ candy Candy Cane Lane: Lollipops, gumdrops and a gingerbread house. Please do not lick the scenery.
+fig 2
++ snow The Frozen Grotto: Icicles overhead, an igloo, and a floor like a mirror.
++ hammer Santa's Workshop: The tree, the toys and a floor that somebody has just polished.
++ star Starlight Passage: All is calm, all is bright.
++ pine Mega Tree Plaza: A tree made only of light strings. It changes its pattern, and you can walk right in under it.
+fig 4
+= part Out the Back Gate @6
+Ten more scenes behind the plaza.
+# The North Pole End of Town
++ horse The Reindeer Stables: Seven named stalls, seven nodding heads, and Blitzen at flight practice.
++ letter North Pole Post Office: Letters fly round the room, the stamp never stops, and the board counts every one.
++ drum The Toy Soldier Parade: Sixteen soldiers march round the bandstand. Watch for the confetti.
++ train Midnight Express Station: The engine is in steam and the board shows the departures.
+fig 6
+# Somewhere Warmer, Somewhere Higher
++ umbrella Christmas at the Beach: Santa takes one week off a year. He is the one on the surfboard.
++ planet Cosmic Christmas: Planets on a ring, a rocket sleigh, and a visitor with a beam.
+fig 8 right
++ ticket The Nutcracker Theatre: The curtain opens on the snow dance, tonight and every night.
++ moon Rooftop Run: The town is snowed in to the eaves. He is in one of the chimneys.
+# The Last Two
++ flag The Winter Carnival: A reindeer carousel, a swing ride, game booths and cotton candy.
+fig 10
++ lantern Lantern Lake: Hundreds of sky lanterns rise over the water. Walk out along the pier.
+fig 11
+$ Make a wish and let it go.
+# If It Runs Slowly
+~ Choose 1080p or 720p in place of Auto.
+~ Switch off Realism.
+~ Turn Light glow down.
+~ Close other tabs that are showing video.
+! The picture is drawn by your graphics card. On a computer without one, the house will be slow at any setting.

@@ -2546,6 +2546,15 @@
       "readme": "A 3D woodshop with 538 real plans: watch every cut and joint, try it by hand, then build it at home. Furniture, decks, Christmas, craft tools and 32 string instruments",
       "added": "2026-12-29",
       "size": 6927197
+    },
+    {
+      "id": "merry-manor",
+      "name": "MERRYMNR",
+      "title": "Merry Manor",
+      "path": "../JORJ1989F35/games/merry-manor/index.html",
+      "readme": "Ride or walk through eighteen scenes of Christmas lights, inflatables and moving displays, from the front yard to a lake of lanterns",
+      "added": "2026-12-29",
+      "size": 12248234
     }
   ],
   "gone": [

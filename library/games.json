@@ -32941,6 +32941,196 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering: Barlow, under the SIL Open Font License.",
    "readme": "A 3D woodshop with 538 real plans: watch every cut and joint, try it by hand, then build it at home. Furniture, decks, Christmas, craft tools and 32 string instruments"
+  },
+  {
+   "id": "merry-manor",
+   "title": "Merry Manor",
+   "path": "../../JORJ1989F35/games/merry-manor/index.html",
+   "manual": "manuals/books/merry-manor.txt",
+   "exit": "own",
+   "tagline": "A haunted house, but for Christmas lights. Enter if you dare… to be jolly.",
+   "kind": "game",
+   "categories": [
+    "Christmas",
+    "Walking and exploring"
+   ],
+   "tags": [
+    "Christmas",
+    "3D",
+    "First-Person",
+    "Exploration",
+    "Relaxing"
+   ],
+   "keywords": [
+    "christmas",
+    "xmas",
+    "holiday",
+    "lights",
+    "christmas lights",
+    "light show",
+    "inflatables",
+    "blow-ups",
+    "santa",
+    "snowman",
+    "reindeer",
+    "penguin",
+    "elf",
+    "nutcracker",
+    "gingerbread",
+    "candy cane",
+    "haunted house",
+    "walk-through",
+    "walking sim",
+    "tour",
+    "sleigh ride",
+    "ride",
+    "train",
+    "carousel",
+    "carnival",
+    "beach",
+    "space",
+    "theatre",
+    "lanterns",
+    "lake",
+    "snow",
+    "aurora",
+    "carols",
+    "music box",
+    "realistic",
+    "3d",
+    "4k",
+    "relaxing",
+    "family",
+    "kids",
+    "winter",
+    "night"
+   ],
+   "genres": [
+    "Exploration",
+    "Christmas",
+    "Cozy"
+   ],
+   "version": "2.0",
+   "added": "2026-12-29",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F35/games/merry-manor/art/cover.jpg",
+   "spine": {
+    "bg": "#8f1220",
+    "ink": "#ffe9b8",
+    "font": "../../JORJ1989F35/games/merry-manor/fonts/mountains-of-christmas-latin-700-normal.woff2",
+    "size": 1.25
+   },
+   "hero": "../../JORJ1989F35/games/merry-manor/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot1.jpg",
+     "The front yard, where it starts"
+    ],
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot2.jpg",
+     "Tunnel of Lights, looking into the ballroom"
+    ],
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot3.jpg",
+     "The Frozen Grotto"
+    ],
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot4.jpg",
+     "Santa's Workshop"
+    ],
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot5.jpg",
+     "Mega Tree Plaza"
+    ],
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot6.jpg",
+     "The Reindeer Stables, with flight practice under way"
+    ],
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot7.jpg",
+     "Midnight Express Station"
+    ],
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot8.jpg",
+     "Christmas at the Beach"
+    ],
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot9.jpg",
+     "Cosmic Christmas"
+    ],
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot10.jpg",
+     "The Nutcracker Theatre"
+    ],
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot11.jpg",
+     "The Winter Carnival"
+    ],
+    [
+     "../../JORJ1989F35/games/merry-manor/art/shot12.jpg",
+     "Lantern Lake, the last stop"
+    ]
+   ],
+   "about": [
+    "Merry Manor is a haunted house with the fright taken out and the lights left in. Every room is dark when you reach it. Step in and the bulbs come on in their own order. In the ballroom the fans start too, and the inflatables get up off the floor.",
+    "Take the sleigh tour and it carries you from the candy cane arches in the front yard, through the house, and out the back gate to ten more places: reindeer stables, a post office full of flying letters, a toy soldier parade, a steam train, a beach, outer space, a puppet theatre, the rooftops, a carnival and a lake of sky lanterns. Get off whenever you like and walk it yourself.",
+    "The picture goes up to 4K, with moonlight shadows, falling snow, an aurora, painted wood, brick, stone and ice, and ornaments that reflect the room they are in. A music box plays an old tune in every scene."
+   ],
+   "features": [
+    "Eighteen scenes, each with its own lights, characters and moving display",
+    "About 77,000 bulbs that twinkle, chase and come on as you walk in",
+    "A sleigh tour of about five and a half minutes, and free walking whenever you want it",
+    "Inflatable Santas, snowmen, penguins, bears and reindeer, and a ballroom where they blow up as you walk in",
+    "A steam train, a carousel, marching soldiers, a rocket sleigh and rising sky lanterns",
+    "A music box with an old carol or tune for every scene",
+    "Moonlight shadows and live reflections, which you can switch off",
+    "Calm lights for anyone who would rather they did not flash",
+    "Keyboard and mouse, controller or touch",
+    "Draws at up to 4K and plays with no connection"
+   ],
+   "controls": [
+    [
+     "Walk",
+     "Left stick",
+     "W A S D or arrows"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Hurry",
+     "RT or RB",
+     "Shift"
+    ],
+    [
+     "Tour on or off",
+     "Y",
+     "T"
+    ],
+    [
+     "Map",
+     "—",
+     "M"
+    ],
+    [
+     "Full screen",
+     "—",
+     "F"
+    ],
+    [
+     "Menu",
+     "Start",
+     "Esc or P"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr 2026. The scenes, characters, lights, textures, sounds and music box are all made in code, and the tunes are old enough to be in the public domain. 3D graphics by three.js (MIT). Lettering: Mountains of Christmas (Apache License 2.0).",
+   "readme": "Ride or walk through eighteen scenes of Christmas lights, inflatables and moving displays, from the front yard to a lake of lanterns"
   }
  ]
 }
