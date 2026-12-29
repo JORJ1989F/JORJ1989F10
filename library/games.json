@@ -5375,7 +5375,7 @@
     "Arcade shooter",
     "Vehicle combat"
    ],
-   "version": "1.2",
+   "version": "1.3",
    "added": "2026-12-23",
    "input": [
     "Keyboard and mouse",
@@ -5436,7 +5436,7 @@
     "Something is coming down out of a burning sky, and you have four machines to meet it with: a flak gun you sit behind, a helicopter gunship, an armoured car and a jet. Fight a thirty-phase campaign across dry hills, polar night and a storm coast.",
     "Then defend real places. There are 100 missions in West Virginia, 20 in Hawaii and 20 in Greenland, built from the real map with its roads, rivers, bridges, shorelines and buildings. Your own shells can knock down the town you came to save, so watch where you point them.",
     "The other side has 22 kinds of craft. They swarm in together, scatter when you hit them hard, then regroup and come back for you and your base. They also mend each other, jam your radar and land troops. Or play as them for twelve missions. And now and then something passes far off that belongs to nobody: fifteen distant sightings, most of them shaped after descriptions in the UAP files released in 2026.",
-    "New in 1.2: it starts in a window a third of the screen, set to 4K with the effects off, so it is up quickly and sharp. Options has a new Picture sheet for the window, the detail and the effects. The menu answers while the picture is still warming up, saves are checked before they are used, and the menus and instruments have had a facelift."
+    "New in 1.3: it starts in a window two fifths of the screen, set to 4K with the effects off, so it is up quickly and sharp. Options has a new Picture sheet for the window, the detail and the effects, and Quick window keeps a bigger window as fast as a small one. The menu answers while the picture is still warming up, saves are checked before they are used, and the menus and instruments have had a facelift."
    ],
    "features": [
     "182 missions",
