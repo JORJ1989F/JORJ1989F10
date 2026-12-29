@@ -70,3 +70,11 @@ Every game in JORJ1989F01 to JORJ1989F09, and JORJ1989F11 to JORJ1989F13, was pa
 A game whose line in `library/games.json` has `"remadeAs": "the-new-id"` is put away in every view, because its remastered version is there. "Show originals" brings them back.
 
 Produced by Jack Orville Rose Jr
+
+## The play box, 4K and the F10 menu
+
+Every game page here loads `games/shared/screen.js` first. It starts the game in a box half as wide and half as high as the screen, sets the picture to 4K detail (full screen is 3840 x 2160, the box is its share of that), and lowers the detail by itself if a game runs slow. Phones and tablets fill the screen and keep the game's own detail.
+
+Press F10, or the button under the box, for the shaders and filters: 2x to 12x upscaling, SuperEagle, 2xSaI, xBR, CRT screens and more (`games/shared/shaders.js`). They are off until you turn them on.
+
+Adding a game: put `<script src="../shared/screen.js" data-game="folder-name"></script>` straight after `<head>`.
