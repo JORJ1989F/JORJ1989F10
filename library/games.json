@@ -12261,7 +12261,8 @@
   {
    "id": "lodgepole-beta",
    "title": "Green Hill Beta",
-   "path": "../../JORJ1989F23/games/lodgepole-beta/index.html",
+   "path": "../../JORJ1989F33/games/lodgepole-beta/index.html",
+   "before": "JORJ1989F23",
    "manual": "manuals/books/lodgepole-beta.txt",
    "exit": "own",
    "tagline": "One winter, one dog, ten feet by ten. Now with a rebuilt valley to do it in.",
@@ -12353,37 +12354,37 @@
     "Controller",
     "Touch"
    ],
-   "cover": "../../JORJ1989F23/games/lodgepole-beta/art/cover.jpg",
+   "cover": "../../JORJ1989F33/games/lodgepole-beta/art/cover.jpg",
    "spine": {
     "bg": "#2d4633",
     "ink": "#f2f1e8",
-    "font": "../../JORJ1989F23/games/lodgepole-beta/fonts/barlow-condensed-latin-700-normal.woff2",
+    "font": "../../JORJ1989F33/games/lodgepole-beta/fonts/barlow-condensed-latin-700-normal.woff2",
     "size": 1.2
    },
-   "hero": "../../JORJ1989F23/games/lodgepole-beta/art/hero.jpg",
+   "hero": "../../JORJ1989F33/games/lodgepole-beta/art/hero.jpg",
    "shots": [
     [
-     "../../JORJ1989F23/games/lodgepole-beta/art/shot1.jpg",
+     "../../JORJ1989F33/games/lodgepole-beta/art/shot1.jpg",
      "Home, and the mare who came with the first winter"
     ],
     [
-     "../../JORJ1989F23/games/lodgepole-beta/art/shot2.jpg",
+     "../../JORJ1989F33/games/lodgepole-beta/art/shot2.jpg",
      "The falls on Cold Creek"
     ],
     [
-     "../../JORJ1989F23/games/lodgepole-beta/art/shot3.jpg",
+     "../../JORJ1989F33/games/lodgepole-beta/art/shot3.jpg",
      "Roots, ferns and a floor of needles"
     ],
     [
-     "../../JORJ1989F23/games/lodgepole-beta/art/shot4.jpg",
+     "../../JORJ1989F33/games/lodgepole-beta/art/shot4.jpg",
      "Thunder Falls, over the hill"
     ],
     [
-     "../../JORJ1989F23/games/lodgepole-beta/art/shot5.jpg",
+     "../../JORJ1989F33/games/lodgepole-beta/art/shot5.jpg",
      "The fire lookout, late in the day"
     ],
     [
-     "../../JORJ1989F23/games/lodgepole-beta/art/shot6.jpg",
+     "../../JORJ1989F33/games/lodgepole-beta/art/shot6.jpg",
      "The first clear morning after the snow"
     ]
    ],
