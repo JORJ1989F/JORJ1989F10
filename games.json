@@ -345,6 +345,15 @@
       "size": 34249508
     },
     {
+      "id": "drop-day",
+      "name": "DROPDAY",
+      "title": "Drop Day",
+      "path": "../JORJ1989F10/games/drop-day/index.html",
+      "readme": "A realistic demolition simulator: 124 sites, 16 tools and a guide that shows where every charge goes",
+      "added": "2026-12-29",
+      "size": 15600000
+    },
+    {
       "id": "duskbell",
       "title": "Duskbell",
       "path": "../JORJ1989F02/games/duskbell/index.html",

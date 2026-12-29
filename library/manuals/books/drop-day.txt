@@ -1,0 +1,71 @@
+logo DROP / DAY
+code dropd
+band #d8d2c4
+frame #7a7468
+deep #b92610
+icon bomb
+save Stars, money, challenges and settings are kept in this browser.
+warn Contains bright flashes and shaking. Camera shake can be turned off in Settings.
+= story Nine O'Clock, Sunday Morning
+Nobody phones Drop Day about a building they still like.
+They phone about the tower that leans, the mill with a tree in it and the motel where the ice machine has outlived the guests. Somebody sat in those rooms once. Somebody painted the sign.
+Then the street goes quiet, the horn sounds three times, and a hundred years come down in eleven seconds. If you did it right, the bakery next door does not even lose a window.
+= quest Bring It Down
+fig 1
+There are 124 sites, from a corner bakery to a skyscraper. Put charges where the weight is, set the order they go off, and press FIRE.
+Each job gives up to three stars: one for bringing it down, one for keeping the rubble in the line and the neighbours whole, and one for doing it at or under the par cost.
+$ You do not have to work out where the charges go. Glowing rings show you.
+# Your First Job
+- Press **Start here**.
+- **Go to site.** The panel on the left says what to do, one step at a time.
+- Click each glowing ring, or press **Place these for me**.
+- When the panel says Ready, press the red **FIRE** button.
+$ **Show me** on the job card plays the whole recommended plan. Watch it once, then take your turn.
+If you press FIRE with most of the rings still empty, the game asks whether you are sure.
+# Viewing the Screen
+screen 3
+1 10,7 The job: How much has to come down, and who has to be left alone.
+2 10,24 The guide: The step you are on. Press {G} to put it away.
+3 80,3 Money: What you have spent of the budget.
+4 46,94 Tools: Pick one, then click the building.
+5 95,92 FIRE: It pulses when everything is in place.
+6 97,50 Floors shown: Slide it down to look inside.
+# Using the Controller
+controls
+& Do what the guide says next: Places a step's charges for you, and fires when everything is ready.
+& Load view: Green parts are relaxed. Red parts are close to their limit, and those are the ones worth a charge.
+# The Tools
+| Tool | Good for |
+| Drilled charge | Concrete and brick |
+| Cutting charge | Steel posts and beams |
+| Line charge | Long walls |
+| Block charge | Anything, loudly |
+| Wrecking ball | Swinging. Hold Q or E until it lands |
+| Bulldozer | Leaning on a wall until it gives |
+| Breaker | Taking a wall apart by hand |
+## Timing
+**Delay** sets when a charge goes off, and **Ripple** fires a row one after another. A building falls toward the side that goes first.
+# Free Demolition
+Every tool is free here, and nine more join them: steel shot, a giant weight, a barrage, a laser from the sky, lightning, a tornado, a meteor, an earthquake and a black hole.
+! None of these are allowed on contracts. The insurance company was very clear.
+# Watch All
+**Watch all** plays every site in order, all 124 of them, with a narrator, and you do nothing. {SPACE} pauses, the arrow keys skip, and it carries on where you left it.
+$ **Make the film** on the title screen saves the whole run, narrated, as one MP4. It takes about as long as watching it.
+# Challenges
+One for each building, with a limit: five shots for the chimney, one cut for the radio mast, a bulldozer and three minutes for the motel.
+# The Jobs
+| Building | The trouble with it |
+| Haskell's Filling Station | A small one to learn on |
+| Orchard Street Walk-up | Neighbours on both sides |
+| Gull Point Light | It has to lie down, not fall over |
+| The Big Wheel | It may roll |
+| Hollow Creek Dam | There is a lake behind it |
+| The Rialto | Two theatres next door are still open |
+| Skyline One | 91 metres |
+and a hundred and seventeen more.
+## Hints from the foreman
+- Break the middle first and the outside a moment later. Everything folds in.
+- Tall and thin things fall like trees. Open one side at the bottom.
+- If the pile is too high, charge a floor further up as well.
+- After the blast, **Keep working** marks whatever is still holding on.
+- **Watch replay** has six cameras. It saves a 4K still, or the whole blast as an MP4 with sound.

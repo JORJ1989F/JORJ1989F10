@@ -4965,6 +4965,198 @@
    "cover": "../../JORJ1989F05/games/doing-time-4k/art/cover.jpg"
   },
   {
+   "id": "drop-day",
+   "title": "Drop Day",
+   "exit": "own",
+   "path": "../../JORJ1989F10/games/drop-day/index.html",
+   "manual": "manuals/books/drop-day.txt",
+   "tagline": "124 sites, 16 tools and one button. Set the charges, press FIRE, and try not to hit the bakery.",
+   "kind": "game",
+   "categories": [
+    "Work simulators",
+    "Action and strategy"
+   ],
+   "tags": [
+    "Simulator",
+    "3D",
+    "Realistic",
+    "Puzzle",
+    "Work Sim"
+   ],
+   "keywords": [
+    "demolition",
+    "demolition simulator",
+    "destruction",
+    "implosion",
+    "explosives",
+    "wrecking ball",
+    "bulldozer",
+    "crane",
+    "buildings",
+    "physics",
+    "sandbox",
+    "tornado",
+    "black hole",
+    "challenges",
+    "replay",
+    "watch all",
+    "mp4",
+    "video",
+    "4k"
+   ],
+   "genres": [
+    "Simulation",
+    "Puzzle"
+   ],
+   "version": "2.0",
+   "added": "2026-12-29",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F10/games/drop-day/art/cover.jpg",
+   "spine": {
+    "bg": "#e8391d",
+    "ink": "#ffffff",
+    "font": "../../JORJ1989F10/games/drop-day/lib/barlow-condensed-latin-800-normal.woff2",
+    "size": 1.2
+   },
+   "hero": "../../JORJ1989F10/games/drop-day/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F10/games/drop-day/art/shot1.jpg",
+     "Skyline One, 91 metres, on its way down"
+    ],
+    [
+     "../../JORJ1989F10/games/drop-day/art/shot2.jpg",
+     "The Tannery stack goes over like a tree"
+    ],
+    [
+     "../../JORJ1989F10/games/drop-day/art/shot3.jpg",
+     "The Starlite Hotel on its last night"
+    ],
+    [
+     "../../JORJ1989F10/games/drop-day/art/shot4.jpg",
+     "The guide marks every charge"
+    ],
+    [
+     "../../JORJ1989F10/games/drop-day/art/shot5.jpg",
+     "The Rialto and its sign"
+    ],
+    [
+     "../../JORJ1989F10/games/drop-day/art/shot6.jpg",
+     "A tornado in free demolition"
+    ],
+    [
+     "../../JORJ1989F10/games/drop-day/art/shot7.jpg",
+     "The courthouse clock stops for good"
+    ],
+    [
+     "../../JORJ1989F10/games/drop-day/art/shot8.jpg",
+     "Hollow Creek Dam lets the river through"
+    ],
+    [
+     "../../JORJ1989F10/games/drop-day/art/shot9.jpg",
+     "The Big Wheel leaves its legs"
+    ]
+   ],
+   "about": [
+    "A hundred and twenty-four things have to come down: a filling station, a castle, a wind turbine, a wooden roller coaster, a giant pineapple, a dam and a 91-metre skyscraper among them. Put charges where the weight is, set the order they fire, and press the button.",
+    "Nothing is a canned animation. Every column and wall carries a real share of the load, so the weight moves to its neighbours when you take one away, until they fail too.",
+    "A guide marks every charge with a glowing ring and walks you through each site. Show me plays the whole recommended plan.",
+    "Free demolition opens every tool, from the wrecking ball and the bulldozer to a tornado, a sky laser and a black hole. Challenges set one tight limit for each building.",
+    "Watch all plays every site in order while you sit back, and any replay or run of sites saves as an MP4 with sound.",
+    "It opens in a window two fifths of the screen, which keeps the graphics card cool. It saves in this browser by itself."
+   ],
+   "features": [
+    "124 sites",
+    "16 tools",
+    "Guide with glowing targets",
+    "124 challenges",
+    "Free demolition",
+    "Full controller support",
+    "Watch all mode with a narrator",
+    "Replays with six cameras",
+    "Save as MP4 video, up to 4K",
+    "4K stills"
+   ],
+   "controls": [
+    [
+     "Look around",
+     "Right stick",
+     "Drag"
+    ],
+    [
+     "Move the view",
+     "Left stick",
+     "W A S D, or right-drag"
+    ],
+    [
+     "Zoom",
+     "LT / RT",
+     "Mouse wheel"
+    ],
+    [
+     "Place a charge or use a tool",
+     "A",
+     "Click"
+    ],
+    [
+     "Next glowing ring",
+     "D-pad left and right",
+     ""
+    ],
+    [
+     "Do what the guide says next",
+     "Y",
+     ""
+    ],
+    [
+     "Undo",
+     "B",
+     "Z"
+    ],
+    [
+     "Change tool",
+     "LB / RB",
+     "1 to 0"
+    ],
+    [
+     "Load view",
+     "X",
+     "X"
+    ],
+    [
+     "Floors shown",
+     "D-pad up and down",
+     "The slider"
+    ],
+    [
+     "Fire",
+     "View button",
+     "Enter"
+    ],
+    [
+     "Pause",
+     "Menu button",
+     "Esc"
+    ],
+    [
+     "Walk the site",
+     "Left stick click",
+     "F"
+    ],
+    [
+     "Guide on or off",
+     "Right stick click",
+     "G"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT), physics by Rapier (Apache 2.0), video files by mp4-muxer (MIT), narrator made with Kokoro (Apache 2.0). Lettering under the SIL Open Font License.",
+   "readme": "A realistic demolition simulator with 124 sites and 16 tools"
+  },
+  {
    "id": "duskbell",
    "title": "Duskbell",
    "path": "../../JORJ1989F02/games/duskbell/index.html",
