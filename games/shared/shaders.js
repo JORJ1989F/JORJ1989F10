@@ -1,4 +1,5 @@
-/* The shaders behind ScreenKit (screen.js): upscalers, screens and colours that lie over whatever canvas a game draws on.
+/* The picture side of ScreenKit (screen.js): upscalers, screens, colors, art styles and lens effects that lie over whatever canvas a game draws on.
+   The menu that works them is options.js.
    Produced by Jack Orville Rose Jr.
 
    How it works: the game draws a small picture, the shader reads that canvas, rebuilds it at full size and shows it in the same place.
@@ -31,10 +32,8 @@
     ['none', 'As made'], ['vivid', 'Vivid'], ['warm', 'Warm'], ['cool', 'Cool'], ['grey', 'Black and white'], ['sepia', 'Sepia'], ['pea', 'Pea green, 4 shades'], ['pocket', 'Pocket gray, 4 shades'], ['amber', 'Amber monitor'], ['phos', 'Green monitor'], ['visor', 'Red visor'],
     ['cga', '4 colors'], ['ega', '16 colors, PC'], ['c64', '16 colors, home computer'], ['nes', '54 colors, console'], ['bit8', '256 colors'], ['psx', '15-bit dither']
   ];
-  const PICKS = [
-    ['Off', { up: 0, how: 'none', scr: 'none', col: 'none', k: 100, sharp: 0, glow: 0, bend: 0, aa: false }],
-    ['SuperEagle 4x', { up: 4, how: 'supereagle' }], ['2xSaI 4x', { up: 4, how: 'sai' }], ['xBR 4x', { up: 4, how: 'xbr' }], ['Faster 3D (FSR 2x)', { up: 2, how: 'fsr', sharp: 40 }], ['Big pixels', { up: 6, how: 'nearest' }],
-    ['Arcade cabinet', { up: 4, how: 'sharpbi', scr: 'arcade', glow: 25 }], ['Living-room TV', { up: 4, how: 'none', scr: 'curved', glow: 30, bend: 45 }], ['Old video tape', { up: 4, how: 'none', scr: 'vhs' }], ['Handheld, 1989', { up: 6, how: 'nearest', scr: 'dots', col: 'pea' }], ['Handheld, 2001', { up: 6, how: 'xbr', scr: 'hand' }], ['1996 console', { up: 4, how: 'none', scr: 'svideo', col: 'psx' }]
+  const STYLE = [
+    ['none', 'As made'], ['oil', 'Oil paint'], ['sketch', 'Pencil sketch'], ['ink', 'Ink drawing'], ['hatch', 'Crosshatch'], ['water', 'Watercolor'], ['neon', 'Neon edges'], ['emboss', 'Stamped metal'], ['blue', 'Blueprint'], ['news', 'Newspaper'], ['stitch', 'Cross-stitch'], ['brick', 'Toy bricks'], ['glass', 'Stained glass'], ['ascii', 'Text screen'], ['thermal', 'Heat camera'], ['nightcam', 'Night camera'], ['xray', 'X-ray'], ['holo', 'Hologram'], ['duo', 'Two-tone poster'], ['chalk', 'Chalkboard']
   ];
 
   /* ================= GLSL ================= */
@@ -43,7 +42,7 @@ out vec2 v;void main(){vec2 p=vec2(gl_VertexID&1,gl_VertexID>>1)*2.;v=p;gl_Posit
   // T the picture, S its size, O the size being drawn. N(x,y) is the dot x to the right and y down.
   const HEAD = `#version 300 es
 precision highp float;precision highp int;precision highp sampler2D;
-uniform sampler2D T;uniform vec2 S,O,L;uniform float tm,K,M,sharp,glow,bend;in vec2 v;out vec4 o;
+uniform sampler2D T;uniform vec2 S,O,L;uniform float tm,K,M;in vec2 v;out vec4 o;
 ivec2 C;vec4 P(ivec2 p){return texelFetch(T,clamp(p,ivec2(0),ivec2(S)-1),0);}
 #define N(x,y) P(C+ivec2(x,-(y)))
 float Y(vec4 c){return dot(c.rgb,vec3(.299,.587,.114));}
@@ -131,21 +130,21 @@ vec2 q=vec2((a+b)-(c+d),(a+c)-(b+d));q.x=-q.x;q.y=-q.y;float k=max((a+b+c+d)*.03
   /* ---------- the last pass: sharpen, bend, screen, glow, colour ---------- */
   const TOOLS = `
 #define PI 3.14159265
-vec4 tx(vec2 u){vec4 c=texture(T,u);return any(lessThan(u,vec2(0)))||any(greaterThan(u,vec2(1)))?vec4(0,0,0,c.a):c;}
+
 vec3 li(vec3 c){return c*c;}vec3 ga(vec3 c){return sqrt(max(c,0.));}
 float hs(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
 vec3 yiq(vec3 c){return vec3(dot(c,vec3(.299,.587,.114)),dot(c,vec3(.596,-.274,-.322)),dot(c,vec3(.211,-.523,.312)));}
 vec3 rgb(vec3 c){return vec3(c.x+.956*c.y+.621*c.z,c.x-.272*c.y-.647*c.z,c.x-1.106*c.y+1.703*c.z);}
-vec3 mask(int t,float a){vec2 g=floor(gl_FragCoord.xy/M);if(t==0)return vec3(1);float x;
+vec3 mask(int t,float a){a*=MK;vec2 g=floor(gl_FragCoord.xy/M);if(t==0)return vec3(1);float x;
  if(t==1)x=mod(g.x,3.);else if(t==2){x=mod(g.x,3.);if(mod(g.y+(mod(floor(g.x/3.),2.)<1.?0.:2.),4.)<1.)return vec3(1.-a*.8);}else x=mod(g.x+mod(g.y,2.)*1.5,3.);
  vec3 m=x<1.?vec3(1,0,0):x<2.?vec3(0,1,0):vec3(0,0,1);return mix(vec3(1),m*1.9+.12,a);}
 vec4 crt(vec2 u,float hd,float bm,int mt,float ma,float bo){vec2 p=u*L;float y=p.y-.5,y0=floor(y),x0=floor(p.x-.5);vec3 s=vec3(0);float al=0.;
- for(int i=-1;i<3;i++){float dy=y-y0-float(i);vec3 c=vec3(0);float n=0.;for(int j=-1;j<3;j++){float dx=p.x-.5-x0-float(j),w=exp2(-hd*dx*dx);vec4 t=tx(vec2(x0+float(j)+.5,y0+float(i)+.5)/L);c+=li(t.rgb)*w;al=max(al,t.a);n+=w;}c/=n;s+=c*exp2(-mix(vec3(bm),vec3(bm*.32),sqrt(clamp(c,0.,1.)))*dy*dy);}
- return vec4(ga(s*mask(mt,ma)*bo),al);}
+ for(int i=-1;i<3;i++){float dy=y-y0-float(i);vec3 c=vec3(0);float n=0.;for(int j=-1;j<3;j++){float dx=p.x-.5-x0-float(j),w=exp2(-hd*dx*dx);vec4 t=tx(vec2(x0+float(j)+.5,y0+float(i)+.5)/L);c+=li(t.rgb)*w;al=max(al,t.a);n+=w;}c/=n;s+=c*exp2(-mix(vec3(bm*SL),vec3(bm*SL*.32),sqrt(clamp(c,0.,1.)))*dy*dy);}
+ return vec4(ga(s*mask(mt,ma)*bo*mix(1.,sqrt(SL),.9)),al);}
 `;
   const S_ = {
     none: `return tx(u);`,
-    scan: `vec4 c=tx(u);float w=.5-.5*cos(u.y*L.y*2.*PI);c.rgb*=mix(.5+.3*Y(c),1.3-.18*Y(c),w);return c;`,
+    scan: `vec4 c=tx(u);float w=.5-.5*cos(u.y*L.y*2.*PI);c.rgb*=mix(1.,mix(.5+.3*Y(c),1.3-.18*Y(c),w),min(SL,1.6));return c;`,
     arcade: `return crt(u,2.6,5.5,3,.3,1.04);`, grille: `return crt(u,3.4,4.6,1,.42,1.);`, pro: `return crt(u,4.6,8.5,1,.2,1.25);`, curved: `return crt(u,2.2,4.2,3,.32,.92);`, lottes: `return crt(u,1.5,5.,2,.3,1.03);`, slot: `return crt(u,2.,3.2,2,.45,.91);`,
     rf: `float al=tx(u).a,ln=floor(u.y*L.y),sy=(ln+.5)/L.y,fy=mix(sy,u.y,.65);vec3 a=vec3(0);float nY=0.,nC=0.;float x=u.x*L.x*2.;for(int i=-9;i<10;i++){float d=float(i)*.5,q=x+d;vec3 c=yiq(tx(vec2(q/(L.x*2.),fy)).rgb);float ph=PI*(q*.55+mod(ln,2.)+STILL*.5),sg=c.x+c.y*cos(ph)+c.z*sin(ph);float wy=exp(-d*d*.9),wc=exp(-d*d*.09);a.x+=sg*wy;nY+=wy;a.y+=sg*2.*cos(ph)*wc;a.z+=sg*2.*sin(ph)*wc;nC+=wc;}a.x/=nY;a.yz/=nC;vec3 r=rgb(vec3(a.x,a.yz*.92));r*=.93+.07*cos((u.y*L.y-.5)*2.*PI);return vec4(r,al);`,
     svideo: `vec4 e=tx(u);vec3 a=vec3(0);float n=0.;for(int i=-5;i<6;i++){float d=float(i)*.6,w=exp(-d*d*.16);a+=yiq(tx(u+vec2(d/L.x,0)).rgb)*w;n+=w;}a/=n;float y=(yiq(e.rgb).x*2.+yiq(tx(u+vec2(.35/L.x,0)).rgb).x+yiq(tx(u-vec2(.35/L.x,0)).rgb).x)*.25;vec3 r=rgb(vec3(y,a.yz*1.05));r*=.9+.14*(.5-.5*cos(u.y*L.y*2.*PI));return vec4(r,e.a);`,
@@ -166,21 +165,93 @@ vec4 crt(vec2 u,float hd,float bm,int mt,float ma,float bo){vec2 p=u*L;float y=p
     cga: pal(['000000', '55ffff', 'ff55ff', 'ffffff']), ega: pal('000000 0000aa 00aa00 00aaaa aa0000 aa00aa aa5500 aaaaaa 555555 5555ff 55ff55 55ffff ff5555 ff55ff ffff55 ffffff'.split(' ')), c64: pal('000000 ffffff 813338 75cec8 8e3c97 56ac4d 2e2c9b edf171 8e5029 553800 c46c71 4a4a4a 7b7b7b a9ff9f 706deb b2b2b2'.split(' ')), nes: pal(NES),
     bit8: `return floor(clamp(c,0.,1.)*vec3(7,7,3)+dt)/vec3(7,7,3);`, psx: `return floor(clamp(c,0.,1.)*31.+dt)/31.;`
   };
-  const last = (scr, col, still) => HEAD + '#define STILL ' + (still ? '0.' : '1.') + '\n' + TOOLS + `
+  /* the art styles: u is the place, c what is there */
+  const STY = {
+    oil: `vec3 m[4],q[4];for(int k=0;k<4;k++){m[k]=vec3(0);q[k]=vec3(0);}vec2 r=vec2(1.6)*M/O;for(int j=0;j<=4;j++)for(int i=0;i<=4;i++){vec2 d=vec2(i,j);vec3 a=tx(u+vec2(-d.x,-d.y)*r).rgb,b=tx(u+vec2(d.x,-d.y)*r).rgb,e=tx(u+d*r).rgb,f=tx(u+vec2(-d.x,d.y)*r).rgb;m[0]+=a;q[0]+=a*a;m[1]+=b;q[1]+=b*b;m[2]+=e;q[2]+=e*e;m[3]+=f;q[3]+=f*f;}float lo=1e9;vec3 z=c;for(int k=0;k<4;k++){m[k]/=25.;vec3 w=abs(q[k]/25.-m[k]*m[k]);float t=w.r+w.g+w.b;if(t<lo){lo=t;z=m[k];}}return z;`,
+    sketch: `float e=ed(u,1.4);float g=hs(floor(gl_FragCoord.xy/M));float y=lm(c);return vec3(clamp(1.05-e*2.6-(1.-y)*.28*(.6+.8*g),0.,1.))*vec3(1.,.985,.95);`,
+    ink: `float e=ed(u,1.2),y=lm(c);return vec3(clamp(1.-smoothstep(.12,.42,e),0.,1.)*(y<.22?.08:1.))*vec3(.98,.96,.9);`,
+    hatch: `vec2 g=gl_FragCoord.xy/M;float y=lm(c),w=1.;if(y<.8&&mod(g.x+g.y,7.)<1.)w=.15;if(y<.58&&mod(g.x-g.y,7.)<1.)w=.15;if(y<.38&&mod(g.x+g.y-3.5,7.)<1.)w=.15;if(y<.2&&mod(g.x-g.y-3.5,7.)<1.)w=.15;return vec3(w)*vec3(1.,.98,.93);`,
+    water: `vec2 r=vec2(3.)*M/O;vec2 w=vec2(hs(floor(u*O/M/5.)),hs(floor(u*O/M/5.)+7.))-.5;vec3 a=vec3(0);for(int i=0;i<8;i++){float t=float(i)*.785;a+=tx(u+(vec2(cos(t),sin(t))*1.3+w)*r).rgb;}a/=8.;a=floor(a*9.+.5)/9.;float e=ed(u,2.);return mix(a,vec3(1),.16)*(1.-e*.5)*(.95+.05*hs(floor(gl_FragCoord.xy/M/2.)));`,
+    neon: `vec3 a=tx(u+vec2(M/O.x,0)*1.5).rgb-tx(u-vec2(M/O.x,0)*1.5).rgb,b=tx(u+vec2(0,M/O.y)*1.5).rgb-tx(u-vec2(0,M/O.y)*1.5).rgb;return clamp(sqrt(a*a+b*b)*2.6,0.,1.)*(.7+.6*c)+c*.08;`,
+    emboss: `vec2 r=M/O*1.3;float a=lm(tx(u-r).rgb)-lm(tx(u+r).rgb);return clamp(vec3(.5+a*1.9)*mix(vec3(.72,.74,.78),c+.35,.25)*1.4,0.,1.);`,
+    blue: `float e=ed(u,1.3);vec2 g=mod(gl_FragCoord.xy/M,24.);float l=g.x<1.||g.y<1.?.09:0.;return vec3(.05,.2,.46)+vec3(.8,.9,1.)*clamp(e*2.4,0.,1.)+l;`,
+    news: `vec2 g=gl_FragCoord.xy/M;float a=.62;vec2 p=mat2(cos(a),-sin(a),sin(a),cos(a))*g/4.5;vec2 f=fract(p)-.5;float d=smoothstep(.09,-.09,length(f)-.68*sqrt(1.-lm(c)));return mix(vec3(.93,.9,.82),vec3(.1),d);`,
+    stitch: `vec2 n=vec2(8.)*M,g=floor(gl_FragCoord.xy/n),f=fract(gl_FragCoord.xy/n);vec3 a=tx((g+.5)*n/O).rgb;float x=min(abs(f.x-f.y),abs(f.x+f.y-1.));return mix(vec3(.87,.84,.78)*.9,a*(1.12-x*1.1),smoothstep(.3,.2,x));`,
+    brick: `vec2 n=vec2(14.)*M,g=floor(gl_FragCoord.xy/n),f=fract(gl_FragCoord.xy/n)-.5;vec3 a=tx((g+.5)*n/O).rgb;float d=length(f),b=smoothstep(.31,.28,d);float h=dot(normalize(f+1e-4),vec2(-.6,.8))*smoothstep(.2,.3,d)*b;float e=max(abs(f.x),abs(f.y));return a*(.86+.12*b+.42*h)*smoothstep(.5,.455,e)+.02;`,
+    glass: `vec2 n=vec2(26.)*M,p=gl_FragCoord.xy/n,g=floor(p);float a=9.,b=9.;vec2 w=vec2(0);for(int j=-1;j<2;j++)for(int i=-1;i<2;i++){vec2 q=g+vec2(i,j),z=q+vec2(hs(q),hs(q+31.));float d=length(z-p);if(d<a){b=a;a=d;w=z;}else if(d<b)b=d;}return tx(w*n/O).rgb*1.25*smoothstep(.02,.09,b-a);`,
+    ascii: `vec2 n=vec2(6.,10.)*M,g=floor(gl_FragCoord.xy/n),f=floor(fract(gl_FragCoord.xy/n)*vec2(6.,10.));vec3 a=tx((g+.5)*n/O).rgb;float y=lm(a);float s=0.;if(f.x<5.&&f.y>1.&&f.y<9.){float h=hs(vec2(f.x,f.y)+floor(y*9.)*13.);s=step(h,y*1.05);if(y>.16&&f.x==2.)s=max(s,.7);if(y<.05)s=0.;}return a/max(max(a.r,max(a.g,a.b)),.2)*s;`,
+    thermal: `float y=clamp(lm(c)*1.12,0.,1.);return clamp(vec3(smoothstep(.25,.65,y)+.35*smoothstep(.02,.22,y)*(1.-smoothstep(.22,.5,y)),smoothstep(.5,.9,y),smoothstep(0.,.25,y)*(1.-smoothstep(.35,.6,y))+smoothstep(.88,1.,y)),0.,1.);`,
+    nightcam: `float y=pow(lm(c),.62);float n=hs(floor(gl_FragCoord.xy/M/1.5)+floor(tm*10.)*STILL);float d=length(v-.5);return vec3(.16,1.,.32)*(y*.95+n*.09)*(1.15-d*1.05);`,
+    xray: `float y=1.-lm(c);return vec3(.75,.9,1.)*pow(y,1.5)*1.08;`,
+    holo: `float y=lm(c);float s=.72+.28*sin(gl_FragCoord.y/M*1.4-tm*4.*STILL);return vec3(.2,.85,1.)*(y*1.15+.04+ed(u,1.4)*.8)*s;`,
+    duo: `float y=smoothstep(.2,.75,lm(c));return mix(vec3(.1,.08,.35),vec3(1.,.78,.3),y);`,
+    chalk: `float e=ed(u,1.5),n=hs(floor(gl_FragCoord.xy/M));return vec3(.13,.2,.17)+vec3(.95,.97,.9)*clamp(e*2.,0.,1.)*(.55+.6*n)+c*.12;`
+  };
+  // every number the last pass can take, with what it is when it does nothing
+  const NUM = { sharp: 0, glow: 0, glowsize: 50, glowcut: 12, bend: 0, round: 0, scan: 100, mask: 100, bleed: 0, flick: 0,
+    bright: 100, contrast: 100, gamma: 100, sat: 100, vib: 0, hue: 0, temp: 0, tint: 0, shadow: 0, light: 0, black: 0, steps: 0, blur: 0, vig: 0, grain: 0, grainsize: 1, fringe: 0, cvdamt: 100, eyes: 0, split: 0,
+    tilt: 0, zoom: 100, panx: 0, pany: 0, crop: 0, wave: 0, swirl: 0, fish: 0, kalei: 0, mosaic: 0, glitch: 0, haze: 0, ghost3d: 0, spot: 0, styleamt: 100, dither: 50, outline: 0 };
+  const PICK = { invert: false, flipx: false, flipy: false, turn: 0, cvd: 'off', style: 'none' };
+  const TWO = ['blend', 'calm'];                                                                // these need the frame before
+  const CVD = { protan: 'mat3(1.,.303,.303,0.,.697,-.176,0.,0.,.873)', deutan: 'mat3(1.,.262,.262,0.,.738,-.21,0.,0.,.948)', tritan: 'mat3(.965,0.,0.,-.332,1.,0.,.367,0.,1.)' };
+  const live = set => { const on = {}; for (const k in NUM) if (set[k] !== undefined && set[k] !== NUM[k]) on[k] = 1; return on; };
+  const last = (set, still) => {
+    const on = live(set), has = k => k in on, scr = set.scr in S_ ? set.scr : 'none', col = set.col in G_ ? set.col : 'none', sty = set.style in STY ? set.style : '';
+    const warp = [], P = k => 'p_' + k;
+    if (has('zoom') || has('crop') || has('panx') || has('pany')) warp.push(`u=(u-.5)/(${has('zoom') ? 'p_zoom' : '1.'}*(1.+${has('crop') ? 'p_crop*2.' : '0.'}))+.5+vec2(${has('panx') ? '-p_panx' : '0.'},${has('pany') ? '-p_pany' : '0.'})*.5;`);
+    if (has('tilt') || set.turn) warp.push(`{float a=${has('tilt') ? 'p_tilt*3.14159' : '0.'}+${(+set.turn || 0) / 180 * Math.PI + .000001};vec2 q=(u-.5)*vec2(O.x/O.y,1.);q=mat2(cos(a),sin(a),-sin(a),cos(a))*q;${/90|270/.test(set.turn) ? 'q*=O.x/O.y;' : ''}u=q/vec2(O.x/O.y,1.)+.5;}`);
+    if (set.flipx) warp.push('u.x=1.-u.x;'); if (set.flipy) warp.push('u.y=1.-u.y;');
+    if (has('kalei')) warp.push('{vec2 q=(u-.5)*vec2(O.x/O.y,1.);float n=floor(p_kalei*100.+.5)+1.,a=atan(q.y,q.x),z=6.28318/n;a=abs(mod(a,z)-z*.5);q=vec2(cos(a),sin(a))*length(q);u=q/vec2(O.x/O.y,1.)+.5;u=abs(mod(u+1.,2.)-1.);}');
+    if (has('fish')) warp.push('{vec2 q=u*2.-1.;float r=dot(q,q);q*=1.+p_fish*.55*(r-1.)*(p_fish>0.?1.:.6);u=q*.5+.5;}');
+    if (has('swirl')) warp.push('{vec2 q=(u-.5)*vec2(O.x/O.y,1.);float r=length(q),a=p_swirl*4.*smoothstep(.75,0.,r);q=mat2(cos(a),-sin(a),sin(a),cos(a))*q;u=q/vec2(O.x/O.y,1.)+.5;}');
+    if (has('wave')) warp.push('u+=vec2(sin(u.y*13.+tm*1.7*STILL),cos(u.x*11.+tm*1.3*STILL))*.018*p_wave;');
+    if (has('haze')) warp.push('u.x+=(sin(u.y*90.+tm*5.*STILL)+sin(u.y*47.-tm*3.*STILL))*.0022*p_haze*smoothstep(1.,.1,u.y);');
+    if (has('glitch')) warp.push('{float t=floor(tm*5.)*STILL,b=floor(u.y*18.);float h=hs(vec2(b,t));if(h>1.-p_glitch*.3)u.x+=(hs(vec2(b+3.,t))-.5)*.09*p_glitch;}');
+    if (has('mosaic')) warp.push('{vec2 n=O/(1.+p_mosaic*60.*M);u=(floor(u*n)+.5)/n;}');
+    const LW = 'vec3(.299,.587,.114)';
+    return HEAD + '#define STILL ' + (still ? '0.' : '1.') + '\n#define SL ' + (has('scan') ? 'p_scan' : '1.') + '\n#define MK ' + (has('mask') ? 'p_mask' : '1.') + '\n' + Object.keys(on).map(k => 'uniform float p_' + k + ';').join('') + TOOLS.replace('\n#define PI', `
+#define PI`).replace('vec3 li(vec3 c)', `vec4 t0(vec2 u){vec4 c=texture(T,u);return any(lessThan(u,vec2(0)))||any(greaterThan(u,vec2(1)))?vec4(0,0,0,c.a):c;}
+vec4 tx(vec2 u){${has('fringe') ? 'vec2 d=(u-.5)*.012*p_fringe;vec4 a=t0(u);a.r=t0(u+d).r;a.b=t0(u-d).b;' : 'vec4 a=t0(u);'}${has('ghost3d') ? 'vec4 g3=t0(u+vec2(.012*p_ghost3d,0.)),h3=t0(u-vec2(.012*p_ghost3d,0.));a.r=dot(g3.rgb,vec3(.299,.587,.114));a.gb=h3.gb;' : ''}${has('blur') ? 'vec2 z=p_blur*9.*M/O;for(int i=0;i<8;i++){float q=float(i)*.785;a+=t0(u+vec2(cos(q),sin(q))*z)+t0(u+vec2(cos(q+.4),sin(q+.4))*z*.5);}a/=17.;' : ''}return a;}
+float lm(vec3 c){return dot(c,${LW});}
+float ed(vec2 u,float z){vec2 r=z*M/O;float a=lm(tx(u+vec2(-r.x,r.y)).rgb),b=lm(tx(u+vec2(0,r.y)).rgb),c=lm(tx(u+r).rgb),d=lm(tx(u-vec2(r.x,0)).rgb),e=lm(tx(u+vec2(r.x,0)).rgb),f=lm(tx(u-r).rgb),g=lm(tx(u-vec2(0,r.y)).rgb),h=lm(tx(u+vec2(r.x,-r.y)).rgb);vec2 q=vec2(c+2.*e+h-a-2.*d-f,a+2.*b+c-f-2.*g-h);return length(q)*.7;}
+vec3 li(vec3 c)`) + `
 vec4 scr(vec2 u){${S_[scr]}}vec3 col(vec3 c,float dt){${G_[col]}}
-void main(){vec2 u=v;float ed=1.;if(bend>0.){vec2 q=u*2.-1.;q*=1.+bend*.1*vec2(q.y*q.y,q.x*q.x*1.25);u=q*.5+.5;vec2 a=abs(q);float r=.03+bend*.05;vec2 d=max(a-(1.-r),0.);ed=smoothstep(r,r-.012,length(d));}
-vec4 a=tx(u);
-if(sharp>0.){vec2 r=vec2(1)/O;vec4 b=tx(u+vec2(0,r.y)),d=tx(u-vec2(r.x,0)),f=tx(u+vec2(r.x,0)),h=tx(u-vec2(0,r.y));vec3 mn=min(min(b.rgb,d.rgb),min(f.rgb,h.rgb)),mx=max(max(b.rgb,d.rgb),max(f.rgb,h.rgb)),hm=min(mn,a.rgb)/(4.*mx+1e-4),hx=(1.-max(mx,a.rgb))/(4.*mn-4.-1e-4),lb=max(-hm,hx);float l=max(-.1875,min(max(max(lb.r,lb.g),lb.b),0.))*sharp;a.rgb=(l*(b.rgb+d.rgb+f.rgb+h.rgb)+a.rgb)/(4.*l+1.);}
-vec4 c=${scr === 'none' ? 'a' : 'scr(u)'};
-if(glow>0.){float b=log2(S.y/L.y);vec3 g=vec3(0);g+=textureLod(T,u,b+1.6).rgb*.4;g+=textureLod(T,u,b+2.6).rgb*.35;g+=textureLod(T,u,b+3.8).rgb*.25;g=max(g-.12,0.);c.rgb=1.-(1.-clamp(c.rgb,0.,1.))*(1.-g*glow);}
-ivec2 bq=ivec2(floor(u*L))&3;const float by[16]=float[](0.,8.,2.,10.,12.,4.,14.,6.,3.,11.,1.,9.,15.,7.,13.,5.);float dt=(by[bq.y*4+bq.x]+.5)/16.;
-if(c.a>.004)c.rgb=clamp(col(c.rgb/max(c.a,.004),dt),0.,1.)*c.a;c=mix(a,c,K);
-if(bend>0.){vec2 q=v*2.-1.;c.rgb*=ed*(1.-bend*.22*dot(q,q)*.5);c.a=max(c.a,1.-ed);}o=c;}`;
+${sty ? `vec3 sty(vec2 u,vec3 c){${STY[sty]}}` : ''}
+void main(){vec2 u=v;float ed_=1.;
+${has('bend') || has('round') ? `{vec2 q=u*2.-1.;${has('bend') ? 'q*=1.+p_bend*.1*vec2(q.y*q.y,q.x*q.x*1.25);' : ''}u=q*.5+.5;vec2 asp=vec2(O.x/O.y,1.);vec2 a=abs(q)*asp;float r=.012+${has('bend') ? 'p_bend*.05' : '0.'}+${has('round') ? 'p_round*.5' : '0.'};vec2 d=max(a-(asp-r),0.);ed_=smoothstep(r,r-.012,length(d));}` : ''}
+${warp.join('\n')}
+vec4 a=tx(u),raw=texture(T,v);
+${has('sharp') ? 'if(p_sharp>0.){vec2 r=vec2(1)/O;vec4 b=tx(u+vec2(0,r.y)),d=tx(u-vec2(r.x,0)),f=tx(u+vec2(r.x,0)),h=tx(u-vec2(0,r.y));vec3 mn=min(min(b.rgb,d.rgb),min(f.rgb,h.rgb)),mx=max(max(b.rgb,d.rgb),max(f.rgb,h.rgb)),hm=min(mn,a.rgb)/(4.*mx+1e-4),hx=(1.-max(mx,a.rgb))/(4.*mn-4.-1e-4),lb=max(-hm,hx);float l=max(-.1875,min(max(max(lb.r,lb.g),lb.b),0.))*p_sharp;a.rgb=(l*(b.rgb+d.rgb+f.rgb+h.rgb)+a.rgb)/(4.*l+1.);}' : ''}
+vec4 c=${scr === 'none' ? 'a' : 'mix(a,scr(u),K)'};
+${has('bleed') ? 'c.r=max(c.r,mix(c.r,(tx(u+vec2(3.*M/O.x,0.)).r+tx(u-vec2(3.*M/O.x,0.)).r+tx(u+vec2(6.*M/O.x,0.)).r)*.36,p_bleed));' : ''}
+${has('flick') ? 'c.rgb*=1.-p_flick*.09*(.5+.5*sin(tm*9.*STILL+u.y*3.))-p_flick*.05*step(.97,fract(u.y*.7-tm*.13*STILL));' : ''}
+${has('glow') ? `{float b=log2(S.y/L.y)+${has('glowsize') ? '(p_glowsize-.5)*3.' : '0.'};vec3 g=textureLod(T,u,b+1.6).rgb*.4+textureLod(T,u,b+2.6).rgb*.35+textureLod(T,u,b+3.8).rgb*.25;float ct=${has('glowcut') ? 'p_glowcut' : '.12'};g=max(g-ct,0.)/max(1.-ct,.1);c.rgb=1.-(1.-clamp(c.rgb,0.,1.))*(1.-min(g*p_glow,1.));}` : ''}
+${sty ? `c.rgb=mix(c.rgb,sty(u,c.rgb),${has('styleamt') ? 'p_styleamt' : '1.'});c.a=max(c.a,a.a);` : ''}
+${has('outline') ? 'c.rgb*=1.-smoothstep(.1,.45,ed(u,1.2))*p_outline;' : ''}
+vec3 h=c.a>.004?c.rgb/max(c.a,.004):c.rgb;
+${has('bright') ? 'h*=p_bright;' : ''}${has('contrast') ? 'h=(h-.5)*p_contrast+.5;' : ''}${has('black') ? 'h=(h-p_black*.25)/(1.-p_black*.25);' : ''}h=max(h,0.);
+${has('gamma') ? 'h=pow(h,vec3(1./max(p_gamma,.05)));' : ''}${has('shadow') ? 'h+=p_shadow*.45*(1.-smoothstep(0.,.5,lm(h)))*(p_shadow>0.?1.-h:h);' : ''}${has('light') ? 'h+=p_light*.4*smoothstep(.5,1.,lm(h))*(p_light>0.?1.-h:h);' : ''}
+${has('temp') ? 'h*=vec3(1.+p_temp*.28,1.+p_temp*.03,1.-p_temp*.32);' : ''}${has('tint') ? 'h*=vec3(1.+p_tint*.14,1.-p_tint*.2,1.+p_tint*.14);' : ''}${has('sat') ? 'h=mix(vec3(lm(h)),h,p_sat);' : ''}${has('vib') ? '{float s=max(h.r,max(h.g,h.b))-min(h.r,min(h.g,h.b));h=mix(vec3(lm(h)),h,1.+p_vib*(1.-s));}' : ''}
+${has('hue') ? '{float a=p_hue*3.14159265;vec3 q=vec3(.57735);h=h*cos(a)+cross(q,h)*sin(a)+q*dot(q,h)*(1.-cos(a));}' : ''}${has('eyes') ? 'h*=mix(vec3(1.),vec3(1.,.82,.52),p_eyes);' : ''}
+${set.cvd in CVD ? `h=mix(h,${CVD[set.cvd]}*h,${has('cvdamt') ? 'p_cvdamt' : '1.'});` : ''}${has('steps') ? '{float n=max(2.,26.-p_steps*24.);h=floor(clamp(h,0.,1.)*(n-1.)+.5)/(n-1.);}' : ''}${set.invert ? 'h=1.-clamp(h,0.,1.);' : ''}
+ivec2 bq=ivec2(floor(u*L))&3;const float by[16]=float[](0.,8.,2.,10.,12.,4.,14.,6.,3.,11.,1.,9.,15.,7.,13.,5.);float dt=(by[bq.y*4+bq.x]+.5)/16.;${has('dither') ? 'dt=mix(.5,dt,p_dither*2.);' : ''}
+${col === 'none' ? '' : 'h=mix(h,col(clamp(h,0.,1.),dt),K);'}
+c.rgb=clamp(h,0.,1.)*(c.a>.004?c.a:1.);
+${has('grain') ? `c.rgb+=(hs(floor(gl_FragCoord.xy/(M*${has('grainsize') ? '(p_grainsize*100.)' : '1.'}))+floor(tm*14.)*STILL)-.5)*p_grain*.42*c.a;` : ''}
+${has('vig') ? '{vec2 q=v*2.-1.;c.rgb*=1.-p_vig*.55*smoothstep(.25,1.7,dot(q,q));}' : ''}
+${has('spot') ? '{vec2 q=(v-.5)*vec2(O.x/O.y,1.);c.rgb*=mix(1.,smoothstep(.62,.18,length(q)),p_spot);c.a=max(c.a,p_spot);}' : ''}
+${has('bend') || has('round') ? 'c.rgb*=ed_;c.a=max(c.a,1.-ed_);' : ''}${has('bend') ? '{vec2 q=v*2.-1.;c.rgb*=1.-p_bend*.11*dot(q,q);}' : ''}
+${has('split') ? 'if(v.x<p_split)c=raw;if(abs(v.x-p_split)<M/O.x*1.2)c=vec4(1.);' : ''}
+o=clamp(c,0.,1.);}`;
+  };
+  const MIX = HEAD + `uniform sampler2D B;uniform float p_blend,p_calm;void main(){vec4 a=texture(T,v),b=texture(B,v);vec4 c=mix(a,b,p_blend*.88);if(p_calm>0.){float m=mix(.5,.035,p_calm);c.rgb=b.rgb+clamp(c.rgb-b.rgb,vec3(-m),vec3(m));}o=c;}`;
 
   /* ================= one lens for each canvas ================= */
+  window.ScreenLists = { HOW, SCR, COL, STYLE, NUM, PICK, TWO };
   window.ScreenShaders = kit => {
     const set = kit.set, { raf, wait, unwait, every, unevery } = kit, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const lenses = new Map(); let on = false, froze = false, pane = null, rule = null, page = null, bad = '', seen = 0;
+    const lenses = new Map(); let on = false, forced = false, rule = null, page = null, bad = '', seen = 0;
+    const shots = [], shoot = () => { const l = [...lenses.values()].sort((a, b) => b.cv.width * b.cv.height - a.cv.width * a.cv.height); if (!l.length) return; for (const f of shots.splice(0)) try { f(l[0]); } catch (e) { console.warn('ScreenKit picture:', e.message); } };
     const need2 = () => { const h = HOW.find(x => x[0] === set.how) || HOW[0]; return h; };
 
     class Lens {
@@ -196,7 +267,7 @@ if(bend>0.){vec2 q=v*2.-1.;c.rgb*=ed*(1.-bend*.22*dot(q,q)*.5);c.a=max(c.a,1.-ed
       program(key, make) {
         if (this.prog[key]) return this.prog[key]; const gl = this.gl, sh = (t, s) => { const x = gl.createShader(t); gl.shaderSource(x, s); gl.compileShader(x); return x; }, p = gl.createProgram(), a = sh(gl.VERTEX_SHADER, VS), b = sh(gl.FRAGMENT_SHADER, make());
         gl.attachShader(p, a); gl.attachShader(p, b); gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) { console.error('Shader ' + key + ': ' + (gl.getShaderInfoLog(b) || gl.getProgramInfoLog(p))); bad = 'The ' + key + ' shader does not run on this graphics chip.'; this.prog[key] = key === 'copy' ? null : this.program('copy', () => HEAD + F.copy); return this.prog[key]; }
-        const u = {}; for (const n of ['T', 'S', 'O', 'L', 'tm', 'K', 'M', 'sharp', 'glow', 'bend']) u[n] = gl.getUniformLocation(p, n); return this.prog[key] = { p, u };
+        const u = {}; for (const n of ['T', 'B', 'S', 'O', 'L', 'tm', 'K', 'M']) u[n] = gl.getUniformLocation(p, n); u.at = n => n in u ? u[n] : u[n] = gl.getUniformLocation(p, n); return this.prog[key] = { p, u };
       }
       texture(k, w, h) {
         const gl = this.gl; let t = this.tex[k]; if (!t) { t = this.tex[k] = { t: gl.createTexture(), w: 0, h: 0 }; }
@@ -213,8 +284,11 @@ if(bend>0.){vec2 q=v*2.-1.;c.rgb*=ed*(1.-bend*.22*dot(q,q)*.5);c.a=max(c.a,1.-ed
       pass(key, make, from, to, w, h, extra) {
         const gl = this.gl, p = this.program(key, make); if (!p) return; gl.useProgram(p.p); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, from.t);
         if (to) { gl.bindFramebuffer(gl.FRAMEBUFFER, this.fb); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, to.t, 0); } else gl.bindFramebuffer(gl.FRAMEBUFFER, null);
-        gl.viewport(0, 0, w, h); gl.uniform1i(p.u.T, 0); gl.uniform2f(p.u.S, from.w, from.h); gl.uniform2f(p.u.O, w, h); if (extra) for (const k in extra) { const l = p.u[k], x = extra[k]; if (l) x.length ? gl.uniform2f(l, x[0], x[1]) : gl.uniform1f(l, x); }
+        gl.viewport(0, 0, w, h); gl.uniform1i(p.u.T, 0); gl.uniform2f(p.u.S, from.w, from.h); gl.uniform2f(p.u.O, w, h); if (extra) for (const k in extra) { const l = p.u.at(k), x = extra[k]; if (l) x.length ? gl.uniform2f(l, x[0], x[1]) : gl.uniform1f(l, x); }
         gl.drawArrays(gl.TRIANGLES, 0, 3);
+      }
+      raw() {                                                                                   // the picture as the game drew it, put on this lens for a moment to be copied
+        const gl = this.gl, t = this.tex.in; this.cv.width = t.w; this.cv.height = t.h; this.pass('copy', () => HEAD + F.copy, t, null, t.w, t.h); this.dirty = true; return this.cv;
       }
       draw(now) {
         if (!this.got || this.dead || !this.cw) return; const gl = this.gl, s = this.src, max = gl.getParameter(gl.MAX_TEXTURE_SIZE);
@@ -234,9 +308,15 @@ if(bend>0.){vec2 q=v*2.-1.;c.rgb*=ed*(1.-bend*.22*dot(q,q)*.5);c.a=max(c.a,1.-ed
         }
         this.from = base; this.to = [W, Hh];
         // the lines of a TV or the cells of an LCD need three dots each to be seen
-        let lh = set.up ? base[1] : 240; const M = Math.max(1, Math.round(d / Math.max(.5, kit.shell ? kit.shell.k() * (kit.shell.doc.defaultView.devicePixelRatio || 1) : 1))); lh = Math.min(lh, Hh / (3 * Math.min(2, M))); const lw = lh * W / Hh;
+        let lh = set.lines ? +set.lines : set.up ? base[1] : 240; const M = Math.max(1, Math.round(d / Math.max(.5, kit.shell ? kit.shell.k() * (kit.shell.doc.defaultView.devicePixelRatio || 1) : 1))); lh = Math.min(lh, Hh / ((set.lines ? 2 : 3) * Math.min(2, M))); const lw = lh * W / Hh;
         if (set.glow || cur.h > Hh * 1.4) { gl.bindTexture(gl.TEXTURE_2D, cur.t); gl.generateMipmap(gl.TEXTURE_2D); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); }
-        this.pass('last ' + set.scr + ' ' + set.col, () => last(set.scr in S_ ? set.scr : 'none', set.col in G_ ? set.col : 'none', still), cur, null, W, Hh, { L: [lw, lh], tm: now / 1000 % 600, K: set.k / 100, M, sharp: set.sharp / 100, glow: set.glow / 100, bend: set.bend / 100 });
+        const on = live(set), key = 'last ' + [set.scr, set.col, set.style, set.turn, set.flipx, set.flipy, set.invert, set.cvd, ...Object.keys(on)].join(' '), nums = { L: [lw, lh], tm: now / 1000 % 600, K: (set.k === undefined ? 100 : set.k) / 100, M }; for (const k in on) nums['p_' + k] = set[k] / 100;
+        const mixed = Math.max(set.blend || 0, set.ghosts || 0), two = mixed || set.calm; let out = null; if (two) { this.flip = !this.flip; out = this.texture('sum', W, Hh); }
+        this.pass(key, () => last(set, still), cur, out, W, Hh, nums);
+        if (two) {
+          const a = this.texture(this.flip ? 'was1' : 'was2', W, Hh), b = this.texture(this.flip ? 'was2' : 'was1', W, Hh), p = this.program('mix', () => MIX); gl.useProgram(p.p); gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, b.t); gl.uniform1i(p.u.B, 1);
+          this.pass('mix', () => MIX, out, a, W, Hh, { p_blend: mixed / 100, p_calm: (set.calm || 0) / 100 }); this.pass('copy', () => HEAD + F.copy, a, null, W, Hh);
+        }
         if (!this.ok) { this.ok = true; this.src.setAttribute('data-lens', ''); }
       }
       place() {                                                                                  // same spot, same shape, same layer as the game's canvas
@@ -264,18 +344,12 @@ if(bend>0.){vec2 q=v*2.-1.;c.rgb*=ed*(1.-bend*.22*dot(q,q)*.5);c.a=max(c.a,1.-ed
     }
     // a 3D canvas forgets its picture once it has been shown, so it is read at the end of the very task that drew it
     let queued = false; const due = new Set();
-    const mark = gl => { if (!on || gl.__lens || gl.__off) return; const l = lenses.get(gl.canvas); if (!l) return; due.add(l); if (!queued) { queued = true; queueMicrotask(() => { queued = false; const now = performance.now(); for (const x of due) if (x.grab()) x.draw(now); due.clear(); }); } };
-    let hooked = false; const hook = () => {
-      if (hooked) return; hooked = true;
-      for (const K of [window.WebGLRenderingContext, window.WebGL2RenderingContext]) if (K) {
-        const p = K.prototype; for (const n of ['drawArrays', 'drawElements', 'drawArraysInstanced', 'drawElementsInstanced', 'drawRangeElements', 'clear', 'blitFramebuffer']) if (Object.prototype.hasOwnProperty.call(p, n)) { const f0 = p[n]; p[n] = function (a, b, c, d, e, f, g, h, i, j) { switch (n) { case 'clear': f0.call(this, a); break; case 'drawArrays': f0.call(this, a, b, c); break; case 'drawElements': case 'drawArraysInstanced': f0.call(this, a, b, c, d); break; case 'drawElementsInstanced': f0.call(this, a, b, c, d, e); break; case 'drawRangeElements': f0.call(this, a, b, c, d, e, f); break; default: f0.call(this, a, b, c, d, e, f, g, h, i, j); } if (on) mark(this); }; }
-        const b0 = p.bindFramebuffer; p.bindFramebuffer = function (t, f) { b0.call(this, t, f); if (t !== 0x8CA8) this.__off = !!f; };
-      }
-    };
-    function frame(now) {
+    const mark = gl => { if (!on || gl.__lens || gl.__off) return; const l = lenses.get(gl.canvas); if (!l) return; due.add(l); if (!queued) { queued = true; queueMicrotask(() => { queued = false; const now = performance.now(); for (const x of due) if (x.grab() && !(set.halfrate && (x.half = !x.half))) x.draw(now); due.clear(); if (shots.length) shoot(); }); } };
+    const hook = () => { kit.GL.tap(); kit.GL.mark = mark; };
+    let odd = false; function frame(now) {
       if (!on) return; if (now - seen > 600) look();
-      const moving = set.scr === 'vhs' && !still;
-      for (const l of lenses.values()) { if (l.kind !== 'gl') { if (froze && l.got ? l.dirty || moving : l.grab()) l.draw(now); } else if (l.dirty || moving) l.draw(now); l.dirty = false; if (l.src.style.transform !== l.tf) { l.tf = l.src.style.transform; l.place(); } }
+      const moving = !still && (set.scr === 'vhs' || set.wave || set.haze || set.glitch || set.grain || set.flick || /nightcam|holo/.test(set.style)); if (set.halfrate && (odd = !odd)) { wait(() => raf(frame), 0); return; }
+      for (const l of lenses.values()) { if (l.kind !== 'gl') { if (kit.held() && l.got ? l.dirty || moving : l.grab()) l.draw(now); } else if (l.dirty || moving) l.draw(now); l.dirty = false; if (l.src.style.transform !== l.tf) { l.tf = l.src.style.transform; l.place(); } }
       wait(() => raf(frame), 0);                                                           // asked for after the game has asked, so the game draws first
     }
 
@@ -294,83 +368,10 @@ if(bend>0.){vec2 q=v*2.-1.;c.rgb*=ed*(1.-bend*.22*dot(q,q)*.5);c.a=max(c.a,1.-ed
     }
 
     function start() { if (on) return; on = true; hook(); if (!rule) { rule = document.createElement('style'); rule.textContent = 'canvas[data-lens]{opacity:0!important}'; } (document.head || document.documentElement).append(rule); look(); raf(frame); }
-    function stop() { on = false; for (const l of lenses.values()) l.drop(); lenses.clear(); if (page) { page.remove(); page = null; } if (rule) rule.remove(); }
-    document.addEventListener('fullscreenchange', () => { if (on) look(); if (pane) shut(); });
+    function stop() { on = false; kit.GL.mark = null; for (const l of lenses.values()) l.drop(); lenses.clear(); if (page) { page.remove(); page = null; } if (rule) rule.remove(); }
+    document.addEventListener('fullscreenchange', () => { if (on) look(); });
 
-    /* ================= the panel ================= */
-    const CSS = `
-.sk{position:fixed;right:0;top:0;bottom:0;width:min(400px,100vw);box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;background:#15161a;color:#eceae4;font:15px/1.4 system-ui,"Segoe UI",sans-serif;padding:20px 20px 28px;box-shadow:-1px 0 0 #ffffff1f,-30px 0 80px #0009;z-index:5;margin:0;border:0;height:auto;inset:0 0 0 auto;color-scheme:dark}
-.sk *{box-sizing:border-box;font-family:inherit}.sk header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 4px}.sk h1{font-size:21px;line-height:1.2;margin:0;font-weight:750}
-.sk .now{margin:0 0 6px;color:#b6b7bd;min-height:42px}.sk h2{font-size:16px;font-weight:700;margin:22px 0 8px}
-.sk button{font:600 15px/1.2 system-ui,"Segoe UI",sans-serif;color:#eceae4;background:#25272d;border:0;border-radius:4px;min-height:40px;padding:7px 11px;cursor:pointer;text-align:left}.sk button:hover{background:#343740}.sk button[aria-pressed=true]{background:#f1bf4c;color:#1b1406}
-.sk .x{min-height:36px}.sk .two{display:grid;grid-template-columns:1fr 1fr;gap:5px}.sk .two button{display:block}.sk small{display:block;font-weight:400;font-size:13px;line-height:1.3;color:#a9abb2;margin-top:2px}.sk [aria-pressed=true] small{color:#4a3a10}
-.sk .seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px}.sk .seg button{text-align:center;padding:7px 2px}
-.sk label{display:grid;grid-template-columns:112px 1fr 46px;align-items:center;gap:10px;min-height:40px}.sk label output{text-align:right;color:#f1bf4c;font-variant-numeric:tabular-nums}.sk input[type=range]{width:100%;accent-color:#f1bf4c;height:28px;margin:0}
-.sk label.t{grid-template-columns:1fr auto;cursor:pointer}.sk input[type=checkbox]{width:22px;height:22px;accent-color:#f1bf4c;margin:0}
-.sk footer{display:grid;gap:6px;margin-top:22px}.sk :focus-visible{outline:3px solid #7fc4ff;outline-offset:2px}.sk p.m{color:#a9abb2;margin:8px 0 0;font-size:14px}`;
-    const pct = n => n + '%';
-    const SLIDE = [['k', 'Strength', 10, 100, 5], ['sharp', 'Sharpness', 0, 100, 5], ['glow', 'Glow', 0, 100, 5], ['bend', 'Curved glass', 0, 100, 5]];
-    const now = () => {
-      const l = [...lenses.values()].filter(x => x.from).sort((a, b) => b.to[0] * b.to[1] - a.to[0] * a.to[1])[0];
-      if (bad) return bad; if (on && l) return set.up ? `Game picture ${l.from[0]} × ${l.from[1]}, rebuilt to ${l.to[0]} × ${l.to[1]}.` : `Picture ${l.to[0]} × ${l.to[1]}.`;
-      if (on && !lenses.size && kidsFx()) return 'Shaders are on.'; if (on && !lenses.size) return document.querySelector('canvas') ? 'Waiting for the game to draw.' : 'This game is made of page parts, not a drawn picture. Screens and colors work here. Upscaling has nothing to work on.';
-      const c = [...document.querySelectorAll('canvas')].sort((a, b) => b.width * b.height - a.width * a.height)[0]; return c ? `Shaders are off. Picture ${c.width} × ${c.height}${kit.level() < 1 ? `, at ${Math.round(kit.level() * 100)}% detail to keep it smooth` : ''}.` : 'Shaders are off.';
-    };
-    const kidsFx = () => !!document.querySelector('iframe[data-screenkit-inner]');
-    let timer = 0, pad = 0;
-    async function panel() {
-      if (pane) return; start(); await new Promise(r => raf(() => raf(r)));                       // one picture to work on before the game is held
-      if (pane) return; if (window.GameKit && window.GameKit.freeze && !window.GameKit.open) { try { if (document.pointerLockElement) document.exitPointerLock(); window.GameKit.freeze(true); froze = true; } catch (e) { } } else try { if (document.pointerLockElement) document.exitPointerLock(); } catch (e) { }
-      const fe = document.fullscreenElement; if (fe && /^(CANVAS|VIDEO|IFRAME)$/.test(fe.tagName)) { await document.exitFullscreen().catch(() => { }); await new Promise(r => wait(r, 250)); }
-      const sh = document.fullscreenElement ? null : kit.shell; let doc = sh ? sh.doc : null, frameEl = null;   // in full screen only the game's own page can be seen
-      if (!doc) { frameEl = document.createElement('iframe'); frameEl.title = 'Shaders and filters'; frameEl.style.cssText = 'all:initial;position:fixed;right:0;top:0;bottom:0;height:100%;width:min(400px,100vw);border:0;z-index:2147483646;color-scheme:dark'; (document.fullscreenElement && !/^(CANVAS|VIDEO|IFRAME)$/.test(document.fullscreenElement.tagName) ? document.fullscreenElement : document.documentElement).append(frameEl); doc = frameEl.contentDocument; doc.open(); doc.write('<!DOCTYPE html><html lang="en"><body style="margin:0;background:#15161a"></body></html>'); doc.close(); }
-      const box = doc.createElement('aside'), css = doc.createElement('style'); css.textContent = CSS; box.className = 'sk'; box.setAttribute('aria-label', 'Shaders and filters');
-      const tiles = (L, k, note) => `<div class="two">${L.map(([id, name, n]) => `<button data-k="${k}" data-v="${id}">${name}${note && n ? `<small>${n}</small>` : ''}</button>`).join('')}</div>`, seg = (k, L) => `<div class="seg" role="group">${L.map(([v, n]) => `<button data-k="${k}" data-v="${v}">${n}</button>`).join('')}</div>`;
-      box.innerHTML = `<header><h1>Shaders and filters</h1><button class="x" data-do="close">Close</button></header><p class="now" role="status"></p>
-<h2 style="margin-top:8px">Quick picks</h2><div class="two">${PICKS.map((p, i) => `<button data-pick="${i}">${p[0]}</button>`).join('')}</div>
-<h2>Upscaling</h2>${seg('up', [[0, 'Off'], [2, '2x'], [4, '4x'], [6, '6x'], [8, '8x'], [12, '12x']])}<p class="m">The game draws a picture this many times smaller, which is faster, and the filter below builds it back up.</p>
-<h2>Upscaling filter</h2>${tiles(HOW, 'how', true)}<h2>Screen</h2>${tiles(SCR, 'scr')}<h2>Colors</h2>${tiles(COL, 'col')}
-<h2>Fine tuning</h2>${SLIDE.map(([k, n, a, b, s]) => `<label><span>${n}</span><input type="range" data-s="${k}" min="${a}" max="${b}" step="${s}"><output></output></label>`).join('')}<label class="t"><span>Smooth jagged edges (FXAA)</span><input type="checkbox" data-t="aa"></label>
-${kit.own ? '<p class="m" style="margin-top:18px">Box size and picture size are in the game’s own settings.</p>' : `<h2>Picture</h2>${seg('res', [['4k', '4K'], ['1440', '1440p'], ['1080', '1080p'], ['720', '720p'], ['made', 'As made']])}<p class="m">Some games change size only after a restart.</p>${kit.shell ? `<h2>Box size</h2>${seg('box', [[33, '33%'], [44, '44%'], [50, '50%'], [60, '60%'], [75, '75%'], [100, 'Fill']])}` : ''}
-<label class="t" style="margin-top:12px"><span>Lower the detail when a game runs slow</span><input type="checkbox" data-t="auto"></label>`}
-<footer><button data-do="every">Use these shaders in every game</button><button data-do="restart">Restart the game</button></footer><p class="m" data-msg role="status"></p>`;
-      doc.head.append(css); doc.body.append(box); pane = { box, css, doc, frameEl }; if (sh) { sh.panel = box; sh.fit(); kit.nudge(); }
-      const msg = t => { box.querySelector('[data-msg]').textContent = t; };
-      box.addEventListener('click', e => {
-        const b = e.target.closest('button'); if (!b) return; const d = b.dataset; bad = ''; msg('');
-        if (d.do === 'close') return shut(); if (d.do === 'restart') return location.reload(); if (d.do === 'every') { kit.everywhere(); return msg('Done. Every game starts with these shaders now.'); }
-        if (d.pick) { const p = PICKS[+d.pick][1]; kit.put(Object.assign({}, PICKS[0][1], p)); pulse(); return paint(); }
-        const v = d.k === 'up' || d.k === 'box' ? +d.v : d.v, o = { [d.k]: v }; if (d.k === 'how' && v !== 'none' && !set.up) o.up = 4; if (d.k === 'up' && v && set.how === 'none') o.how = 'xbr'; kit.put(o); if ('up' in o || 'res' in o || 'box' in o) pulse(); paint();
-      });
-      box.addEventListener('input', e => { const i = e.target; if (i.dataset.s) kit.put({ [i.dataset.s]: +i.value }); else if (i.dataset.t) kit.put({ [i.dataset.t]: i.checked }); paint(); });
-      doc.addEventListener('keydown', pane.key = e => {
-        if (e.key === 'Escape' || e.key === kit.hotkey) { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); return shut(); }
-        const at = { ArrowDown: [0, 1], ArrowUp: [0, -1], ArrowLeft: [-1, 0], ArrowRight: [1, 0] }[e.key]; if (at && !(e.target.type === 'range' && at[0]) && box.contains(e.target)) { e.preventDefault(); step(...at); }
-      }, true);
-      paint(); timer = every(() => { const n = box.querySelector('.now'), t = now(); if (n.textContent !== t) n.textContent = t; }, 400); box.querySelector('[data-pick]').focus({ preventScroll: true }); pads();
-    }
-    let pulseT = 0; const pulse = () => { if (!froze) return; unwait(pulseT); pulseT = wait(() => { if (!froze || !pane) return; froze = false; window.GameKit.freeze(false); pulseT = wait(() => { if (pane && !froze) { froze = true; window.GameKit.freeze(true); } }, 160); }, 130); };   // a held game draws a few frames at its new size, so the panel shows the real thing
-    function step(dx, dy) {
-      const { box, doc } = pane, L = [...box.querySelectorAll('button,input')], a = L.includes(doc.activeElement) ? doc.activeElement : L[0], r = a.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2; let best = null, bd = 1e9;
-      for (const e of L) { if (e === a) continue; const q = e.getBoundingClientRect(), ex = q.x + q.width / 2 - x, ey = q.y + q.height / 2 - y; if (dx * ex + dy * ey < 4 || dx && Math.abs(ey) > 12) continue; const d = dy ? Math.abs(ey) * 3 + Math.abs(ex) * .4 : Math.abs(ex); if (d < bd) { bd = d; best = e; } }
-      if (best) { best.focus(); best.scrollIntoView({ block: 'nearest' }); }
-    }
-    let held = {}; function pads() {                                                             // a controller works the panel too: D-pad or stick, A to choose, B to close
-      if (!pane) return; pad = wait(pads, 60); let p; try { p = [...navigator.getGamepads()].find(q => q && q.connected); } catch (e) { return; } if (!p) return;
-      const b = i => p.buttons[i] && p.buttons[i].pressed, want = { u: b(12) || p.axes[1] < -.6, d: b(13) || p.axes[1] > .6, l: b(14) || p.axes[0] < -.6, r: b(15) || p.axes[0] > .6, a: b(0), b: b(1) };
-      for (const k in want) { if (want[k] && (!held[k] || k !== 'a' && k !== 'b' && Date.now() - held[k] > 380)) { held[k] = held[k] ? Date.now() - 250 : Date.now(); const e = pane.doc.activeElement; if (k === 'b') return shut(); if (k === 'a') { if (e && e.click) e.click(); } else if ((k === 'l' || k === 'r') && e && e.type === 'range') { e.value = +e.value + (k === 'r' ? 1 : -1) * +e.step; e.dispatchEvent(new Event('input', { bubbles: true })); } else step(...{ u: [0, -1], d: [0, 1], l: [-1, 0], r: [1, 0] }[k]); } else if (!want[k]) held[k] = 0; }
-    }
-    function paint() {
-      if (!pane) return; const { box } = pane; for (const b of box.querySelectorAll('[data-k]')) b.setAttribute('aria-pressed', String(set[b.dataset.k]) === b.dataset.v);
-      for (const i of box.querySelectorAll('[data-s]')) { i.value = set[i.dataset.s]; i.nextElementSibling.textContent = pct(set[i.dataset.s]); } for (const i of box.querySelectorAll('[data-t]')) i.checked = !!set[i.dataset.t]; for (const b of box.querySelectorAll('[data-pick]')) { const w = Object.assign({}, PICKS[0][1], PICKS[+b.dataset.pick][1]); b.setAttribute('aria-pressed', String(Object.keys(w).every(k => set[k] === w[k]))); } box.querySelector('.now').textContent = now();
-    }
-    function shut() {
-      if (!pane) return; const { box, css, doc, frameEl, key } = pane; pane = null; unevery(timer); unwait(pad); doc.removeEventListener('keydown', key, true); box.remove(); css.remove(); if (frameEl) frameEl.remove();
-      unwait(pulseT); if (froze) { froze = false; try { window.GameKit.freeze(false); } catch (e) { } } if (kit.shell) { kit.shell.panel = null; kit.shell.fit(); kit.shell.focus(); kit.nudge(); } else window.focus(); if (!kit.lit()) stop();
-    }
-    addEventListener('pagehide', shut);
-    // while the menu is open the game does not hear the keys that work it
-    addEventListener('keydown', e => { if (pane && kit.shell) { e.stopImmediatePropagation(); if (e.key === 'Escape') { e.preventDefault(); shut(); } } }, true);
-    return { apply() { if (kit.lit() || pane) { start(); look(); for (const l of lenses.values()) l.dirty = true; } else stop(); overlay(); if (pane) paint(); }, look, panel, shut, isOpen: () => !!pane, saw() { if (on) wait(look, 0); }, lists: { HOW, SCR, COL, PICKS }, lenses, get bad() { return bad; } };
+    const state = () => { const l = [...lenses.values()].filter(x => x.from).sort((a, b) => b.to[0] * b.to[1] - a.to[0] * a.to[1])[0]; return { on, bad, from: l && l.from, to: l && l.to, count: lenses.size }; };
+    return { apply() { bad = ''; if (kit.lit() || forced) { start(); look(); for (const l of lenses.values()) l.dirty = true; } else stop(); overlay(); }, look, start, stop, force(v) { forced = v; this.apply(); }, saw() { if (on) wait(look, 0); }, state, lenses, snap: f => { shots.push(f); if ([...lenses.values()].some(l => l.kind !== 'gl')) raf(() => raf(() => { if (shots.length) shoot(); })); } };
   };
 })();
