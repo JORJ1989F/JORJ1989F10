@@ -46,6 +46,7 @@ $ Early morning mist is good for big outdoor places. Rain is good for ruins with
 | High | A desktop graphics card |
 | Native 4K | A powerful graphics card and a 4K screen |
 The picture lowers its own resolution when it has to, except at Native 4K. If it feels slow, go down one step.
+On a computer the game opens in a box half the size of the screen, which is easier on the graphics card. The buttons under it make it bigger or fill the screen, and F10 opens the shaders and filters.
 # Hints
 ~ Duck to get under a fallen beam.
 ~ Walk into a ladder to climb it.
