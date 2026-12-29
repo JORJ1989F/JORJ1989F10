@@ -32606,6 +32606,187 @@
    "credits": "Produced by Jack Orville Rose Jr. The island, the weather and every sound are made in code. 3D graphics by three.js (MIT). Lettering: Overpass, under the SIL Open Font License.",
    "readme": "500 natural disasters on one island town: set off tornadoes, tsunamis, volcanoes and asteroids, or try to survive them on foot, in up to 4K",
    "updated": "2026-12-29"
+  },
+  {
+   "id": "alien-abduction",
+   "title": "Alien Abduction Simulator",
+   "path": "../../JORJ1989F38/games/alien-abduction/index.html",
+   "manual": "manuals/books/alien-abduction.txt",
+   "exit": "own",
+   "tagline": "Fly low. Beam up cows, campers and the odd pickup. Be gone by sunrise.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy",
+    "Adventure"
+   ],
+   "tags": [
+    "Simulator",
+    "3D",
+    "Flight",
+    "Comedy",
+    "Night"
+   ],
+   "keywords": [
+    "alien",
+    "aliens",
+    "ufo",
+    "flying saucer",
+    "abduction",
+    "tractor beam",
+    "cow",
+    "cows",
+    "crop circle",
+    "bigfoot",
+    "area 51",
+    "space",
+    "sci-fi",
+    "realistic",
+    "3d",
+    "4k",
+    "case files",
+    "true stories",
+    "animated stories",
+    "short films",
+    "missions",
+    "police chase",
+    "helicopter",
+    "stealth",
+    "cloak",
+    "open world",
+    "farm",
+    "desert",
+    "moor",
+    "pier",
+    "spooky",
+    "night"
+   ],
+   "genres": [
+    "Simulation",
+    "Sci-fi",
+    "Comedy"
+   ],
+   "version": "1.0",
+   "added": "2026-12-29",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F38/games/alien-abduction/art/cover.jpg",
+   "spine": {
+    "bg": "#07131c",
+    "ink": "#5dffa0",
+    "font": "../../JORJ1989F38/games/alien-abduction/fonts/staatliches-latin-400-normal.woff2",
+    "size": 1.25
+   },
+   "hero": "../../JORJ1989F38/games/alien-abduction/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F38/games/alien-abduction/art/shot1.jpg",
+     "Bringing up a cow at Hollow Creek"
+    ],
+    [
+     "../../JORJ1989F38/games/alien-abduction/art/shot2.jpg",
+     "Low over Maple Court"
+    ],
+    [
+     "../../JORJ1989F38/games/alien-abduction/art/shot3.jpg",
+     "The long drive home, one of the 100 animated stories"
+    ],
+    [
+     "../../JORJ1989F38/games/alien-abduction/art/shot4.jpg",
+     "A story film with its captions"
+    ],
+    [
+     "../../JORJ1989F38/games/alien-abduction/art/shot5.jpg",
+     "Flying a case file: three friends, one road"
+    ],
+    [
+     "../../JORJ1989F38/games/alien-abduction/art/shot6.jpg",
+     "The crew at work"
+    ]
+   ],
+   "about": [
+    "You are the ones in the saucer. Six moonlit places are full of cows, campers, truckers and garden gnomes, and the crew wants some of everything before the sun comes up. Hover, hold the beam and keep still. If somebody sees you, they reach for the phone, and then come the patrol cars, the helicopters and the jets.",
+    "One hundred case files turn reported abductions, from an airship in 1896 to a camping trip in 2014, into missions. Each one also has a short animated film that acts out what the witness said happened. The reports are real and name their sources. None has been proven, and the films imagine the parts the reports leave out.",
+    "Press V to change the view: outside, over the shoulders of three aliens who should not be flying, from their dashboard, or straight down the beam. The picture goes up to 4K, with fog, light shafts, lightning, wet roads and an aurora."
+   ],
+   "features": [
+    "100 animated abduction stories, about 40 seconds each, with a narrator you can switch off",
+    "100 case-file missions based on those reports",
+    "12 contracts, two crop circles and free flight",
+    "Six places, from a corn farm to a foggy moor",
+    "Four ships, six upgrades and five beam colors",
+    "Four views, including a comic cabin with three 3D aliens",
+    "Patrol cars, helicopters, jets, a cloak and a pulse",
+    "Full controller support, with rumble",
+    "Opens in a small, light window you can make bigger, and draws at up to 4K",
+    "Plays with no connection"
+   ],
+   "controls": [
+    [
+     "Fly",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Beam",
+     "A or RT",
+     "Space or left click"
+    ],
+    [
+     "Higher, lower",
+     "RB, LB",
+     "E, Q"
+    ],
+    [
+     "Boost",
+     "LT",
+     "Shift"
+    ],
+    [
+     "Pulse",
+     "B",
+     "F or right click"
+    ],
+    [
+     "Cloak",
+     "X",
+     "C"
+    ],
+    [
+     "Scan",
+     "Y",
+     "G"
+    ],
+    [
+     "Change view",
+     "D-pad up",
+     "V"
+    ],
+    [
+     "Leave orbit",
+     "Hold Back",
+     "Hold R"
+    ],
+    [
+     "Photo mode",
+     "R3",
+     "P"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr 2026. The places, ships, animals, people, aliens, sounds and music are all made in code. The case files are short retellings of published reports, and each one names its source in the game. 3D graphics by three.js (MIT). Lettering: Staatliches and Barlow Semi Condensed (SIL Open Font License).",
+   "readme": "Fly a saucer over six moonlit places, beam up cows and campers, and play or watch 100 reported abductions"
   }
  ]
 }

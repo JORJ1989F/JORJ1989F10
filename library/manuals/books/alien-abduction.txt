@@ -1,0 +1,114 @@
+logo ALIEN // Abduction Simulator
+code alie
+band #5dffa0
+frame #1d4a45
+deep #07131c
+icon ufo
+save Research, ships, upgrades, finished cases and the stories you have watched are kept in this browser.
+warn Contains flashing light and lightning. Bright flashes and camera shake can be switched off in Settings.
+= story Nobody Will Believe Them
+It is half past two in the morning. The corn is high, the cows are awake, and the farmer is looking straight at you.
+You have a good ship, a strong beam and a crew that packed snacks. You have until sunrise.
+Take what you came for. Be polite about it. Put most of them back.
+-- And they will tell people
+For more than a hundred years, people have said that something stopped their car, lit up their bedroom or stood in the road. A hundred of those reports are in this ship's filing cabinet.
+You can watch every one of them. Then you can fly it.
+= quest Be Gone by Sunrise
+fig 0
+Hover low. Hold the beam. Keep still. Everything a contract asks for has to be aboard before the clock runs out. Then hold {R} to leave.
+$ Three cows make a good first night.
+# Before You Start
+The game opens in a window a little under half the size of your screen, which keeps your computer cool. The buttons under the picture make it smaller or bigger. On a phone it always fills the screen.
+| Setting | What it changes |
+| Window size | Small, Medium, Large or Whole window. It starts at Medium |
+| Frames | 30 or 60 a second, or no limit |
+| Resolution | Auto, 4K, 1440p, 1080p or 720p. Auto looks for the sharpest picture your computer can keep smooth |
+| Detail | Medium, High or Ultra: corn, grass and shadows. It takes effect at the next landing |
+| Bright flashes | Lightning and white-outs. Off makes them faint |
+| Controller rumble | On or off |
+If your graphics card ever drops out, the game says so and offers a restart with lighter settings.
+# Flying the Ship
+controls
+& Beam: Drops the cloak as soon as you use it.
+& Pulse: Costs 32 energy and needs five seconds between uses.
+& Scan: Puts a name on everything around you, and shows who is armed.
+# The Beam
+fig 1 right
+Anything lighter than your lift limit comes up. Stay over it and match its speed. If it drifts to the edge, it falls.
+- A cow is light work for the first lift coil.
+- A pickup needs the second one.
+- A police car or a helicopter needs a pulse first.
+! Heavy things use more energy. Hover by a power pole with a transformer to recharge.
+# Being Seen
+People who see you reach for the phone. A ring fills over their heads while they dial. Take them, or pulse to cut the line.
+| Alert | What comes |
+| 1 and 2 | Patrol cars |
+| 3 and 4 | Helicopters with searchlights |
+| 5 | Jets and missiles |
+Cloak, or stay out of sight, and the county calms down.
+# Four Views
+Press {V} to change the view, or up on the D-pad.
+| View | What it is for |
+| Outside | Flying |
+| Cabin | Over the pilots' shoulders. They have opinions |
+| Crew cam | The same three, from the front |
+| Beam camera | Straight down. Best for picking things up |
+= part The Case Files @2
+One hundred reports, from 1896 to 2014.
+# Watching the Stories
+fig 3
+Every case has a short film of about 40 seconds, acted out in the same world you fly in. Pick one from **Watch the 100 abduction stories**, or press **Watch the story** on any case.
+| Key | Controller | What it does |
+| {Space} | Start | Pause |
+| {→} | A or RB | Next scene |
+| {←} | LB | Back a scene |
+| {M} | Y | Narrator on or off |
+| {Esc} | B | Close |
+A folder can also play all ten of its stories in a row.
+! The reports are real, and each case names its source. None has been proven. The films imagine the parts the reports leave out, and everyone you see is invented.
+# Flying the Cases
+fig 4 right
+Each case turns its report into a mission of a few steps. The list is at the top left, with the step you are on in bold.
++ car Follow: Stay close to the vehicle.
++ engine Stop: Hover over it until the engine dies.
++ person Take: Beam up the people, not the car.
++ clock Missing time: Climb high and wait.
++ house Draw out: Hold the beam on the roof until the sleeper comes through it.
++ map Set down: Put everyone back where the ring is. Or somewhere else.
+| Folder | Years |
+| Early reports | 1896 to 1969 |
+| Engines die | 1971 to 1974 |
+| Taken in the night | 1974 |
+| Into the light | 1975 and 1976 |
+| Patrols and piers | 1976 to 1978 |
+| Stalled cars | 1978 |
+| The Italian winter | 1978 and 1979 |
+| Lost hours | 1979 to 1981 |
+| Bedrooms and back roads | 1983 to 1989 |
+| Modern files | 1980s to 2014 |
+= part Contracts and Places @5
+Twelve contracts, six places, four ships.
+# The Contracts
+Finish one to unlock the next. Two of them want a pattern pressed into the corn: fly low with the beam on and stay inside the glowing shape.
+# The Places
+| Place | What is there |
+| Hollow Creek | Corn, cattle, one nervous farmer |
+| Mile 51 | A diner and a motel in the desert |
+| Lake Wendell | Snow, cabins, and something tall in the trees |
+| Maple Court | Quiet lawns and light sleepers |
+| Pascal Landing | A shipyard and a long pier |
+| Blackstone Moor | Heather, fog, sheep and old stones |
+Free flight opens any of them with no clock.
+# The Hangar
+Keep a specimen for research, or send it home for a little less and a calmer county.
+| Ship | Character |
+| Sunday Disc | The one from the photographs |
+| Night Wedge | Fast, dark and hard to spot |
+| Halo Rig | A flying crane |
+| Bell Drifter | Possibly alive |
+Research also buys six upgrades and five beam colors.
+# Hints
+~ Take the person with the phone first.
+~ A pulse ruins a helicopter's evening.
+~ Watch a story before you fly it. It shows you what to do.
+~ Bigfoot runs when he sees lights. So turn them off.

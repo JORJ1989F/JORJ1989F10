@@ -2528,6 +2528,15 @@
       "readme": "500 natural disasters on one island town: set off tornadoes, tsunamis, volcanoes and asteroids, or try to survive them on foot, in up to 4K",
       "added": "2026-12-29",
       "size": 2832226
+    },
+    {
+      "id": "alien-abduction",
+      "name": "ALIENABD",
+      "title": "Alien Abduction Simulator",
+      "path": "../JORJ1989F38/games/alien-abduction/index.html",
+      "readme": "Fly a saucer over six moonlit places, beam up cows and campers, and play or watch 100 reported abductions",
+      "added": "2026-12-29",
+      "size": 5939151
     }
   ],
   "gone": [
