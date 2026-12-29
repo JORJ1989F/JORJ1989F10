@@ -32912,7 +32912,7 @@
     "Simulation",
     "Woodworking"
    ],
-   "version": "1.0",
+   "version": "1.1",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32956,7 +32956,7 @@
    ],
    "features": [
     "538 plans with finished sizes, cut lists, shopping lists and board layouts",
-    "Every step animated, with beginner explanations",
+    "Every step acted out with the right tool: tape and pencil, glue and clamps, screws that turn, sawdust, close-ups",
     "Hands-on mode: measure, saw, fasten, sand and finish",
     "32 string instruments with fret and string tables",
     "Inches or millimeters",
@@ -32985,7 +32985,8 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering: Barlow, under the SIL Open Font License.",
-   "readme": "A 3D woodshop with 538 real plans: watch every cut and joint, try it by hand, then build it at home. Furniture, decks, Christmas, craft tools and 32 string instruments"
+   "readme": "A 3D woodshop with 538 real plans: watch every cut and joint, try it by hand, then build it at home. Furniture, decks, Christmas, craft tools and 32 string instruments",
+   "updated": "2026-12-29"
   },
   {
    "id": "merry-manor",
