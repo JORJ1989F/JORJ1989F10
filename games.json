@@ -177,6 +177,15 @@
       "size": 4139938
     },
     {
+      "id": "cat-quest-beta",
+      "name": "CATBETA",
+      "title": "Cat Quest Beta",
+      "path": "../JORJ1989F01/games/cat-quest-beta/index.html",
+      "readme": "An unfinished 3D remaster of Cat Quest",
+      "added": "2026-12-29",
+      "size": 4745964
+    },
+    {
       "id": "cathedral-of-light",
       "name": "LIGHT",
       "title": "Cathedral of Light",

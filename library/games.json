@@ -2560,6 +2560,106 @@
    "readme": "A cat platformer and thirteen more cat games in one box"
   },
   {
+   "id": "cat-quest-beta",
+   "title": "Cat Quest Beta",
+   "path": "../../JORJ1989F01/games/cat-quest-beta/index.html",
+   "manual": "manuals/books/cat-quest-beta.txt",
+   "tagline": "An unfinished 3D remaster of Cat Quest.",
+   "kind": "game",
+   "categories": [
+    "Platformers",
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Platformer",
+    "Mini-Games",
+    "Cats",
+    "Arcade",
+    "Maze"
+   ],
+   "keywords": [
+    "cats",
+    "mini games",
+    "maze",
+    "blocks",
+    "jewels",
+    "road crossing",
+    "temple chase",
+    "family"
+   ],
+   "genres": [
+    "Platformer",
+    "Arcade"
+   ],
+   "version": "0.9",
+   "added": "2026-12-29",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F01/games/cat-quest-beta/art/cover.jpg",
+   "spine": {
+    "bg": "#3f9be0",
+    "ink": "#0b1f33",
+    "font": "../../JORJ1989F03/games/platformer-62/fonts/lilita-one-latin-400-normal.woff2",
+    "size": 1.12
+   },
+   "hero": "../../JORJ1989F01/games/cat-quest-beta/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F01/games/cat-quest-beta/art/shot1.jpg",
+     "Cat Quest"
+    ],
+    [
+     "../../JORJ1989F01/games/cat-quest-beta/art/shot2.jpg",
+     "Cross Road"
+    ],
+    [
+     "../../JORJ1989F01/games/cat-quest-beta/art/shot3.jpg",
+     "The hedge maze"
+    ],
+    [
+     "../../JORJ1989F01/games/cat-quest-beta/art/shot4.jpg",
+     "Fourteen games"
+    ]
+   ],
+   "about": [
+    "Cat Quest with much of its picture rebuilt in 3D: the same cats, levels and controls.",
+    "This is a Beta. Some games, the menus, the sound and the controller and phone checks are not finished."
+   ],
+   "features": [
+    "Graphics chooser",
+    "Worlds rebuilt in 3D",
+    "Its own saves"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick or D-pad",
+     "Arrows or A D"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space or up"
+    ],
+    [
+     "Action",
+     "X",
+     "Down, S or X"
+    ],
+    [
+     "Pause",
+     "Menu button",
+     "Menu button"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering under the SIL Open Font License.",
+   "exit": "own",
+   "readme": "An unfinished 3D remaster of Cat Quest"
+  },
+  {
    "id": "cathedral-of-light",
    "title": "Cathedral of Light",
    "path": "../../JORJ1989F06/games/cathedral-of-light/index.html",
