@@ -32432,9 +32432,9 @@
    "id": "force-majeure",
    "title": "Force Majeure",
    "exit": "own",
-   "path": "../../JORJ1989F34/games/force-majeure/index.html",
+   "path": "../../JORJ1989F21/games/force-majeure/index.html",
    "manual": "manuals/books/force-majeure.txt",
-   "tagline": "500 natural disasters, six places. Set them off, live through them, or just watch.",
+   "tagline": "600 natural disasters, 100 of them extinctions. Set them off, live through them, or watch them all.",
    "kind": "game",
    "categories": [
     "Action and strategy",
@@ -32479,68 +32479,103 @@
     "alps",
     "arctic",
     "watch mode",
-    "cinematic camera"
+    "cinematic camera",
+    "extinction",
+    "apocalypse",
+    "end of the world",
+    "black hole",
+    "moonfall",
+    "red giant",
+    "watch all",
+    "mp4",
+    "video export",
+    "record"
    ],
    "genres": [
     "Simulation",
     "Survival"
    ],
-   "version": "2.0",
+   "version": "3.0",
    "added": "2026-12-29",
    "input": [
     "Keyboard and mouse",
     "Controller",
     "Touch"
    ],
-   "cover": "../../JORJ1989F34/games/force-majeure/art/cover.jpg",
+   "cover": "../../JORJ1989F21/games/force-majeure/art/cover.jpg",
    "spine": {
     "bg": "#d62a1e",
     "ink": "#ffffff",
-    "font": "../../JORJ1989F34/games/force-majeure/fonts/overpass-latin-900-normal.woff2",
+    "font": "../../JORJ1989F21/games/force-majeure/fonts/overpass-latin-900-normal.woff2",
     "size": 1.12
    },
-   "hero": "../../JORJ1989F34/games/force-majeure/art/hero.jpg",
+   "hero": "../../JORJ1989F21/games/force-majeure/art/hero.jpg",
    "shots": [
     [
-     "../../JORJ1989F34/games/force-majeure/art/shot1.jpg",
+     "../../JORJ1989F21/games/force-majeure/art/shot8.jpg",
+     "The Moon breaks apart over Port Halvard"
+    ],
+    [
+     "../../JORJ1989F21/games/force-majeure/art/shot9.jpg",
+     "A ringed giant passes too close to San Calder"
+    ],
+    [
+     "../../JORJ1989F21/games/force-majeure/art/shot10.jpg",
+     "A black hole over Marais Bay"
+    ],
+    [
+     "../../JORJ1989F21/games/force-majeure/art/shot11.jpg",
+     "The Sun swells into a red giant behind Hochstein"
+    ],
+    [
+     "../../JORJ1989F21/games/force-majeure/art/shot12.jpg",
+     "A wall of fire from the Sun reaches Cutler Flats"
+    ],
+    [
+     "../../JORJ1989F21/games/force-majeure/art/shot1.jpg",
      "A wedge tornado crosses Cutler Flats, a farm town on the plains"
     ],
     [
-     "../../JORJ1989F34/games/force-majeure/art/shot2.jpg",
+     "../../JORJ1989F21/games/force-majeure/art/shot2.jpg",
      "A category 5 hurricane pushes the sea into Marais Bay"
     ],
     [
-     "../../JORJ1989F34/games/force-majeure/art/shot3.jpg",
+     "../../JORJ1989F21/games/force-majeure/art/shot3.jpg",
      "A wall of dust rolls up on San Calder"
     ],
     [
-     "../../JORJ1989F34/games/force-majeure/art/shot4.jpg",
+     "../../JORJ1989F21/games/force-majeure/art/shot4.jpg",
      "A geomagnetic storm over the ice at Nordvik Sound"
     ],
     [
-     "../../JORJ1989F34/games/force-majeure/art/shot5.jpg",
+     "../../JORJ1989F21/games/force-majeure/art/shot5.jpg",
      "A great quake in San Calder, from the chase drone"
     ],
     [
-     "../../JORJ1989F34/games/force-majeure/art/shot6.jpg",
+     "../../JORJ1989F21/games/force-majeure/art/shot6.jpg",
      "Port Halvard’s volcano blows"
     ],
     [
-     "../../JORJ1989F34/games/force-majeure/art/shot7.jpg",
+     "../../JORJ1989F21/games/force-majeure/art/shot7.jpg",
      "Street level in a hurricane"
     ]
    ],
    "about": [
-    "The field guide holds 500 natural disasters, from a dust devil to an extinction event. Pick one, set its power, and click the ground. Each has its own size, speed and behavior, and they can all run at once, so a tornado that crosses a wildfire comes out burning.",
+    "The field guide holds 600 natural disasters, from a dust devil to the end of the world. Pick one, set its power, and click the ground. Each has its own size, speed and behavior, and they can all run at once, so a tornado that crosses a wildfire comes out burning.",
+    "One hundred of them are extinctions. The Moon comes down, a black hole pulls the streets into the sky, the Sun goes out or swells until it fills the horizon, the air is stripped away, continents split and fill with lava, and walls of fire, ice and nothing at all cross everything in sight.",
     "They happen where they would really happen. Port Halvard is a harbor city under a volcano. Cutler Flats is a grain town in Tornado Alley. San Calder sits on an earthquake fault. Hochstein has avalanche slopes right above it, Marais Bay is hardly nine feet above a warm sea, and Nordvik Sound shares its water with icebergs.",
     "Just watch runs the show by itself. The camera cuts between the street, rooftops, a helicopter, boats, traffic cameras, drones and passing cars, follows whatever is being hit, and moves on to another place when the dust settles. You can take over at any point.",
+    "Watch all plays every disaster from No. 1 to No. 600 in order, each in a place where it can happen, and remembers where you stopped. Export to MP4 films any of it in up to 4K, with sound, one finished frame at a time.",
     "Nothing is a canned animation. Buildings lose floors and fall toward the gap, water fills the streets and carries the cars away, and fire follows the wind through the trees.",
     "Survive puts you on the street for ten rounds, with a few seconds of warning each time to reach a red shelter or a blue tower. Challenges set ten goals with a limited number of launches."
    ],
    "features": [
-    "500 disasters in a searchable field guide that remembers which you have unleashed",
+    "600 disasters in a searchable field guide that remembers which you have unleashed",
+    "100 extinction-level events, with planets, black holes and dying stars in the sky",
     "Six places, each with its own land, town and weather",
     "Just watch: 15 kinds of camera view that cut with the action",
+    "Watch all: every disaster in order, or start at any chapter",
+    "Export to MP4 in 720p, 1080p or 4K, wide, tall or square, or record live as you play",
     "Four power levels, and any number of disasters at once",
     "Buildings that break floor by floor, and water that really flows",
     "Survive: ten rounds on foot, and ten challenges",
@@ -32588,6 +32623,11 @@
      "K"
     ],
     [
+     "Export to MP4, or stop recording",
+     "",
+     "M"
+    ],
+    [
      "Rebuild everything",
      "",
      "R"
@@ -32606,6 +32646,11 @@
      "Just watch: next disaster",
      "",
      "Right arrow"
+    ],
+    [
+     "Watch all: previous disaster",
+     "",
+     "Left arrow"
     ],
     [
      "Just watch: take over",
@@ -32633,8 +32678,8 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. The places, the weather and every sound are made in code. 3D graphics by three.js (MIT). Lettering: Overpass, under the SIL Open Font License.",
-   "readme": "500 natural disasters in six places: set off tornadoes, tsunamis, volcanoes and asteroids, just watch from every angle, or try to survive them on foot, in up to 4K",
+   "credits": "Produced by Jack Orville Rose Jr. The places, the weather and every sound are made in code. 3D graphics by three.js (MIT). MP4 files by mp4-muxer (MIT). Lettering: Overpass, under the SIL Open Font License.",
+   "readme": "600 natural disasters in six places, 100 of them extinction-level events: set them off, watch all of them in order, export them to MP4, or try to survive them on foot, in up to 4K",
    "updated": "2026-12-29"
   },
   {

@@ -11,22 +11,23 @@ A harbor city on a volcanic island. A grain town on the plains. A sunny city on 
 They have hotels, churches, big wheels and good schools. People like it there.
 -- The Insurance
 Every policy in town has the same small line near the end. It lists the things nobody can be blamed for.
-There are five hundred of them.
-= quest Unleash All 500
-fig 0
+There are six hundred of them. The last hundred do not leave a town, or a world to put one in.
+= quest Unleash All 600
+fig 5
 The field guide keeps count of every disaster you have set off. A dust devil counts as much as an asteroid.
 $ Not yet unleashed is one of the buttons at the top of the guide.
 # Ways to Play
 | Choice | What it is |
 | Unleash | Every disaster, no limits. Rebuild everything whenever you like |
 | Just watch | The disasters run themselves, and the camera goes looking for the best view |
+| Watch all | Every one of the 600, in order, from No. 1 |
 | Survive | Ten rounds on foot, with a warning before each one |
 | Challenges | Ten goals, each with a set number of launches |
-| Field guide | All 500, with search, favorites and a list of the ones still to do |
+| Field guide | All 600, with search, favorites and a list of the ones still to do |
 # The Six Places
-fig 2
+fig 7
 | Place | What really happens there |
-| Port Halvard | Eruptions, tsunamis, great quakes and typhoons. All 500 work here |
+| Port Halvard | Eruptions, tsunamis, great quakes and typhoons. All 600 work here |
 | Cutler Flats | Tornadoes, hail, derechos, blizzards and grass fires |
 | San Calder | Earthquakes, wildfires, dust walls and flash floods |
 | Hochstein | Avalanches, rockslides, blizzards and glacial floods |
@@ -34,19 +35,36 @@ fig 2
 | Nordvik Sound | Icebergs, calving glaciers, polar storms and auroras |
 Change place from the title, or with the pin button. The field guide has a button for what is common where you are. Choose something that cannot happen there, and the game takes you to a place where it can.
 # Just Watch
-fig 4 right
+fig 9 right
 Sit back. A disaster is announced, it arrives, and the camera cuts between the street, rooftops, a helicopter, a boat, traffic cameras, drones and the back of somebody's car.
 | Button | What it does |
 | Next disaster | Skips to another one |
 | New view | Cuts to a different camera |
 | Hold view | Stays with the camera you like |
-| Stay in this place | Stops the show from moving on every second disaster |
+| Stay here | Stops the show from moving on every second disaster |
+| Extinctions only | Nothing but the last hundred |
 | Take over | Hands you the controls in the middle of it |
+| Export MP4 | Films it. See Making a Film |
 $ The camera button in Unleash can cut between views too. Press C until it says so.
+# Watch All
+Every disaster in the book, from No. 1 to No. 600, with nothing left out. Each one happens somewhere it really could, so the show travels between all six places. The whole thing takes about eight hours.
+It remembers where you stopped. You can also start at any chapter, go back one, or run it at double speed.
+$ Pick a disaster from the field guide while Watch all is running, and it carries on from there.
+# Making a Film
+Choose **Export to MP4** from the title, the film button in Unleash, or the bar in Just watch. M does it too.
+| Choice | What you get |
+| Start to finish | The disaster you have chosen, from the calm before it to the bill after it |
+| Watch all | As many minutes as you ask for, in order |
+| Just watch, or Extinctions | The same, picked at random |
+| Size | 720p, 1080p or 4K |
+| Shape | Wide for a television, tall for a phone, or square |
+Every frame is finished before the next one starts. A slow computer takes longer, but the film comes out just as smooth. Keep the tab open until it is done, then press Save MP4.
+**Record live instead** films the game while you play it, without the buttons. Press M to stop.
+! Films need a current Chrome, Edge or Safari. They are made on your own computer, and nothing is sent anywhere.
 # Controls
 controls
 # Setting One Off
-fig 1 right
+fig 6 right
 Choose a disaster, choose its power, and click or tap the ground. Unleash picks a good spot for you.
 | Power | What it does |
 | Weakened | Smaller and slower |
@@ -54,7 +72,7 @@ Choose a disaster, choose its power, and click or tap the ground. Unleash picks 
 | Severe | Stronger than the name suggests |
 | Extreme | You were warned |
 ! They can run at the same time. A tornado that crosses a wildfire catches fire.
-# The Thirteen Chapters
+# The Fourteen Chapters
 | Chapter | What to expect |
 | Tornadoes | Dust devils to mile-wide wedges. Press Steer to lead one around |
 | Earthquakes | Cracks, aftershocks, soft ground and falling towers |
@@ -69,8 +87,20 @@ Choose a disaster, choose its power, and click or tap the ground. Unleash picks 
 | Impacts from space | A streak, a flash and a crater |
 | Ground, gas, heat and swarms | Sinkholes, geysers, fog and locusts |
 | Chain reactions | Several of the above, one after another |
+| Extinction events | The last hundred. See the next page |
+# The Last Hundred
+fig 0
+These do not need a town. They need a planet.
+| Kind | What to look for |
+| Visitors | A moon, a planet, a ringed giant or a black hole that grows until it fills the sky |
+| The Sun | It flares, it swells, or it goes out |
+| Walls | Fire, ice, ash, plasma or nothing at all, half a mile high, crossing everything |
+| Rifts | The ground splits from one side to the other and fills with lava |
+| Sky and sea | The air thins to black, or the sea boils, freezes or drains away |
+fig 2
+! When something heavy passes close by, loose things fall up.
 # Surviving
-fig 6
+fig 11
 A yellow warning names what is coming and what to do. An arrow points to the nearest right place.
 - **Red shelters** keep out wind, hail, debris, blasts and heat. They flood.
 - **Blue towers** keep you above water and mud. They do nothing about wind.
@@ -86,3 +116,4 @@ The camera button takes a photo at 3840 by 2160, whatever the game is running at
 ~ A dust storm looks best from a rooftop, a minute before it gets to you.
 ~ Turn the clock to night before a solar storm.
 ~ Hide the controls with H, then slow time with P.
+~ Watch the Moon break apart after sunset. The cracks light the clouds.
