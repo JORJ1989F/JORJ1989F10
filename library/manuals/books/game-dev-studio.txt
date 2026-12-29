@@ -1,0 +1,63 @@
+logo GAME DEV / STUDIO // Build it. Play it. Export it.
+code gamedev
+band #f2b233
+frame #3a3f4a
+deep #17181a
+icon joystick
+save Your game is kept in this browser as you work. File, Save project gives you a copy you can rely on.
+= story The Game You Have Not Made Yet
+There is a level in your head. It has a cat in it, and a pool, and a ladder up a cliff, and something at the top worth the climb.
+You pick the cat out of the Library and put it on the sand. You stretch some water across a gap. You press Play, and the cat falls in and swims.
+That took about a minute. The cliff takes another. The thing at the top is up to you.
+Then you press Export, and the level in your head is a game on somebody else's screen.
+= quest Build, Play, Export
+fig 4
+Everything is made on a stage that is 3840 by 2160 pixels to the screen, so the picture stays sharp on a 4K display. All the art is drawn as shapes, not pixels.
+$ Pick a piece. Click the stage. Press Play. That is the whole idea, and the rest is detail.
+# The Workbench
+screen 0
+1 7,40 Library: 198 pieces in nine groups. Pick one, then click the stage.
+2 48,50 Stage: The dashed frame is what the player sees first.
+3 92,45 Inspector: What the selected piece does, how it moves and what colour it is.
+4 96,2 Play: Runs the level where it stands. Press it again to stop.
+5 13,2 File: New game, open, save, import pictures and export.
+6 5,6 Tools: Select, draw, erase, paint and pan.
+7 31,6 View: Rulers, minimap, live preview and more.
+8 78,92 Minimap: Click it to jump along the level.
+# What a Piece Can Do
+fig 1
+Every piece has a job, and you can change it. A cloud can be solid ground. A crate can be a finish line. Set it under **Acts as**.
++ person Heroes: Run, jump, double jump, wall jump, dash, glide, pound, swim, climb, shoot or run by themselves.
++ ghost Enemies: Patrol, fly, hop, charge, chase, swoop, or stay put and shoot.
++ gear Machines: Switches and gates on four channels, teleporters, fans, crates, lasers, ladders and lifts.
++ shield Power-ups: Shield, speed, magnet, power star, high jump, blaster, jet pack, freeze, double points and extra time.
++ wave Ground: Ice, mud, bouncy, moving belts, and blocks that crumble or break.
+# Six Games to Take Apart
+fig 2
+File, New game has six finished samples. Open one, press Play, then change anything.
+| Game | What it shows |
+| Flag Run | Running and jumping, lava, a key and a portal |
+| Deep and High | Swimming, ladders, fans, lifts, lasers and a timed climb |
+| Night Runner | A hero who runs alone: you only jump |
+| Glide Garden | Gliding, ground pounds and a level lit by torches |
+| Star Courier | Top-down flying and shooting |
+| Crate Works | Crates, switches, belts, pits and a vault |
+# A Level in Ten Seconds
+fig 3
+File, Generate a level builds a side-view level in one of ten themes. Every gap and step can be jumped, so it can always be finished. Roll again until you like it, then add it and make it yours.
+! The level check in the Inspector tells you when something cannot work, such as a gate with no switch or a hero with nothing to stand on.
+# Good Habits
++ eye Play Early: Press Play after every few pieces. A jump that looks easy is not always easy.
++ flag Play From Here: Point at a spot and press {P} to start the hero there.
++ paint Recolour: Every piece has two colours. Click a swatch, or use the paint tool.
++ box Stamps: Select a group you like and save it as a stamp to place again.
++ clock Snapshots: Save one before a big change. You can go back.
+# Sending It Out
++ disk Web app: A zip with the page, the engine, your pictures, icons and offline support. Put it on any web host.
++ page Single file: One HTML page that is the whole game.
++ camera 4K pictures: The start of a level, every level, or the whole level as one wide picture.
+Exported games have a title screen, a level list with stars and best times, pause and settings, and they work with keys, a controller or touch.
+# Playing Your Game
+controls
+& Dash: Only if you gave the hero the dash.
+& Fire: Only if the hero can shoot or has a blaster.

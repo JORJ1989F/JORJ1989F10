@@ -32114,6 +32114,148 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Lettering under the SIL Open Font License.",
    "readme": "618 paper models and 500 paper airplanes that fold themselves step by step, with lines that show where to fold"
+  },
+  {
+   "id": "game-dev-studio",
+   "title": "Game Dev Studio",
+   "path": "../../JORJ1989F44/games/game-dev-studio/index.html",
+   "manual": "manuals/books/game-dev-studio.txt",
+   "action": "Open",
+   "tagline": "Build levels on a 4K stage, play them on the spot, and export the game as a web app.",
+   "kind": "app",
+   "categories": [
+    "Art and animation"
+   ],
+   "tags": [
+    "Game Maker",
+    "Creative",
+    "2D",
+    "Platformer",
+    "Tools"
+   ],
+   "keywords": [
+    "game maker",
+    "game dev",
+    "level editor",
+    "make a game",
+    "build",
+    "design",
+    "4k",
+    "platformer",
+    "top-down",
+    "puzzle",
+    "sprites",
+    "vector",
+    "export",
+    "web app",
+    "html",
+    "offline",
+    "level generator",
+    "play-test",
+    "switches",
+    "crates",
+    "power-ups",
+    "enemies",
+    "music",
+    "kids",
+    "beginner",
+    "no code"
+   ],
+   "genres": [
+    "Game making",
+    "Design"
+   ],
+   "version": "2.0",
+   "added": "2026-12-29",
+   "input": [
+    "Mouse",
+    "Keyboard",
+    "Touch",
+    "Controller"
+   ],
+   "cover": "../../JORJ1989F44/games/game-dev-studio/art/cover.jpg",
+   "spine": {
+    "bg": "#17181a",
+    "ink": "#f2b233",
+    "font": "../../JORJ1989F44/games/game-dev-studio/fonts/barlow-semi-condensed-latin-800-normal.woff2",
+    "size": 1.1
+   },
+   "hero": "../../JORJ1989F44/games/game-dev-studio/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F44/games/game-dev-studio/art/shot1.jpg",
+     "The workbench: Library, stage and Inspector"
+    ],
+    [
+     "../../JORJ1989F44/games/game-dev-studio/art/shot2.jpg",
+     "Every piece has a job you can change"
+    ],
+    [
+     "../../JORJ1989F44/games/game-dev-studio/art/shot3.jpg",
+     "Six sample games to take apart"
+    ],
+    [
+     "../../JORJ1989F44/games/game-dev-studio/art/shot4.jpg",
+     "A new level in one of ten themes"
+    ],
+    [
+     "../../JORJ1989F44/games/game-dev-studio/art/shot5.jpg",
+     "Press Play and the level runs where it stands"
+    ],
+    [
+     "../../JORJ1989F44/games/game-dev-studio/art/shot6.jpg",
+     "Crates, switches, a laser and a vault"
+    ]
+   ],
+   "about": [
+    "Pick a hero, some ground and a finish out of the Library, click them onto the stage and press Play. The level runs where it stands, so you find out at once whether the jump can be made.",
+    "The stage is 3840 by 2160 pixels to the screen and every piece is drawn as shapes, so games stay sharp on a 4K display. There are 198 pieces, 30 backdrops and 9 tunes, and each piece can be told what to do: a hero that wall jumps and dashes, ground that is ice or a moving belt, switches that open gates, crates that fill pits.",
+    "Six sample games with 15 levels show how it is done, and a generator builds a new level in ten seconds. When the game is ready, export it as a web app with its own icons and offline support, or as one HTML page."
+   ],
+   "features": [
+    "198 pieces, 30 backdrops, 9 tunes",
+    "Side view and top-down",
+    "About 60 game mechanics",
+    "Level generator in ten themes",
+    "Six sample games",
+    "Play-test at up to 4K",
+    "Exports a web app or one page",
+    "Works without the internet"
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Lettering is Barlow Semi Condensed and JetBrains Mono, under the SIL Open Font License.",
+   "controls": [
+    [
+     "Move",
+     "Left stick or D-pad",
+     "Arrow keys, or A and D"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Dash",
+     "RB",
+     "Shift"
+    ],
+    [
+     "Fire",
+     "X",
+     "X"
+    ],
+    [
+     "Climb",
+     "Up, Down",
+     "Up, Down"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "readme": "Build levels on a 4K stage, play them on the spot and export the game"
   }
  ]
 }
