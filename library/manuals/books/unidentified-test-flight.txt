@@ -1,0 +1,73 @@
+logo UNIDENTIFIED / TEST FLIGHT // A UAP flight simulator
+code uaptf
+band #123a33
+frame #7fe0c3
+deep #070b10
+icon ufo
+save Your pilot, craft, passed tests and voyages are kept in this browser.
+warn Contains bright lights and fast motion. Set Effects to Low in Settings for a calmer picture.
+= story The Lake Bed, Before Dawn
+There is a dry lake bed in the Mojave where nothing grows and nobody asks. Tonight there is a craft on it.
+It does not have a manufacturer's plate. It has a report number. Someone filmed it, someone else wrote down what they saw, and now somebody has to take it up and find out whether any of it could be true.
+You have the hands for it. You may have three fingers on each of them, or webs, or claws. That part is up to you.
+-- Two ways to fly
+As built today means what an engineer could really make: fuel, limits, and things that break. The Origin drive means what the witnesses said it did.
+= quest Find Out What It Can Do
+fig 0
+Choose who you are, choose what to fly, and take it out. Pass its test cards, fly the places where it was filmed, or point it at another galaxy and go.
+$ Start with the saucer on the Origin drive. Hover, lean forward, and keep raising the speed range.
+# Before You Start
+Press {Esc} for the menu at any time.
+| Setting | What it changes |
+| Window size | A third, a half, two thirds or all of the screen |
+| Picture detail | Automatic looks for the sharpest picture your computer keeps smooth, up to 4K |
+| Effects | Low, Medium, High or Ultra. The 3D clouds need Medium or above |
+| Sound | Off, Quiet, Normal or Loud |
+| Constellation lines | Joins the stars up, from wherever you are |
+| Clock | Daylight wherever you start, or the real time of day |
+! Sound starts with your first click or key. Browsers do not let a page play before that.
+# Getting Around
+controls
+& Speed range: This is the big one. It takes the same stick from a walking pace to crossing between galaxies.
+& Pilot seat: Press the view key until you are inside. The screens in front of you work.
+& Get out: Hover or land just above solid ground, stop, and climb down. The gravity is the real one for where you are.
+= part Who You Are @4
+Five hundred reported beings, from three-inch visitors to giants.
+# Pick a Pilot
+fig 1 right
+Every one is built from what the account says: height, skin, eyes, hands, clothing. Anything the account leaves out is filled from the usual look of its kind, and the card tells you which parts those are.
+- Search by name, or choose a family from the list.
+- Each pilot has their own limits. Pull too many g in an as-built craft and your sight closes in.
+= part What You Fly @
+fig 2
+Eighteen kinds of object from the released videos, from a white capsule to a flock of birds.
+# Test Cards
+Every craft has its own cards: top speed, turn, climb, ceiling, holding still, stopping. They are flown as built today.
++ target Reach the number: The bar at the top shows how close you are.
++ fuel Mind the fuel: As-built craft run out.
++ wrench It can break: Push past the limits and something fails.
+# Sightings
+fig 3 right
++ eye 285 of them: 185 from official releases and 100 others. Each starts where it was filmed, with the matching craft and the camera that filmed it.
++ camera The cameras: Eye, two kinds of infrared, short-wave infrared, night vision, 16 mm film and hand-held.
+= part Where You Can Go @
+# Earth, First
++ cloud Real clouds: Fly under them, through them and over them.
++ wave The sea: Go under as well as over.
++ compass The Himalaya, the Sahara, the Andes: Start at any of them from Free flight.
+fig 4
+# And Then the Rest
++ moon The Moon: Real measured ground, and dust that falls the way dust does with no air.
++ planet The planets: All eight, their big moons, and Saturn's rings.
++ star The stars: More than 42,000 real ones. The constellations bend out of shape as you leave home.
++ constellation Other galaxies: Andromeda, the Whirlpool, the Sombrero and more.
+fig 6
+# Seven Voyages
+Flown from the hangar, with nobody moving you along. Leave the air, reach the Moon, reach Mars, see the rings, leave the solar system, reach another star, reach another galaxy.
+= part Is Any of It True? @
+The videos, dates and places come from public releases and the sources listed under **Sources and notes** on the title screen. Most have ordinary explanations, and the game says so where one is known. The build and flight figures are estimates, not official findings. The Origin drive is invented.
+# If It Runs Slowly
+~ Leave Picture detail on Automatic.
+~ Set Effects to Low. That switches off the 3D clouds, glow and smoothing.
+~ Make the window smaller.
+! The picture is drawn by your graphics card. On a computer without one it will be slow at any setting.

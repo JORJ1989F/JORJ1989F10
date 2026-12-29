@@ -33426,6 +33426,195 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. The places, textures, skies and sounds are made in code. 3D graphics use three.js (MIT) and three-mesh-bvh (MIT). Coastlines from Natural Earth (public domain). Lettering: Big Shoulders Stencil and Instrument Sans (SIL Open Font License).",
    "readme": "Walk through 200 real abandoned places around the world, built to scale: bunkers, ghost towns, sea forts and empty hospitals, in up to 4K"
+  },
+  {
+   "id": "unidentified-test-flight",
+   "title": "Unidentified: Test Flight",
+   "path": "../../JORJ1989F36/games/unidentified-test-flight/index.html",
+   "manual": "manuals/books/unidentified-test-flight.txt",
+   "exit": "own",
+   "tagline": "Pick a reported alien, take out a reported craft, and see what it can do.",
+   "kind": "game",
+   "categories": [
+    "Adventure",
+    "Walking and exploring"
+   ],
+   "tags": [
+    "Simulator",
+    "Flight",
+    "3D",
+    "Realistic",
+    "Exploration"
+   ],
+   "keywords": [
+    "ufo",
+    "uap",
+    "alien",
+    "aliens",
+    "gray",
+    "grey",
+    "reptilian",
+    "mantis",
+    "nordic",
+    "tic tac",
+    "saucer",
+    "flying saucer",
+    "orb",
+    "gimbal",
+    "simulator",
+    "flight simulator",
+    "space",
+    "galaxy",
+    "galaxies",
+    "milky way",
+    "andromeda",
+    "moon",
+    "mars",
+    "saturn",
+    "planets",
+    "stars",
+    "constellations",
+    "ocean",
+    "clouds",
+    "cockpit",
+    "test pilot",
+    "sightings",
+    "pentagon",
+    "navy",
+    "roswell",
+    "area 51",
+    "west virginia",
+    "realistic",
+    "3d",
+    "4k",
+    "walking",
+    "exploration",
+    "infrared",
+    "night vision"
+   ],
+   "genres": [
+    "Simulation",
+    "Flight",
+    "Exploration"
+   ],
+   "version": "1.0",
+   "added": "2026-12-29",
+   "input": [
+    "Keyboard and mouse",
+    "Controller"
+   ],
+   "cover": "../../JORJ1989F36/games/unidentified-test-flight/art/cover.jpg",
+   "spine": {
+    "bg": "#0d2430",
+    "ink": "#d8fbf3",
+    "font": "fonts/radio-canada.woff2",
+    "size": 1
+   },
+   "hero": "../../JORJ1989F36/games/unidentified-test-flight/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F36/games/unidentified-test-flight/art/shot1.jpg",
+     "On foot under the saucer, near Tycho on the Moon"
+    ],
+    [
+     "../../JORJ1989F36/games/unidentified-test-flight/art/shot2.jpg",
+     "Above the clouds in the Tic Tac"
+    ],
+    [
+     "../../JORJ1989F36/games/unidentified-test-flight/art/shot3.jpg",
+     "A mirrored orb over the Himalaya"
+    ],
+    [
+     "../../JORJ1989F36/games/unidentified-test-flight/art/shot4.jpg",
+     "Low over the Pacific"
+    ],
+    [
+     "../../JORJ1989F36/games/unidentified-test-flight/art/shot5.jpg",
+     "Hovering over the dry lake bed in the Mojave"
+    ],
+    [
+     "../../JORJ1989F36/games/unidentified-test-flight/art/shot6.jpg",
+     "Saturn from the pilot seat"
+    ],
+    [
+     "../../JORJ1989F36/games/unidentified-test-flight/art/shot7.jpg",
+     "The Whirlpool Galaxy"
+    ],
+    [
+     "../../JORJ1989F36/games/unidentified-test-flight/art/shot8.jpg",
+     "Choosing a pilot from 500 reported beings"
+    ]
+   ],
+   "about": [
+    "Five hundred beings that people have reported, eighteen kinds of object from the released UAP videos, and one question: what can they really do? Choose who you are, choose what to fly, and take it out from a dry lake bed in the Mojave.",
+    "Every craft flies two ways. As built today, it has the speed, turn, climb, fuel and failure limits an engineer could give it. On the Origin drive it does what the witnesses said, from a silent hover to another galaxy, with the same stick.",
+    "Pass the test cards, fly 285 sightings from the place and through the kind of camera that filmed them, or land on the Moon and get out for a walk. Most of the videos have ordinary explanations, and the game tells you where one is known."
+   ],
+   "features": [
+    "500 pilots, each sculpted from what its account says, who breathe, blink, look around and walk",
+    "18 kinds of craft, flown as they could be built today or on the invented Origin drive",
+    "68 test cards, 285 sightings and seven voyages",
+    "3D clouds, sea, photographed ground, the Moon, Mars and every planet",
+    "42,288 real stars, constellations that shift as you travel, and 51 named galaxies",
+    "A cockpit with working instruments, live sound, dust, spray and g-force",
+    "Get out and walk under the real gravity of wherever you are",
+    "Infrared, night vision, 16 mm film and other cameras",
+    "Keyboard and mouse, or controller"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Turn and climb",
+     "Right stick",
+     "Arrows, R and F"
+    ],
+    [
+     "Speed range",
+     "RT and LT",
+     "+ and -"
+    ],
+    [
+     "Surge",
+     "RB",
+     "Shift"
+    ],
+    [
+     "Stop dead",
+     "B",
+     "X"
+    ],
+    [
+     "Change view",
+     "Y",
+     "V"
+    ],
+    [
+     "Change camera",
+     "X",
+     "T"
+    ],
+    [
+     "Change drive",
+     "LB",
+     "G"
+    ],
+    [
+     "Get out or in",
+     "D-pad up",
+     "B"
+    ],
+    [
+     "Menu",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr 2026. Maps: NASA Blue Marble and Lunar Reconnaissance Orbiter, Solar System Scope (CC BY 4.0). Ground materials: ambientCG and Poly Haven (CC0). Stars: HYG Database (CC BY-SA 4.0). Constellations: d3-celestial. 3D graphics by three.js (MIT).",
+   "readme": "Fly the craft from the UAP videos as one of 500 reported beings, from a dry lake bed on Earth to other galaxies"
   }
  ]
 }
