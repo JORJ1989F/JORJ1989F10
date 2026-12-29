@@ -4,7 +4,7 @@ band #c9d3bd
 frame #2d4633
 deep #16211a
 icon tree
-save The game saves by itself every minute and a half, when you sleep, and when you leave.
+save The game saves by itself every minute and a half, when you sleep, and when you leave. It keeps the save before as a spare.
 warn Winter can kill you. So can the wrong mushroom. The hill people are meant to be frightening, and you can leave them out of a new game or switch them off in Settings.
 = story Ten Feet by Ten
 The truck made it as far as the washout. After that it was on foot, and it was mostly at night.
@@ -21,7 +21,8 @@ $ New to this? Start in summer, on Gentle. Winter is the hard way in.
 + sun How long: Sixteen days, forty days, four months, six months, or a full year of 365 days. The story fits inside one year, whatever you choose.
 + heart How hard: Gentle, Honest or Brutal. It changes how fast you tire, hunger and bleed.
 + map Free roam: No hunger and no danger. Set the season, the hour and the weather, and go for a walk.
-+ gears Settings: Picture size up to 4K, detail, mouse speed and how long a day takes.
++ gears Settings: Window size, picture size up to 4K, detail, mouse speed and how long a day takes.
+$ The game starts in a small window with the effects off. Click outside it to fill the browser, or choose a size in Settings.
 # A Year of It
 Every month brings something of its own, and one thing that wants doing. Look in the journal.
 After the first few days you can **let the days go by**. It is on the bed. Say how long, and what you will mostly do: wood, fish and hunt, garden, or mend and rest. You eat what is on the shelf and you burn what is in the pile.
@@ -220,4 +221,4 @@ There is paper on the table. After a while there may be something else to talk t
 - Dry grass and fireweed both give you fiber. You will want a lot of it.
 - Rendered fat fills the lantern.
 - Look up at sunset. The lake is right there.
-- If the picture runs slowly, choose a smaller size or less detail in Settings.
+- If the picture runs slowly, choose a smaller size in Settings, or set the detail to Effects off.
