@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="mobile/icon-180.png"><link rel="icon" type="image/png" href="mobile/icon-180.png"><link rel="manifest" href="mobile/library.webmanifest">
 <link rel="stylesheet" href="mobile/shell.css">
 <link rel="stylesheet" href="https://jorj1989f.github.io/JORJ1989F/library/spines.css" onerror="this.onerror=null;this.href='spines.css'">
-<script src="live.js"></script><script src="../plush/plush.js"></script><script src="warm.js" defer></script>
+<script src="live.js"></script><script src="../plush/plush.js"></script><script src="../picks/picks.js"></script><script src="warm.js" defer></script>
 <style>
 @font-face{font-family:'Radio Canada';src:url(fonts/radio-canada.woff2) format('woff2');font-weight:300 700;font-stretch:75% 100%;font-display:swap}
 /* A painted wall, a white shelf, ink, and one yellow shop sticker. The boxes bring the rest of the colour. */
@@ -204,11 +204,10 @@ let log = {}; try { log = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch
 const VIEW = KEY + '-view'; try { if (localStorage.getItem(VIEW) === 'covers') state.view = 'covers'; } catch (e) { /* starts with spines */ }
 const BOXES = [['atari', 'Atari cartridges'], ['nes', 'NES cartridges'], ['snes', 'SNES cartridges'], ['ps1', 'PS1 cases'], ['ps2', 'PS2 cases']], BOX = KEY + '-box'; try { const b = localStorage.getItem(BOX); if (BOXES.some(x => x[0] === b)) state.box = b; } catch (e) { /* starts with PS2 cases */ }
 document.addEventListener('change', e => { if (e.target.id !== 'box') return; state.box = e.target.value; try { localStorage.setItem(BOX, state.box); } catch (x) { /* not kept */ } for (const b of document.querySelectorAll('.spine')) { b.classList.remove(...BOXES.map(x => x[0])); b.classList.add(state.box); } fit(); });
-// A game that has been made again is put away, and its newer version stands in its place. "Show originals" brings the old ones back.
-const OLDS = KEY + '-originals'; let olds = false; try { olds = localStorage.getItem(OLDS) === 'on'; } catch (e) { /* put away */ }
+// Games that are not on the list in picks/games.json are put away in a category called Other. Show Other brings them out.
 const isOld = g => !!g.remadeAs && state.all.some(x => x.id === g.remadeAs), byId = id => state.all.find(g => g.id === id);
-const sift = () => { for (const g of state.all) if (isOld(g) && !/original\)$/.test(g.title)) g.title += ' (original)'; state.games = state.all.filter(g => olds || !isOld(g)); };
-const oldBtn = () => { const n = state.all.filter(isOld).length; return n ? `<button id="olds" class="btn" style="border-radius:0" aria-pressed="${olds}">${olds ? 'Hide' : 'Show'} ${n} originals</button>` : ''; };
+const sift = () => { for (const g of state.all) if (isOld(g) && !/original\)$/.test(g.title)) g.title += ' (original)'; state.games = state.all.filter(g => Picks.on || !g.other); };
+const nOther = () => state.all.filter(g => g.other).length, otherBtn = () => { const n = nOther(); return n ? `<button id="others" class="btn" style="border-radius:0" aria-pressed="${Picks.on}">${Picks.on ? 'Hide' : 'Show'} Other (${n})</button>` : ''; };
 const twin = g => { const o = isOld(g) ? byId(g.remadeAs) : state.all.find(x => x.remadeAs === g.id); return o ? `<button class="btn" style="border-radius:0" data-open="${esc(o.id)}">${isOld(g) ? 'Newer version' : 'Original version'}</button>` : ''; };
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(log)); } catch (e) { /* not kept */ } };
 const rec = id => log[id] || (log[id] = { secs: 0, runs: 0, last: 0, fav: false });
@@ -240,14 +239,16 @@ const tagMenu = () => { const n = counts(), l = Object.keys(n).sort((a, b) => a.
 const tagHead = n => state.tag ? `<header class="taghead"><h2>${esc(state.tag)}</h2><span>${n === counts()[state.tag] ? n : `${n} of ${counts()[state.tag] || 0}`} with this tag</span><button class="btn" data-clear>Show everything</button></header>` : '';
 // Every word typed has to turn up: anywhere in the name, or at the start of a word in the category, genre or keywords.
 const matches = g => { const name = plain(g.title), rest = ' ' + plain([kindOf(g), ...cats(g), ...tags(g), ...(g.genres || []), ...(g.keywords || [])].join(' ')); return plain(state.q).split(' ').every(w => name.includes(w) || rest.includes(' ' + w)); };
-const inCat = g => (!state.tag || tags(g).includes(state.tag)) && (!state.cat || (state.cat === '*fav' ? rec(g.id).fav : state.cat === '*film' ? !!g.playthrough : cats(g).includes(state.cat)));
+const inCat = g => (!state.tag || tags(g).includes(state.tag)) && (!state.cat || (state.cat === '*other' ? !!g.other : state.cat === '*fav' ? rec(g.id).fav : state.cat === '*film' ? !!g.playthrough : cats(g).includes(state.cat)));
 
 const newest = (a, b) => String(b.added || '').localeCompare(a.added || ''), ORDER = { name: byName, recent: (a, b) => (rec(b.id).last - rec(a.id).last) || newest(a, b), time: (a, b) => rec(b.id).secs - rec(a.id).secs || byName(a, b), added: newest };
 // Apps, then games. By name each splits into letters; the other orders are one run with favorites in front.
 // A game with "top" in games.json goes above all of them, on a shelf of its own (1 before 2).
+// A search, your favorites and the Other category reach everything, put away or not.
+const SHELVES = [...KINDS, ['other', 'Other']], shelfOf = g => g.other ? 'other' : kindOf(g), pool = () => state.q.trim() || /^\*(other|fav)$/.test(state.cat) ? state.all : state.games;
 function sections() {
-  const all = state.games.filter(g => inCat(g) && matches(g)), up = all.filter(g => g.top).sort((a, b) => a.top - b.top);
-  return [...(up.length ? [{ k: 'top', name: 'Pinned', n: up.length, groups: [['', up]] }] : []), ...KINDS.map(([k, name]) => { const l = all.filter(g => !g.top && kindOf(g) === k).sort(state.sort === 'name' ? byName : (a, b) => rec(b.id).fav - rec(a.id).fav || ORDER[state.sort](a, b)), groups = []; for (const g of l) { const t = state.sort === 'name' ? letter(g) : ''; if (!groups.length || groups[groups.length - 1][0] !== t) groups.push([t, []]); groups[groups.length - 1][1].push(g); } return { k, name, n: l.length, groups }; })].filter(s => s.n);
+  const all = pool().filter(g => inCat(g) && matches(g)), up = all.filter(g => g.top && !g.other).sort((a, b) => a.top - b.top);
+  return [...(up.length ? [{ k: 'top', name: 'Pinned', n: up.length, groups: [['', up]] }] : []), ...SHELVES.map(([k, name]) => { const l = all.filter(g => !(g.top && !g.other) && shelfOf(g) === k).sort(state.sort === 'name' ? byName : (a, b) => rec(b.id).fav - rec(a.id).fav || ORDER[state.sort](a, b)), groups = []; for (const g of l) { const t = state.sort === 'name' ? letter(g) : ''; if (!groups.length || groups[groups.length - 1][0] !== t) groups.push([t, []]); groups[groups.length - 1][1].push(g); } return { k, name, n: l.length, groups }; })].filter(s => s.n);
 }
 
 const playBtn = g => HOSTED && g.claude ? `<a class="play" data-ext="${esc(g.id)}" href="${esc(g.claude)}" target="_blank" rel="noopener">${ICON}${esc(g.action || 'Play')}</a>` : `<button class="play" data-play="${esc(g.id)}">${ICON}${esc(g.action || 'Play')}</button>`;
@@ -285,10 +286,10 @@ if (document.fonts) document.fonts.addEventListener('loadingdone', fit);
 
 const filtering = () => !!(state.q.trim() || state.cat || state.tag);
 function catMenu() {
-  const n = {}, first = {}; for (const [k] of KINDS) for (const g of state.games) if (kindOf(g) === k) for (const c of cats(g)) { n[c] = (n[c] || 0) + 1; }
+  const n = {}, first = {}; for (const [k] of KINDS) for (const g of state.games) if (!g.other && kindOf(g) === k) for (const c of cats(g)) { n[c] = (n[c] || 0) + 1; }
   for (const g of state.games) first[cats(g)[0]] = first[cats(g)[0]] === 'app' ? 'app' : kindOf(g);
   const opt = (v, t) => `<option value="${esc(v)}" ${v === state.cat ? 'selected' : ''}>${esc(t)}</option>`, names = Object.keys(n).sort((a, b) => a.localeCompare(b));
-  return `<select id="cat" aria-label="Category">${opt('', 'All categories')}${opt('*fav', '★ Favorites')}${state.games.some(g => g.playthrough) ? opt('*film', `▶ With a playthrough (${state.games.filter(g => g.playthrough).length})`) : ''}${KINDS.map(([k, name]) => { const l = names.filter(c => (first[c] || 'game') === k); return l.length ? `<optgroup label="${name}">${l.map(c => opt(c, `${c} (${n[c]})`)).join('')}</optgroup>` : ''; }).join('')}</select>`;
+  return `<select id="cat" aria-label="Category">${opt('', 'All categories')}${opt('*fav', '★ Favorites')}${state.games.some(g => g.playthrough) ? opt('*film', `▶ With a playthrough (${state.games.filter(g => g.playthrough).length})`) : ''}${KINDS.map(([k, name]) => { const l = names.filter(c => (first[c] || 'game') === k); return l.length ? `<optgroup label="${name}">${l.map(c => opt(c, `${c} (${n[c]})`)).join('')}</optgroup>` : ''; }).join('')}${nOther() ? opt('*other', `Other (${nOther()})`) : ''}</select>`;
 }
 const refresh = () => { const s = $('shelf'); if (!s) return; s.innerHTML = shelf(); $('top').classList.toggle('busy', filtering()); stack(); };
 // The box in hand: the last one played, or the front of whichever spine is being pointed at.
@@ -299,7 +300,7 @@ main.addEventListener('mouseover', look); main.addEventListener('focusin', e => 
 main.addEventListener('mouseout', e => { if ($('top') && e.target.closest('.unit') && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('.unit'))) hold(ready); });
 function home() {
   state.cur = ''; const used = [...state.games].sort((a, b) => rec(b.id).last - rec(a.id).last)[0]; ready = used && rec(used.id).last ? used : [...state.games].reverse().sort((a, b) => (kindOf(b) === 'app') - (kindOf(a) === 'app') || newest(a, b))[0];
-  main.innerHTML = `<div class="wrap room${state.games.length ? '' : ' bare'}"><aside id="top" aria-label="In hand"></aside><div id="lib"><div class="tools">${catMenu()}${tagMenu()}<select id="sort" aria-label="Sort">${[['name', 'A to Z'], ['recent', 'Recently used'], ['time', 'Most played'], ['added', 'Newest']].map(([v, n]) => `<option value="${v}" ${v === state.sort ? 'selected' : ''}>${n}</option>`).join('')}</select><div class="view" role="group" aria-label="Show">${[['spines', 'Spines'], ['covers', 'Covers']].map(([v, n]) => `<button data-view="${v}" aria-pressed="${v === state.view}">${n}</button>`).join('')}</div><select id="box" aria-label="Case style" ${state.view === 'covers' ? 'hidden' : ''}>${BOXES.map(([v, n]) => `<option value="${v}" ${v === state.box ? 'selected' : ''}>${n}</option>`).join('')}</select>${oldBtn()}</div><div id="shelf"></div><p class="small">Produced by Jack Orville Rose Jr</p></div></div>`;
+  main.innerHTML = `<div class="wrap room${state.games.length ? '' : ' bare'}"><aside id="top" aria-label="In hand"></aside><div id="lib"><div class="tools">${catMenu()}${tagMenu()}<select id="sort" aria-label="Sort">${[['name', 'A to Z'], ['recent', 'Recently used'], ['time', 'Most played'], ['added', 'Newest']].map(([v, n]) => `<option value="${v}" ${v === state.sort ? 'selected' : ''}>${n}</option>`).join('')}</select><div class="view" role="group" aria-label="Show">${[['spines', 'Spines'], ['covers', 'Covers']].map(([v, n]) => `<button data-view="${v}" aria-pressed="${v === state.view}">${n}</button>`).join('')}</div><select id="box" aria-label="Case style" ${state.view === 'covers' ? 'hidden' : ''}>${BOXES.map(([v, n]) => `<option value="${v}" ${v === state.box ? 'selected' : ''}>${n}</option>`).join('')}</select>${otherBtn()}</div><div id="shelf"></div><p class="small">Produced by Jack Orville Rose Jr</p></div></div>`;
   hold(ready); refresh();
 }
 // A playthrough is one or more films shown as one, with chapters. Times in the list count from the start of the first film.
@@ -346,13 +347,15 @@ function page(id) {
     <section><h2>Next to it on the shelf</h2><div class="near"><ul class="pile">${row.slice(from, from + 7).map(x => `<li>${spine(x, x === g)}</li>`).join('')}</ul></div></section></div><div class="end"></div></div>`;
   main.scrollTop = 0; fit(); filmStart(g);
 }
-const route = () => { let h = location.hash.slice(1); if (h.startsWith('play=')) { h = h.slice(5); window.history.replaceState(null, '', '#' + h); page(h); if (PhoneView.on) play(h); return; } if (!h || h === 'library') state.from = ''; else if (state.tag && !h.startsWith('tag=')) state.from = state.tag; state.tag = h.startsWith('tag=') ? decodeURIComponent(h.slice(4)) : ''; h && h !== 'library' && !state.tag ? page(h) : home(); };
+const route = () => { let h = location.hash.slice(1); if (h.startsWith('play=')) { h = h.slice(5); window.history.replaceState(null, '', '#' + h); page(h); if (PhoneView.on) playHere(h); return; } if (!h || h === 'library') state.from = ''; else if (state.tag && !h.startsWith('tag=')) state.from = state.tag; state.tag = h.startsWith('tag=') ? decodeURIComponent(h.slice(4)) : ''; h && h !== 'library' && !state.tag ? page(h) : home(); };
 const goTag = t => { main.scrollTop = 0; location.hash = t ? 'tag=' + encodeURIComponent(t) : 'library'; };
 const go = id => { location.hash = id || 'library'; };
 
 /* ---------- playing ---------- */
+// Every game opens in a new tab. playHere is for links that start a game at once, and for a browser that will not open a tab.
+function play(id) { const g = byId(id); if (!g || live) return; if (!Picks.open(g)) return playHere(id); const r = rec(id); r.runs++; r.last = Date.now(); save(); }
 let live = null, tick = 0, hush = 0;
-function play(id) {
+function playHere(id) {
   const g = byId(id); if (!g || live) return; const r = rec(id); r.runs++; r.last = Date.now(); save();
   if (g.page === 'full') { location.href = g.path; return; }   // needs a page of its own instead of a frame
   const src = g.path + (g.path.includes('?') ? '&' : '?') + 'library';
@@ -399,7 +402,9 @@ document.addEventListener('click', e => {
 });
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 $('home').addEventListener('click', () => go('')); $('books').addEventListener('click', () => book('')); addEventListener('hashchange', route); addEventListener('popstate', () => { if (live && live.phone) leave(); });
-main.addEventListener('click', e => { if (e.target.id !== 'olds') return; olds = !olds; try { localStorage.setItem(OLDS, olds ? 'on' : 'off'); } catch (x) { /* not kept */ } sift(); home(); const b = $('olds'); b && b.focus(); });
+main.addEventListener('click', e => { if (e.target.id !== 'others') return; Picks.set(!Picks.on); if (state.cat === '*other') state.cat = ''; sift(); home(); const b = $('others'); b && b.focus(); });
+// a game in its own tab writes down its play time: keep up with it
+addEventListener('storage', e => { if (e.key !== KEY) return; try { log = JSON.parse(e.newValue || '{}'); } catch (x) { /* keep what is here */ } });
 $('find').addEventListener('input', e => { state.q = e.target.value; if (state.cur) return go(''); refresh(); });
 main.addEventListener('input', e => { if (e.target.id === 'sort') { state.sort = e.target.value; refresh(); } else if (e.target.id === 'cat') { state.cat = e.target.value; refresh(); } else if (e.target.id === 'tag') goTag(e.target.value); });
 

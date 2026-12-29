@@ -8,7 +8,7 @@
 <meta name="claude:search" content="The Steam view of J@ck's Projects, a library and launcher for browser apps and games. Apps come first, then games, each grouped A to Z, with categories and keywords to search. Browse by cover art, open a page with its banner, screenshots, controls and play time, mark favorites, filter and sort, then press Play. Dark graphite with large game art. Works with a controller, keyboard, mouse or touch, and new games are added through one small file.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<script src="live.js"></script><script src="../plush/plush.js"></script><script src="warm.js" defer></script>
+<script src="live.js"></script><script src="../plush/plush.js"></script><script src="../picks/picks.js"></script><script src="warm.js" defer></script>
 <style>
 @font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{color-scheme:dark;--bg:#1d1c21;--rail:#151418;--card:#2a292f;--line:#3a3940;--ink:#f4f1ea;--mute:#b0adb6;--hot:#ff5a3c;--hotink:#1b0c08}
@@ -129,11 +129,10 @@ const $ = id => document.getElementById(id), main = $('main'), dlg = $('dlg');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const KEY = 'game-library', state = { games: [], all: [], name: "J@ck's Projects", q: '', cat: '', sort: 'name', cur: '' };
 let log = {}; try { log = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { /* starts empty */ }
-// A game that has been made again is put away, and its newer version stands in its place. "Show originals" brings the old ones back.
-const OLDS = KEY + '-originals'; let olds = false; try { olds = localStorage.getItem(OLDS) === 'on'; } catch (e) { /* put away */ }
+// Games that are not on the list in picks/games.json are put away in a category called Other. Show Other brings them out.
 const isOld = g => !!g.remadeAs && state.all.some(x => x.id === g.remadeAs), byId = id => state.all.find(g => g.id === id);
-const sift = () => { for (const g of state.all) if (isOld(g) && !/original\)$/.test(g.title)) g.title += ' (original)'; state.games = state.all.filter(g => olds || !isOld(g)); };
-const oldBtn = () => { const n = state.all.filter(isOld).length; return n ? `<button id="olds" class="btn" style="border-radius:0" aria-pressed="${olds}">${olds ? 'Hide' : 'Show'} ${n} originals</button>` : ''; };
+const sift = () => { for (const g of state.all) if (isOld(g) && !/original\)$/.test(g.title)) g.title += ' (original)'; state.games = state.all.filter(g => Picks.on || !g.other); };
+const nOther = () => state.all.filter(g => g.other).length, otherBtn = () => { const n = nOther(); return n ? `<button id="others" class="btn" style="border-radius:0" aria-pressed="${Picks.on}">${Picks.on ? 'Hide' : 'Show'} Other (${n})</button>` : ''; };
 const twin = g => { const o = isOld(g) ? byId(g.remadeAs) : state.all.find(x => x.remadeAs === g.id); return o ? `<button class="btn" style="border-radius:0" data-open="${esc(o.id)}">${isOld(g) ? 'Newer version' : 'Original version'}</button>` : ''; };
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(log)); } catch (e) { /* not kept */ } };
 const rec = id => log[id] || (log[id] = { secs: 0, runs: 0, last: 0, fav: false });
@@ -163,14 +162,16 @@ const tagMenu = () => { const n = counts(), l = Object.keys(n).sort((a, b) => a.
 const tagHead = n => state.tag ? `<header class="taghead"><h2>${esc(state.tag)}</h2><span>${n === counts()[state.tag] ? n : `${n} of ${counts()[state.tag] || 0}`} with this tag</span><button class="btn" data-clear>Show everything</button></header>` : '';
 // Every word typed has to turn up: anywhere in the name, or at the start of a word in the category, genre or keywords.
 const matches = g => { const name = plain(g.title), rest = ' ' + plain([kindOf(g), ...cats(g), ...tags(g), ...(g.genres || []), ...(g.keywords || [])].join(' ')); return plain(state.q).split(' ').every(w => name.includes(w) || rest.includes(' ' + w)); };
-const inCat = g => (!state.tag || tags(g).includes(state.tag)) && (!state.cat || (state.cat === '*fav' ? rec(g.id).fav : state.cat === '*film' ? !!g.playthrough : cats(g).includes(state.cat)));
+const inCat = g => (!state.tag || tags(g).includes(state.tag)) && (!state.cat || (state.cat === '*other' ? !!g.other : state.cat === '*fav' ? rec(g.id).fav : state.cat === '*film' ? !!g.playthrough : cats(g).includes(state.cat)));
 
 const newest = (a, b) => String(b.added || '').localeCompare(a.added || ''), ORDER = { name: byName, recent: (a, b) => (rec(b.id).last - rec(a.id).last) || newest(a, b), time: (a, b) => rec(b.id).secs - rec(a.id).secs || byName(a, b), added: newest };
 // Apps, then games. By name each splits into letters; the other orders are one run with favorites in front.
 // A game with "top" in games.json goes above all of them, on a shelf of its own (1 before 2).
+// A search, your favorites and the Other category reach everything, put away or not.
+const SHELVES = [...KINDS, ['other', 'Other']], shelfOf = g => g.other ? 'other' : kindOf(g), pool = () => state.q.trim() || /^\*(other|fav)$/.test(state.cat) ? state.all : state.games;
 function sections() {
-  const all = state.games.filter(g => inCat(g) && matches(g)), up = all.filter(g => g.top).sort((a, b) => a.top - b.top);
-  return [...(up.length ? [{ k: 'top', name: 'Pinned', n: up.length, groups: [['', up]] }] : []), ...KINDS.map(([k, name]) => { const l = all.filter(g => !g.top && kindOf(g) === k).sort(state.sort === 'name' ? byName : (a, b) => rec(b.id).fav - rec(a.id).fav || ORDER[state.sort](a, b)), groups = []; for (const g of l) { const t = state.sort === 'name' ? letter(g) : ''; if (!groups.length || groups[groups.length - 1][0] !== t) groups.push([t, []]); groups[groups.length - 1][1].push(g); } return { k, name, n: l.length, groups }; })].filter(s => s.n);
+  const all = pool().filter(g => inCat(g) && matches(g)), up = all.filter(g => g.top && !g.other).sort((a, b) => a.top - b.top);
+  return [...(up.length ? [{ k: 'top', name: 'Pinned', n: up.length, groups: [['', up]] }] : []), ...SHELVES.map(([k, name]) => { const l = all.filter(g => !(g.top && !g.other) && shelfOf(g) === k).sort(state.sort === 'name' ? byName : (a, b) => rec(b.id).fav - rec(a.id).fav || ORDER[state.sort](a, b)), groups = []; for (const g of l) { const t = state.sort === 'name' ? letter(g) : ''; if (!groups.length || groups[groups.length - 1][0] !== t) groups.push([t, []]); groups[groups.length - 1][1].push(g); } return { k, name, n: l.length, groups }; })].filter(s => s.n);
 }
 
 function rail() {
@@ -192,17 +193,17 @@ function shelf() {
 }
 const filtering = () => !!(state.q.trim() || state.cat || state.tag);
 function catMenu() {
-  const n = {}, first = {}; for (const [k] of KINDS) for (const g of state.games) if (kindOf(g) === k) for (const c of cats(g)) { n[c] = (n[c] || 0) + 1; }
+  const n = {}, first = {}; for (const [k] of KINDS) for (const g of state.games) if (!g.other && kindOf(g) === k) for (const c of cats(g)) { n[c] = (n[c] || 0) + 1; }
   for (const g of state.games) first[cats(g)[0]] = first[cats(g)[0]] === 'app' ? 'app' : kindOf(g);
   const opt = (v, t) => `<option value="${esc(v)}" ${v === state.cat ? 'selected' : ''}>${esc(t)}</option>`, names = Object.keys(n).sort((a, b) => a.localeCompare(b));
-  return `<select id="cat" aria-label="Category">${opt('', 'All categories')}${opt('*fav', '★ Favorites')}${state.games.some(g => g.playthrough) ? opt('*film', `▶ With a playthrough (${state.games.filter(g => g.playthrough).length})`) : ''}${KINDS.map(([k, name]) => { const l = names.filter(c => (first[c] || 'game') === k); return l.length ? `<optgroup label="${name}">${l.map(c => opt(c, `${c} (${n[c]})`)).join('')}</optgroup>` : ''; }).join('')}</select>`;
+  return `<select id="cat" aria-label="Category">${opt('', 'All categories')}${opt('*fav', '★ Favorites')}${state.games.some(g => g.playthrough) ? opt('*film', `▶ With a playthrough (${state.games.filter(g => g.playthrough).length})`) : ''}${KINDS.map(([k, name]) => { const l = names.filter(c => (first[c] || 'game') === k); return l.length ? `<optgroup label="${name}">${l.map(c => opt(c, `${c} (${n[c]})`)).join('')}</optgroup>` : ''; }).join('')}${nOther() ? opt('*other', `Other (${nOther()})`) : ''}</select>`;
 }
 // The banner makes way for results, so they are at the top.
 function refresh() { const s = $('shelf'); if (s) { s.innerHTML = shelf(); $('top').hidden = filtering(); $('lib').style.paddingTop = filtering() ? '26px' : ''; } rail(); }
 function home() {
   state.cur = ''; const used = [...state.games].sort((a, b) => rec(b.id).last - rec(a.id).last)[0], g = used && rec(used.id).last ? used : [...state.games].reverse().sort(newest)[0];
   main.innerHTML = `<div id="top">${g ? `<div class="hero">${art(g, 'hero')}<div class="wrap"><h1>${esc(g.title)}</h1><p>${esc(g.tagline)}</p></div></div><div class="wrap bar">${playBtn(g)}${bookBtn(g)}${stats(g)}<button class="fav" data-open="${esc(g.id)}">Details</button></div>` : ''}</div>
-    <div class="wrap" id="lib"><section><div class="tools"><h2>Library</h2>${catMenu()}${tagMenu()}<select id="sort" aria-label="Sort">${[['name', 'A to Z'], ['recent', 'Recently used'], ['time', 'Most played'], ['added', 'Newest']].map(([v, n]) => `<option value="${v}" ${v === state.sort ? 'selected' : ''}>${n}</option>`).join('')}</select>${oldBtn()}</div><div id="shelf"></div></section></div>`;
+    <div class="wrap" id="lib"><section><div class="tools"><h2>Library</h2>${catMenu()}${tagMenu()}<select id="sort" aria-label="Sort">${[['name', 'A to Z'], ['recent', 'Recently used'], ['time', 'Most played'], ['added', 'Newest']].map(([v, n]) => `<option value="${v}" ${v === state.sort ? 'selected' : ''}>${n}</option>`).join('')}</select>${otherBtn()}</div><div id="shelf"></div></section></div>`;
   refresh();
 }
 // A playthrough is one or more films shown as one, with chapters. Times in the list count from the start of the first film.
@@ -245,13 +246,15 @@ function page(id) {
     ${alike(g, 6).length ? `<section class="alike"><h2>More like this</h2><div class="kind" style="padding-block:0"><ul class="shelf">${alike(g, 6).map(tile).join('')}</ul></div></section>` : ''}<section><h2>Details</h2><table><tbody>${[['Type', kindOf(g) === 'app' ? 'App' : 'Game'], ['Genre', (g.genres || []).join(', ')], ['Works with', (g.input || []).join(', ')], ['Version', g.version], ['Added', g.added && new Date(g.added + 'T12:00').toLocaleDateString(undefined, { dateStyle: 'long' })], ['Credits', g.credits]].filter(x => x[1]).map(([a, b]) => `<tr><th scope="row" style="width:130px">${a}</th><td>${esc(b)}</td></tr>`).join('')}</tbody></table></section></div>`;
   main.scrollTop = 0; rail(); filmStart(g);
 }
-const route = () => { let h = location.hash.slice(1); if (h === 'blackdamp') h = 'wild'; if (h.startsWith('play=')) { h = decodeURIComponent(h.slice(5)); history.replaceState(null, '', '#' + h); page(h); play(h); return; } if (!h || h === 'library') state.from = ''; else if (state.tag && !h.startsWith('tag=')) state.from = state.tag; state.tag = h.startsWith('tag=') ? decodeURIComponent(h.slice(4)) : ''; h && h !== 'library' && !state.tag ? page(h) : home(); };
+const route = () => { let h = location.hash.slice(1); if (h === 'blackdamp') h = 'wild'; if (h.startsWith('play=')) { h = decodeURIComponent(h.slice(5)); history.replaceState(null, '', '#' + h); page(h); playHere(h); return; } if (!h || h === 'library') state.from = ''; else if (state.tag && !h.startsWith('tag=')) state.from = state.tag; state.tag = h.startsWith('tag=') ? decodeURIComponent(h.slice(4)) : ''; h && h !== 'library' && !state.tag ? page(h) : home(); };
 const goTag = t => { main.scrollTop = 0; location.hash = t ? 'tag=' + encodeURIComponent(t) : 'library'; };
 const go = id => { location.hash = id || 'library'; };
 
 /* ---------- playing ---------- */
+// Every game opens in a new tab. playHere is for links that start a game at once, and for a browser that will not open a tab.
+function play(id) { const g = byId(id); if (!g || live) return; if (!Picks.open(g)) return playHere(id); const r = rec(id); r.runs++; r.last = Date.now(); save(); }
 let live = null, tick = 0, hush = 0;
-function play(id) {
+function playHere(id) {
   const g = byId(id); if (!g || live) return; const r = rec(id); r.runs++; r.last = Date.now(); save();
   if (PHONE) { location.href = 'index.html' + location.search + '#play=' + encodeURIComponent(id); return; }
   if (g.page === 'full') { location.href = g.path; return; }   // needs a page of its own instead of a frame
@@ -286,7 +289,9 @@ document.addEventListener('click', e => {
 });
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 $('home').addEventListener('click', () => go('')); $('books').addEventListener('click', () => book('')); addEventListener('hashchange', route);
-main.addEventListener('click', e => { if (e.target.id !== 'olds') return; olds = !olds; try { localStorage.setItem(OLDS, olds ? 'on' : 'off'); } catch (x) { /* not kept */ } sift(); home(); const b = $('olds'); b && b.focus(); });
+main.addEventListener('click', e => { if (e.target.id !== 'others') return; Picks.set(!Picks.on); if (state.cat === '*other') state.cat = ''; sift(); home(); const b = $('others'); b && b.focus(); });
+// a game in its own tab writes down its play time: keep up with it
+addEventListener('storage', e => { if (e.key !== KEY) return; try { log = JSON.parse(e.newValue || '{}'); } catch (x) { /* keep what is here */ } });
 $('find').addEventListener('input', e => { state.q = e.target.value; if (state.cur) { rail(); return go(''); } refresh(); });
 main.addEventListener('input', e => { if (e.target.id === 'sort') { state.sort = e.target.value; refresh(); } else if (e.target.id === 'cat') { state.cat = e.target.value; refresh(); } else if (e.target.id === 'tag') goTag(e.target.value); });
 

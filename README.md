@@ -8,6 +8,16 @@ Every game and app, in three views, and a floor for every game:
 
 Each game and app has five tags, such as RPG, RTS, Rally Racing, Wrestling, 3D, 2D or Pixel Art. Click a tag to see everything else that has it. In the arcade, a glowing marker floats over each matching machine.
 
+## What is on show
+
+`picks/games.json` lists the games and apps that stand on the shelves, and every plush game joins them by itself. Everything else is
+in one category called **Other**, which is hidden until you press **Show Other**, pick Other in the category menu, or search for
+something in it. To show one more game, add its id to that list.
+
+Games open in a new tab (`picks/play.html`), and the library stays where it was. Play time is still counted.
+
+`make.py` copies the views from JORJ1989F and would undo this, so do not run it without putting the `picks` parts back.
+
 ## Turn the site on
 
 1. Open **Settings**, then **Pages** in this repository.

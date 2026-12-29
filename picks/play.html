@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Jack Orville Rose Jr">
+<!-- One game in a tab of its own, opened by the library (picks/picks.js). Produced by Jack Orville Rose Jr -->
+<title>Starting</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<style>
+html,body{margin:0;height:100%;background:#000;color:#f4f1ea;font:16px/1.5 system-ui,sans-serif;overflow:hidden}
+iframe{border:0;width:100%;height:100%;display:block}[hidden]{display:none!important}
+#wait{position:fixed;inset:0;margin:0;display:grid;place-content:center;gap:12px;text-align:center;font-size:20px;pointer-events:none}#wait a{color:inherit;pointer-events:auto}
+#leave{position:fixed;left:14px;bottom:14px;background:#151418e6;color:#fff;border:0;border-radius:0;min-height:44px;padding:0 16px;font:700 16px system-ui,sans-serif;cursor:pointer;transition:opacity .3s}#leave.dim{opacity:0;pointer-events:none}
+:focus-visible{outline:3px solid #f4f1ea;outline-offset:3px}
+</style>
+</head>
+<body>
+<p id="wait" role="status"></p><button id="leave" hidden>Back to library</button>
+<script>
+{
+const $ = id => document.getElementById(id), Q = new URLSearchParams(location.search), id = Q.get('game') || '', title = Q.get('title') || 'the game', KEY = 'game-library', LIB = '../library/steam.html#' + encodeURIComponent(id);
+let to = null; try { to = new URL(decodeURI(location.hash.slice(1)), location.origin); } catch (e) { /* no game */ }
+// only a page of this site is ever opened in here
+if (!to || to.origin !== location.origin || !/\.html?$/.test(to.pathname)) location.replace(LIB); else {
+  document.title = title; $('wait').textContent = 'Starting ' + title;
+  const f = document.createElement('iframe'); f.allow = 'gamepad; fullscreen; autoplay; microphone'; f.title = title; f.src = to.href + (to.search ? '&' : '?') + 'library';
+  // The library is open in another tab, so the record of play time is read again each time before it is written.
+  let t = Date.now(), hush = 0, quiet = false, held = 0;
+  const count = () => { const n = Date.now(); try { const log = JSON.parse(localStorage.getItem(KEY) || '{}'), r = log[id] || (log[id] = { secs: 0, runs: 1, last: 0, fav: false }); if (!document.hidden) r.secs += Math.min(10, (n - t) / 1000); r.last = n; localStorage.setItem(KEY, JSON.stringify(log)); } catch (e) { /* not kept */ } t = n; };
+  const leave = () => { count(); window.close(); setTimeout(() => { location.href = LIB; }, 150); };   // a tab the browser will not close goes back to the library
+  const wake = () => { if (quiet || Q.has('own')) return; $('leave').hidden = false; $('leave').classList.remove('dim'); clearTimeout(hush); hush = setTimeout(() => $('leave').classList.add('dim'), 2600); };
+  f.addEventListener('load', () => { $('wait').hidden = true; f.focus(); try { for (const e of ['mousemove', 'touchstart']) f.contentWindow.addEventListener(e, wake, { passive: true }); } catch (e) { /* no matter */ } });
+  document.body.prepend(f); wake(); setInterval(count, 5000); addEventListener('pagehide', count); document.addEventListener('visibilitychange', count);
+  $('leave').addEventListener('click', leave); addEventListener('mousemove', wake);
+  addEventListener('message', e => { if (e.source !== f.contentWindow || !e.data) return; if (e.data.type === 'library:exit') leave(); else if (e.data.type === 'library:back') { quiet = e.data.show === false; if (quiet) $('leave').classList.add('dim'); else wake(); } });
+  // View and Menu held together on a controller go back, as they do in the library
+  const pad = now => { requestAnimationFrame(pad); let p = null; try { p = [...navigator.getGamepads()].find(q => q && q.connected); } catch (e) { return; } const on = i => p && p.buttons[i] && p.buttons[i].pressed; if (on(8) && on(9)) { held = held || now; if (now - held > 900) { held = 1e15; leave(); } } else held = 0; };
+  requestAnimationFrame(pad);
+}
+}
+</script>
+</body>
+</html>
