@@ -26,7 +26,7 @@ Games open in a new tab (`picks/play.html`), and the library stays where it was.
 
 ## Where the games are
 
-The games are in nine repos, [JORJ1989F01](https://github.com/JORJ1989F/JORJ1989F01) to [JORJ1989F09](https://github.com/JORJ1989F/JORJ1989F09), because together they are about 7 GB and each repo should stay under 1 GB. This site opens them from there, so all nine need their Pages switched on too. `games.json` says which repo each game is in. Lodgepole has its own, [JORJ1989F11](https://github.com/JORJ1989F/JORJ1989F11), Green Hill Beta is in [JORJ1989F33](https://github.com/JORJ1989F/JORJ1989F33), and Game Dev Studio is in [JORJ1989F44](https://github.com/JORJ1989F/JORJ1989F44).
+The games are in nine repos, [JORJ1989F01](https://github.com/JORJ1989F/JORJ1989F01) to [JORJ1989F09](https://github.com/JORJ1989F/JORJ1989F09), because together they are about 7 GB and each repo should stay under 1 GB. This site opens them from there, so all nine need their Pages switched on too. `games.json` says which repo each game is in. Lodgepole has its own, [JORJ1989F11](https://github.com/JORJ1989F/JORJ1989F11), Green Hill Beta is in [JORJ1989F33](https://github.com/JORJ1989F/JORJ1989F33), Game Dev Studio is in [JORJ1989F44](https://github.com/JORJ1989F/JORJ1989F44), and 4K Game Dev Studio 3D (`game-dev-studio-4k`) is in JORJ1989F33 beside Green Hill Beta.
 
 A game that has moved to a new repo has a `before` in both lists, naming the repo it came from. Until the new repo's Pages are switched on, the game opens from the old one.
 
