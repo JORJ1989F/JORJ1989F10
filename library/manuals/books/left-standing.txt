@@ -1,0 +1,54 @@
+logo LEFT STANDING
+code left
+band #f4d3c6
+frame #a5341d
+deep #1c0c08
+icon lantern
+save The places you have surveyed, your photographs and tags, and your settings are kept in this browser.
+= story What Is Left
+Somebody built all of these. A wheel for a fairground that never opened. A pyramid that watched for missiles. A town that filled up with sand.
+Then the money ran out, or the war ended, or the bus came and everybody got on it.
+-- Your Job
+You are a surveyor. You go in with a camera, a laser and a torch, and you write down what is still there.
+You leave it the way you found it.
+= quest Survey All 200
+fig 0
+Each place has six jobs: three photographs and three survey tags. Do all six and the place is finished on the map.
+$ Finished places turn green on the map.
+# The Atlas
+fig 1
+Choose a place from the map or the list. You can search by name or country, or press a button to see one part of the world.
+Every place has a page with where it is, when it was left, what it was for and how big it is.
+! These are real places. Many are fenced, guarded or dangerous, and some are graves. Visit them here.
+# Controls
+controls
+# The Six Jobs
+| Job | How to do it |
+| Photograph | Take out the camera, find the subject named in the list, and shoot when it says it is in frame |
+| Survey tag | Follow the marker on the compass, walk up to the tag and read it |
+The marks along the top of the screen show which way to go and how far it is.
+# Measuring Things
+fig 4 right
+- **Laser** measures between any two points. Shoot the first, then the second. You get the distance, the height and the length along the ground.
+- **Ranging pole** stands where you put it. It is 2 metres tall, in red and white bands, so a photograph shows how big things are.
+- **Drone view** goes up to look at the whole place.
+Buildings are drawn at one unit to the metre. Sizes marked as estimates are ones we worked out, not ones we found written down.
+# Camera
+fig 2 right
+Zoom in and out before you shoot. You can also save a still at 3840 by 2160, whatever the game is running at. It takes a little while, like a real long exposure.
+# Sky and Weather
+Open the menu to change the time of day, the cloud and the mist, or choose rain, snow, fog or dust. The light changes with it.
+$ Early morning mist is good for big outdoor places. Rain is good for ruins with holes in the roof.
+# Picture and Speed
+| Quality | Best for |
+| Low | Older laptops and phones |
+| Medium | Most laptops |
+| High | A desktop graphics card |
+| Native 4K | A powerful graphics card and a 4K screen |
+The picture lowers its own resolution when it has to, except at Native 4K. If it feels slow, go down one step.
+# Hints
+~ Duck to get under a fallen beam.
+~ Walk into a ladder to climb it.
+~ Bunkers are darker than you think. Take the torch out before you need it.
+~ Hide the display before you photograph something you like.
+~ Stand the pole next to a door, then step back.

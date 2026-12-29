@@ -1,0 +1,19 @@
+Left Standing
+Produced by Jack Orville Rose Jr
+
+The game, its words, buildings, landscapes, textures, skies, weather, sounds and screens were made for this library, in code.
+It is an original game. It is not connected with, or endorsed by, any television series, or by the owners of the places in it.
+The places are real. The models are simplified, built from published dimensions where we had them and from estimates where we did not.
+
+THREE.JS r170 (vendor/three.module.min.js, vendor/addons/csm/)
+3D graphics. Copyright 2010-2024 three.js authors. MIT License, in vendor/three-LICENSE.txt. https://threejs.org
+
+THREE-MESH-BVH 0.9.0 (vendor/three-mesh-bvh.module.js)
+Collisions. Copyright 2018 Garrett Johnson. MIT License, in vendor/three-mesh-bvh-LICENSE.txt. https://github.com/gkjohnson/three-mesh-bvh
+
+COASTLINES (js/land.js)
+Made with Natural Earth. Public domain. https://www.naturalearthdata.com
+
+LETTERING (fonts/)
+Big Shoulders Stencil, Copyright The Big Shoulders Project Authors. Instrument Sans, Copyright The Instrument Sans Project Authors.
+SIL Open Font License 1.1. https://openfontlicense.org

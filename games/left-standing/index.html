@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Left Standing</title>
+<meta name="claude:search" content="Left Standing is a first-person urban exploration simulator that runs in the browser. Pick one of 200 real abandoned places on a world map, walk it at true metre scale, measure it with a laser, photograph it and find survey tags. It has physically based lighting, weather, a day and night cycle and 4K stills. Also: urbex game, ruins explorer, abandoned places simulator.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Jack Orville Rose Jr">
+<!-- Produced by Jack Orville Rose Jr -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23a5341d'/%3E%3Cpath d='M7 27V9l5-4v22M15 27V12h4v15M22 27v-9l4 3v6' fill='%23f4ece0'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/","three-mesh-bvh":"./vendor/three-mesh-bvh.module.js"}}</script>
+</head>
+<body class="menu">
+<canvas id="view" aria-label="3D view of the site"></canvas>
+
+<main id="menu">
+  <section id="poster">
+    <div id="title">
+      <h1>Left Standing</h1>
+      <p>Walk 200 real abandoned places at their true size.</p>
+    </div>
+    <article id="card" aria-live="polite">
+      <p class="where" id="cWhere">Loading the atlas</p>
+      <h2 id="cName">One moment</h2>
+      <p id="cNote"></p>
+      <div id="cScale"></div>
+      <dl id="cDims"></dl>
+      <div class="row">
+        <button id="enter" class="go" disabled>Enter site</button>
+        <button id="random">Surprise me</button>
+        <label class="sel">Graphics
+          <select id="quality"><option value="low">Low</option><option value="medium">Medium</option><option value="high" selected>High</option><option value="uhd">Native 4K</option></select>
+        </label>
+      </div>
+    </article>
+  </section>
+  <section id="atlas">
+    <canvas id="map" aria-label="World map of the 200 sites. Use the list below to choose with the keyboard."></canvas>
+    <div id="tools">
+      <label class="find">Find a place<input id="find" type="search" placeholder="Name, country or episode" autocomplete="off"></label>
+      <div id="chips" role="group" aria-label="Region"></div>
+    </div>
+    <ul id="list"></ul>
+    <p id="fine">An original game, not connected with any television programme. Places are the ones named in public episode guides for a documentary series on abandoned engineering. Buildings are computer-generated models at published or estimated dimensions, not surveys. Real sites can be dangerous or closed: visit only with permission.</p>
+  </section>
+</main>
+
+<section id="load" hidden>
+  <div>
+    <p class="where" id="lWhere"></p>
+    <h2 id="lName"></h2>
+    <p id="lNote"></p>
+    <div class="bar"><i id="lBar"></i></div>
+    <p id="lStep">Raising the structure</p>
+  </div>
+</section>
+
+<div id="hud" hidden>
+  <canvas id="compass" width="560" height="46"></canvas>
+  <div id="dot"></div>
+  <div id="reads"></div>
+  <div id="prompt"></div>
+  <div id="jobs"></div>
+  <div id="toast" role="status"></div>
+  <div id="finder" hidden><b></b><b></b><b></b><b></b><span id="fInfo"></span><span id="fKeys">Click to shoot. Wheel to zoom. K for a 4K still.</span></div>
+  <div id="keys">F torch &nbsp; Q camera &nbsp; R laser &nbsp; G 2 m pole &nbsp; Esc menu</div>
+</div>
+
+<div id="touch" hidden>
+  <div id="stick"><i></i></div>
+  <div id="tbtn">
+    <button data-k="jump">Jump</button><button data-k="run">Run</button><button data-k="crouch">Duck</button>
+    <button data-k="torch">Torch</button><button data-k="cam">Camera</button><button data-k="laser">Laser</button>
+    <button data-k="act">Use</button><button data-k="menu">Menu</button>
+  </div>
+</div>
+
+<dialog id="pause">
+  <header><h2 id="pName"></h2><button id="resume" class="go">Resume</button></header>
+  <nav id="tabs"><button data-t="sky" class="on">Sky and weather</button><button data-t="log">Field log</button><button data-t="set">Settings</button><button data-t="how">Controls</button></nav>
+  <div id="t-sky" class="tab">
+    <label>Time of day <output id="oHour"></output><input id="hour" type="range" min="0" max="24" step="0.1"></label>
+    <div class="seg" id="wx" role="group" aria-label="Weather"></div>
+    <label>Cloud <output id="oCov"></output><input id="cov" type="range" min="0" max="1" step="0.01"></label>
+    <label>Mist <output id="oFog"></output><input id="fog" type="range" min="0" max="1" step="0.01"></label>
+    <label>Exposure <output id="oExp"></output><input id="exp" type="range" min="-2" max="2" step="0.1"></label>
+  </div>
+  <div id="t-log" class="tab" hidden><p id="logText"></p><dl id="logDims"></dl><ul id="logJobs"></ul><div id="roll"></div></div>
+  <div id="t-set" class="tab" hidden>
+    <label>Graphics <select id="quality2"><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option><option value="uhd">Native 4K (3840 x 2160)</option></select></label>
+    <label>Field of view <output id="oFov"></output><input id="fov" type="range" min="50" max="100" step="1"></label>
+    <label>Look speed <output id="oSens"></output><input id="sens" type="range" min="0.2" max="3" step="0.05"></label>
+    <label>Sound <output id="oVol"></output><input id="vol" type="range" min="0" max="1" step="0.02"></label>
+    <label class="chk"><input id="inv" type="checkbox"> Invert up and down</label>
+    <label class="chk"><input id="bob" type="checkbox"> Walking sway</label>
+    <label class="chk"><input id="ft" type="checkbox"> Feet and inches</label>
+    <label class="chk"><input id="dynres" type="checkbox"> Lower the resolution when it runs slowly</label>
+    <label class="chk"><input id="fps" type="checkbox"> Show frame rate and resolution</label>
+  </div>
+  <div id="t-how" class="tab" hidden><table id="how"></table></div>
+  <footer><button id="toStart">Back to the entrance</button><button id="leave">Leave for the atlas</button></footer>
+</dialog>
+
+<dialog id="still"><img id="sImg" alt="Your 4K photograph"><footer><span id="sInfo"></span><button id="sSave" class="go">Save picture</button><button id="sClose">Close</button></footer></dialog>
+<noscript><p style="padding:20px">Left Standing needs JavaScript and WebGL 2.</p></noscript>
+<script type="module" src="js/menu.js"></script>
+</body>
+</html>

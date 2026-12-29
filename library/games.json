@@ -33242,6 +33242,186 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr 2026. The scenes, characters, lights, textures, sounds and music box are all made in code, and the tunes are old enough to be in the public domain. 3D graphics by three.js (MIT). Lettering: Mountains of Christmas (Apache License 2.0).",
    "readme": "Ride or walk through eighteen scenes of Christmas lights, inflatables and moving displays, from the front yard to a lake of lanterns"
+  },
+  {
+   "id": "left-standing",
+   "title": "Left Standing",
+   "path": "../../JORJ1989F10/games/left-standing/index.html",
+   "manual": "manuals/books/left-standing.txt",
+   "tagline": "Two hundred real places that everybody left. Go in and see what is still there.",
+   "kind": "game",
+   "categories": [
+    "Walking and exploring"
+   ],
+   "tags": [
+    "3D",
+    "Realistic",
+    "First-Person",
+    "Exploration",
+    "Simulator"
+   ],
+   "keywords": [
+    "urban exploration",
+    "urbex",
+    "abandoned",
+    "abandoned places",
+    "ruins",
+    "ghost town",
+    "bunker",
+    "cold war",
+    "fort",
+    "sea fort",
+    "hospital",
+    "asylum",
+    "factory",
+    "power station",
+    "railway",
+    "bridge",
+    "tunnel",
+    "theme park",
+    "ship",
+    "pripyat",
+    "walking sim",
+    "exploration",
+    "photography",
+    "photo mode",
+    "history",
+    "real places",
+    "world map",
+    "atlas",
+    "drone",
+    "scale",
+    "weather",
+    "realistic",
+    "3d",
+    "4k",
+    "first person"
+   ],
+   "genres": [
+    "Exploration",
+    "Simulation",
+    "First person"
+   ],
+   "version": "1.0",
+   "added": "2026-12-29",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F10/games/left-standing/art/cover.jpg",
+   "spine": {
+    "bg": "#a5341d",
+    "ink": "#f4ece0",
+    "font": "../../JORJ1989F10/games/left-standing/fonts/big-shoulders-stencil-display-latin-800-normal.woff2",
+    "size": 1.15
+   },
+   "hero": "../../JORJ1989F10/games/left-standing/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F10/games/left-standing/art/shot1.jpg",
+     "Pripyat, Ukraine, early in the morning"
+    ],
+    [
+     "../../JORJ1989F10/games/left-standing/art/shot2.jpg",
+     "The last arch at Mühldorf, Germany"
+    ],
+    [
+     "../../JORJ1989F10/games/left-standing/art/shot3.jpg",
+     "A corridor in the hospital at Beelitz"
+    ],
+    [
+     "../../JORJ1989F10/games/left-standing/art/shot4.jpg",
+     "The Redsand forts, in the Thames estuary"
+    ],
+    [
+     "../../JORJ1989F10/games/left-standing/art/shot5.jpg",
+     "Kolmanskop, Namibia, where the desert moved in"
+    ],
+    [
+     "../../JORJ1989F10/games/left-standing/art/shot6.jpg",
+     "Inside Bunker Valentin, Bremen"
+    ]
+   ],
+   "about": [
+    "Pick a place on the map and walk in. There are two hundred of them, from sea forts and missile bunkers to seaside hotels, mining towns and a hospital with trees on the roof. Every one is a real place, and every one is built at one unit to the metre.",
+    "You are there to survey it. Photograph three things, read three survey tags, and the place is finished. Bring a laser that measures any distance, a two-metre pole for scale, a torch, and a drone view for the big ones.",
+    "Change the hour, the cloud, the mist, the rain, the snow or the dust whenever you like, then save a still at 3840 by 2160.",
+    "The buildings are simplified models made in code, not scans. Published sizes are used where we had them, and estimates are marked as estimates. It is heavy on the graphics card: start on High, and go down a step if it feels slow. It is an original game and is not connected with any television series."
+   ],
+   "features": [
+    "200 real places in every part of the world",
+    "Built to scale, with a laser to check",
+    "Three photographs and three survey tags in each place",
+    "Any hour of the day and seven kinds of weather",
+    "Saves stills at 3840 by 2160",
+    "Native 4K setting for powerful graphics cards",
+    "Saves by itself"
+   ],
+   "controls": [
+    [
+     "Walk, look",
+     "Left stick, right stick",
+     "WASD or arrows, mouse"
+    ],
+    [
+     "Run, duck, jump",
+     "Click left stick, B, A",
+     "Shift, C, Space"
+    ],
+    [
+     "Climb ladders, read tags",
+     "X",
+     "Walk in, or E"
+    ],
+    [
+     "Torch",
+     "Y",
+     "F"
+    ],
+    [
+     "Camera, then shoot",
+     "RB, then RT",
+     "Q or right click, then click"
+    ],
+    [
+     "Zoom the camera",
+     "D-pad up or down",
+     "Mouse wheel"
+    ],
+    [
+     "4K still, in the camera",
+     "D-pad right",
+     "K"
+    ],
+    [
+     "Laser, then set a point",
+     "LB, then RT",
+     "R, then click"
+    ],
+    [
+     "Two-metre pole",
+     "LT",
+     "G"
+    ],
+    [
+     "Drone view",
+     "D-pad left",
+     "B"
+    ],
+    [
+     "Hide the display",
+     "Keyboard only",
+     "H"
+    ],
+    [
+     "Menu",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The places, textures, skies and sounds are made in code. 3D graphics use three.js (MIT) and three-mesh-bvh (MIT). Coastlines from Natural Earth (public domain). Lettering: Big Shoulders Stencil and Instrument Sans (SIL Open Font License).",
+   "readme": "Walk through 200 real abandoned places around the world, built to scale: bunkers, ghost towns, sea forts and empty hospitals, in up to 4K"
   }
  ]
 }
