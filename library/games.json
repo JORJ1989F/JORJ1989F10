@@ -32304,13 +32304,15 @@
     "boss",
     "quests",
     "maps",
-    "levels"
+    "levels",
+    "controller",
+    "gamepad"
    ],
    "genres": [
     "Game making",
     "3D"
    ],
-   "version": "2.0",
+   "version": "2.1",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32369,12 +32371,12 @@
    "controls": [
     [
      "Look around",
-     "",
+     "Right stick",
      "Drag"
     ],
     [
      "Zoom",
-     "",
+     "LT, RT",
      "Scroll"
     ],
     [
@@ -32389,12 +32391,12 @@
     ],
     [
      "Undo",
-     "",
+     "LB",
      "Ctrl+Z"
     ],
     [
      "Play or stop",
-     "",
+     "Start",
      "Ctrl+Enter"
     ],
     [
@@ -32406,6 +32408,21 @@
      "Jump, in a game",
      "A",
      "Space"
+    ],
+    [
+     "Attack or fire",
+     "X or RT",
+     "Click or J"
+    ],
+    [
+     "Use",
+     "Y",
+     "E"
+    ],
+    [
+     "Pause",
+     "Start",
+     "P"
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Uses three.js and cannon-es, both under the MIT license. Lettering on the box is Archivo, under the SIL Open Font License.",
