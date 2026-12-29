@@ -28948,7 +28948,7 @@
    "id": "localtube",
    "title": "locatube",
    "path": "../../JORJ1989F09/games/localtube/index.html",
-   "tagline": "Your own videos and music, arranged like a TV guide.",
+   "tagline": "Your own videos as TV channels. Type a number to tune in, or go full screen.",
    "kind": "app",
    "action": "Open",
    "categories": [
@@ -28962,11 +28962,19 @@
     "Tools"
    ],
    "keywords": [
+    "localtube",
+    "local tube",
     "video",
     "music",
     "player",
     "tv guide",
+    "channels",
+    "cable box",
     "playlist",
+    "vlc",
+    "full screen",
+    "mini player",
+    "windows",
     "offline"
    ],
    "genres": [
@@ -28982,26 +28990,83 @@
    ],
    "cover": "../../JORJ1989F09/games/localtube/art/cover.jpg",
    "spine": {
-    "bg": "#151515",
-    "ink": "#f2f2f2"
+    "bg": "#1f3a93",
+    "ink": "#7cf08a",
+    "font": "../../JORJ1989F09/games/localtube/fonts/archivo-narrow-latin-700-normal.woff2"
    },
    "hero": "../../JORJ1989F09/games/localtube/art/hero.jpg",
    "shots": [
     [
      "../../JORJ1989F09/games/localtube/art/shot1.jpg",
-     "Your screen, your collection"
+     "The guide, with the mini player running"
+    ],
+    [
+     "../../JORJ1989F09/games/localtube/art/shot2.jpg",
+     "Full view, with the channel number on the picture"
+    ],
+    [
+     "../../JORJ1989F09/games/localtube/art/shot3.jpg",
+     "Video Card Wall, one of 26 layouts"
+    ],
+    [
+     "../../JORJ1989F09/games/localtube/art/shot4.jpg",
+     "Pick a layout from small drawings of each one"
     ]
    ],
    "about": [
-    "Add a folder of videos and music and it makes a channel guide out of them. Everything stays on your device."
+    "Point it at a folder of videos and it becomes a cable box. Each folder is a channel, and every channel has a schedule for the next 30 days.",
+    "The mini player keeps going while you look through the guide. Full view fills the window and full screen fills the screen, from the same second. Type a channel number to tune in.",
+    "Your files stay where they are and nothing is uploaded. There is a Windows version on the Downloads page that needs no internet at all."
    ],
    "features": [
-    "TV guide from your own files",
-    "On-demand and favorites",
-    "Nothing is uploaded"
+    "A 30-day TV guide made from your own files",
+    "Full view and full screen from the mini player",
+    "Type a number to change channel",
+    "On Demand, favorites and 26 layouts",
+    "Picks up where you stopped",
+    "Windows app that works offline"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Your own videos and music, arranged like a TV guide"
+   "readme": "Your own videos as TV channels. Type a number to tune in, or go full screen",
+   "version": "2.0",
+   "controls": [
+    [
+     "Tune to a channel",
+     "",
+     "0 to 9"
+    ],
+    [
+     "Play, pause",
+     "",
+     "Space"
+    ],
+    [
+     "Full screen",
+     "",
+     "F, or double-click"
+    ],
+    [
+     "Mini player, full view",
+     "",
+     "V"
+    ],
+    [
+     "Next or last channel",
+     "",
+     "Page Up, Page Down"
+    ],
+    [
+     "Next or last video",
+     "",
+     "N, P"
+    ],
+    [
+     "Mute",
+     "",
+     "M"
+    ]
+   ],
+   "updated": "2026-12-29"
   },
   {
    "id": "multipip",

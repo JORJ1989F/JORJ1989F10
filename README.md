@@ -51,7 +51,7 @@ Every game with plush toys as its characters is behind one entry, **Plush Games*
 
 ## Downloads and the old sites
 
-- `downloads/` is a page with the Windows programs, phone projects and books. The files are on the `downloads` branches of JORJ1989F14 and JORJ1989F15.
+- `downloads/` is a page with the Windows programs, phone projects and books. The files are on the `downloads` branches of JORJ1989F14, JORJ1989F15 and JORJ1989F45.
 - The old site jackrose2029/bk is kept whole on the `old-bk` branch of JORJ1989F16. Its leftover data, and the old pages of JackRoseJr/start, are on the `old-bk-data` branch of JORJ1989F17.
 
 ## Speed
