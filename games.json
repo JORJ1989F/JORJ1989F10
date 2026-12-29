@@ -2207,10 +2207,10 @@
       "name": "LOCATUBE",
       "title": "locatube",
       "path": "../JORJ1989F09/games/localtube/index.html",
-      "readme": "Your own videos and music, arranged like a TV guide.",
+      "readme": "Your own videos as TV channels. Type a number to tune in, or go full screen.",
       "kind": "app",
       "added": "2026-12-25",
-      "size": 546520
+      "size": 828353
     },
     {
       "id": "multipip",

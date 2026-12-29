@@ -429,5 +429,52 @@ window.PACKAGES = {
     "f7ca976ae43a394219e4121c2727d35e0c55a5d7e9bf439cbb57c41642d181fd"
    ]
   ]
+ },
+ "locatube-Setup": {
+  "r": 45,
+  "f": "locatube-Setup.exe",
+  "p": [
+   [
+    "locatube-Setup/locatube-Setup.exe.00.part",
+    45000000,
+    "164277e9e7c1d608feb5658b06a2d3639b342f96e3828e72eace425b28c96aaa"
+   ],
+   [
+    "locatube-Setup/locatube-Setup.exe.01.part",
+    45000000,
+    "0f472b760e65c3e9dfa037e6bc121d3e1705b76adf2d71f109a37fed940340ad"
+   ],
+   [
+    "locatube-Setup/locatube-Setup.exe.02.part",
+    14563993,
+    "ea0a404baa0928d30a73de1643f312305f0f30f166e69944473b21d57555bb0a"
+   ]
+  ]
+ },
+ "locatube-Windows": {
+  "r": 45,
+  "f": "locatube-Windows.zip",
+  "p": [
+   [
+    "locatube-Windows/locatube-Windows.zip.00.part",
+    45000000,
+    "7d97b841199d76388e73ab72e828429e3458e009835ddd38b9114aa5ebae4b46"
+   ],
+   [
+    "locatube-Windows/locatube-Windows.zip.01.part",
+    45000000,
+    "5b0521ba0ae35ac818a10137e2678603e16a5d4b37042e39f08c65d7f387349a"
+   ],
+   [
+    "locatube-Windows/locatube-Windows.zip.02.part",
+    45000000,
+    "ca24de831d076228e18b9a3d38d1ae861b0931e603530a23bd86090579f6f67b"
+   ],
+   [
+    "locatube-Windows/locatube-Windows.zip.03.part",
+    10565204,
+    "1d69afe6e0e6bf47b1dc0be4f96b2f3b90e2abedf1d1789c1f21378681e3a520"
+   ]
+  ]
  }
 };

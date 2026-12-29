@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><script src="../games/shared/stamp.js" data-updated="2026-12-28 02:40 ET" defer></script>
+<meta charset="utf-8"><script src="../games/shared/stamp.js" data-updated="2026-12-29 17:10 ET" defer></script>
 <meta name="author" content="Jack Orville Rose Jr">
 <!-- Produced by Jack Orville Rose Jr -->
 <title>Downloads, J@ck's Projects</title>
@@ -46,6 +46,7 @@ footer{padding:36px 0 48px;color:var(--mute)}
 <script>
 const LIST = [
   ['Windows programs', [
+    ['locatube 2.0', 'Your own videos as TV channels with a 30-day guide, in its own window. It never uses the internet. The installer sets it up for you; the zip runs without installing.', [['Installer', 'locatube-Setup'], ['No-install zip', 'locatube-Windows']]],
     ['TabForge X', 'The desktop tab editor, with the source files of EasyMix Studio included.', [['Download', 'TabForge-X-Windows']]],
     ['EasyMix Studio 2.11', 'Audio editor and player with 186 effects, MIDI tools and visualizers. Nothing to install.', [['Download', 'EasyMix-Studio-2.11-Windows']]],
     ['GrooveForge Guitar Studio 1.4', 'Record your guitar, then add drums, bass, piano, pedals and mastering.', [['Download', 'GrooveForge-Guitar-Studio-1.4-Windows']]],
@@ -99,14 +100,15 @@ function button(label, key, title) {
     ctl = new AbortController(); msg.textContent = ''; const show = n => { const pc = Math.floor(n / total * 100); b.style.setProperty('--p', pc + '%'); b.textContent = pc + '%, cancel'; }; show(0);
     try {
       const blobs = []; let done = 0; for (const p of k.p) { blobs.push(await part(k.r, p, ctl.signal, n => show(done + n))); done += p[1]; }
-      const url = URL.createObjectURL(new Blob(blobs, { type: k.f.endsWith('.pdf') ? 'application/pdf' : 'application/zip' })), a = el('a', { href: url, download: k.f }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 60000);
+      const url = URL.createObjectURL(new Blob(blobs, { type: k.f.endsWith('.pdf') ? 'application/pdf' : k.f.endsWith('.exe') ? 'application/octet-stream' : 'application/zip' })), a = el('a', { href: url, download: k.f }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 60000);
       msg.textContent = `${title} is saved. Look for ${k.f} in your Downloads folder.`;
     } catch (e) { msg.textContent = ctl.signal.aborted ? `${title}: download canceled.` : `${title} didn’t finish downloading. Check your connection and try again.`; }
     ctl = null; rest();
   };
   return b;
 }
-document.getElementById('list').append(...LIST.flatMap(([h, items]) => [el('h2', { textContent: h }), ...items.map(([t, d, dl]) => el('article', {}, el('div', {}, el('h3', { textContent: t }), el('p', { textContent: d })), el('div', { className: 'act' }, ...dl.map(([l, k]) => button(l, k, t)))))]));
+document.getElementById('list').append(...LIST.flatMap(([h, items]) => [el('h2', { textContent: h }), ...items.map(([t, d, dl]) => el('article', { id: t.split(' ')[0].toLowerCase() }, el('div', {}, el('h3', { textContent: t }), el('p', { textContent: d })), el('div', { className: 'act' }, ...dl.map(([l, k]) => button(l, k, t)))))]));
+if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView({ block: 'center' });   // links can point at one download
 </script>
 </body>
 </html>
