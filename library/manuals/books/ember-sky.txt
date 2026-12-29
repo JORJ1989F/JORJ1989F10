@@ -103,4 +103,5 @@ $ Watch the horizon in the quiet moments between waves.
 ## Last words of advice
 - Shoot the one that is helping the others.
 - Smoke on your own roof is a message. Turn round.
-- If the picture runs slowly, leave Picture detail on Auto. It finds its own level.
+- The game starts in a window a third of the screen, set to 4K with the effects off. Options, Picture changes the window, the detail and the effects.
+- If the picture runs slowly, leave Hold the frame rate switched on, or set Picture detail to Auto. It finds its own level.
