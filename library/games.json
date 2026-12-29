@@ -32296,13 +32296,21 @@
     "arena",
     "no code",
     "rules",
-    "three.js"
+    "three.js",
+    "flying",
+    "boats",
+    "marble",
+    "shooter",
+    "boss",
+    "quests",
+    "maps",
+    "levels"
    ],
    "genres": [
     "Game making",
     "3D"
    ],
-   "version": "1.0",
+   "version": "2.0",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32320,43 +32328,43 @@
    "shots": [
     [
      "../../JORJ1989F33/games/game-dev-studio-4k/art/shot1.jpg",
-     "The workbench: library, view and what is selected"
+     "The workbench, with Marble Canyon open"
     ],
     [
      "../../JORJ1989F33/games/game-dev-studio-4k/art/shot2.jpg",
-     "Cloudhop Isles, the platformer sample"
+     "Marble Canyon: roll a ball high above the desert"
     ],
     [
      "../../JORJ1989F33/games/game-dev-studio-4k/art/shot3.jpg",
-     "Dustline Rally, three laps against four rivals"
+     "Skyring Derby: fly through 14 rings against the clock"
     ],
     [
      "../../JORJ1989F33/games/game-dev-studio-4k/art/shot4.jpg",
-     "Sprout Hollow, a farm to plant and sell from"
+     "Starfall Outpost: a shooter on an alien world"
     ],
     [
      "../../JORJ1989F33/games/game-dev-studio-4k/art/shot5.jpg",
-     "Emberhold Arena, five waves and a sword"
+     "Frostpine Village: a two-level adventure in the snow"
     ],
     [
      "../../JORJ1989F33/games/game-dev-studio-4k/art/shot6.jpg",
-     "Every way to take a game out of the studio"
+     "Dustline Rally: three laps against four rivals"
     ]
    ],
    "about": [
     "Place models, shape the land, lay roads and pick a sky, then press Play and walk about in what you made. The studio draws at up to 3840 by 2160 pixels, and lowers the size by itself if the graphics card cannot keep up.",
-    "There are 112 models, and every one can be given abilities: a player, an enemy, a moving platform, a crop, a checkpoint. Rules say what happens when, with no code to write. Four sample games show how it is done.",
+    "There are 291 models, and every one can be given abilities: a player, an enemy, a boss, a shop, a crop, a power-up. Rules say what happens when, with no code to write. Eight sample games and eight ready-made maps show how it is done.",
     "When the game is ready, export it as one web page, a web app with its files, a Godot project, 3D models or 4K pictures. Games are kept in your browser."
    ],
    "features": [
-    "112 models",
-    "22 abilities and rules without code",
-    "Four sample games",
-    "Land, roads, grass, water and skies",
-    "Pictures up to 4K",
+    "291 models and 49 abilities",
+    "Walk, drive, fly, sail, roll or shoot",
+    "Eight sample games, eight ready-made maps",
+    "Games with several levels",
+    "Bosses, quests, crafting, shops and power-ups",
+    "Music, weather and 12 skies",
     "Exports a web page or web app",
-    "Exports a Godot project",
-    "Exports GLB and OBJ models"
+    "Exports Godot projects, GLB and OBJ"
    ],
    "controls": [
     [

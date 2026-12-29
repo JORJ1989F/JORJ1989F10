@@ -16,20 +16,22 @@ Place models, shape the land and lay roads. Give things abilities, write rules w
 $ Pick a model. Click the ground. Press Play. The rest is detail.
 # The Workbench
 screen 0
-1 9,45 Library: 112 models. Pick one, then click the ground. The tabs above it hold the list of objects, the world and the game.
+1 9,45 Library: 291 models. Pick one, then click the ground. The tabs above it hold the list of objects, the world and the game.
 2 47,55 View: Drag to look around, scroll to zoom, drag with the right button to slide.
 3 88,45 Selected: Where the object is, its size and color, and what it can do.
 4 43,2 Tools: Select, move, turn, size, land and road.
 5 55,2 Play: Runs the game where it stands. Press it again to stop.
 6 76,2 Export: Every way to take your game out of the studio.
 # What an Object Can Do
-Select anything and add an ability. There are 22.
-+ person Player: A platformer, an adventurer, a fighter, a farmer or a driver.
-+ ghost Enemies: They chase, guard or shoot, alone or in waves.
-+ gear Moving things: Platforms, spinning blades, gates and bounce pads.
+Select anything and add an ability. There are 49.
++ person Player: Ten ways to play: on foot, with a sword, with a blaster, farming, running, driving, flying, sailing or rolling.
++ ghost Enemies: They chase, guard or shoot, alone or in waves. A boss has a health bar.
++ gear Moving things: Platforms, belts, fans, swinging axes, lasers, turrets, gates and buttons.
 + box Loose things: Crates and barrels that tumble, and things that break.
-+ flag Places: Finish lines, checkpoints, danger and named zones.
-# Four Games to Take Apart
++ flag Places: Finish lines, checkpoints, teleporters, ladders, ice and fishing spots.
++ shield Powers: Speed, shield, magnet, high jump, giant and float.
++ coin People and trade: Tasks, shops, workbenches, and pets that follow you.
+# Eight Games to Take Apart
 fig 2
 Press the name of the game at the top left for the samples. Open one, press Play, then change anything.
 | Game | What it shows |
@@ -37,6 +39,11 @@ Press the name of the game at the top left for the samples. Open one, press Play
 | Dustline Rally | A three-lap race against four rivals |
 | Sprout Hollow | Planting, watering, harvesting and selling |
 | Emberhold Arena | Five waves of enemies and a sword |
+| Skyring Derby | Flying through rings against the clock |
+| Starfall Outpost | A blaster, turrets and a boss |
+| Frostpine Village | Quests, crafting, fishing and two levels |
+| Marble Canyon | A rolling ball, belts, axes and lasers |
+There are eight ready-made maps too, under World, Ready-made maps.
 # Land, Roads and Sky
 fig 3
 + paint Land: Raise it, lower it, smooth it, flatten it, paint it, or plant a wood with one drag.
