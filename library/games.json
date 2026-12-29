@@ -32434,7 +32434,7 @@
    "exit": "own",
    "path": "../../JORJ1989F34/games/force-majeure/index.html",
    "manual": "manuals/books/force-majeure.txt",
-   "tagline": "500 natural disasters, one island town. Set them off, or try to live through them.",
+   "tagline": "500 natural disasters, six places. Set them off, live through them, or just watch.",
    "kind": "game",
    "categories": [
     "Action and strategy",
@@ -32470,13 +32470,22 @@
     "island",
     "weather",
     "4k",
-    "challenges"
+    "challenges",
+    "haboob",
+    "aurora",
+    "iceberg",
+    "plains",
+    "desert",
+    "alps",
+    "arctic",
+    "watch mode",
+    "cinematic camera"
    ],
    "genres": [
     "Simulation",
     "Survival"
    ],
-   "version": "1.0",
+   "version": "2.0",
    "added": "2026-12-29",
    "input": [
     "Keyboard and mouse",
@@ -32494,53 +32503,54 @@
    "shots": [
     [
      "../../JORJ1989F34/games/force-majeure/art/shot1.jpg",
-     "A multi-vortex tornado takes a tower downtown"
+     "A wedge tornado crosses Cutler Flats, a farm town on the plains"
     ],
     [
      "../../JORJ1989F34/games/force-majeure/art/shot2.jpg",
-     "A tsunami comes over the harbor wall"
+     "A category 5 hurricane pushes the sea into Marais Bay"
     ],
     [
      "../../JORJ1989F34/games/force-majeure/art/shot3.jpg",
-     "Lava on its way to town"
+     "A wall of dust rolls up on San Calder"
     ],
     [
      "../../JORJ1989F34/games/force-majeure/art/shot4.jpg",
-     "A great quake, with two towers going over"
+     "A geomagnetic storm over the ice at Nordvik Sound"
     ],
     [
      "../../JORJ1989F34/games/force-majeure/art/shot5.jpg",
-     "A city fire at dusk"
+     "A great quake in San Calder, from the chase drone"
     ],
     [
      "../../JORJ1989F34/games/force-majeure/art/shot6.jpg",
-     "Hurricane waves along the hotels"
+     "Port Halvard’s volcano blows"
     ],
     [
      "../../JORJ1989F34/games/force-majeure/art/shot7.jpg",
-     "A geomagnetic storm puts the lights out"
+     "Street level in a hurricane"
     ]
    ],
    "about": [
-    "Port Halvard is a harbor town on a volcanic island: 257 buildings, a forest of more than ten thousand trees, traffic, boats, wind turbines, a lighthouse and a big wheel. It is about to have a very bad day.",
-    "The field guide holds 500 natural disasters, from a dust devil to an extinction event. Pick one, set its power, and click the island. Each has its own size, speed and behavior, and they can all run at once, so a tornado that crosses a wildfire comes out burning.",
+    "The field guide holds 500 natural disasters, from a dust devil to an extinction event. Pick one, set its power, and click the ground. Each has its own size, speed and behavior, and they can all run at once, so a tornado that crosses a wildfire comes out burning.",
+    "They happen where they would really happen. Port Halvard is a harbor city under a volcano. Cutler Flats is a grain town in Tornado Alley. San Calder sits on an earthquake fault. Hochstein has avalanche slopes right above it, Marais Bay is hardly nine feet above a warm sea, and Nordvik Sound shares its water with icebergs.",
+    "Just watch runs the show by itself. The camera cuts between the street, rooftops, a helicopter, boats, traffic cameras, drones and passing cars, follows whatever is being hit, and moves on to another place when the dust settles. You can take over at any point.",
     "Nothing is a canned animation. Buildings lose floors and fall toward the gap, water fills the streets and carries the cars away, and fire follows the wind through the trees.",
     "Survive puts you on the street for ten rounds, with a few seconds of warning each time to reach a red shelter or a blue tower. Challenges set ten goals with a limited number of launches."
    ],
    "features": [
     "500 disasters in a searchable field guide that remembers which you have unleashed",
+    "Six places, each with its own land, town and weather",
+    "Just watch: 15 kinds of camera view that cut with the action",
     "Four power levels, and any number of disasters at once",
     "Buildings that break floor by floor, and water that really flows",
-    "Survive: ten rounds on foot",
-    "Ten challenges",
-    "Steer a tornado, change the time of day, slow time down",
-    "Up to 4K, with a 4K photo button"
+    "Survive: ten rounds on foot, and ten challenges",
+    "Opens in a small window to go easy on the graphics card, and goes up to 4K"
    ],
    "controls": [
     [
      "Set off a disaster",
      "",
-     "Click or tap the island"
+     "Click or tap the ground"
     ],
     [
      "Turn the view",
@@ -32568,7 +32578,7 @@
      "X"
     ],
     [
-     "Follow the action",
+     "Camera: follow, cut between views, stay put",
      "",
      "C"
     ],
@@ -32578,9 +32588,29 @@
      "K"
     ],
     [
-     "Rebuild the island",
+     "Rebuild everything",
      "",
      "R"
+    ],
+    [
+     "Small window or fill the browser",
+     "",
+     "F"
+    ],
+    [
+     "Just watch: new view",
+     "",
+     "N"
+    ],
+    [
+     "Just watch: next disaster",
+     "",
+     "Right arrow"
+    ],
+    [
+     "Just watch: take over",
+     "",
+     "U"
     ],
     [
      "Survive: sprint",
@@ -32603,8 +32633,8 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. The island, the weather and every sound are made in code. 3D graphics by three.js (MIT). Lettering: Overpass, under the SIL Open Font License.",
-   "readme": "500 natural disasters on one island town: set off tornadoes, tsunamis, volcanoes and asteroids, or try to survive them on foot, in up to 4K",
+   "credits": "Produced by Jack Orville Rose Jr. The places, the weather and every sound are made in code. 3D graphics by three.js (MIT). Lettering: Overpass, under the SIL Open Font License.",
+   "readme": "500 natural disasters in six places: set off tornadoes, tsunamis, volcanoes and asteroids, just watch from every angle, or try to survive them on foot, in up to 4K",
    "updated": "2026-12-29"
   },
   {
