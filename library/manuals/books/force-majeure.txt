@@ -1,0 +1,65 @@
+logo FORCE MAJEURE
+code fmaj
+band #f0c4b8
+frame #7a1f16
+deep #190b0a
+icon wind
+save Which disasters you have unleashed, favorites, finished challenges, best score and settings are kept in this browser.
+warn Contains flashing light, lightning and camera shake. Shake can be turned down in Settings.
+= story Port Halvard
+A harbor town on a volcanic island, with a forest behind it and the open sea in front.
+There are hotels along the promenade, cranes at the port, wind turbines on the ridge and a big wheel by the water. People like it here.
+-- The Insurance
+Every policy in town has the same small line near the end. It lists the things nobody can be blamed for.
+There are five hundred of them.
+= quest Unleash All 500
+fig 0
+The field guide keeps count of every disaster you have set off. A dust devil counts as much as an asteroid.
+$ Not yet unleashed is one of the buttons at the top of the guide.
+# Ways to Play
+| Choice | What it is |
+| Unleash | Every disaster, no limits. Rebuild the island whenever you like |
+| Survive | Ten rounds on foot, with a warning before each one |
+| Challenges | Ten goals, each with a set number of launches |
+| Field guide | All 500, with search, favorites and a list of the ones still to do |
+# Controls
+controls
+# Setting One Off
+fig 1 right
+Choose a disaster, choose its power, and click or tap the island. Unleash picks a good spot for you.
+| Power | What it does |
+| Weakened | Smaller and slower |
+| Standard | As the field guide describes it |
+| Severe | Stronger than the name suggests |
+| Extreme | You were warned |
+! They can run at the same time. A tornado that crosses a wildfire catches fire.
+# The Thirteen Chapters
+| Chapter | What to expect |
+| Tornadoes | Dust devils to mile-wide wedges. Press Steer to lead one around |
+| Earthquakes | Cracks, aftershocks, soft ground and falling towers |
+| Tsunamis and waves | The sea pulls back first. Then it does not |
+| Volcanoes | At the mountain, or a new one wherever you click |
+| Hurricanes and wind | Some have a calm eye. It passes |
+| Floods and rain | The river, the lake, the hills or the sky |
+| Wildfires | They follow the wind and climb the hills |
+| Landslides and avalanches | They start on the steepest slope near your click |
+| Snow, ice and hail | Hail the size of a softball breaks roofs |
+| Lightning and space weather | The lights go out. The sky makes up for it |
+| Impacts from space | A streak, a flash and a crater |
+| Ground, gas, heat and swarms | Sinkholes, geysers, fog and locusts |
+| Chain reactions | Several of the above, one after another |
+# Surviving
+fig 6
+A yellow warning names what is coming and what to do. An arrow points to the nearest right place.
+- **Red shelters** keep out wind, hail, debris, blasts and heat. They flood.
+- **Blue towers** keep you above water and mud. They do nothing about wind.
+- In an **earthquake**, get away from buildings.
+- **Supply crates** give health and points. Look for the beam of light.
+# Picture and Speed
+Settings has the resolution, from 720p to 4K, and three levels of detail. Auto finds the best your graphics card can keep up with.
+The camera button takes a photo at 3840 by 2160, whatever the game is running at.
+# Hints
+~ Knock out the ground floor and the rest follows.
+~ The big wheel rolls.
+~ Turn the clock to night before a solar storm.
+~ Hide the controls with H, then slow time with P.

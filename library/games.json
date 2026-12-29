@@ -32402,6 +32402,185 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Uses three.js and cannon-es, both under the MIT license. Lettering on the box is Archivo, under the SIL Open Font License.",
    "readme": "Build 3D worlds, play them on the spot and export the game"
+  },
+  {
+   "id": "force-majeure",
+   "title": "Force Majeure",
+   "exit": "own",
+   "path": "../../JORJ1989F34/games/force-majeure/index.html",
+   "manual": "manuals/books/force-majeure.txt",
+   "tagline": "500 natural disasters, one island town. Set them off, or try to live through them.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy",
+    "Survival and horror"
+   ],
+   "tags": [
+    "Simulator",
+    "3D",
+    "Realistic",
+    "Survival",
+    "Open World"
+   ],
+   "keywords": [
+    "natural disaster",
+    "disaster simulator",
+    "destruction",
+    "sandbox",
+    "tornado",
+    "earthquake",
+    "tsunami",
+    "volcano",
+    "hurricane",
+    "flood",
+    "wildfire",
+    "avalanche",
+    "landslide",
+    "blizzard",
+    "lightning",
+    "asteroid",
+    "meteor",
+    "sinkhole",
+    "city",
+    "island",
+    "weather",
+    "4k",
+    "challenges"
+   ],
+   "genres": [
+    "Simulation",
+    "Survival"
+   ],
+   "version": "1.0",
+   "added": "2026-12-29",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F34/games/force-majeure/art/cover.jpg",
+   "spine": {
+    "bg": "#d62a1e",
+    "ink": "#ffffff",
+    "font": "../../JORJ1989F34/games/force-majeure/fonts/overpass-latin-900-normal.woff2",
+    "size": 1.12
+   },
+   "hero": "../../JORJ1989F34/games/force-majeure/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F34/games/force-majeure/art/shot1.jpg",
+     "A multi-vortex tornado takes a tower downtown"
+    ],
+    [
+     "../../JORJ1989F34/games/force-majeure/art/shot2.jpg",
+     "A tsunami comes over the harbor wall"
+    ],
+    [
+     "../../JORJ1989F34/games/force-majeure/art/shot3.jpg",
+     "Lava on its way to town"
+    ],
+    [
+     "../../JORJ1989F34/games/force-majeure/art/shot4.jpg",
+     "A great quake, with two towers going over"
+    ],
+    [
+     "../../JORJ1989F34/games/force-majeure/art/shot5.jpg",
+     "A city fire at dusk"
+    ],
+    [
+     "../../JORJ1989F34/games/force-majeure/art/shot6.jpg",
+     "Hurricane waves along the hotels"
+    ],
+    [
+     "../../JORJ1989F34/games/force-majeure/art/shot7.jpg",
+     "A geomagnetic storm puts the lights out"
+    ]
+   ],
+   "about": [
+    "Port Halvard is a harbor town on a volcanic island: 257 buildings, a forest of more than ten thousand trees, traffic, boats, wind turbines, a lighthouse and a big wheel. It is about to have a very bad day.",
+    "The field guide holds 500 natural disasters, from a dust devil to an extinction event. Pick one, set its power, and click the island. Each has its own size, speed and behavior, and they can all run at once, so a tornado that crosses a wildfire comes out burning.",
+    "Nothing is a canned animation. Buildings lose floors and fall toward the gap, water fills the streets and carries the cars away, and fire follows the wind through the trees.",
+    "Survive puts you on the street for ten rounds, with a few seconds of warning each time to reach a red shelter or a blue tower. Challenges set ten goals with a limited number of launches."
+   ],
+   "features": [
+    "500 disasters in a searchable field guide that remembers which you have unleashed",
+    "Four power levels, and any number of disasters at once",
+    "Buildings that break floor by floor, and water that really flows",
+    "Survive: ten rounds on foot",
+    "Ten challenges",
+    "Steer a tornado, change the time of day, slow time down",
+    "Up to 4K, with a 4K photo button"
+   ],
+   "controls": [
+    [
+     "Set off a disaster",
+     "",
+     "Click or tap the island"
+    ],
+    [
+     "Turn the view",
+     "Right stick",
+     "Drag, or Q / E"
+    ],
+    [
+     "Move around",
+     "Left stick",
+     "WASD or right-drag"
+    ],
+    [
+     "Zoom",
+     "",
+     "Wheel or pinch"
+    ],
+    [
+     "Field guide",
+     "",
+     "G"
+    ],
+    [
+     "Surprise me",
+     "",
+     "X"
+    ],
+    [
+     "Follow the action",
+     "",
+     "C"
+    ],
+    [
+     "4K photo",
+     "",
+     "K"
+    ],
+    [
+     "Rebuild the island",
+     "",
+     "R"
+    ],
+    [
+     "Survive: sprint",
+     "RT",
+     "Shift"
+    ],
+    [
+     "Survive: jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Survive: use a shelter",
+     "X",
+     "E"
+    ],
+    [
+     "Main menu",
+     "",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The island, the weather and every sound are made in code. 3D graphics by three.js (MIT). Lettering: Overpass, under the SIL Open Font License.",
+   "readme": "500 natural disasters on one island town: set off tornadoes, tsunamis, volcanoes and asteroids, or try to survive them on foot, in up to 4K",
+   "updated": "2026-12-29"
   }
  ]
 }
