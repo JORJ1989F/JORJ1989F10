@@ -2537,6 +2537,15 @@
       "readme": "Fly a saucer over six moonlit places, beam up cows and campers, and play or watch 100 reported abductions",
       "added": "2026-12-29",
       "size": 5939151
+    },
+    {
+      "id": "woodshop-500",
+      "name": "WOODSHOP",
+      "title": "Woodshop 500",
+      "path": "../JORJ1989F10/games/woodshop-500/index.html",
+      "readme": "A 3D woodshop with 538 real plans: watch every cut and joint, try it by hand, then build it at home. Furniture, decks, Christmas, craft tools and 32 string instruments",
+      "added": "2026-12-29",
+      "size": 6927197
     }
   ],
   "gone": [

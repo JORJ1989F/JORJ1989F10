@@ -1,0 +1,3 @@
+Woodshop 500. Produced by Jack Orville Rose Jr.
+3D graphics: three.js r170, MIT License (vendor/LICENSE-three.txt)
+Lettering: Barlow and Barlow Semi Condensed, SIL Open Font License 1.1 (fonts/OFL.txt)

@@ -32817,6 +32817,130 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr 2026. The places, ships, animals, people, aliens, sounds and music are all made in code. The case files are short retellings of published reports, and each one names its source in the game. 3D graphics by three.js (MIT). Lettering: Staatliches and Barlow Semi Condensed (SIL Open Font License).",
    "readme": "Fly a saucer over six moonlit places, beam up cows and campers, and play or watch 100 reported abductions"
+  },
+  {
+   "id": "woodshop-500",
+   "title": "Woodshop 500",
+   "path": "../../JORJ1989F10/games/woodshop-500/index.html",
+   "manual": "manuals/books/woodshop-500.txt",
+   "tagline": "538 things to build out of wood. Watch each one come together, then make it for real.",
+   "kind": "game",
+   "categories": [
+    "Work simulators",
+    "Learning and reference"
+   ],
+   "tags": [
+    "Simulator",
+    "DIY",
+    "3D",
+    "Realistic",
+    "Educational"
+   ],
+   "keywords": [
+    "woodworking",
+    "woodshop",
+    "carpentry",
+    "plans",
+    "furniture",
+    "deck",
+    "shed",
+    "christmas",
+    "craft tools",
+    "drawer",
+    "cut list",
+    "shopping list",
+    "table saw",
+    "miter saw",
+    "step by step",
+    "instruments",
+    "guitar",
+    "ukulele",
+    "banjo",
+    "harp",
+    "fiddle",
+    "cello",
+    "fret",
+    "luthier",
+    "4k"
+   ],
+   "genres": [
+    "Simulation",
+    "Woodworking"
+   ],
+   "version": "1.0",
+   "added": "2026-12-29",
+   "input": [
+    "Mouse",
+    "Keyboard",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F10/games/woodshop-500/art/cover.jpg",
+   "spine": {
+    "bg": "#1f4e8f",
+    "ink": "#ffffff",
+    "font": "../../JORJ1989F10/games/woodshop-500/fonts/barlow-semi-condensed-latin-700-normal.woff2",
+    "size": 1.1
+   },
+   "hero": "../../JORJ1989F10/games/woodshop-500/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F10/games/woodshop-500/art/shot1.jpg",
+     "538 projects, from a stool to a shed"
+    ],
+    [
+     "../../JORJ1989F10/games/woodshop-500/art/shot2.jpg",
+     "Pick one of the 32 instruments"
+    ],
+    [
+     "../../JORJ1989F10/games/woodshop-500/art/shot3.jpg",
+     "Fitting the frets on an acoustic guitar"
+    ],
+    [
+     "../../JORJ1989F10/games/woodshop-500/art/shot4.jpg",
+     "Cutting the legs of a farmhouse table"
+    ],
+    [
+     "../../JORJ1989F10/games/woodshop-500/art/shot5.jpg",
+     "Stringing a small Celtic harp"
+    ]
+   ],
+   "about": [
+    "Every plan is broken into small steps. Each cut, joint and coat of finish is animated, with plain words for people who have never held a saw. Watch it, do it by hand on the screen, then follow the same plan in your own shop and tick off the steps.",
+    "There are 100 pieces of furniture, decor, decks, rooms and small buildings, 100 Christmas plans, 100 craft tools, 100 useful things and 100 cool things. Six short lessons teach the basics, such as how to make and fit a drawer.",
+    "The 32 string instruments come with exact measurement tables. Fret places, string lengths and gauges are worked out from the math of the notes."
+   ],
+   "features": [
+    "538 plans with finished sizes, cut lists, shopping lists and board layouts",
+    "Every step animated, with beginner explanations",
+    "Hands-on mode: measure, saw, fasten, sand and finish",
+    "32 string instruments with fret and string tables",
+    "Inches or millimeters",
+    "Opens in a small, light window, and draws at up to 4K"
+   ],
+   "controls": [
+    [
+     "Turn the view",
+     "",
+     "Drag"
+    ],
+    [
+     "Zoom",
+     "",
+     "Wheel or pinch"
+    ],
+    [
+     "Play a step",
+     "",
+     "Click or tap the step"
+    ],
+    [
+     "Tick a step",
+     "",
+     "The box beside it"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering: Barlow, under the SIL Open Font License.",
+   "readme": "A 3D woodshop with 538 real plans: watch every cut and joint, try it by hand, then build it at home. Furniture, decks, Christmas, craft tools and 32 string instruments"
   }
  ]
 }

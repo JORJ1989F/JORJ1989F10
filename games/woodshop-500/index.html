@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Woodshop 500</title>
+<meta name="claude:search" content="A 3D woodworking simulator with 538 projects to build: furniture, decor, outdoor pieces, decks, rooms, small buildings, 100 Christmas plans and 100 craft tools such as wooden mallets, clamps, looms and jigs, and 100 useful things for the kitchen, garage, garden, kids and pets, and 100 cool things such as arcade games, marble runs, lamps, musical boxes and secret boxes, and 32 string instruments from ukulele to harp with exact fret and string tables, plus short practice lessons. Pick a project, watch every cut and joint animated, or measure, saw, fasten, sand and finish it by hand. Each plan has a shopping list, board layouts and beginner steps to tick off in real life. Blue chalk-line look.">
+<link rel="icon" href="data:,">
+<meta name="author" content="Jack Orville Rose Jr">
+<!-- Produced by Jack Orville Rose Jr -->
+<script src="../shared/stamp.js" data-updated="2026-12-29 16:30 ET" defer></script>
+<style>@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Semi Condensed';font-weight:600;font-display:swap;src:url(fonts/barlow-semi-condensed-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Semi Condensed';font-weight:700;font-display:swap;src:url(fonts/barlow-semi-condensed-latin-700-normal.woff2) format('woff2')}</style>
+<style>
+:root{color-scheme:light dark;--field:light-dark(#1c4c8c,#0c1a2e);--pap:light-dark(#fff,#16202f);--ink:light-dark(#15202e,#e9eef5);--sub:light-dark(#4d5b6c,#a5b2c3);--line:light-dark(#d5dbe3,#2c3a4e);--wash:light-dark(#eef2f7,#1e2a3c);--blue:light-dark(#1c4c8c,#7fb1ee);--btn:light-dark(#1c4c8c,#2f6db8);--red:light-dark(#c5331f,#ff7a63);--ok:light-dark(#23703a,#7fd196)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}[hidden]{display:none!important}
+body{margin:0;background:var(--field);color:var(--ink);font:500 16px/1.45 Barlow,"Segoe UI",sans-serif;display:grid;place-items:center;overflow:hidden}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}p{margin:0}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid light-dark(#f0a800,#ffd257);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.app{position:relative;width:min(100vw,max(820px,58vw));height:min(100dvh,max(480px,58dvh));background:var(--pap);display:grid;grid-template:44px minmax(0,1fr)/minmax(0,1fr) 320px;grid-template-areas:"h h" "s p";overflow:hidden}
+.frame{position:relative;padding:26px}.frame::before,.frame::after{content:"";position:absolute;inset:0;pointer-events:none}
+.frame::before{background:repeating-linear-gradient(90deg,#ffffffb8 0 1px,#0000 1px 48px) 26px 0/100% 18px no-repeat,repeating-linear-gradient(90deg,#ffffff70 0 1px,#0000 1px 12px) 26px 0/100% 9px no-repeat}
+.frame::after{background:repeating-linear-gradient(0deg,#ffffffb8 0 1px,#0000 1px 48px) 0 26px/18px 100% no-repeat,repeating-linear-gradient(0deg,#ffffff70 0 1px,#0000 1px 12px) 0 26px/9px 100% no-repeat}
+.full .frame{padding:0}.full .frame::before,.full .frame::after{display:none}.full .app{width:100vw;height:100dvh;grid-template-columns:minmax(0,1fr) clamp(320px,27vw,430px)}
+.title .app{grid-template-columns:minmax(0,1fr) 0}.title .panel{display:none}
+header{grid-area:h;display:flex;align-items:center;gap:4px;padding:0 8px 0 14px;border-bottom:1px solid var(--line)}
+header b{font:700 19px "Barlow Semi Condensed",sans-serif;margin-right:auto;white-space:nowrap}
+header button,header select{height:32px;padding:0 10px;border-radius:6px;font-size:14px;font-weight:600;background:var(--pap)}header button:hover,header select:hover{background:var(--wash)}header select{border:0}
+#size{background:var(--btn);color:#fff}
+.stage{grid-area:s;position:relative;background:#33302b;overflow:hidden}.stage>canvas{position:absolute;inset:0;width:100%;height:100%;display:block}#ov{pointer-events:none}
+.panel{grid-area:p;display:flex;flex-direction:column;border-left:1px solid var(--line);overflow:hidden}
+.scr{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:14px}
+.b{min-height:44px;padding:8px 16px;border-radius:8px;background:var(--btn);color:#fff;font-weight:600}.b:hover{filter:brightness(1.1)}.b.two{background:var(--wash);color:var(--ink)}.b.lg{min-height:52px;font-size:18px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@media(max-width:899px){.home:has(#hcont:not([hidden])) #hlearn{display:none}#hstart{display:none}.frame{padding:0}.frame::before,.frame::after{display:none}.app,.full .app{width:100vw;height:100dvh;grid-template:44px 34dvh minmax(0,1fr)/minmax(0,1fr);grid-template-areas:"h" "s" "p"}.title .app{grid-template-columns:minmax(0,1fr)}.title .panel{display:flex}.hands .app{grid-template-rows:44px 46dvh minmax(0,1fr)}.home{padding:16px 18px;gap:9px}.home h1{font-size:clamp(27px,5.6vw,44px)}.home p{font-size:15px;line-height:1.3}.home .b.lg{min-height:44px;font-size:15px;padding:6px 12px}.home .row{gap:6px}.panel{border-left:0;border-top:1px solid var(--line)}.full .app{grid-template-rows:44px 58dvh minmax(0,1fr)}header .opt{display:none}}
+@media(max-width:480px){header b{font-size:17px}header button,header select{padding:0 7px;font-size:14px}.bar button{padding:0 6px;font-size:13px}.home p{display:none}.home h1{font-size:27px}.tip{font-size:14px;max-width:calc(100% - 20px)}}
+</style>
+<div class="frame"><main class="app" id="app">
+<header><b>Woodshop 500</b>
+ <button id="units" class="opt" aria-label="Switch units">Inches</button><button id="snd" aria-pressed="true">Sound on</button>
+ <select id="qual" aria-label="Graphics quality"><option value="eco">Low graphics</option><option value="sharp">High graphics</option><option value="4k">4K graphics</option></select>
+ <button id="size">Full screen</button></header>
+<section class="stage" id="stage"><canvas id="cv" aria-label="3D workshop view"></canvas><canvas id="ov"></canvas>
+<style>
+.home{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:clamp(18px,5%,56px);background:linear-gradient(90deg,#0b1a30e8 0%,#0b1a30b0 38%,#0b1a3000 72%);color:#fff}
+.home h1{font-size:clamp(34px,5vw,58px);max-width:7.6em}.home p{max-width:21em;font-size:17px;text-shadow:0 1px 6px #0008}.home .b.two{background:#fff;color:#15202e}
+.hud{position:absolute;left:10px;right:10px;bottom:10px;display:grid;gap:8px;pointer-events:none}.hud>*{pointer-events:auto}
+.bar{display:flex;gap:6px;align-items:center;background:light-dark(#fffffff2,#16202ff2);border-radius:10px;padding:5px;color:var(--ink)}
+.bar button{white-space:nowrap;min-width:42px;height:40px;border-radius:7px;font-weight:600;font-size:14px;padding:0 9px}.bar button:hover{background:var(--wash)}.bar .go{background:var(--btn);color:#fff}.bar .go:hover{background:var(--btn);filter:brightness(1.1)}.bar input{flex:1;accent-color:var(--btn);min-width:30px;height:30px}.bar span{font-size:14px;color:var(--sub);white-space:nowrap}
+.tip{position:absolute;left:10px;top:10px;max-width:min(78%,430px);background:light-dark(#fffffff2,#16202ff2);color:var(--ink);border-radius:9px;padding:8px 12px;font-size:15px;line-height:1.35}.tip b{display:block;font:700 18px/1.15 "Barlow Semi Condensed",sans-serif;margin-bottom:2px}
+.pop{position:absolute;left:50%;top:34%;transform:translate(-50%,-50%);background:var(--btn);color:#fff;font:700 21px "Barlow Semi Condensed",sans-serif;padding:8px 18px;border-radius:9px;pointer-events:none;white-space:nowrap}.pop.bad{background:#b52d1a}
+.tape{display:block;width:100%;height:74px;border-radius:9px;touch-action:none;cursor:ew-resize}
+.gauge{height:20px;border-radius:7px;background:light-dark(#dfe5ec,#2a384c);position:relative;overflow:hidden;flex:1;min-width:60px}.gauge i{position:absolute;inset:0 auto 0 0;width:0;background:var(--btn)}.gauge u{position:absolute;top:0;bottom:0;left:78%;width:14%;background:#2b9a4e99}
+.lost{position:absolute;inset:0;display:grid;place-content:center;gap:10px;text-align:center;background:var(--pap);padding:20px}
+.sw{display:flex;gap:6px;overflow-x:auto}.sw button{flex:none;width:44px;height:40px;border-radius:7px;border:3px solid #0000}.sw button[aria-pressed=true]{border-color:var(--ink)}
+</style>
+<div class="home" id="home"><h1>Build 538 real things out of wood</h1><p>Watch every cut and joint, do it by hand here, then follow the same plan in your own shop.</p><div class="row"><button class="b lg" id="hstart">Pick a project</button><button class="b lg" id="hxmas" style="background:#b3171f">Christmas plans</button><button class="b lg" id="htool" style="background:#7c3218">Craft tools</button><button class="b lg" id="huse" style="background:#2f6b4f">Useful things</button><button class="b lg" id="hcool" style="background:#5b3f8f">Cool things</button><button class="b lg" id="hmus" style="background:#8a4b12">Instruments</button><button class="b two lg" id="hlearn">New to this? Start here</button><button class="b two lg" id="hcont" hidden></button></div></div>
+<div class="tip" id="tip" hidden></div><div class="hud" id="hud"></div><div class="pop" id="pop" hidden role="status"></div>
+<div class="lost" id="lost" hidden><h2>The graphics card paused</h2><p>Your progress is safe. The view restarts in low graphics by itself.</p><button class="b" id="lostb">Reload the shop</button></div>
+</section>
+<section class="panel" id="panel" aria-label="Plans"></section>
+</main></div>
+<style>
+.find{padding:10px 14px;border-bottom:1px solid var(--line);display:grid;gap:8px}.find input,.find select{height:44px;border:1.5px solid var(--line);border-radius:8px;padding:0 12px;background:var(--pap);width:100%;font-size:16px}.two2{display:grid;grid-template-columns:1.35fr 1fr;gap:8px}.find .two2 select{padding:0 6px;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:12px 10px}.card{text-align:left;display:grid;gap:4px;align-content:start;border-radius:8px}.card i{display:block;aspect-ratio:4/3;border-radius:8px;background:#77716a url(thumbs.jpg) no-repeat;background-size:1000% 1000%;position:relative}.card i.t1{background-image:url(thumbs2.jpg)}.card i.t2{background-image:url(thumbs3.jpg)}.card i.t3{background-image:url(thumbs4.jpg)}.card i.t4{background-image:url(thumbs5.jpg)}.card i.t5{background-image:url(thumbs6.jpg)}.card:hover i{outline:3px solid var(--btn)}.card b{font-weight:600;font-size:15px;line-height:1.2}.card span{font-size:13px;color:var(--sub)}.card em{position:absolute;right:5px;top:5px;background:#23703a;color:#fff;font:600 13px Barlow,sans-serif;padding:1px 7px;border-radius:5px}
+.top{padding:12px 14px 0}.flow{display:block;overflow-y:auto}.flow .scr{overflow:visible}.flow .tabs{position:sticky;top:0;background:var(--pap);z-index:1}.flow .act{position:sticky;bottom:0;background:var(--pap)}.act .b{padding:8px 10px;white-space:nowrap}
+.back{color:var(--blue);font-weight:600;font-size:15px;min-height:30px}.top h2{font-size:25px;margin:2px 0 4px}.top p{font-size:15px;color:var(--sub)}
+.facts{display:flex;gap:4px 16px;flex-wrap:wrap;font-size:14px;margin:8px 0}.facts b{font-weight:600}
+.tabs{display:flex;border-bottom:1px solid var(--line);padding:0 8px;overflow-x:auto}.tabs button{flex:none;height:42px;padding:0 9px;font-weight:600;font-size:15px;color:var(--sub);border-bottom:3px solid #0000}.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--red)}
+.act{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 14px;border-top:1px solid var(--line)}
+.st{display:grid;grid-template-columns:44px minmax(0,1fr);border-bottom:1px solid var(--line);align-items:start}.spec{margin:10px 12px 12px;font-size:14px}.spec .tw{overflow-x:auto;margin:6px 0}.spec table{border-collapse:collapse;width:100%}.spec th,.spec td{text-align:left;padding:5px 8px 5px 0;border-bottom:1px solid var(--line);vertical-align:top}.spec th{font-weight:600}.spec small{color:var(--sub);white-space:nowrap}.spec p{margin:0;color:var(--sub)}.st.on{background:var(--wash)}.st>label{display:grid;place-items:center;height:48px;cursor:pointer}.st input{width:22px;height:22px;accent-color:var(--ok);margin:0}.st>button{text-align:left;padding:12px 10px 12px 0;font-weight:600;line-height:1.25;min-height:48px;width:100%}.st small{display:block;font-weight:500;font-size:13px;color:var(--sub)}
+.st .more{grid-column:2;padding:0 12px 14px 0;font-size:15px}.sec{font-weight:600;font-size:14px;color:var(--sub);padding:12px 12px 4px 44px}.lead{color:var(--sub);margin-bottom:8px}.sz{font-weight:600;margin-bottom:6px}.how{margin:0;padding:0 0 0 22px;display:grid;gap:9px}.how li{white-space:pre-line;padding:3px 6px;border-radius:6px}.how li::marker{font-weight:600}.how li.now{background:light-dark(#fff1ce,#3d3215)}.wt{margin-top:10px;font-size:14px;color:var(--sub)}.wt b{color:var(--ink);font-weight:600;display:block}.lk{margin-top:12px;font-size:15px;text-align:left}
+.grp{font:700 17px "Barlow Semi Condensed",sans-serif;padding:16px 0 6px}.li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px;align-items:baseline}.li b{font-weight:600;min-width:28px}.li span{color:var(--sub);grid-column:2;font-size:14px}
+.brd{margin:0 0 11px;font-size:13px}.brd div{display:flex;height:30px;background:light-dark(#dcd3c2,#4a4437);border-radius:3px;overflow:hidden;margin-top:3px}.brd s{text-decoration:none;background:light-dark(#e9bd7c,#a87b43);color:#201508;border-right:2px solid #7c3218;display:grid;place-items:center;overflow:hidden;font-weight:600;white-space:nowrap}.sheet{width:100%;display:block;margin:3px 0 12px}.note{background:light-dark(#fff1ce,#3d3215);padding:10px 12px;border-radius:8px;font-size:15px;margin-bottom:10px}
+.sc{display:grid;gap:8px;margin:10px 0}.sc div{display:grid;grid-template-columns:104px minmax(0,1fr) 44px;gap:8px;align-items:center;font-size:15px}.sc i{height:14px;border-radius:4px;background:var(--wash);overflow:hidden}.sc i::before{content:"";display:block;height:100%;width:var(--v);background:var(--btn)}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module" src="ui.js"></script>
+</body></html>

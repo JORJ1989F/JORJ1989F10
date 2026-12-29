@@ -1,0 +1,43 @@
+logo WOODSHOP // 500
+code wood
+band #1f4e8f
+frame #7c3218
+deep #10254a
+icon hammer
+save Ticked steps and your settings are kept in this browser.
+warn These are real plans for real tools. Wear eye and ear protection, and read the safety note on each plan.
+= quest Build It Twice
+fig 0
+Pick a project and watch it being cut and put together. Do it by hand on the screen. Then follow the same plan in your own shop and tick off each step.
+$ New to all this? Press **New to this? Start here** for six short lessons.
+# Pick a Project
+fig 1
+There are 538 plans. Search by name, or choose a kind and a skill level.
+| Kind | Plans |
+| Furniture, decor, workshop, outdoor, decks, rooms and buildings | 100 |
+| Christmas | 100 |
+| Craft tools | 100 |
+| Useful things | 100 |
+| Cool things | 100 |
+| Instruments | 32 |
+| Learn the basics | 6 |
+# Read a Plan
+fig 3
+Every plan has four tabs.
+- **Steps**: each cut and each joint, with an animation and what to do.
+- **Cut list**: the finished size of every part. Instruments have their measurement tables here.
+- **Shopping**: wood, screws, hardware and tools.
+- **Boards**: how to lay the parts out on the boards you buy.
+! Measure the piece in front of you before each cut. Adjust if yours is a little different.
+# Instruments
+fig 2
+The 32 string instruments run from a one-string canjo to a guitar, a harp and a hurdy-gurdy.
+- Fret places and string lengths are worked out from the math of the notes, to a thousandth of an inch, and shown in millimeters too.
+- Always measure frets from the nut, never from one fret to the next.
+- Wood varies, so check every note with a tuner app.
+! Wear glasses when you tighten strings. One can snap.
+# Before You Start
+It opens in a small window, about a third of the screen, with low graphics, so your computer stays cool. **Full screen** makes it bigger. The graphics menu goes up to 4K.
+$ No plan here has been built and tested in a real shop yet. Take your time, and dry fit everything before you glue.
+# Controls
+controls
