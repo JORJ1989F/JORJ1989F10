@@ -9,7 +9,7 @@ export const U = {
   uWet: u(0), uSnow: u(0), uRain: u(0), uRime: u(0), uWind: u(new THREE.Vector4(1, 0, .3, 0)), uFlash: u(new THREE.Vector4(0, 1, 0, 0)),
   uH: u(null), uT: u(null), uD: u(null), uVis: u(null), uN2: u(null), uCloudSh: u(0), uWorld: u(1024),
   uLampP: u(V3()), uLampD: u(V3(0, 0, -1)), uLamp: u(0), uPL: u([0, 1, 2, 3].map(() => new THREE.Vector4(0, -999, 0, 1))), uPLc: u([0, 1, 2, 3].map(() => V3())),
-  uCanA: u(V3(.05, .09, .03)), uCanB: u(V3(.1, .14, .05)), uSeason: u(1), uShR: u(new THREE.Vector2(419, 1 / 100)), uIce: u(0), uMirT: u(null), uMirM: u(new THREE.Matrix4()), uMirOn: u(0), uTk: u(null), uTkC: u(V3(0, 0, 17)),
+  uCanA: u(V3(.05, .09, .03)), uCanB: u(V3(.1, .14, .05)), uSeason: u(1), uShR: u(new THREE.Vector2(419, 1 / 100)), uIce: u(0), uRough: u(1), uMirT: u(null), uMirM: u(new THREE.Matrix4()), uMirOn: u(0), uTk: u(null), uTkC: u(V3(0, 0, 17)),
 };
 Object.defineProperty(U, 'soft', { value: { blk: 7, taps: 12, leaf: 5 }, enumerable: false });
 
@@ -43,11 +43,11 @@ vec3 lampLight(vec3 w,vec3 n){vec3 r=vec3(0.);if(uLamp>0.){vec3 v=uLampP-w;float
 
 // Hermite height lookup, identical to the JavaScript version in terrain.js
 export const HEIGHT = /* glsl */`
-uniform highp sampler2D uH;uniform sampler2D uD;
+uniform highp sampler2D uH;uniform sampler2D uD;uniform float uRough;
 float hBase(vec2 p,out vec2 gr){vec2 q=clamp((p+uWorld)/2.,vec2(0.),vec2(1022.999));ivec2 i=ivec2(q);vec2 f=q-vec2(i);vec3 a=texelFetch(uH,i,0).rgb,b=texelFetch(uH,i+ivec2(1,0),0).rgb,c=texelFetch(uH,i+ivec2(0,1),0).rgb,d=texelFetch(uH,i+ivec2(1,1),0).rgb;
  vec2 u=f*f*(3.-2.*f);float t=f.x,t1=t-1.,k0=t*t1*t1,k1=t*t*t1,s=f.y,s1=s-1.,m0=s*s1*s1,m1=s*s*s1;
  float h=mix(mix(a.x,b.x,u.x),mix(c.x,d.x,u.x),u.y);h+=2.*(mix(a.y,c.y,u.y)*k0+mix(b.y,d.y,u.y)*k1+mix(a.z,b.z,u.x)*m0+mix(c.z,d.z,u.x)*m1);gr=mix(mix(a.yz,b.yz,f.x),mix(c.yz,d.yz,f.x),f.y);return h;}
-float hGround(vec2 p,vec4 t){vec2 g;float h=hBase(p,g);float ad=abs(t.r),k=1.-smoothstep(.5,1.9,ad);float dn=(textureLod(uD,p/17.,0.).r-.5)*.5+(textureLod(uD,p/4.3,0.).r-.5)*.13;return h+t.g*k+dn*(1.-.82*k)-.1*(1.-smoothstep(.2,.95,ad));}
+float hGround(vec2 p,vec4 t){vec2 g;float h=hBase(p,g);float ad=abs(t.r),k=1.-smoothstep(.5,1.9,ad);float dn=(textureLod(uD,p/17.,0.).r-.5)*.5+(textureLod(uD,p/4.3,0.).r-.5)*.13;return h+t.g*k+dn*uRough*(1.-.82*k)-.1*(1.-smoothstep(.2,.95,ad));}
 `;
 
 

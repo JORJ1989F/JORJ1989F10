@@ -56,13 +56,13 @@ export class Terrain {
     return L(L(H[a], H[b], ux), L(H[c], H[d], ux), uy) + 2 * (L(gx[a], gx[c], uy) * t * t1 * t1 + L(gx[b], gx[d], uy) * t * t * t1 + L(gz[a], gz[b], ux) * s * s1 * s1 + L(gz[c], gz[d], ux) * s * s * s1);
   }
   tm(x, z, ch) { const M = this.TN, q = clamp((x / (2 * W) + .5) * M - .5, 0, M - 1.001), r = clamp((z / (2 * W) + .5) * M - .5, 0, M - 1.001), i = q | 0, j = r | 0, u = q - i, v = r - j, T = this.Tj, a = (j * M + i) * 4 + ch, b = a + 4, c = a + M * 4, d = c + 4; return (T[a] * (1 - u) + T[b] * u) * (1 - v) + (T[c] * (1 - u) + T[d] * u) * v; }
-  height(x, z) { const ad = Math.abs(this.tm(x, z, 0)), k = 1 - sstep(.5, 1.9, ad), dn = (this.det(x / 17, z / 17) - .5) * .5 + (this.det(x / 4.3, z / 4.3) - .5) * .13; return this.base(x, z) + this.tm(x, z, 1) * k + dn * (1 - .82 * k) - .1 * (1 - sstep(.2, .95, ad)); }
+  height(x, z) { const ad = Math.abs(this.tm(x, z, 0)), k = 1 - sstep(.5, 1.9, ad), dn = (this.det(x / 17, z / 17) - .5) * .5 + (this.det(x / 4.3, z / 4.3) - .5) * .13; return this.base(x, z) + this.tm(x, z, 1) * k + dn * this.rough * (1 - .82 * k) - .1 * (1 - sstep(.2, .95, ad)); }
   normal(x, z, e = .5) { const a = this.height(x - e, z) - this.height(x + e, z), b = this.height(x, z - e) - this.height(x, z + e), l = Math.hypot(a, 2 * e, b); return [a / l, 2 * e / l, b / l]; }
   open(x, z) { return this.tm(x, z, 3); }
   dTrail(x, z) { return this.tm(x, z, 0); }
 
   async build(st, tick) {
-    const L = st.land, land = this.land = makeLand(st), r = rng(st.seed + 99), H = this.H = new Float32Array(N * N); this.st = st;
+    this.rough = U.uRough.value = 1 + (st.ground.talus || 0) * (st.land.type === 'alpine' || st.land.type === 'summit' ? 4.5 : 1.6); const L = st.land, land = this.land = makeLand(st), r = rng(st.seed + 99), H = this.H = new Float32Array(N * N); this.st = st;
     for (let j = 0; j < N; j++) { const z = j * 2 - W; for (let i = 0; i < N; i++) H[j * N + i] = land.full(i * 2 - W, z); if (j % 90 === 0) await tick(j / N * .5); }
     if (L.type !== 'flat') erode(H, r, L.type === 'lake' ? 25000 : this.q.drops); await tick(.55);
     // the path
@@ -89,12 +89,12 @@ export class Terrain {
     // the dawn seat looks east: the ground falls away there
     { const p = P[this.spots.sun]; for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { const x = i * 2 - W - p[0], z = j * 2 - W - p[1]; if (x > 6 && Math.abs(z) < x * 1.1 + 24) { const lim = p[2] - 1.2 - Math.max(0, x - 14) * (L.type === 'lake' || L.type === 'flat' ? .004 : .15), k = sstep(6, 18, x) * sstep(x * 1.1 + 24, x * .8 + 10, Math.abs(z)) * sstep(900, 500, x); const y = j * N + i; if (H[y] > lim) H[y] = lerp(H[y], lim + (H[y] - lim) * .06, k); } } }
     // streams: roll downhill from above the path and cut a bed
-    this.streams = []; for (const s of (st.streams || [])) {
+    this.streams = []; const xs = (st.streams || []).map(s => [P[this.at(s.at)], (s.w || 2.2) * .5 + 2.4]); for (const s of (st.streams || [])) {
       const k = this.at(s.at), p = P[k], T = this.tangent(k), run = []; const wd = s.w || 2.2; let x = p[0], z = p[1]; const go = (sg) => { let X = x, Z = z, dx = 0, dz = 0; const out = []; for (let i = 0; i < 130; i++) { const e = 5, gx = hb(X + e, Z) - hb(X - e, Z), gz = hb(X, Z + e) - hb(X, Z - e), l = Math.hypot(gx, gz) + 1e-5; let tx = gx / l * sg, tz = gz / l * sg; const away = 26 / (6 + i); tx += -T[1] * sg * away * (s.flip ? -1 : 1); tz += T[0] * sg * away * (s.flip ? -1 : 1); dx = dx * .72 + tx * .28; dz = dz * .72 + tz * .28; const m = Math.hypot(dx, dz) || 1; const wob = land.n.n(X / 14, Z / 14) * .5; X += (dx / m - dz / m * wob) * 2; Z += (dz / m + dx / m * wob) * 2; if (Math.abs(X) > W - 20 || Math.abs(Z) > W - 20) break; out.push([X, Z]); } return out; };
       const up = go(1).reverse(), dn = go(-1), all = [...up, [x, z], ...dn]; let y = hb(all[0][0], all[0][1]) + .2; const cross = up.length; const line = all.map(([X, Z], i) => { y = Math.min(y - .004, hb(X, Z) - .25); return [X, Z, y]; });
       const fix = p[2] - .32 - line[cross][2]; line.forEach((q, i) => { q[2] += fix * sstep(26, 0, Math.abs(i - cross)); }); for (let i = 1; i < line.length; i++) line[i][2] = Math.min(line[i][2], line[i - 1][2] - .003);
       line.forEach((q, i) => { const ci = (q[0] + W) / 2, cj = (q[1] + W) / 2, w0 = wd * (.8 + .3 * land.n.n(i / 6, 3)); for (let j = Math.max(0, Math.floor(cj - 5)); j <= Math.min(N - 1, cj + 5); j++) for (let m = Math.max(0, Math.floor(ci - 5)); m <= Math.min(N - 1, ci + 5); m++) { const d = Math.hypot(m - ci, j - cj) * 2, tgt = q[2] - .5 * (s.deep || 1) + Math.max(0, d - w0 * .5) * .5; const id = j * N + m; if (H[id] > tgt && d < 11) H[id] = lerp(H[id], tgt, sstep(11, w0 * .5, d)); } });
-      for (let i = 0; i < N * N; i++) { if (D[i] > 9) continue; const k2 = DI[i]; if (Math.hypot((i % N) * 2 - W - p[0], Math.floor(i / N) * 2 - W - p[1]) < wd * .5 + 2.4) continue; const m = P[k2][2] - .05 - Math.max(0, D[i] - 2) * .16; if (H[i] < m) H[i] = lerp(m, H[i], sstep(4, 9, D[i])); }
+      for (let i = 0; i < N * N; i++) { if (D[i] > 9) continue; const k2 = DI[i]; const X = (i % N) * 2 - W, Z = Math.floor(i / N) * 2 - W; if (xs.some(q => Math.hypot(X - q[0][0], Z - q[0][1]) < q[1])) continue; const m = P[k2][2] - .05 - Math.max(0, D[i] - 2) * .16; if (H[i] < m) H[i] = lerp(m, H[i], sstep(4, 9, D[i])); }
       this.streams.push({ line, w: wd, k: cross, s: this.S[k], ford: s.ford, dry: s.dry, flow: s.flow || 1 });
     }
     await tick(.68);
@@ -143,7 +143,7 @@ export class Terrain {
  if(uMixA.y>.01){float mc=.94-uMixA.y*.29;bl(g,smp(p2*1.3,5.),smoothstep(mc-.05,mc+.07,nb*.6+na*.4+nc*.12-.06+(1.-op)*.08+smoothstep(.5,.0,abs(ad-1.3))*.05));}
  if(uMixB.y>.01)bl(g,smp2(p2*.7,7.),smoothstep(1.05-uMixB.y,1.25-uMixB.y,na*.7+nc*.3+smoothstep(0.,.25,sl)*.25));
  float rk=max(smoothstep(.2,.34,sl+(nb-.5)*.16),smoothstep(1.06-uMixA.z,1.22-uMixA.z,na*.55+nb*.45+op*.12));
- if(rk>.004){Lay r;if(sl>.22){vec3 aw=pow(abs(gN),vec3(3.));aw/=aw.x+aw.y+aw.z;Lay a=smp(vW.zy*.22,3.),b=smp(vW.xy*.22,3.),c=smp(vW.xz*.22,3.);r=Lay(a.c*aw.x+b.c*aw.z+c.c*aw.y,a.h*aw.x+b.h*aw.z+c.h*aw.y,(a.n*aw.x+b.n*aw.z+c.n*aw.y)*1.3,.85,a.ao*aw.x+b.ao*aw.z+c.ao*aw.y);float strata=n2(vec2(vW.y*.21,na*.6));r.c*=.55+.5*strata;}else r=smp2(p2*.44,3.);bl(g,r,rk);}
+ if(rk>.004){Lay r;if(sl>.22){vec3 aw=pow(abs(gN),vec3(3.));aw/=aw.x+aw.y+aw.z;Lay a=smp(vW.zy*.22,3.),b=smp(vW.xy*.22,3.),c=smp(vW.xz*.22,3.);r=Lay(a.c*aw.x+b.c*aw.z+c.c*aw.y,a.h*aw.x+b.h*aw.z+c.h*aw.y,(a.n*aw.x+b.n*aw.z+c.n*aw.y)*1.3,.85,a.ao*aw.x+b.ao*aw.z+c.ao*aw.y);float strata=n2(vec2(vW.y*.21,na*.6));Lay f=smp((aw.y>.5?vW.xz:aw.x>aw.z?vW.zy:vW.xy)*.83,3.);r.c*=.45+.4*strata+f.c.g*1.7;r.n+=f.n*.8;r.ao*=f.ao;}else r=smp2(p2*.44,3.);bl(g,r,rk);}
  float st0=1.-smoothstep(0.,1.6,tt.b);if(st0>.01)bl(g,smp(p2*.9,7.),st0*.95);
  float ew=ad+(nb-.5)*.55+(nc-.5)*.35;float tw=(1.-smoothstep(.34,.95,ew))*uMixB.w;if(tw>.004){Lay t=smp2(p2*1.15,uMixB.x);if(uMixA.w>.01)bl(t,smp2(p2,6.),smoothstep(1.05-uMixA.w,1.2-uMixA.w,na*.6+nc*.4));t.c*=.86;bl(g,t,tw*.93);}
  float pud=0.;if(uMixB.z>0.&&D<70.){float lo=smoothstep(.66,.8,n2(vW.xz*.052+9.)+.1*(1.-g.h))*smoothstep(.09,.02,sl)*max(1.-smoothstep(.2,1.,ad),.35*(1.-op));pud=smoothstep(1.-uMixB.z,1.12-uMixB.z,lo+.02);}
