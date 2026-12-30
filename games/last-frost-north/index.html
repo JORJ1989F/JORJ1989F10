@@ -58,8 +58,10 @@ button{cursor:pointer}
 #say{position:absolute;left:50%;top:17cqh;transform:translateX(-50%);width:min(80cqw,36em);text-align:center;font-size:1.22em;pointer-events:none;transition:opacity .9s;opacity:0}
 #fadeT{position:absolute;inset:0;display:grid;place-items:center;text-align:center;pointer-events:none;font-size:clamp(15px,3.2cqh,30px);padding:8cqw}
 #stick,#look{display:none}
-@media (pointer:coarse){#stick{display:block;position:absolute;left:4cqw;bottom:16cqh;width:112px;height:112px;border-radius:50%;background:#fff1;border:1px solid #fff4;touch-action:none}#stick i{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fff6}}
+#tbar{display:none}
+@media (pointer:coarse){#act .key{min-height:44px;padding:.5em .9em}.menu button,.btn,select{min-height:44px}#tbar{display:flex;flex-direction:column;gap:6px;position:absolute;right:3cqw;top:calc(3cqh + 6.2em)}#tbar button{background:#1a140eb8;border:1px solid #6b5a45;border-radius:4px;min-width:74px;min-height:44px;font-size:14px}#tbar button.on{background:var(--blaze);color:#1c140d}#hud.watch #tCare,#hud.watch #tAuto,#hud.watch #tView{display:none}#guide{bottom:calc(3.4cqh + 4.4em)}#stick{display:block;position:absolute;left:4cqw;bottom:16cqh;width:112px;height:112px;border-radius:50%;background:#fff1;border:1px solid #fff4;touch-action:none}#stick i{position:absolute;pointer-events:none;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fff6}}
 </style>
+<style>@media (pointer:coarse){@container (max-width:620px){#guide{bottom:calc(3.6cqh + 9em)}#stick{bottom:calc(3.6cqh + 16em)}}}</style>
 <div id="hud" class="layer sh off">
  <div id="where"><b id="mile">Mile 0</b><span id="when"></span><span id="wx"></span></div>
  <button id="feet" class="sh" aria-label="Look after your feet"><span id="feetT"></span><svg viewBox="0 0 92 78" id="feetS"></svg></button>
@@ -68,6 +70,7 @@ button{cursor:pointer}
  <div id="guide" role="status"></div>
  <div id="act"></div>
  <div id="stick" aria-hidden="true"><i></i></div>
+ <div id="tbar"><button id="tMenu">Menu</button><button id="tView">View</button><button id="tCare" aria-pressed="false">Careful</button><button id="tAuto">Auto</button></div>
 </div>
 <style>
 .panel{position:absolute;inset:0;display:flex;padding:4cqh 4cqw;overflow:auto;background:linear-gradient(90deg,#0d0a07e0,#0d0a0770 60%,#0d0a0700);font-size:clamp(13px,1.5cqh + 6px,18px)}
@@ -104,7 +107,7 @@ select,textarea,input[type=text]{background:#1d1711;border:1px solid #5a4936;bor
 .sheet h3{margin:0;font-weight:800;font-size:1.25em;line-height:32px}
 .sheet figure{margin:0 0 1em}.sheet img{width:100%;display:block;border:6px solid #fff;box-shadow:0 2px 8px #0005;transform:rotate(-1deg)}.sheet figcaption{font:500 1.15em/1.2 Caveat,cursive;margin-top:.5em}
 .sheet .btn{position:sticky;bottom:0}
-@container (max-width:620px){.sheet{grid-template-columns:1fr}.sheet>div+div{border-left:0}#act{max-width:92cqw}#guide{bottom:19cqh;max-width:92cqw}#need{gap:.7em}#need u{width:3.6em}}
+@container (max-width:620px){.sheet{grid-template-columns:1fr}.sheet>div+div{border-left:0}#act{max-width:94cqw;bottom:calc(3.6cqh + 3.6em)}#guide{bottom:calc(3.6cqh + 9.6em);width:92cqw;max-width:92cqw}#need{gap:.7em;right:3.2cqw;justify-content:space-between}#need span{flex:1}#need u{width:100%}#say{left:4cqw;transform:none;width:68cqw;text-align:left;top:calc(3.4cqh + 6em)}}
 #care{position:absolute;right:0;top:0;bottom:0;width:min(46cqw,360px);background:#17110ce6;padding:3cqh 1.1em;overflow:auto;font-size:clamp(13px,1.4cqh + 6px,17px)}
 #care h2{margin:0 0 .3em;font-weight:800;font-size:1.5em}
 #care table{width:100%;border-collapse:collapse;margin:.4em 0 .8em}#care td{padding:.12em 0}#care td button{background:none;border:0;padding:.3em .4em;width:100%;text-align:left;border-radius:3px;min-height:32px}#care td button.sel{background:var(--blaze);color:#1c140d}

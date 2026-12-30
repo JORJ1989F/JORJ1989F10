@@ -21,7 +21,7 @@ export class UI {
   hud(on) { $('hud').classList.toggle('off', !on); }
   say(t, s = 5) { const e = $('say'); e.textContent = t; e.style.opacity = t ? 1 : 0; this.sayT = s; }
   guide(t) { const e = $('guide'); if (e.textContent !== t) e.textContent = t; }
-  acts(L) { const k = JSON.stringify(L.map(a => [a.k, a.t, a.hot])); if (k === this.ak) return; this.ak = k; const e = $('act'); e.innerHTML = L.map((a, i) => `<button class="key${a.hot ? ' hot' : ''}" data-i="${i}"><kbd>${esc(a.k)}</kbd>${esc(a.t)}</button>`).join(''); e.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { L[+b.dataset.i].f(); b.blur(); $('view').focus({ preventScroll: true }); })); }
+  acts(L, nm = k => k) { const k = JSON.stringify(L.map(a => [nm(a.k), a.t, a.hot])); if (k === this.ak) return; this.ak = k; const e = $('act'); e.innerHTML = L.map((a, i) => `<button class="key${a.hot ? ' hot' : ''}" data-i="${i}">${nm(a.k) ? `<kbd>${esc(nm(a.k).replace(/^(\w+) on the (D-pad)$/, (m, d, p) => `${p} ${d}`))}</kbd>` : ''}${esc(a.t)}</button>`).join(''); e.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { L[+b.dataset.i].f(); b.blur(); $('view').focus({ preventScroll: true }); })); }
   tick(dt) { if (this.sayT > 0 && (this.sayT -= dt) <= 0) $('say').style.opacity = 0; }
   stats(g) {
     const s = g.s, w = g.wx.cur; $('mile').textContent = `Mile ${g.mile().toFixed(1)}`; const h = g.hour, H = Math.floor(h) % 24, M = Math.floor((h % 1) * 60); $('when').textContent = `${dateOf(g.st.doy)}, day ${g.st.day}. ${(H + 11) % 12 + 1}:${String(M).padStart(2, '0')} ${H < 12 ? 'a.m.' : 'p.m.'}`; $('wx').textContent = `${Math.round(g.tempF())}°F, ${g.wxName()}`;
