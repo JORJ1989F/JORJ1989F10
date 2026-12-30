@@ -33451,7 +33451,7 @@
    "path": "../../JORJ1989F37/games/simpack/index.html",
    "manual": "manuals/books/simpack.txt",
    "exit": "own",
-   "tagline": "Four realistic simulators, each at its own hour of the night.",
+   "tagline": "Six realistic simulators, each at its own hour of the night.",
    "kind": "game",
    "categories": [
     "Work simulators",
@@ -33486,6 +33486,11 @@
     "angelfish",
     "water",
     "chemistry",
+    "campfire",
+    "fire",
+    "camping",
+    "marshmallow",
+    "forest",
     "deep fog",
     "fog",
     "driving",
@@ -33499,6 +33504,12 @@
     "cleaning",
     "downtown",
     "truck",
+    "garbage truck",
+    "garbage",
+    "trash",
+    "refuse",
+    "bins",
+    "route",
     "drowned town",
     "diving",
     "scuba",
@@ -33512,7 +33523,7 @@
     "Exploration",
     "Cozy"
    ],
-   "version": "0.4",
+   "version": "0.5",
    "added": "2026-12-30",
    "input": [
     "Controller",
@@ -33534,26 +33545,36 @@
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot2.jpg",
-     "Deep Fog, 2:15 am"
+     "Campfire, 11:40 pm"
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot3.jpg",
-     "Street Sweeper, 4:00 am"
+     "Deep Fog, 2:15 am"
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot4.jpg",
+     "Street Sweeper, 4:00 am"
+    ],
+    [
+     "../../JORJ1989F37/games/simpack/art/shot5.jpg",
+     "Garbage Truck, 4:45 am"
+    ],
+    [
+     "../../JORJ1989F37/games/simpack/art/shot6.jpg",
      "Drowned Town, 12:20 pm"
     ]
    ],
    "about": [
-    "SimPack is one night in four places. Home Aquarium is at 9:10 pm, and the clock moves on from there: Home Aquarium, Deep Fog, Street Sweeper and Drowned Town.",
+    "SimPack is one night in six places. Home Aquarium is at 9:10 pm, and the clock moves on from there: Home Aquarium, Campfire, Deep Fog, Street Sweeper, Garbage Truck and Drowned Town.",
     "These are real simulators. Water has chemistry, wood has moisture, tires have grip, fish have moods and fog stops you seeing further than your brakes can handle. You learn how each thing works by doing it.",
     "The picture goes up to 4K, with light you can see in the air, mirror reflections on wet ground and photo-scanned materials. All the sound is made live."
    ],
    "features": [
     "Home Aquarium: Build a planted tank, keep the water safe, and raise fish that behave like real ones.",
+    "Campfire: Gather wood, strike a spark, and keep one fire alive in a dark forest until morning.",
     "Deep Fog: Drive home on a back road when you can only see ten feet ahead.",
     "Street Sweeper: Clean the empty downtown streets before the city wakes up.",
+    "Garbage Truck: Work the arm, crush the load, and clear the whole route before sunrise.",
     "Drowned Town: Dive the streets of a town that has been under a lake for seventy years.",
     "Full controller support in every menu and every sim",
     "Autosave, three save slots and save codes for each sim"
@@ -33591,7 +33612,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr 2026. Materials and skies: Poly Haven and ambientCG (CC0). Models: Khronos samples (CC0 and CC BY 4.0) and Babylon.js assets (CC BY 4.0). Trees: ez-tree (MIT). 3D graphics by three.js (MIT). Typeface: Archivo (OFL).",
-   "readme": "Four realistic simulators in one app, each at its own hour of the night"
+   "readme": "Six realistic simulators in one app, each at its own hour of the night"
   },
   {
    "id": "left-standing",
