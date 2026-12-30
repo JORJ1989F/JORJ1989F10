@@ -28,3 +28,10 @@
 - Heavy dust near the ground is browner, fine dust higher up is paler, and fresh dust has crisper edges than old dust.
 - Falling lumps leave streams of powder behind them.
 - The flash of each charge lights the dust around it.
+
+## Realism pass 5: collapse and rubble (December 30, 2026)
+- The heap is a real mix now: brick and concrete lumps, floor joists, plaster flakes, pipes and insulation, with a carpet of dusty crumbs around it.
+- Heavy pieces crack the paving where they land, and each charge leaves a broken patch.
+- Offices have desks, screens, chairs, cabinets, shelves, ceiling lights, ducts and pipes. You see them when the front opens, and they go down with their floor.
+- Fixed: loose scraps could stay hanging in the air after the piece they landed on fell further. They now fall with it.
+- Shingles stay shingles when a roof ends up flat on the ground, and young puffs of dust no longer have hard edges.
