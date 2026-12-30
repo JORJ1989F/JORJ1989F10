@@ -33689,14 +33689,24 @@
     "walking",
     "exploration",
     "infrared",
-    "night vision"
+    "night vision",
+    "grand canyon",
+    "everest",
+    "giza",
+    "stonehenge",
+    "apollo",
+    "olympus mons",
+    "rings",
+    "race",
+    "places",
+    "explore"
    ],
    "genres": [
     "Simulation",
     "Flight",
     "Exploration"
    ],
-   "version": "1.0",
+   "version": "1.1",
    "added": "2026-12-29",
    "input": [
     "Keyboard and mouse",
@@ -33717,19 +33727,19 @@
     ],
     [
      "../../JORJ1989F36/games/unidentified-test-flight/art/shot2.jpg",
-     "Above the clouds in the Tic Tac"
+     "The Tic Tac in Milford Sound, New Zealand"
     ],
     [
      "../../JORJ1989F36/games/unidentified-test-flight/art/shot3.jpg",
-     "A mirrored orb over the Himalaya"
+     "The saucer in Yosemite Valley"
     ],
     [
      "../../JORJ1989F36/games/unidentified-test-flight/art/shot4.jpg",
-     "Low over the Pacific"
+     "Over Monument Valley"
     ],
     [
      "../../JORJ1989F36/games/unidentified-test-flight/art/shot5.jpg",
-     "Hovering over the dry lake bed in the Mojave"
+     "A mirrored orb below K2"
     ],
     [
      "../../JORJ1989F36/games/unidentified-test-flight/art/shot6.jpg",
@@ -33747,13 +33757,16 @@
    "about": [
     "Five hundred beings that people have reported, eighteen kinds of object from the released UAP videos, and one question: what can they really do? Choose who you are, choose what to fly, and take it out from a dry lake bed in the Mojave.",
     "Every craft flies two ways. As built today, it has the speed, turn, climb, fuel and failure limits an engineer could give it. On the Origin drive it does what the witnesses said, from a silent hover to another galaxy, with the same stick.",
-    "Pass the test cards, fly 285 sightings from the place and through the kind of camera that filmed them, or land on the Moon and get out for a walk. Most of the videos have ordinary explanations, and the game tells you where one is known."
+    "Pass the test cards, fly 285 sightings from the place and through the kind of camera that filmed them, or explore 100 real places built from measured ground: the Grand Canyon, Everest, Roswell, Giza, the Apollo landing sites, Olympus Mons. Most of the videos have ordinary explanations, and the game tells you where one is known."
    ],
    "features": [
     "500 pilots, each sculpted from what its account says, who breathe, blink, look around and walk",
     "18 kinds of craft, flown as they could be built today or on the invented Origin drive",
     "68 test cards, 285 sightings and seven voyages",
-    "3D clouds, sea, photographed ground, the Moon, Mars and every planet",
+    "100 real places on Earth, the Moon and Mars, shaped from measured elevation, with landmarks at their published sizes",
+    "A ring race at every place, with bronze, silver and gold times, and a log of the places you have found",
+    "Real air at every height, lift, drag, stall, gusts and a two-stage rocket that really reaches orbit",
+    "3D clouds, sea, forests, photographed ground, mountain shadows and every planet",
     "42,288 real stars, constellations that shift as you travel, and 51 named galaxies",
     "A cockpit with working instruments, live sound, dust, spray and g-force",
     "Get out and walk under the real gravity of wherever you are",
@@ -33812,7 +33825,7 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr 2026. Maps: NASA Blue Marble and Lunar Reconnaissance Orbiter, Solar System Scope (CC BY 4.0). Ground materials: ambientCG and Poly Haven (CC0). Stars: HYG Database (CC BY-SA 4.0). Constellations: d3-celestial. 3D graphics by three.js (MIT).",
+   "credits": "Produced by Jack Orville Rose Jr 2026. Maps: NASA Blue Marble, Lunar Reconnaissance Orbiter and MOLA, Solar System Scope (CC BY 4.0), Viewfinder Panoramas by Jonathan de Ferranti. Ground materials: ambientCG and Poly Haven (CC0). Stars: HYG Database (CC BY-SA 4.0). Constellations: d3-celestial. 3D graphics by three.js (MIT).",
    "readme": "Fly the craft from the UAP videos as one of 500 reported beings, from a dry lake bed on Earth to other galaxies"
   }
  ]

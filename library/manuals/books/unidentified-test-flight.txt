@@ -4,7 +4,7 @@ band #123a33
 frame #7fe0c3
 deep #070b10
 icon ufo
-save Your pilot, craft, passed tests and voyages are kept in this browser.
+save Your pilot, craft, passed tests, voyages, places and medals are kept in this browser.
 warn Contains bright lights and fast motion. Set Effects to Low in Settings for a calmer picture.
 = story The Lake Bed, Before Dawn
 There is a dry lake bed in the Mojave where nothing grows and nobody asks. Tonight there is a craft on it.
@@ -50,12 +50,33 @@ Every craft has its own cards: top speed, turn, climb, ceiling, holding still, s
 fig 3 right
 + eye 285 of them: 185 from official releases and 100 others. Each starts where it was filmed, with the matching craft and the camera that filmed it.
 + camera The cameras: Eye, two kinds of infrared, short-wave infrared, night vision, 16 mm film and hand-held.
+= part Real Air, Real Weight @
+In as-built craft the physics is the real thing.
+- Air thins with height the way it does in the U.S. Standard Atmosphere, and Mars, Venus and Titan have their own.
+- Wings need speed. Too slow, too high or too tight a turn and they stall: nose down, add speed.
+- Tight turns cost speed. Diving gives it back.
+- Rotors and gas need air to push on. On the Moon they have none.
+- The rocket drops its first stage after about two and a half minutes and can reach orbit hands off.
 = part Where You Can Go @
 # Earth, First
 + cloud Real clouds: Fly under them, through them and over them.
 + wave The sea: Go under as well as over.
 + compass The Himalaya, the Sahara, the Andes: Start at any of them from Free flight.
 fig 4
+= part One Hundred Places @
+Open the **Places** tab, pick one, and fly there. The ground is measured elevation, not guesswork, and the landmarks stand at their published sizes.
+| Group | Places |
+| Reported here | Area 51, Roswell, Socorro, Rendlesham, Hessdalen and 13 more |
+| United States | Grand Canyon, Yosemite, Monument Valley, Devils Tower, Mauna Kea and 13 more |
+| Mountains and volcanoes | Everest, K2, Fuji, the Matterhorn, Kilimanjaro and 7 more |
+| Wonders of the world | Giza, Stonehenge, Machu Picchu, Rapa Nui, Uluru and 11 more |
+| The Moon | All six Apollo sites, Tsiolkovskiy, Shackleton and 10 more |
+| Mars | Jezero, Ascraeus Mons, Noctis Labyrinthus, Cydonia, Hebes Chasma and 13 more |
+# Found It
+Fly close to a landmark and it goes in your log, with a fact about it.
+# Ring Races
++ target Eight or ten rings around each place. The clock starts at the first one.
++ star Gold, silver and bronze times change with what you fly, so a balloon can win one too.
 # And Then the Rest
 + moon The Moon: Real measured ground, and dust that falls the way dust does with no air.
 + planet The planets: All eight, their big moons, and Saturn's rings.
