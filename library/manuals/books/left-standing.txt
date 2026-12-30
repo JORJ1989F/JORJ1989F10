@@ -27,6 +27,16 @@ controls
 | Photograph | Take out the camera, find the subject named in the list, and shoot when it says it is in frame |
 | Survey tag | Follow the marker on the compass, walk up to the tag and read it |
 The marks along the top of the screen show which way to go and how far it is.
+# What You Will Find
+Things were left where they stood. What you find depends on what the place was for.
+| Place | What to look for |
+| Hospitals | Wheelchairs, drip stands, beds, operating lamps |
+| Prisons | Bunks, cell doors, broken fences |
+| Mines and works | Tubs, winches, motors, pumps, cable reels |
+| Forts and bunkers | Sandbags, crates, steel hedgehogs, floodlights |
+| Harbors and wrecks | Anchors, nets, buoys, rowing boats |
+| Towns and hotels | Cars, pianos, suitcases, sunbeds, swings |
+Follow the poles. The wires usually run along the old road, and the road goes to the front door.
 # Measuring Things
 fig 4 right
 - **Laser** measures between any two points. Shoot the first, then the second. You get the distance, the height and the length along the ground.
