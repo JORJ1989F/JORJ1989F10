@@ -34463,6 +34463,605 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr 2026. The maps, pilot, sounds and flight model are made for this game, and the maps are not real places. Rock, grass and soil scans from ambientCG (CC0). Foliage and bark pictures from EZ-Tree by Dan Greenheck (MIT). 3D graphics by three.js (MIT). Lettering: Istok Web, Archivo, Barlow and Caveat (SIL Open Font License). The headcam sims list their scans and people in headcam/LICENSES.txt.",
    "readme": "Fly a wingsuit from 4,500 ledges, take on 100 skydives and 50 paragliding missions, try 42 headcam sims, and drive a 1983 rally car from the driver’s seat"
+  },
+  {
+   "id": "how-to-draw",
+   "title": "How to Draw",
+   "path": "../../JORJ1989F01/games/learn-to-draw/course/index.html",
+   "tagline": "Draw along: 500 animated lessons, from a first line to pictures of your own.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Art and animation",
+    "Learning and reference"
+   ],
+   "tags": [
+    "Drawing",
+    "Lessons",
+    "Creative",
+    "2D",
+    "Kids"
+   ],
+   "keywords": [
+    "pencil",
+    "course",
+    "learn to draw",
+    "harmony"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/how-to-draw/cover.jpg",
+   "spine": {
+    "bg": "#3b494b",
+    "ink": "#ffffff"
+   },
+   "hero": "../picks/other/how-to-draw/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/how-to-draw/shot1.jpg",
+     "The course page, with a pencil at work"
+    ],
+    [
+     "../picks/other/how-to-draw/shot2.jpg",
+     "Lessons by subject"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "zuzu-soundtrack",
+   "title": "Zuzu Soundtrack",
+   "path": "../../JORJ1989F07/games/zuzu/soundtrack/index.html",
+   "tagline": "Every tune from the three Zuzu games, 108 in all, to play or keep.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Music"
+   ],
+   "tags": [
+    "Music",
+    "Soundtrack",
+    "Player",
+    "MIDI",
+    "Guitar Pro"
+   ],
+   "keywords": [
+    "zuzu",
+    "mp3",
+    "tunes",
+    "wind-up isles"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/zuzu-soundtrack/cover.jpg",
+   "spine": {
+    "bg": "#1f6f66",
+    "ink": "#ffd35c"
+   },
+   "hero": "../picks/other/zuzu-soundtrack/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/zuzu-soundtrack/shot1.jpg",
+     "The track list"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "cafe-corner-classic",
+   "title": "Cafe Corner (original 2D game)",
+   "path": "../../JORJ1989F08/games/cafe-corner/classic/index.html",
+   "tagline": "The first Cafe Corner: set the menu, hire staff and keep guests happy.",
+   "kind": "game",
+   "categories": [
+    "Money and business"
+   ],
+   "tags": [
+    "Management",
+    "Cozy",
+    "2D",
+    "Cooking",
+    "Business"
+   ],
+   "keywords": [
+    "cafe",
+    "coffee",
+    "restaurant",
+    "original"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/cafe-corner-classic/cover.jpg",
+   "spine": {
+    "bg": "#b8471f",
+    "ink": "#fff4d2"
+   },
+   "hero": "../picks/other/cafe-corner-classic/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/cafe-corner-classic/shot1.jpg",
+     "The cafe opens for the day"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "manicrules-guitar-4",
+   "title": "ManicRulesGuitar 4.0",
+   "path": "../../JORJ1989F08/games/fretlab/beta/index.html",
+   "tagline": "A live guitar neck: play along with a band and see which notes land.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Music",
+    "Learning and reference"
+   ],
+   "tags": [
+    "Music",
+    "Guitar",
+    "Practice",
+    "Theory",
+    "2D"
+   ],
+   "keywords": [
+    "fretboard",
+    "scales",
+    "chords",
+    "jam",
+    "live neck",
+    "bass",
+    "ukulele"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/manicrules-guitar-4/cover.jpg",
+   "spine": {
+    "bg": "#0f2a63",
+    "ink": "#a9ecd8"
+   },
+   "hero": "../picks/other/manicrules-guitar-4/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/manicrules-guitar-4/shot1.jpg",
+     "The live neck"
+    ],
+    [
+     "../picks/other/manicrules-guitar-4/shot2.jpg",
+     "Jam mode over Am, F, C and G"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "cadence-map",
+   "title": "Cadence Map (original)",
+   "path": "../../JORJ1989F08/games/fretlab/original/cadence-map/index.html",
+   "tagline": "Hear the Andalusian descent, then map the chords of every major-scale mode.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Music",
+    "Learning and reference"
+   ],
+   "tags": [
+    "Music",
+    "Chords",
+    "Theory",
+    "Guitar",
+    "Reference"
+   ],
+   "keywords": [
+    "andalusian",
+    "cadence",
+    "modes",
+    "harmony"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/cadence-map/cover.jpg",
+   "spine": {
+    "bg": "#1d3a17",
+    "ink": "#efe9d6"
+   },
+   "hero": "../picks/other/cadence-map/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/cadence-map/shot1.jpg",
+     "Chord palettes to pick from"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "neck-diagram-explorer",
+   "title": "Neck Diagram Explorer (original)",
+   "path": "../../JORJ1989F08/games/fretlab/original/index.html",
+   "tagline": "Draw any scale, chord or interval on the neck of a fretted instrument.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Music",
+    "Learning and reference"
+   ],
+   "tags": [
+    "Music",
+    "Guitar",
+    "Theory",
+    "Scales",
+    "Reference"
+   ],
+   "keywords": [
+    "fretboard",
+    "diagram",
+    "tunings",
+    "intervals",
+    "bass"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/neck-diagram-explorer/cover.jpg",
+   "spine": {
+    "bg": "#ffc928",
+    "ink": "#101828"
+   },
+   "hero": "../picks/other/neck-diagram-explorer/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/neck-diagram-explorer/shot1.jpg",
+     "The way in"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "theory-cards",
+   "title": "Theory Cards (original)",
+   "path": "../../JORJ1989F08/games/fretlab/original/theory-cards/index.html",
+   "tagline": "Flip through 3,000 cards on intervals, chords, scales and keys.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Music",
+    "Learning and reference"
+   ],
+   "tags": [
+    "Music",
+    "Flash Cards",
+    "Theory",
+    "Study",
+    "Quiz"
+   ],
+   "keywords": [
+    "intervals",
+    "chords",
+    "scales",
+    "keys"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/theory-cards/cover.jpg",
+   "spine": {
+    "bg": "#173a8c",
+    "ink": "#ffffff"
+   },
+   "hero": "../picks/other/theory-cards/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/theory-cards/shot1.jpg",
+     "Card 1 of 3,000"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "theory-decks-fretboard",
+   "title": "Theory Decks Fretboard (original)",
+   "path": "../../JORJ1989F08/games/fretlab/original/theory-decks/Fretboard%20Diagrams/index.html",
+   "tagline": "A quick chart maker: pick a key and a shape, then save the picture.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Music",
+    "Learning and reference"
+   ],
+   "tags": [
+    "Music",
+    "Guitar",
+    "Diagrams",
+    "Theory",
+    "Tools"
+   ],
+   "keywords": [
+    "fretboard",
+    "chart",
+    "export",
+    "png"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/theory-decks-fretboard/cover.jpg",
+   "spine": {
+    "bg": "#b5342a",
+    "ink": "#ffffff"
+   },
+   "hero": "../picks/other/theory-decks-fretboard/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/theory-decks-fretboard/shot1.jpg",
+     "A chart ready to export"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "theory-decks",
+   "title": "Theory Decks (original)",
+   "path": "../../JORJ1989F08/games/fretlab/original/theory-decks/index.html",
+   "tagline": "Deal a hand of harmony, scales or picking patterns and practise what comes up.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Music",
+    "Learning and reference"
+   ],
+   "tags": [
+    "Music",
+    "Flash Cards",
+    "Guitar",
+    "Theory",
+    "Practice"
+   ],
+   "keywords": [
+    "decks",
+    "song builder",
+    "harmony",
+    "picking"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/theory-decks/cover.jpg",
+   "spine": {
+    "bg": "#0d5240",
+    "ink": "#ffffff"
+   },
+   "hero": "../picks/other/theory-decks/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/theory-decks/shot1.jpg",
+     "The front page"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "fretboard-explorer-3d",
+   "title": "Fretboard Explorer 3D",
+   "path": "../../JORJ1989F08/games/fretlab/theta/index.html",
+   "tagline": "A 3D string lab: turn the guitar round and light up any scale on it.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Music",
+    "Learning and reference"
+   ],
+   "tags": [
+    "Music",
+    "Guitar",
+    "3D",
+    "Theory",
+    "Scales"
+   ],
+   "keywords": [
+    "fretboard",
+    "instruments",
+    "piano",
+    "modes"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/fretboard-explorer-3d/cover.jpg",
+   "spine": {
+    "bg": "#e5dfd4",
+    "ink": "#2a1c12"
+   },
+   "hero": "../picks/other/fretboard-explorer-3d/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/fretboard-explorer-3d/shot1.jpg",
+     "C major along the neck"
+    ],
+    [
+     "../picks/other/fretboard-explorer-3d/shot2.jpg",
+     "The same notes on a piano"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "frostbound-adventures",
+   "title": "Adventures",
+   "path": "../../JORJ1989F08/games/frostbound/adventures/index.html",
+   "tagline": "An advent calendar of 20 drawers, with a game behind each one.",
+   "kind": "game",
+   "categories": [
+    "Christmas"
+   ],
+   "tags": [
+    "Christmas",
+    "Advent Calendar",
+    "Family",
+    "Collection",
+    "3D"
+   ],
+   "keywords": [
+    "advent",
+    "drawers",
+    "frostbound",
+    "december"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/frostbound-adventures/cover.jpg",
+   "spine": {
+    "bg": "#7a1420",
+    "ink": "#ffe9a8"
+   },
+   "hero": "../picks/other/frostbound-adventures/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/frostbound-adventures/shot1.jpg",
+     "The calendar over the fireplace"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "haunted-house-x",
+   "title": "Haunted House X",
+   "path": "../../JORJ1989F09/games/sunday-driver/hx/index.html",
+   "tagline": "Fifteen rooms and one hallway, and nothing is where it should be.",
+   "kind": "game",
+   "categories": [
+    "Survival and horror"
+   ],
+   "tags": [
+    "Horror",
+    "First-Person",
+    "3D",
+    "Exploration",
+    "Dark"
+   ],
+   "keywords": [
+    "haunted house",
+    "jump scares",
+    "hallway",
+    "vr"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/haunted-house-x/cover.jpg",
+   "spine": {
+    "bg": "#120404",
+    "ink": "#ff3b30"
+   },
+   "hero": "../picks/other/haunted-house-x/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/haunted-house-x/shot1.jpg",
+     "The hallway"
+    ],
+    [
+     "../picks/other/haunted-house-x/shot2.jpg",
+     "The front door"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "clay-studio",
+   "title": "Clay Studio (older version)",
+   "path": "../archive/jorj1989g/a1/apps/claystudiomax/index.html",
+   "tagline": "Pose clay people, snap a picture, and press Play on your own movie.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Art and animation"
+   ],
+   "tags": [
+    "Animation",
+    "Creative",
+    "3D",
+    "Clay",
+    "Kids"
+   ],
+   "keywords": [
+    "stop motion",
+    "movie maker",
+    "puppets",
+    "pirate"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/clay-studio/cover.jpg",
+   "spine": {
+    "bg": "#ff6f4d",
+    "ink": "#ffffff"
+   },
+   "hero": "../picks/other/clay-studio/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/clay-studio/shot1.jpg",
+     "A pirate movie in progress"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "jorj-dos",
+   "title": "JORJ-DOS",
+   "path": "../dos/index.html",
+   "tagline": "A DOS computer in your browser. Type HELP, then type a game to start it.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Retro",
+    "DOS",
+    "Typing",
+    "Computer",
+    "Launcher"
+   ],
+   "keywords": [
+    "command prompt",
+    "c:",
+    "pc",
+    "bios"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/jorj-dos/cover.jpg",
+   "spine": {
+    "bg": "#0b0b0d",
+    "ink": "#f2d23c"
+   },
+   "hero": "../picks/other/jorj-dos/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/jorj-dos/shot1.jpg",
+     "Starting up"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "seamrippers-1b",
+   "title": "Seamrippers 1B",
+   "path": "../../JORJ1989F22/games/seamrippers-1b/index.html",
+   "tagline": "Skateboard as any of 326 sewn animals, each with a park of its own.",
+   "kind": "game",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Toys",
+    "Skateboarding",
+    "3D",
+    "Animals",
+    "Arcade"
+   ],
+   "keywords": [
+    "seamrippers",
+    "cow",
+    "skate",
+    "felt",
+    "tricks"
+   ],
+   "added": "2026-12-25",
+   "cover": "../picks/other/seamrippers-1b/cover.jpg",
+   "spine": {
+    "bg": "#2d4a86",
+    "ink": "#ffcf4a"
+   },
+   "hero": "../picks/other/seamrippers-1b/hero.jpg",
+   "shots": [
+    [
+     "../picks/other/seamrippers-1b/shot1.jpg",
+     "On the boards"
+    ],
+    [
+     "../picks/other/seamrippers-1b/shot2.jpg",
+     "The box"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
   }
  ]
 }
