@@ -12542,7 +12542,7 @@
     "Life sim",
     "Exploration"
    ],
-   "version": "0.13",
+   "version": "0.14",
    "added": "2026-12-26",
    "input": [
     "Keyboard and mouse",
@@ -12589,9 +12589,9 @@
     "You live alone in a ten-by-ten log cabin above a mountain lake, with no road, no neighbors, a bay mare and a black and white dog named Tick. Start in any season. Snow is always coming, and everything you put by before then will matter in January.",
     "Fell trees and split them on the block, come up on deer from downwind and follow the blood afterward, set snares on the hare runs, fight a trout in without breaking the line, and cook it before it burns. Keep an eye on warmth, food, water, sleep and your spirits, which wear down as surely as the rest. Tick sits when you ask, tracks game, warns you of trouble and stands up to wolves.",
     "Go over the hill and there is a second valley as big as the first: Swift River, where everybody packed up one October and left. A red barn, a roadhouse, a summer camp, a mill, a geyser basin and a lake with an island. You can turn on the lights, ring the bells, pick the garden, paddle the canoe, pump the handcar, saw the planks and look at Saturn.",
-    "New in 0.9: a demo that plays the game for you, the whole story told from start to finish, moose, caribou and a dozen small animals to trap, new snakes, lizards and fish, a barometer, a thermometer and a farmer’s almanac that is right, big snows you have to shovel your way out of, and something that follows you at night.",
     "New in 0.12: it starts in a window a little over a third of the screen, set to 4K with the effects off, and Settings has the window size and the detail. With the effects off there is more grass, fuller trees and finer shadows than before. Saves are checked before they are used, with a spare kept behind them, and every menu has had a facelift.",
-    "New in 0.13: a completely rewritten story that keeps its secrets, and survival horror. Tick is gone for two whole weeks, with something new to find every day and something different to get through every night. Hide under the bed, wedge the door, cover the window, and watch your nerve. There are 115 odd jobs to do, 48 papers to find, and somebody out there with a lamp."
+    "New in 0.13: a completely rewritten story that keeps its secrets, and survival horror. Tick is gone for two whole weeks, with something new to find every day and something different to get through every night. Hide under the bed, wedge the door, cover the window, and watch your nerve. There are 115 odd jobs to do, 48 papers to find, and somebody out there with a lamp.",
+    "New in 0.14: the first of six realism passes, light. Firelight and lamplight come back off the walls and the ground, the hand lamp reaches properly at night, and rain is grey."
    ],
    "features": [
     "Survival horror: a nerve bar, places to hide, a door to wedge, and something different every night",
