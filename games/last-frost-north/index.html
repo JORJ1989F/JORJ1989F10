@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--F10--><script src="../shared/screen.js" data-game="last-frost-north" data-box="own"></script><!--/F10-->
+<title>Last Frost North</title>
+<meta name="claude:search" content="Last Frost North is a realistic 3D walking simulator of a 2,000-mile hike through the Appalachian mountains, from March 10 to September 25. The player walks 40 stages in first person, looks after blisters, waits out storms, watches 40 sunrises, camps, and keeps a journal. It has guided play, a watch-all mode, controller support, photos and video export. Also called a hiking simulator, trail game or thru-hike game.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"National Park";font-weight:400;src:url(vendor/national-park-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"National Park";font-weight:600;src:url(vendor/national-park-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"National Park";font-weight:800;src:url(vendor/national-park-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Caveat;font-weight:500;src:url(vendor/caveat-latin-500-normal.woff2) format("woff2")}
+:root{color-scheme:dark;--blaze:#f4efe2;--ink:#f4efe2;--dim:#c9c1ae;--wood:#3b2a1c;--bark:#16110d;--ember:#e2602c;--moss:#7f9350;--paper:#efe6d0;--pen:#2c2a3a}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:#0d0f0c;color:var(--ink);font:400 16px/1.45 "National Park","Trebuchet MS",sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+#land{position:fixed;inset:0;width:100%;height:100%;display:block}
+#box{position:fixed;left:50%;top:50%;transform:translate(-50%,-52%);width:var(--w,64vw);height:var(--h,64vh);background:#000;overflow:hidden;container-type:size;box-shadow:0 0 0 1px #3a3227,0 24px 80px #000a}
+#box.fill{left:0;top:0;transform:none;width:100%;height:100%;box-shadow:none}
+#view{width:100%;height:100%;display:block;outline:none;touch-action:none}
+#bar{position:fixed;left:0;right:0;bottom:max(10px,2.2vh);display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:0 12px}
+#box.fill~#bar{display:none}
+#bar button,.sm{background:#231d16;border:1px solid #4a3d2e;border-radius:4px;padding:7px 14px;min-height:36px;font-size:14px}
+#bar button:hover,.sm:hover{background:#35291d}
+.hide{display:none!important}
+:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="land" aria-hidden="true"></canvas>
+<main id="box">
+<canvas id="view" tabindex="0" aria-label="The trail"></canvas>
+<style>
+.layer{position:absolute;inset:0;pointer-events:none}
+.layer>*{pointer-events:auto}
+.sh{text-shadow:0 1px 3px #000c,0 0 14px #0008}
+#hud{font-size:clamp(12px,1.9cqh + 4px,20px);transition:opacity .6s}
+#hud.off{opacity:0}
+#where{position:absolute;left:3.2cqw;top:3.4cqh;pointer-events:none}
+#where b{font-weight:800;font-size:1.65em;line-height:1;display:block}
+#where span{color:var(--dim);display:block}
+#feet{position:absolute;right:3cqw;top:3cqh;display:flex;gap:.7em;align-items:flex-start;background:none;border:0;padding:0;text-align:right}
+#feet svg{height:4.6em;width:auto;display:block;filter:drop-shadow(0 1px 3px #000b)}
+#need{position:absolute;left:3.2cqw;bottom:3.6cqh;display:flex;gap:1.3em;pointer-events:none}
+#need i{font-style:normal;display:block;font-size:.86em;color:var(--dim)}
+#need u{display:block;text-decoration:none;width:5.6em;height:5px;background:#0008;border-radius:3px;overflow:hidden;margin-top:3px}
+#need u::after{content:"";display:block;height:100%;width:calc(var(--v)*100%);background:var(--c,var(--blaze));border-radius:3px;transition:width .4s}
+#guide{position:absolute;left:50%;bottom:13cqh;transform:translateX(-50%);max-width:min(78cqw,40em);text-align:center;background:#1a140ecc;border-left:6px solid var(--blaze);padding:.5em 1em;border-radius:2px;pointer-events:none;transition:opacity .4s}
+#guide:empty{opacity:0}
+#act{position:absolute;right:3cqw;bottom:3.4cqh;display:flex;gap:.5em;flex-wrap:wrap;justify-content:flex-end;max-width:56cqw}
+.key{background:#1a140ed9;border:1px solid #6b5a45;border-radius:4px;padding:.32em .7em;min-height:34px;display:inline-flex;gap:.5em;align-items:center}
+.key kbd{font:inherit;font-weight:800;color:var(--ember)}
+.key:hover{background:#3a2a1c}
+.key.hot{background:var(--blaze);color:#1c140d;border-color:var(--blaze)}.key.hot kbd{color:#a5380f}
+#say{position:absolute;left:50%;top:17cqh;transform:translateX(-50%);width:min(80cqw,36em);text-align:center;font-size:1.22em;pointer-events:none;transition:opacity .9s;opacity:0}
+#fadeT{position:absolute;inset:0;display:grid;place-items:center;text-align:center;pointer-events:none;font-size:clamp(15px,3.2cqh,30px);padding:8cqw}
+#stick,#look{display:none}
+@media (pointer:coarse){#stick{display:block;position:absolute;left:4cqw;bottom:16cqh;width:112px;height:112px;border-radius:50%;background:#fff1;border:1px solid #fff4;touch-action:none}#stick i{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fff6}}
+</style>
+<div id="hud" class="layer sh off">
+ <div id="where"><b id="mile">Mile 0</b><span id="when"></span><span id="wx"></span></div>
+ <button id="feet" class="sh" aria-label="Look after your feet"><span id="feetT"></span><svg viewBox="0 0 92 78" id="feetS"></svg></button>
+ <div id="need"></div>
+ <div id="say" role="status"></div>
+ <div id="guide" role="status"></div>
+ <div id="act"></div>
+ <div id="stick" aria-hidden="true"><i></i></div>
+</div>
+<style>
+.panel{position:absolute;inset:0;display:flex;padding:4cqh 4cqw;overflow:auto;background:linear-gradient(90deg,#0d0a07e0,#0d0a0770 60%,#0d0a0700);font-size:clamp(13px,1.5cqh + 6px,18px)}
+.panel.full{background:#0f0c09f2;display:block}
+.panel h1{font-weight:800;font-size:clamp(30px,11.5cqh,104px);line-height:.92;margin:0 0 .28em;letter-spacing:-.01em}
+.panel h2{font-weight:800;font-size:clamp(22px,5.4cqh,46px);line-height:1;margin:0 0 .5em}
+.panel p{max-width:38em;margin:.2em 0 .8em}
+.menu{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin:0;padding:0}
+.menu button{background:none;border:0;text-align:left;padding:.28em .4em .28em 1.5em;position:relative;font-weight:600;font-size:1.16em;min-height:34px;border-radius:2px}
+.menu button::before{content:"";position:absolute;left:.35em;top:50%;width:.42em;height:1.15em;margin-top:-.575em;background:var(--blaze);opacity:.16;border-radius:1px}
+.menu button:hover::before,.menu button:focus::before,.menu button.sel::before{opacity:1}
+.menu button:focus{outline:none}.menu button.sel,.menu button:hover,.menu button:focus{color:#fff;background:#ffffff14}
+.menu small{font-weight:400;color:var(--dim);margin-left:.7em;font-size:.8em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.card{background:#221a13;border:1px solid #473727;border-radius:4px;padding:0 0 .5em;text-align:left;overflow:hidden;display:block;width:100%}
+.card .im{aspect-ratio:16/8;background:linear-gradient(var(--a),var(--b) 58%,var(--d) 59%);background-size:cover;background-position:center;margin-bottom:.45em}
+.card b,.card span{display:block;padding:0 .7em}.card span{color:var(--dim);font-size:.86em}
+.card:hover,.card:focus,.card.sel{border-color:var(--blaze);outline:none}
+.row{display:flex;gap:1em;flex-wrap:wrap;align-items:center;margin:.5em 0}
+.row label{min-width:9.5em}
+input[type=range]{accent-color:var(--ember);width:min(240px,50cqw)}
+select,textarea,input[type=text]{background:#1d1711;border:1px solid #5a4936;border-radius:4px;padding:.4em .6em;min-height:36px}
+.btn{background:var(--blaze);color:#1c140d;border:0;border-radius:4px;padding:.5em 1.1em;font-weight:800;min-height:40px}
+.btn.alt{background:#2b2118;color:var(--ink);border:1px solid #5a4936;font-weight:600}
+.btn:hover{filter:brightness(1.12)}
+.foot{color:var(--dim);font-size:.85em}
+#ev{position:absolute;left:50%;bottom:4cqh;transform:translateX(-50%);width:min(92cqw,760px);max-height:88cqh;overflow:auto;background:#17110cf2;border-top:6px solid var(--blaze);padding:1em 1.3em 1.1em;font-size:clamp(13px,1.5cqh + 6px,18px)}
+#ev h2{font-size:clamp(20px,4.4cqh,34px);margin:0 0 .3em;font-weight:800;line-height:1.05}#ev p{margin:0 0 .8em}
+#ev .menu button{width:100%}
+#page{position:absolute;inset:0;background:#0f0c09f5;display:grid;place-items:center;padding:3cqh 3cqw;overflow:auto}
+.sheet{background:var(--paper);color:var(--pen);width:min(100%,980px);min-height:min(82cqh,620px);display:grid;grid-template-columns:1fr 1fr;box-shadow:0 14px 50px #000c;position:relative}
+.sheet>div{padding:4cqh 3cqw;position:relative}.sheet>div+div{border-left:1px solid #0002;background-image:repeating-linear-gradient(#0000 0 31px,#3d5a8a2e 31px 32px)}
+.sheet .hand{font:500 clamp(17px,3.1cqh,27px)/32px Caveat,cursive;margin:0 0 32px}
+.sheet h3{margin:0;font-weight:800;font-size:1.25em;line-height:32px}
+.sheet figure{margin:0 0 1em}.sheet img{width:100%;display:block;border:6px solid #fff;box-shadow:0 2px 8px #0005;transform:rotate(-1deg)}.sheet figcaption{font:500 1.15em/1.2 Caveat,cursive;margin-top:.5em}
+.sheet .btn{position:sticky;bottom:0}
+@container (max-width:620px){.sheet{grid-template-columns:1fr}.sheet>div+div{border-left:0}#act{max-width:92cqw}#guide{bottom:19cqh;max-width:92cqw}#need{gap:.7em}#need u{width:3.6em}}
+#care{position:absolute;right:0;top:0;bottom:0;width:min(46cqw,360px);background:#17110ce6;padding:3cqh 1.1em;overflow:auto;font-size:clamp(13px,1.4cqh + 6px,17px)}
+#care h2{margin:0 0 .3em;font-weight:800;font-size:1.5em}
+#care table{width:100%;border-collapse:collapse;margin:.4em 0 .8em}#care td{padding:.12em 0}#care td button{background:none;border:0;padding:.3em .4em;width:100%;text-align:left;border-radius:3px;min-height:32px}#care td button.sel{background:var(--blaze);color:#1c140d}
+.st0{color:#a9b77f}.st1{color:#f0b15c}.st2,.st3{color:#ff7a55}#care td button.sel .st0,#care td button.sel .st1,#care td button.sel .st2,#care td button.sel .st3{color:inherit}
+#load{position:absolute;inset:0;background:#0d0b08;display:grid;align-content:end;padding:6cqh 5cqw;z-index:5}
+#load h2{font-weight:800;font-size:clamp(26px,9cqh,80px);line-height:.95;margin:0}#load p{max-width:36em;color:var(--dim);margin:.6em 0 1em;font-size:clamp(14px,2.6cqh,22px)}
+#load u{display:block;height:4px;background:#fff2;text-decoration:none}#load u i{display:block;height:100%;width:0;background:var(--ember);transition:width .2s}
+#rec{position:absolute;left:50%;top:2cqh;transform:translateX(-50%);background:#a11d0ee0;padding:.2em .9em;border-radius:20px;font-weight:600;font-size:14px;border:0}
+</style>
+<div id="ui" class="layer"></div>
+<div id="fadeT" class="sh"></div>
+<button id="rec" class="hide">Recording. Press to stop</button>
+<div id="load"><div><h2 id="loadH">Last Frost North</h2><p id="loadP">Growing the forest.</p><u><i id="loadB"></i></u></div></div>
+</main>
+<div id="bar"><button id="bWin">Fill the window</button><button id="bFull">Full screen</button><button id="bSnd">Sound on</button></div>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>
