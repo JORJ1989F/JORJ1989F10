@@ -62,9 +62,10 @@ float softSh(sampler2D m,vec2 sz,float bias,vec4 co){float s=softS0(m,sz,bias,co
 #endif
 `;
 
-let KEY = 0;
+// Two materials may share a compiled program only when every line of their code is the same.
+const codeKey = o => { let h = 5381, n = 0; for (const k of Object.keys(o).sort()) { const v = o[k]; if (k === 'key' || k === 'uniforms' || (typeof v !== 'string' && typeof v !== 'boolean' && typeof v !== 'number')) continue; const t = k + v; n += t.length; for (let i = 0; i < t.length; i++) h = (h * 33 ^ t.charCodeAt(i)) >>> 0; } return h.toString(36) + n.toString(36); };
 export function patch(mat, o = {}) {
-  const key = o.key || 'k' + (++KEY); mat.customProgramCacheKey = () => key; mat.defines = { ...(mat.defines || {}), USE_UV: '' };
+  const key = (o.key || 'k') + codeKey(o); mat.customProgramCacheKey = () => key; mat.defines = { ...(mat.defines || {}), USE_UV: '' };
   mat.onBeforeCompile = s => {
     Object.assign(s.uniforms, U, o.uniforms || {});
     s.vertexShader = s.vertexShader.replace('#include <common>', `#include <common>\nvarying vec3 vW;varying vec3 vWN;\n${o.vcommon ? COMMON + HEIGHT : 'uniform float uTime;uniform vec4 uWind;uniform vec3 uCam;'}\n${o.vhead || ''}`)
