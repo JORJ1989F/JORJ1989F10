@@ -55,9 +55,10 @@ float hGround(vec2 p,vec4 t){vec2 g;float h=hBase(p,g);float ad=abs(t.r),k=1.-sm
 const SOFT = (blk, taps) => /* glsl */`
 #if defined(USE_SHADOWMAP) && NUM_DIR_LIGHT_SHADOWS > 0
 uniform vec2 uShR;
-float softSh(sampler2D m,vec2 sz,float bias,vec4 co){vec3 c=co.xyz/co.w;c.z+=bias;vec2 e=abs(c.xy-.5);if(max(e.x,e.y)>.5||c.z>1.)return 1.;float a=ign2(gl_FragCoord.xy)*6.2831853,mn=1.35/sz.x,r=mn;
+float softS0(sampler2D m,vec2 sz,float bias,vec4 co){vec3 c=co.xyz/co.w;c.z+=bias;vec2 e=abs(c.xy-.5);if(max(e.x,e.y)>.5||c.z>1.)return 1.;float a=ign2(gl_FragCoord.xy)*6.2831853,mn=1.35/sz.x,r=mn;
  ${blk ? `{float b=0.,n=0.;for(int i=0;i<${blk};i++){float t=(float(i)+.5)/${blk}.;float an=a+float(i)*2.39996;vec2 q=vec2(cos(an),sin(an))*sqrt(t)*uShR.y*.42;float d=unpackRGBAToDepth(texture2D(m,c.xy+q));if(d<c.z){b+=d;n+=1.;}}if(n<.5)return 1.;r=clamp((c.z-b/n)*uShR.x*.0105*uShR.y,mn,uShR.y*.34);}` : ''}
  float s=0.;for(int i=0;i<${taps};i++){float t=(float(i)+.5)/${taps}.;float an=a+float(i)*2.39996;vec2 q=vec2(cos(an),sin(an))*sqrt(t)*r;s+=step(c.z,unpackRGBAToDepth(texture2D(m,c.xy+q)));}s/=${taps}.;return mix(s,1.,smoothstep(.44,.5,max(e.x,e.y)));}
+float softSh(sampler2D m,vec2 sz,float bias,vec4 co){float s=softS0(m,sz,bias,co);vec2 h=.5-floor(mod(gl_FragCoord.xy,2.));s+=dFdx(s)*h.x;s+=dFdy(s)*h.y;return clamp(s,0.,1.);}
 #endif
 `;
 
