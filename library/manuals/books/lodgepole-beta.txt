@@ -7,10 +7,9 @@ icon tree
 save The game saves by itself every minute and a half, when you sleep, and when you leave. It keeps the save before as a spare.
 warn Winter can kill you. So can the wrong mushroom. The hill people are meant to be frightening, and you can leave them out of a new game or switch them off in Settings.
 = story Ten Feet by Ten
-The truck made it as far as the washout. After that it was on foot, and it was mostly at night.
-It is government land. Nobody gave you leave to build here, so you built small. No road, and no light you can see from the ridge.
-That was a few years back. Now there is the cabin, and the lake, and a black and white dog named Tick who thinks this was all his idea.
-The aspens will turn. Then it will snow. Everything you do before that, you will be glad of in January.
+The truck quit at the washout, so you left it there. It took nine trips to carry everything in, and you did most of them at night.
+That was four years ago in May. Nobody’s come. A plane goes over some Thursdays.
+The dog’s name is Tick. He’s asleep on your good jacket.
 = quest Get Through One Winter
 fig 10 right
 Lay in wood, food and warm clothes while the days are long. Keep the stove lit and the dog fed when they are not.
@@ -18,7 +17,7 @@ There is a journal in your pack with a short list of what to do next. Nobody wil
 $ New to this? Start in summer, on Gentle. Winter is the hard way in.
 # Before You Start
 + snow Start in: Any of the four seasons.
-+ sun How long: Sixteen days, forty days, four months, six months, or a full year of 365 days. The story fits inside one year, whatever you choose.
++ sun How long: Thirty-two days, forty days, four months, six months, or a full year of 365 days. The story fits inside one year, whatever you choose.
 + heart How hard: Gentle, Honest or Brutal. It changes how fast you tire, hunger and bleed.
 + map Free roam: No hunger and no danger. Set the season, the hour and the weather, and go for a walk.
 + gears Settings: Window size, picture size up to 4K, detail, mouse speed and how long a day takes.
@@ -38,8 +37,9 @@ controls
 ## On a phone
 Swipe over the picture to look round. Hold the phone sideways for the widest view.
 # Staying Alive
-Eight bars, in the corner of the picture. They stay faint while they are fine.
+Nine bars, in the corner of the picture. They stay faint while they are fine.
 | Bar | What it wants |
+| Nerve | A fire, a light, the dog |
 | Health | Everything else to be all right |
 | Warmth | The stove, dry clothes, a fur coat |
 | Energy | Sleep. Coffee helps for a while |
@@ -113,14 +113,28 @@ He is not a pet so much as a partner with opinions.
 - **Feed him** dog food, raw meat, fish or dried meat. A hungry dog is a slow one.
 - **When he goes stiff,** look where he is looking.
 He will fight wolves for you. If he goes down, get to him with a bandage.
-# The Third Night
+# After Dark
 fig 23 right
-Shut the door. It will not help, but shut it.
-On the third night somebody comes for the dog. In the morning there is a collar, and there are five signs to follow, each one farther up than the last. Take your time over them. Bring a light, and something he likes to eat.
-- **Look at the ground,** and then look at the trees at about the height of your own head. Somebody tall has been along here.
-- **Whistle.** Listen to what whistles back.
-- There is a hard way to get him back and an easy one. The easy one takes longer.
-! With the hill people switched off he only wanders, and he is easier to find.
+This is a horror story. Something comes most nights.
+- **Nerve** wears down in the dark and comes back by a light. At nothing, you black out, and you wake up somewhere else.
+- **Wedge the chair** under the door handle before bed. It has to be done every night.
+- **Hide.** Get under the bed, or crouch still against a tree with your light off.
+- **Cover the window** and nobody outside can see your lamp.
+- A light keeps the hill people away. There is somebody else out there, and he looks for lights.
+$ Going to bed does not skip the night. You sleep until it starts.
+! If your nerve is nearly gone, you may not be able to keep quiet.
+# Two Weeks
+On the third night somebody takes the dog. You will not get him back in a day.
+There are fourteen things to find, one a day, and the first is at the big pine. Go in the morning. When the trail runs out, go home, get your wood in and come back tomorrow.
+- **Whistle,** and listen for where it comes back from.
+- **Turn the radio on** in the evening and tell her what you found.
+- When you do reach him, put away whatever is in your hands.
+! With the hill people switched off he only wanders, but it still takes two weeks.
+# Odd Jobs
+There are 115 of them. Thirty are about the cabin, and they are on a page in the journal. The rest are out at the places: look for a crate, a jar, a post or a heap of stones that was not there for no reason.
+- Some you can do once. Some come round again in a few days.
+- Some of the ones at home change the nights: a shutter, a peephole, cans on the fence, a root cellar.
+- Papers turn up too, and there are more of them as the story goes on.
 # The Mare
 fig 21
 You also have a horse. She has not told you her name.
@@ -128,12 +142,10 @@ You also have a horse. She has not told you her name.
 - She carries what you cannot. Stand next to her and you can carry forty kilograms more.
 - **Feed her** a carrot, an apple, corn or greens, and see what that does for the two of you.
 - She does not care for ice. She is right about that.
-$ In the first winter keep an ear out for her at night.
 # What You Remember
 fig 28
 Some nights you dream, and you are in it. You can walk around. There was a cubicle, and then there was a bed you worked in, and then there was mail you did not open. There was a bridge. There was a truck. And there was a summer when you and the dog built a cabin, and you will build it again, one log at a time.
 They come back in order. Your journal keeps them under **What you remember**, and you can walk through any of them again. **Skip this memory** is in the pause menu.
-$ Notice what fits you in those rooms and what does not.
 # What Else Lives Here
 fig 14
 - **Deer** graze in the meadows and run when they hear or smell you.

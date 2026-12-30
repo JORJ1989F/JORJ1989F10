@@ -12457,7 +12457,7 @@
    "before": "JORJ1989F23",
    "manual": "manuals/books/lodgepole-beta.txt",
    "exit": "own",
-   "tagline": "One winter, one dog, ten feet by ten. Now with a rebuilt valley to do it in.",
+   "tagline": "Somebody took your dog. You’ve got two weeks, a lamp, and a chair to put against the door.",
    "kind": "game",
    "categories": [
     "Survival and horror",
@@ -12532,14 +12532,17 @@
     "coal mine",
     "ambush",
     "green hill",
-    "lodgepole"
+    "lodgepole",
+    "survival horror",
+    "stealth",
+    "hiding"
    ],
    "genres": [
     "Survival",
     "Life sim",
     "Exploration"
    ],
-   "version": "0.12",
+   "version": "0.13",
    "added": "2026-12-26",
    "input": [
     "Keyboard and mouse",
@@ -12582,20 +12585,24 @@
    ],
    "about": [
     "Green Hill with everything you look at made again: lakes with waves that follow the wind, creeks that run over stones you could trip on, trees with roots, a forest floor of ferns and needles, and wood that has been out in the rain.",
-    "This is a beta release. The story, rules, places and controls are the same as in Green Hill, and the two games keep separate saves.",
+    "This is a beta release. It started as a copy of Green Hill and now has its own story and rules. The two games keep separate saves.",
     "You live alone in a ten-by-ten log cabin above a mountain lake, with no road, no neighbors, a bay mare and a black and white dog named Tick. Start in any season. Snow is always coming, and everything you put by before then will matter in January.",
     "Fell trees and split them on the block, come up on deer from downwind and follow the blood afterward, set snares on the hare runs, fight a trout in without breaking the line, and cook it before it burns. Keep an eye on warmth, food, water, sleep and your spirits, which wear down as surely as the rest. Tick sits when you ask, tracks game, warns you of trouble and stands up to wolves.",
     "Go over the hill and there is a second valley as big as the first: Swift River, where everybody packed up one October and left. A red barn, a roadhouse, a summer camp, a mill, a geyser basin and a lake with an island. You can turn on the lights, ring the bells, pick the garden, paddle the canoe, pump the handcar, saw the planks and look at Saturn.",
     "New in 0.9: a demo that plays the game for you, the whole story told from start to finish, moose, caribou and a dozen small animals to trap, new snakes, lizards and fish, a barometer, a thermometer and a farmer’s almanac that is right, big snows you have to shovel your way out of, and something that follows you at night.",
-    "New in 0.12: it starts in a window a little over a third of the screen, set to 4K with the effects off, and Settings has the window size and the detail. With the effects off there is more grass, fuller trees and finer shadows than before. Saves are checked before they are used, with a spare kept behind them, and every menu has had a facelift."
+    "New in 0.12: it starts in a window a little over a third of the screen, set to 4K with the effects off, and Settings has the window size and the detail. With the effects off there is more grass, fuller trees and finer shadows than before. Saves are checked before they are used, with a spare kept behind them, and every menu has had a facelift.",
+    "New in 0.13: a completely rewritten story that keeps its secrets, and survival horror. Tick is gone for two whole weeks, with something new to find every day and something different to get through every night. Hide under the bed, wedge the door, cover the window, and watch your nerve. There are 115 odd jobs to do, 48 papers to find, and somebody out there with a lamp."
    ],
    "features": [
+    "Survival horror: a nerve bar, places to hide, a door to wedge, and something different every night",
+    "Tick is taken on the third night and gone for two weeks, with a new find each day",
+    "A story with four endings that keeps its secrets (the hill people can be switched off)",
+    "115 odd jobs and 48 papers to find, at home and at all the places",
+    "Ten memories you walk around in, with a journal that keeps them",
+    "Nine needs to look after, from nerve to warmth",
     "A year up to 365 days long, with its own weather and something of its own in every month",
     "Two valleys, two square kilometers and 44 places to find",
-    "The hill people, far too tall or far too small, and a story with four endings (optional)",
     "Let days, weeks or a month go by, living on the food and firewood you put up",
-    "Tick is taken on the third night: signs to follow, and more than one way to get him back",
-    "Memories you walk around in, from the cubicle to the cabin, with a journal that keeps them",
     "A mare to lead, ride, feed and load up, and a first winter to get her through",
     "A coal runoff where nothing lives, except in the shack",
     "Twenty-five things to build: shelters, palisades, traps, a garden, a hen house, a forge",
@@ -12607,7 +12614,6 @@
     "Snares on hare runs and willow baskets in the creek",
     "Food that browns, burns and smokes in front of you, with more than thirty things to cook and brew",
     "Bird hunting with decoys, frog gigging, 18 wild plants, and snakes and spiders to look out for",
-    "Eight needs to look after, from warmth to spirits",
     "Three levels of difficulty, and a free roam with no danger",
     "Full controller support, in every menu",
     "Works on phones and tablets, with lighter pictures",
