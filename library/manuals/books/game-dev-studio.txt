@@ -48,9 +48,9 @@ Level rules, under Levels, More rules: win by collecting, scoring, surviving or 
 
 New in 3.1. Heroes can duck under low gaps, walk up steps, walk on water, gather speed, aim down, be pushed by their own shots, and have a guard orb, a buddy that shoots, camouflage, a second chance or a parachute. Enemies can copy you, rise, rain down, go up and down, get up again, steal points, chill you, pull you in, send shots back or fire in a ring. Blocks can blink, take several hits, break in chains, stop only enemies or let shots through. Collectibles can run away or vanish. Levels can have earthquakes, falling rocks, shifting gravity, turning wind and a clock that grows as you collect. A finish can lead to any level you like.
 
-# 61 Demos to Start From
+# 77 Demos to Start From
 fig 2
-File, New game has 61 finished demos with 160 levels, grouped as Run, Auto-run, Tower, Swim, Maze, Arena and Puzzle. Pick a group or search by name. Open one, press Play, then change anything. Six demos were built by hand; the rest come from short recipes, and the test player has finished every level.
+File, New game has 77 finished demos with 200 levels, grouped as Run, Auto-run, Tricks, Tower, Swim, Maze, Arena and Puzzle. Pick a group or search by name. Open one, press Play, then change anything. Six demos were built by hand; the rest come from short recipes, and the test player has finished every level.
 | Game | What it shows |
 | Flag Run | Running and jumping, lava, a key and a portal |
 | Deep and High | Swimming, ladders, fans, lifts, lasers and a timed climb |
@@ -58,9 +58,11 @@ File, New game has 61 finished demos with 160 levels, grouped as Run, Auto-run, 
 | Glide Garden | Gliding, ground pounds and a level lit by torches |
 | Star Courier | Top-down flying and shooting |
 | Crate Works | Crates, switches, belts, pits and a vault |
+| Funfair Follies | A trick course: speed strips, bouncers and a cannon |
+| Moon Lab | A trick course: low gravity, lifts and doors that jump you about |
 # A Level in Ten Seconds
 fig 3
-File, Generate a level has six builders: run and jump, tower climb, swim, maze, open field and puzzle rooms, in 51 looks between them. Each is laid out so it can be finished. Roll again until you like it, then add it and make it yours.
+File, Generate a level has seven builders: run and jump, trick course, tower climb, swim, maze, open field and puzzle rooms, in 65 looks between them. Each is laid out so it can be finished. Roll again until you like it, then add it and make it yours.
 ! The level check in the Inspector tells you when something cannot work, such as a gate with no switch or a hero with nothing to stand on.
 # Good Habits
 + eye Play Early: Press Play after every few pieces. A jump that looks easy is not always easy.
