@@ -16,7 +16,7 @@ Place models, shape the land and lay roads. Give things abilities, write rules w
 $ Pick a model. Click the ground. Press Play. The rest is detail.
 # The Workbench
 screen 0
-1 9,45 Library: 291 models. Pick one, then click the ground. The tabs above it hold the list of objects, the world and the game.
+1 9,45 Library: 2,942 models. Pick one, then click the ground. The tabs above it hold the list of objects, the world and the game.
 2 47,55 View: Drag to look around, scroll to zoom, drag with the right button to slide.
 3 88,45 Selected: Where the object is, its size and color, and what it can do.
 4 43,2 Tools: Select, move, turn, size, land and road.
@@ -31,6 +31,8 @@ Select anything and add an ability. There are 49.
 + flag Places: Finish lines, checkpoints, teleporters, ladders, ice and fishing spots.
 + shield Powers: Speed, shield, magnet, high jump, giant and float.
 + coin People and trade: Tasks, shops, workbenches, and pets that follow you.
+# Your Own Variants
+Select any model, open Colors and textures, and change a part. Save it as a variant with a name of its own. It joins the library under My variants, and spawners and rules can use it like any other enemy or thing.
 # Eight Games to Take Apart
 fig 2
 Press the name of the game at the top left for the samples. Open one, press Play, then change anything.

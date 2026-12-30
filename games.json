@@ -2524,10 +2524,10 @@
       "name": "GDS3D",
       "title": "4K Game Dev Studio 3D",
       "path": "../JORJ1989F33/games/game-dev-studio-4k/index.html",
-      "readme": "Build 3D worlds from 291 models, play them on the spot, and export a web page, a web app, a Godot project or 3D models",
+      "readme": "Build 3D worlds from 2,942 models, play them on the spot, and export a web page, a web app, a Godot project or 3D models",
       "kind": "app",
       "added": "2026-12-29",
-      "size": 4532268
+      "size": 5016790
     },
     {
       "id": "force-majeure",
