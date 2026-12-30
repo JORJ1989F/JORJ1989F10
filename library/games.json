@@ -33476,7 +33476,7 @@
    "path": "../../JORJ1989F37/games/simpack/index.html",
    "manual": "manuals/books/simpack.txt",
    "exit": "own",
-   "tagline": "Eight realistic simulators, each at its own hour of the night.",
+   "tagline": "Nine realistic simulators, each at its own hour of the night.",
    "kind": "game",
    "categories": [
     "Work simulators",
@@ -33549,6 +33549,14 @@
     "trout",
     "pike",
     "boat",
+    "camper van in the rain",
+    "camper",
+    "van",
+    "rain",
+    "ocean",
+    "storm",
+    "coffee",
+    "cliff",
     "drowned town",
     "diving",
     "scuba",
@@ -33561,7 +33569,7 @@
     "Exploration",
     "Cozy"
    ],
-   "version": "0.11",
+   "version": "0.12",
    "added": "2026-12-30",
    "input": [
     "Controller",
@@ -33607,11 +33615,15 @@
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot8.jpg",
+     "Camper Van in the Rain, 6:30 am"
+    ],
+    [
+     "../../JORJ1989F37/games/simpack/art/shot9.jpg",
      "Drowned Town, 12:20 pm"
     ]
    ],
    "about": [
-    "SimPack is one night in eight places. Home Aquarium is at 9:10 pm, and the clock moves on from there: Home Aquarium, Campfire, Deep Fog, Snowblind, Street Sweeper, Garbage Truck, Fishing at Dawn and Drowned Town.",
+    "SimPack is one night in nine places. Home Aquarium is at 9:10 pm, and the clock moves on from there: Home Aquarium, Campfire, Deep Fog, Snowblind, Street Sweeper, Garbage Truck, Fishing at Dawn, Camper Van in the Rain and Drowned Town.",
     "These are real simulators. Water has chemistry, wood has moisture, tires have grip, fish have moods and fog stops you seeing further than your brakes can handle. You learn how each thing works by doing it.",
     "The picture goes up to 4K, with light you can see in the air, mirror reflections on wet ground and photo-scanned materials. All the sound is made live."
    ],
@@ -33623,6 +33635,7 @@
     "Street Sweeper: Clean the empty downtown streets before the city wakes up.",
     "Garbage Truck: Work the arm, crush the load, and clear the whole route before sunrise.",
     "Fishing at Dawn: Mist, still water and one rod. Read the lake and land the big one.",
+    "Camper Van in the Rain: Parked on an ocean cliff. Make coffee, fix the drips, and watch the storm roll in.",
     "Drowned Town: Dive the streets of a town that has been under a lake for seventy years.",
     "Full controller support in every menu and every sim",
     "Autosave, three save slots and save codes for each sim"
@@ -33660,7 +33673,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr 2026. Materials and skies: Poly Haven and ambientCG (CC0). Models: Khronos samples (CC0 and CC BY 4.0) and Babylon.js assets (CC BY 4.0). Trees: ez-tree (MIT). 3D graphics by three.js (MIT). Typeface: Archivo (OFL).",
-   "readme": "Eight realistic simulators in one app, each at its own hour of the night"
+   "readme": "Nine realistic simulators in one app, each at its own hour of the night"
   },
   {
    "id": "left-standing",
