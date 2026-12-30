@@ -40,7 +40,12 @@ Every one is built from what the account says: height, skin, eyes, hands, clothi
 - Each pilot has their own limits. Pull too many g in an as-built craft and your sight closes in.
 = part What You Fly @
 fig 2
-Eighteen kinds of object from the released videos, from a white capsule to a flock of birds.
+A hundred and eighteen craft: eighteen kinds of object from the released videos, from a white capsule to a flock of birds, and a hundred more, each built from one famous report.
+# The Hundred
+fig 10 right
+Pick {100 from famous reports} in the craft list to see them, oldest first, from the tubes over Nuremberg in 1561 to the drones over New Jersey in 2024. Each card says what the witnesses described, how big they said it was, and what was found.
+- The shape follows the words of the report: a shoe heel is a shoe heel, an acorn is an acorn.
+- Press {Watch the sighting} to see it happen.
 # Test Cards
 Every craft has its own cards: top speed, turn, climb, ceiling, holding still, stopping. They are flown as built today.
 + target Reach the number: The bar at the top shows how close you are.
@@ -48,8 +53,22 @@ Every craft has its own cards: top speed, turn, climb, ceiling, holding still, s
 + wrench It can break: Push past the limits and something fails.
 # Sightings
 fig 3 right
-+ eye 285 of them: 185 from official releases and 100 others. Each starts where it was filmed, with the matching craft and the camera that filmed it.
++ eye 385 of them: 185 from official releases, 100 other videos and 100 famous reports. Each starts where it happened, with the matching craft and camera.
 + camera The cameras: Eye, two kinds of infrared, short-wave infrared, night vision, 16 mm film and hand-held.
+= part Just Watch @
+fig 8
+Prefer to sit back? Choose {Just watch the sightings} on the title screen. They play one after another, by themselves.
+- First you stand where the witness stood, and look up.
+- Then you see it through a camera: infrared, night vision, 16 mm film or hand-held.
+- A narrator says where it was, who saw it and what was found.
+| Key | What it does |
+| Left and right arrows | Previous and next sighting |
+| Space | Pause |
+| V | Witness, camera, both, or a close look all round |
+| P | Quick, normal or slow |
+| N and C | Narrator and captions |
+| Esc | Back to the list |
+! These are recreations built from the reports, not real footage. Where nobody filmed the real thing, the caption says so.
 = part Real Air, Real Weight @
 In as-built craft the physics is the real thing.
 - Air thins with height the way it does in the U.S. Standard Atmosphere, and Mars, Venus and Titan have their own.

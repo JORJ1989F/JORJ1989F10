@@ -33699,14 +33699,27 @@
     "rings",
     "race",
     "places",
-    "explore"
+    "explore",
+    "watch",
+    "just watch",
+    "recreations",
+    "narrated",
+    "documentary",
+    "kenneth arnold",
+    "socorro",
+    "kecksburg",
+    "rendlesham",
+    "belgian triangle",
+    "phoenix lights",
+    "foo fighter",
+    "airship"
    ],
    "genres": [
     "Simulation",
     "Flight",
     "Exploration"
    ],
-   "version": "1.2",
+   "version": "1.3",
    "added": "2026-12-29",
    "input": [
     "Keyboard and mouse",
@@ -33752,17 +33765,31 @@
     [
      "../../JORJ1989F36/games/unidentified-test-flight/art/shot8.jpg",
      "Choosing a pilot from 500 reported beings"
+    ],
+    [
+     "../../JORJ1989F36/games/unidentified-test-flight/art/shot9.jpg",
+     "Just Watch: the Belgian triangle, as someone standing there would have seen it"
+    ],
+    [
+     "../../JORJ1989F36/games/unidentified-test-flight/art/shot10.jpg",
+     "Just Watch: the Socorro egg, through a 16 mm camera"
+    ],
+    [
+     "../../JORJ1989F36/games/unidentified-test-flight/art/shot11.jpg",
+     "The Kecksburg acorn, one of 100 craft from famous reports"
     ]
    ],
    "about": [
-    "Five hundred beings that people have reported, eighteen kinds of object from the released UAP videos, and one question: what can they really do? Choose who you are, choose what to fly, and take it out from a dry lake bed in the Mojave.",
-    "Every craft flies two ways. As built today, it has the speed, turn, climb, fuel and failure limits an engineer could give it. On the Origin drive it does what the witnesses said, from a silent hover to another galaxy, with the same stick.",
-    "Pass the test cards, fly 285 sightings from the place and through the kind of camera that filmed them, or explore 100 real places built from measured ground: the Grand Canyon, Everest, Roswell, Giza, the Apollo landing sites, Olympus Mons. Most of the videos have ordinary explanations, and the game tells you where one is known."
+    "Five hundred beings that people have reported, 118 craft, and one question: what can they really do? Eighteen craft come from the released UAP videos. A hundred more are built from famous reports, from the Nuremberg sky battle of 1561 to the New Jersey drones of 2024: Kenneth Arnold's flying heel, the Socorro egg, the Kecksburg acorn, the Belgian triangle.",
+    "Or fly nothing at all. Just Watch plays all 385 sightings one after another where they happened, first as someone standing there would have seen it, then through a camera, with a narrator telling you who saw it and what was found.",
+    "Every craft flies two ways. As built today, it has the limits an engineer could give it. On the Origin drive it does what the witnesses said, from a silent hover to another galaxy, with the same stick. Explore 100 real places built from measured ground, on Earth, the Moon and Mars. Many of the sightings have ordinary explanations, and the game tells you where one is known."
    ],
    "features": [
     "500 pilots, each sculpted from what its account says, who breathe, blink, look around and walk",
-    "18 kinds of craft, flown as they could be built today or on the invented Origin drive",
-    "68 test cards, 285 sightings and seven voyages",
+    "118 craft: 18 kinds from the released videos and 100 modeled on famous reported cases",
+    "Just Watch: all 385 sightings play by themselves, narrated, from the ground and through the camera",
+    "Each craft flies as it could be built today, or on the invented Origin drive",
+    "Test cards for every craft, 385 sightings to recreate and seven voyages",
     "100 real places on Earth, the Moon and Mars, shaped from measured elevation, with landmarks at their published sizes",
     "A ring race at every place, with bronze, silver and gold times, and a log of the places you have found",
     "Real air at every height, lift, drag, stall, gusts and a two-stage rocket that really reaches orbit",
@@ -33820,12 +33847,17 @@
      "B"
     ],
     [
+     "Just Watch: next, pause",
+     "RB and A",
+     "Right arrow and Space"
+    ],
+    [
      "Menu",
      "Start",
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr 2026. Maps: NASA Blue Marble, Lunar Reconnaissance Orbiter and MOLA, Solar System Scope (CC BY 4.0), Viewfinder Panoramas by Jonathan de Ferranti. Ground materials: ambientCG and Poly Haven (CC0). Stars: HYG Database (CC BY-SA 4.0). Constellations: d3-celestial. 3D graphics by three.js (MIT).",
+   "credits": "Produced by Jack Orville Rose Jr 2026. Maps: NASA Blue Marble, Lunar Reconnaissance Orbiter and MOLA, Solar System Scope (CC BY 4.0), Viewfinder Panoramas by Jonathan de Ferranti. Ground materials: ambientCG and Poly Haven (CC0). Stars: HYG Database (CC BY-SA 4.0). Constellations: d3-celestial. 3D graphics by three.js (MIT). Narrator: Kokoro voice model (Apache 2.0).",
    "readme": "Fly the craft from the UAP videos as one of 500 reported beings, from a dry lake bed on Earth to other galaxies"
   },
   {
