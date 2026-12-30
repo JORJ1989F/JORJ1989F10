@@ -32746,13 +32746,15 @@
     "watch all",
     "mp4",
     "video export",
-    "record"
+    "record",
+    "narrator",
+    "voice"
    ],
    "genres": [
     "Simulation",
     "Survival"
    ],
-   "version": "3.1",
+   "version": "3.2",
    "added": "2026-12-29",
    "input": [
     "Keyboard and mouse",
@@ -32833,6 +32835,7 @@
     "Just watch: 15 kinds of camera view that cut with the action",
     "Watch all: every disaster in order, or start at any chapter",
     "Export to MP4 in 720p, 1080p or 4K, wide, tall or square, or record live as you play",
+    "A narrator with a line for each of the 600, in the game and in your films",
     "Four power levels, and any number of disasters at once",
     "Buildings that break floor by floor, and water that really flows",
     "Survive: ten rounds on foot, and ten challenges",
@@ -32936,7 +32939,7 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. The places, the weather and every sound are made in code. 3D graphics by three.js (MIT). MP4 files by mp4-muxer (MIT). Lettering: Overpass, under the SIL Open Font License.",
+   "credits": "Produced by Jack Orville Rose Jr. The places, the weather and every sound are made in code. 3D graphics by three.js (MIT). MP4 files by mp4-muxer (MIT). The narrator was recorded with Kokoro (Apache 2.0). Lettering: Overpass, under the SIL Open Font License.",
    "readme": "600 natural disasters in six places, 100 of them extinction-level events: set them off, watch all of them in order, export them to MP4, or try to survive them on foot, in up to 4K",
    "updated": "2026-12-29"
   },

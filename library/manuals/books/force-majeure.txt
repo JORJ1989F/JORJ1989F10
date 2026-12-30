@@ -56,8 +56,10 @@ Choose **Export to MP4** from the title, the film button in Unleash, or the bar 
 | Start to finish | The disaster you have chosen, from the calm before it to the bill after it |
 | Watch all | As many minutes as you ask for, in order |
 | Just watch, or Extinctions | The same, picked at random |
+| All 600 | A short clip of every disaster, about 40 minutes in all |
 | Size | 720p, 1080p or 4K |
 | Shape | Wide for a television, tall for a phone, or square |
+The **Narrator** has a line for all 600. Turn him off in Settings if you would rather hear the weather.
 Every frame is finished before the next one starts. A slow computer takes longer, but the film comes out just as smooth. Keep the tab open until it is done, then press Save MP4.
 **Record live instead** films the game while you play it, without the buttons. Press M to stop.
 ! Films need a current Chrome, Edge or Safari. They are made on your own computer, and nothing is sent anywhere.
