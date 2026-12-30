@@ -32440,7 +32440,7 @@
     "Game making",
     "Design"
    ],
-   "version": "3.0",
+   "version": "3.1",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32490,7 +32490,7 @@
    "features": [
     "707 pieces, 30 backdrops, 9 tunes",
     "Side view and top-down",
-    "209 tested game mechanics",
+    "264 tested game mechanics",
     "Six level builders in 51 looks",
     "61 demos, 160 levels",
     "Play-test at up to 4K",

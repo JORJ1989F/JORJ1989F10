@@ -32,7 +32,7 @@ Every piece has a job, and you can change it. A cloud can be solid ground. A cra
 + gear Machines: Switches and gates on four channels, teleporters, fans, crates, lasers, ladders and lifts.
 + shield Power-ups: Shield, speed, magnet, power star, high jump, blaster, jet pack, freeze, double points and extra time.
 + wave Ground: Ice, mud, bouncy, moving belts, and blocks that crumble or break.
-# 209 Things a Game Can Do
+# 264 Things a Game Can Do
 
 Every one of these has its own test that plays it and checks the result.
 
@@ -45,6 +45,8 @@ Power-ups: thirty in all. The new twenty include full hearts, a ghost cloak, six
 Pieces: fields that change gravity, speed, jumping, shooting or health inside them; chests, shops, barrel cannons, TNT crates, sliding ice blocks, falling and sinking steps, speed strips, hot coals, targets, warp doors and hidden blocks. Keys and doors come in colours. Any ground, hazard, fan, nest or teleporter can be wired to a switch channel so it appears, vanishes or only runs while the channel is on.
 
 Level rules, under Levels, More rules: win by collecting, scoring, surviving or beating every enemy; bonuses for par time, a perfect run and no hits; limits on hearts, jumps and shots; wind, rising lava, an icy world, wrap-round edges, a camera that never goes back, mirror controls and more.
+
+New in 3.1. Heroes can duck under low gaps, walk up steps, walk on water, gather speed, aim down, be pushed by their own shots, and have a guard orb, a buddy that shoots, camouflage, a second chance or a parachute. Enemies can copy you, rise, rain down, go up and down, get up again, steal points, chill you, pull you in, send shots back or fire in a ring. Blocks can blink, take several hits, break in chains, stop only enemies or let shots through. Collectibles can run away or vanish. Levels can have earthquakes, falling rocks, shifting gravity, turning wind and a clock that grows as you collect. A finish can lead to any level you like.
 
 # 61 Demos to Start From
 fig 2
