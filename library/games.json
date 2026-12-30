@@ -33451,7 +33451,7 @@
    "path": "../../JORJ1989F37/games/simpack/index.html",
    "manual": "manuals/books/simpack.txt",
    "exit": "own",
-   "tagline": "Three realistic simulators, each at its own hour of the night.",
+   "tagline": "Four realistic simulators, each at its own hour of the night.",
    "kind": "game",
    "categories": [
     "Work simulators",
@@ -33498,14 +33498,21 @@
     "sweeper",
     "cleaning",
     "downtown",
-    "truck"
+    "truck",
+    "drowned town",
+    "diving",
+    "scuba",
+    "underwater",
+    "lake",
+    "sunken",
+    "town"
    ],
    "genres": [
     "Simulation",
     "Exploration",
     "Cozy"
    ],
-   "version": "0.3",
+   "version": "0.4",
    "added": "2026-12-30",
    "input": [
     "Controller",
@@ -33532,10 +33539,14 @@
     [
      "../../JORJ1989F37/games/simpack/art/shot3.jpg",
      "Street Sweeper, 4:00 am"
+    ],
+    [
+     "../../JORJ1989F37/games/simpack/art/shot4.jpg",
+     "Drowned Town, 12:20 pm"
     ]
    ],
    "about": [
-    "SimPack is one night in three places. Home Aquarium is at 9:10 pm, and the clock moves on from there: Home Aquarium, Deep Fog and Street Sweeper.",
+    "SimPack is one night in four places. Home Aquarium is at 9:10 pm, and the clock moves on from there: Home Aquarium, Deep Fog, Street Sweeper and Drowned Town.",
     "These are real simulators. Water has chemistry, wood has moisture, tires have grip, fish have moods and fog stops you seeing further than your brakes can handle. You learn how each thing works by doing it.",
     "The picture goes up to 4K, with light you can see in the air, mirror reflections on wet ground and photo-scanned materials. All the sound is made live."
    ],
@@ -33543,6 +33554,7 @@
     "Home Aquarium: Build a planted tank, keep the water safe, and raise fish that behave like real ones.",
     "Deep Fog: Drive home on a back road when you can only see ten feet ahead.",
     "Street Sweeper: Clean the empty downtown streets before the city wakes up.",
+    "Drowned Town: Dive the streets of a town that has been under a lake for seventy years.",
     "Full controller support in every menu and every sim",
     "Autosave, three save slots and save codes for each sim"
    ],
@@ -33579,7 +33591,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr 2026. Materials and skies: Poly Haven and ambientCG (CC0). Models: Khronos samples (CC0 and CC BY 4.0) and Babylon.js assets (CC BY 4.0). Trees: ez-tree (MIT). 3D graphics by three.js (MIT). Typeface: Archivo (OFL).",
-   "readme": "Three realistic simulators in one app, each at its own hour of the night"
+   "readme": "Four realistic simulators in one app, each at its own hour of the night"
   },
   {
    "id": "left-standing",

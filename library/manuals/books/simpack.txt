@@ -1,4 +1,4 @@
-logo SIM / PACK // Three simulators, one night
+logo SIM / PACK // Four simulators, one night
 code smpk
 band #0b0e10
 frame #ffd36b
@@ -23,13 +23,14 @@ Press {Esc} or the Menu button for the pause menu.
 # Getting Around
 controls
 Every sim has buttons of its own. **Controls** in the pause menu shows them, for keys and for a controller.
-= part The Night @3
-Three places, in the order the clock reaches them.
+= part The Night @4
+Four places, in the order the clock reaches them.
 # What Is Open
 + star 9:10 pm, Home Aquarium: Build a planted tank, keep the water safe, and raise fish that behave like real ones.
 + car 2:15 am, Deep Fog: Drive home on a back road when you can only see ten feet ahead.
 + star 4:00 am, Street Sweeper: Clean the empty downtown streets before the city wakes up.
 fig 1
++ star 12:20 pm, Drowned Town: Dive the streets of a town that has been under a lake for seventy years.
 # If It Runs Slowly
 ~ Leave Resolution on Up to 4K, so it can choose for itself.
 ~ Set Quality to Medium or Low.
