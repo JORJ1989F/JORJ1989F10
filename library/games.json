@@ -33476,7 +33476,7 @@
    "path": "../../JORJ1989F37/games/simpack/index.html",
    "manual": "manuals/books/simpack.txt",
    "exit": "own",
-   "tagline": "Nine realistic simulators, each at its own hour of the night.",
+   "tagline": "Eleven realistic simulators, each at its own hour of the night.",
    "kind": "game",
    "categories": [
     "Work simulators",
@@ -33501,6 +33501,14 @@
     "night",
     "relaxing",
     "controller",
+    "snowed-in cabin",
+    "cabin",
+    "blizzard",
+    "snow",
+    "wood",
+    "stove",
+    "cooking",
+    "cozy",
     "home aquarium",
     "aquarium",
     "fish",
@@ -33511,6 +33519,14 @@
     "angelfish",
     "water",
     "chemistry",
+    "ice fishing shack",
+    "ice",
+    "fishing",
+    "northern",
+    "lights",
+    "aurora",
+    "frozen",
+    "lake",
     "campfire",
     "fire",
     "camping",
@@ -33524,11 +33540,8 @@
     "road",
     "drive",
     "snowblind",
-    "snow",
-    "blizzard",
     "whiteout",
     "winter",
-    "ice",
     "street sweeper",
     "street",
     "sweeper",
@@ -33542,8 +33555,6 @@
     "bins",
     "route",
     "fishing at dawn",
-    "fishing",
-    "lake",
     "dawn",
     "bass",
     "trout",
@@ -33569,7 +33580,7 @@
     "Exploration",
     "Cozy"
    ],
-   "version": "0.12",
+   "version": "0.13",
    "added": "2026-12-30",
    "input": [
     "Controller",
@@ -33587,48 +33598,58 @@
    "shots": [
     [
      "../../JORJ1989F37/games/simpack/art/shot1.jpg",
-     "Home Aquarium, 9:10 pm"
+     "Snowed-In Cabin, 8:00 pm"
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot2.jpg",
-     "Campfire, 11:40 pm"
+     "Home Aquarium, 9:10 pm"
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot3.jpg",
-     "Deep Fog, 2:15 am"
+     "Ice Fishing Shack, 9:30 pm"
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot4.jpg",
-     "Snowblind, 3:05 am"
+     "Campfire, 11:40 pm"
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot5.jpg",
-     "Street Sweeper, 4:00 am"
+     "Deep Fog, 2:15 am"
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot6.jpg",
-     "Garbage Truck, 4:45 am"
+     "Snowblind, 3:05 am"
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot7.jpg",
-     "Fishing at Dawn, 5:52 am"
+     "Street Sweeper, 4:00 am"
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot8.jpg",
-     "Camper Van in the Rain, 6:30 am"
+     "Garbage Truck, 4:45 am"
     ],
     [
      "../../JORJ1989F37/games/simpack/art/shot9.jpg",
+     "Fishing at Dawn, 5:52 am"
+    ],
+    [
+     "../../JORJ1989F37/games/simpack/art/shot10.jpg",
+     "Camper Van in the Rain, 6:30 am"
+    ],
+    [
+     "../../JORJ1989F37/games/simpack/art/shot11.jpg",
      "Drowned Town, 12:20 pm"
     ]
    ],
    "about": [
-    "SimPack is one night in nine places. Home Aquarium is at 9:10 pm, and the clock moves on from there: Home Aquarium, Campfire, Deep Fog, Snowblind, Street Sweeper, Garbage Truck, Fishing at Dawn, Camper Van in the Rain and Drowned Town.",
+    "SimPack is one night in eleven places. Snowed-In Cabin is at 8:00 pm, and the clock moves on from there: Snowed-In Cabin, Home Aquarium, Ice Fishing Shack, Campfire, Deep Fog, Snowblind, Street Sweeper, Garbage Truck, Fishing at Dawn, Camper Van in the Rain and Drowned Town.",
     "These are real simulators. Water has chemistry, wood has moisture, tires have grip, fish have moods and fog stops you seeing further than your brakes can handle. You learn how each thing works by doing it.",
     "The picture goes up to 4K, with light you can see in the air, mirror reflections on wet ground and photo-scanned materials. All the sound is made live."
    ],
    "features": [
+    "Snowed-In Cabin: Split wood, feed the stove, cook supper, and watch the blizzard bury the windows.",
     "Home Aquarium: Build a planted tank, keep the water safe, and raise fish that behave like real ones.",
+    "Ice Fishing Shack: Drill the hole, feed the tiny stove, and listen to the lake groan under the northern lights.",
     "Campfire: Gather wood, strike a spark, and keep one fire alive in a dark forest until morning.",
     "Deep Fog: Drive home on a back road when you can only see ten feet ahead.",
     "Snowblind: Drive through a whiteout when the road, the sky and the ditch are all the same white.",
@@ -33673,7 +33694,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr 2026. Materials and skies: Poly Haven and ambientCG (CC0). Models: Khronos samples (CC0 and CC BY 4.0) and Babylon.js assets (CC BY 4.0). Trees: ez-tree (MIT). 3D graphics by three.js (MIT). Typeface: Archivo (OFL).",
-   "readme": "Nine realistic simulators in one app, each at its own hour of the night"
+   "readme": "Eleven realistic simulators in one app, each at its own hour of the night"
   },
   {
    "id": "left-standing",
