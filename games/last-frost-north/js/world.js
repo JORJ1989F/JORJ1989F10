@@ -33,7 +33,7 @@ export class World {
     if (!o.freezeSky) s.update(this.time, this.q.skyFrames); if (this.fr % 30 === 2 && !o.freezeSky) this.terr.sunShadow(s.dir);
     this.forest.update(U.uCam.value, this.fr < 3); const R = this.q.shadowR, d = s.dir, f = new THREE.Vector3(); c.getWorldDirection(f); const cx = U.uCam.value.x + f.x * R * .55, cy = U.uCam.value.y - 1.5, cz = U.uCam.value.z + f.z * R * .55; const L = new THREE.Vector3(d[0], Math.max(d[1], .06), d[2]).normalize(); sun.target.position.set(cx, cy, cz); sun.position.set(cx + L.x * 210, cy + L.y * 210, cz + L.z * 210);
     sun.updateMatrixWorld(); sun.target.updateMatrixWorld(); { const sc = sun.shadow.camera; sc.position.copy(sun.position); sc.lookAt(sun.target.position); sc.updateMatrixWorld(); const tx = 2 * R / this.q.shadow, m = sc.matrixWorldInverse, p = new THREE.Vector3(0, 0, 0).applyMatrix4(m), dx = p.x - Math.round(p.x / tx) * tx, dy = p.y - Math.round(p.y / tx) * tx, X = new THREE.Vector3().setFromMatrixColumn(sc.matrixWorld, 0), Y = new THREE.Vector3().setFromMatrixColumn(sc.matrixWorld, 1); const off = X.multiplyScalar(dx).add(Y.multiplyScalar(dy)); sun.position.add(off); sun.target.position.add(off); }
-    sun.castShadow = sun.intensity > .0004; r.shadowMap.needsUpdate = this.fr < 4 || this.fr % (o.shadowEvery || 2) === 0;
+    sun.castShadow = sun.intensity > .0004; const dim = !s.night && (s.cloudCut ?? 1) < .12 ? 8 : 1; r.shadowMap.needsUpdate = this.fr < 4 || this.fr % ((o.shadowEvery || 2) * dim) === 0;
     U.uMirOn.value = 0; if (this.q.mirror && this.terr.water.length && !o.noMirror) this.mirror(c);
     this.post.render(this.scene, c, sun, dt, { shafts: this.shafts, ...this.fx, ...o });
   }
