@@ -24,6 +24,14 @@ screen 0
 6 5,6 Tools: Select, draw, erase, paint and pan.
 7 31,6 View: Rulers, minimap, live preview and more.
 8 78,92 Minimap: Click it to jump along the level.
+# 2D and 3D in One Game
+A game here can hold both kinds of level, in any order. The hero can finish a 2D run and walk out into a 3D world, and the hearts and the score go along.
++ gear Add one: Levels, then **Add 3D**. The stage, the Library and the tools change to 3D ones, and the bar on top stays the same.
++ wave Look around: Drag to turn, right-drag to slide, scroll to zoom. Pick a model on the left and click the ground.
++ person Make a hero: Select a model and give it the ability **Player**. There are 55 abilities, from enemies to shops.
++ shield Rules: The Rules tab says what happens when, with 157 actions and no code.
++ ghost Bring in a whole game: File, New game, then **Add its levels to this game**.
+$ 3,663 models, 62 skies, 50 kart tracks, 500 fighting moves. Start with one tree.
 # What a Piece Can Do
 fig 1
 Every piece has a job, and you can change it. A cloud can be solid ground. A crate can be a finish line. Set it under **Acts as**.
