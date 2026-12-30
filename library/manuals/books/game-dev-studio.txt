@@ -64,7 +64,7 @@ File, New game has 97 finished demos with 250 levels, grouped as Run, Auto-run, 
 | Moon Lab | A trick course: low gravity, lifts and doors that jump you about |
 # A Level in Ten Seconds
 fig 3
-File, Generate a level has eight builders: run and jump, trick course, tower climb, swim, maze, open field, race track and puzzle rooms, in over 80 looks between them. Each is laid out so it can be finished. Roll again until you like it, then add it and make it yours.
+File, Generate a level has eight builders: run and jump, trick course, tower climb, swim, maze, open field, race track and puzzle rooms, in 83 looks between them. Each is laid out so it can be finished. Roll again until you like it, then add it and make it yours.
 ! The level check in the Inspector tells you when something cannot work, such as a gate with no switch or a hero with nothing to stand on.
 # Good Habits
 + eye Play Early: Press Play after every few pieces. A jump that looks easy is not always easy.
