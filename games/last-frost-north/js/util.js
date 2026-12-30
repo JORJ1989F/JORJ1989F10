@@ -97,7 +97,7 @@ export class Geo {
   box(cx, cy, cz, sx, sy, sz, col, ry = 0, rx = 0, rz = 0, uvs = 1) {
     const m = new THREE.Matrix4().compose(new THREE.Vector3(cx, cy, cz), new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, rz, 'YXZ')), new THREE.Vector3(1, 1, 1));
     const g = new THREE.BoxGeometry(sx, sy, sz), U = g.attributes.uv, N = g.attributes.normal, P = g.attributes.position;
-    for (let i = 0; i < U.count; i++) { const nx = Math.abs(N.getX(i)), ny = Math.abs(N.getY(i)); U.setXY(i, (nx > .5 ? P.getZ(i) : P.getX(i)) * uvs, (ny > .5 ? P.getZ(i) : P.getY(i)) * uvs); }
+    for (let i = 0; i < U.count; i++) { const nx = Math.abs(N.getX(i)), ny = Math.abs(N.getY(i)); let u = nx > .5 ? P.getZ(i) : P.getX(i), v = ny > .5 ? P.getZ(i) : P.getY(i); const su = nx > .5 ? sz : sx, sv = ny > .5 ? sz : sy; if (su > sv) { const q = u; u = v; v = q; } const o = (Math.abs(cx * 7.31 + cy * 3.17 + cz * 5.77) % 1); U.setXY(i, u * uvs + o, v * uvs + o * 3.7); }
     return this.add(g, m, col);
   }
   // Tube through points with radii. uvs: metres per wrap

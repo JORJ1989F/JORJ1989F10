@@ -46,7 +46,7 @@ export class Hiker {
   gloves(on) { for (const h of this.hands) { h.bare.visible = !on; h.glove.visible = on; } }
   joint(m, a, b) { const d = new THREE.Vector3().subVectors(b, a), l = d.length(); m.position.copy(a); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); m.scale.set(1, l, 1); }
   ik(a, c, l1, l2, fwd) { const d = new THREE.Vector3().subVectors(c, a); let L = d.length(); const mx = (l1 + l2) * .999; if (L > mx) { d.multiplyScalar(mx / L); L = mx; } const x = (l1 * l1 - l2 * l2 + L * L) / (2 * L), h = Math.sqrt(Math.max(0, l1 * l1 - x * x)); d.normalize(); const p = fwd.clone().addScaledVector(d, -fwd.dot(d)).normalize(); return a.clone().addScaledVector(d, x).addScaledVector(p, h); }
-  place(x, z, yaw, G) { this.yaw = yaw; for (const f of this.feet) { const p = this.spot(x, z, yaw, f.s * .1, 0); f.p.set(p[0], G(p[0], p[1]), p[1]); f.a.copy(f.p); f.b.copy(f.p); f.t = 1; f.yaw = yaw; f.down = true; } for (const h of this.hands) { const p = this.spot(x, z, yaw, h.s * .3, .3); h.tip.set(p[0], G(p[0], p[1]), p[1]); h.t = 1; } this.pos.set(x, G(x, z), z); }
+  place(x, z, yaw, G) { this.yaw = yaw; this.hipY = undefined; for (const f of this.feet) { const p = this.spot(x, z, yaw, f.s * .1, 0); f.p.set(p[0], G(p[0], p[1]), p[1]); f.a.copy(f.p); f.b.copy(f.p); f.t = 1; f.yaw = yaw; f.down = true; } for (const h of this.hands) { const p = this.spot(x, z, yaw, h.s * .3, .3); h.tip.set(p[0], G(p[0], p[1]), p[1]); h.t = 1; } this.pos.set(x, G(x, z), z); }
   spot(x, z, yaw, side, fwd) { const s = Math.sin(yaw), c = Math.cos(yaw); return [x + s * fwd - c * side, z + c * fwd + s * side]; }
   // G: ground height, onStep: called when a boot lands
   update(dt, x, z, yaw, speed, G, onStep, limp = 0, look = 0) {

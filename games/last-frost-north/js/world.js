@@ -19,7 +19,7 @@ export class World {
   async load(st, tick = async () => { }) {
     this.st = st; const t = (a, b) => async x => { await tick(lerp(a, b, x)); await nextFrame(); };
     if (this.tex.ground) this.tex.ground.dispose(); this.tex.ground = makeGround(this.f, this.q.ground, st.look); await t(0, .1)(1); this.sky.dome.visible = true;
-    await this.terr.build(st, t(.1, .45)); const extra = (st.cards || []).map(c => CARDS[c]); await this.forest.build(st, this.terr, extra, t(.45, .85)); this.cover.build(st, this.terr, this.forest); await t(.85, .92)(1); this.fr = 0; this.post.first = true; this.tracks.clear();
+    await this.terr.build(st, t(.1, .45)); const extra = [...new Set([...(st.cards || []), 'twig'])].map(c => CARDS[c]); await this.forest.build(st, this.terr, extra, t(.45, .85)); this.cover.build(st, this.terr, this.forest); await t(.85, .92)(1); this.fr = 0; this.post.first = true; this.tracks.clear();
   }
   // wx: live weather state; clock: {doy, lat, hour}
   setSky(clock, wx, instant) {
