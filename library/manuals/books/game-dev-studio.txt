@@ -16,7 +16,7 @@ Everything is made on a stage that is 3840 by 2160 pixels to the screen, so the 
 $ Pick a piece. Click the stage. Press Play. That is the whole idea, and the rest is detail.
 # The Workbench
 screen 0
-1 7,40 Library: 1,119 pieces in nine groups. Pick one, then click the stage.
+1 7,40 Library: 1,121 pieces in nine groups. Pick one, then click the stage.
 2 48,50 Stage: The dashed frame is what the player sees first.
 3 92,45 Inspector: What the selected piece does, how it moves and what colour it is.
 4 96,2 Play: Runs the level where it stands. Press it again to stop.
@@ -62,6 +62,9 @@ File, New game has 97 finished demos with 250 levels, grouped as Run, Auto-run, 
 | Crate Works | Crates, switches, belts, pits and a vault |
 | Funfair Follies | A trick course: speed strips, bouncers and a cannon |
 | Moon Lab | A trick course: low gravity, lifts and doors that jump you about |
+| Toy Grand Prix | A race seen from above: steer round the track and take the numbers in order |
+| Grapple Yard | A trick course: throw a rope to the ledge above |
+| Flood Warning | A river that keeps rising while you run |
 # A Level in Ten Seconds
 fig 3
 File, Generate a level has eight builders: run and jump, trick course, tower climb, swim, maze, open field, race track and puzzle rooms, in 83 looks between them. Each is laid out so it can be finished. Roll again until you like it, then add it and make it yours.

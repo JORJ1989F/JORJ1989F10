@@ -2505,10 +2505,10 @@
       "name": "GAMEDEV",
       "title": "Game Dev Studio",
       "path": "../JORJ1989F44/games/game-dev-studio/index.html",
-      "readme": "Build levels on a 4K stage from 1,119 pieces, play them on the spot, and export the game as a web app or one page.",
+      "readme": "Build levels on a 4K stage from 1,121 pieces, play them on the spot, and export the game as a web app or one page.",
       "kind": "app",
       "added": "2026-12-29",
-      "size": 3575356
+      "size": 3580254
     },
     {
       "id": "game-dev-studio-4k",
