@@ -2507,7 +2507,7 @@
       "readme": "Build levels on a 4K stage from 1,132 pieces, play them on the spot, and export the game as a web app, one page or a Godot 4 project.",
       "kind": "app",
       "added": "2026-12-29",
-      "size": 4104967
+      "size": 4131784
     },
     {
       "id": "game-dev-studio-4k",
