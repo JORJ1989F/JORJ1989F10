@@ -32440,7 +32440,7 @@
     "Game making",
     "Design"
    ],
-   "version": "2.3",
+   "version": "2.4",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32467,11 +32467,11 @@
     ],
     [
      "../../JORJ1989F44/games/game-dev-studio/art/shot3.jpg",
-     "Six sample games to take apart"
+     "61 demos to start from"
     ],
     [
      "../../JORJ1989F44/games/game-dev-studio/art/shot4.jpg",
-     "A new level in one of ten themes"
+     "A new level from one of six builders"
     ],
     [
      "../../JORJ1989F44/games/game-dev-studio/art/shot5.jpg",
@@ -32485,14 +32485,14 @@
    "about": [
     "Pick a hero, some ground and a finish out of the Library, click them onto the stage and press Play. The level runs where it stands, so you find out at once whether the jump can be made.",
     "The stage is 3840 by 2160 pixels to the screen and every piece is drawn as shapes, so games stay sharp on a 4K display. There are 674 pieces, 30 backdrops and 9 tunes, and each piece can be told what to do: a hero that wall jumps and dashes, ground that is ice or a moving belt, switches that open gates, crates that fill pits.",
-    "Six sample games with 15 levels show how it is done, and a generator builds a new level in ten seconds. When the game is ready, export it as a web app with its own icons and offline support, or as one HTML page."
+    "61 demos with 160 levels show how it is done: runs, auto-runs, towers, swims, mazes, open fields and puzzle rooms. Six level builders make a new level in seconds. When the game is ready, export it as a web app with its own icons and offline support, or as one HTML page."
    ],
    "features": [
     "674 pieces, 30 backdrops, 9 tunes",
     "Side view and top-down",
     "About 60 game mechanics",
-    "Level generator in ten themes",
-    "Six sample games",
+    "Six level builders in 51 looks",
+    "61 demos, 160 levels",
     "Play-test at up to 4K",
     "Exports a web app or one page",
     "Works without the internet"

@@ -32,9 +32,9 @@ Every piece has a job, and you can change it. A cloud can be solid ground. A cra
 + gear Machines: Switches and gates on four channels, teleporters, fans, crates, lasers, ladders and lifts.
 + shield Power-ups: Shield, speed, magnet, power star, high jump, blaster, jet pack, freeze, double points and extra time.
 + wave Ground: Ice, mud, bouncy, moving belts, and blocks that crumble or break.
-# Six Games to Take Apart
+# 61 Demos to Start From
 fig 2
-File, New game has six finished samples. Open one, press Play, then change anything.
+File, New game has 61 finished demos with 160 levels, grouped as Run, Auto-run, Tower, Swim, Maze, Arena and Puzzle. Pick a group or search by name. Open one, press Play, then change anything. Six demos were built by hand; the rest come from short recipes, and the test player has finished every level.
 | Game | What it shows |
 | Flag Run | Running and jumping, lava, a key and a portal |
 | Deep and High | Swimming, ladders, fans, lifts, lasers and a timed climb |
@@ -44,7 +44,7 @@ File, New game has six finished samples. Open one, press Play, then change anyth
 | Crate Works | Crates, switches, belts, pits and a vault |
 # A Level in Ten Seconds
 fig 3
-File, Generate a level builds a side-view level in one of ten themes. Every gap and step can be jumped, so it can always be finished. Roll again until you like it, then add it and make it yours.
+File, Generate a level has six builders: run and jump, tower climb, swim, maze, open field and puzzle rooms, in 51 looks between them. Each is laid out so it can be finished. Roll again until you like it, then add it and make it yours.
 ! The level check in the Inspector tells you when something cannot work, such as a gate with no switch or a hero with nothing to stand on.
 # Good Habits
 + eye Play Early: Press Play after every few pieces. A jump that looks easy is not always easy.
