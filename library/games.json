@@ -32443,7 +32443,7 @@
     "Game making",
     "Design"
    ],
-   "version": "5.1",
+   "version": "5.2",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32506,6 +32506,7 @@
     "97 2D demos, 12 3D games, 8 3D maps",
     "50 kart tracks and 500 fighting moves",
     "30 backdrops, 62 skies, 40 kinds of ground",
+    "518 colour swatches in 25 families, for pieces and models",
     "Level builders for both kinds",
     "101 tunes and songs, 214 more sounds",
     "MIDI editor and song editor",
