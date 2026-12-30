@@ -16,14 +16,14 @@ Place models, shape the land and lay roads. Give things abilities, write rules w
 $ Pick a model. Click the ground. Press Play. The rest is detail.
 # The Workbench
 screen 0
-1 9,45 Library: 3,142 models. Pick one, then click the ground. The tabs above it hold the list of objects, the world and the game.
+1 9,45 Library: 3,662 models. Pick one, then click the ground. The tabs above it hold the list of objects, the world and the game.
 2 47,55 View: Drag to look around, scroll to zoom, drag with the right button to slide.
 3 88,45 Selected: Where the object is, its size and color, and what it can do.
 4 43,2 Tools: Select, move, turn, size, land and road.
 5 55,2 Play: Runs the game where it stands. Press it again to stop.
 6 76,2 Export: Every way to take your game out of the studio.
 # What an Object Can Do
-Select anything and add an ability. There are 49.
+Select anything and add an ability. There are 53.
 + person Player: Ten ways to play: on foot, with a sword, with a blaster, farming, running, driving, flying, sailing or rolling.
 + ghost Enemies: They chase, guard or shoot, alone or in waves. A boss has a health bar.
 + gear Moving things: Platforms, belts, fans, swinging axes, lasers, turrets, gates and buttons.
@@ -33,7 +33,7 @@ Select anything and add an ability. There are 49.
 + coin People and trade: Tasks, shops, workbenches, and pets that follow you.
 # Your Own Variants
 Select any model, open Colors and textures, and change a part. Save it as a variant with a name of its own. It joins the library under My variants, and spawners and rules can use it like any other enemy or thing.
-# Eight Games to Take Apart
+# Twelve Games to Take Apart
 fig 2
 Press the name of the game at the top left for the samples. Open one, press Play, then change anything.
 | Game | What it shows |
@@ -46,11 +46,16 @@ Press the name of the game at the top left for the samples. Open one, press Play
 | Frostpine Village | Quests, crafting, fishing and two levels |
 | Marble Canyon | A rolling ball, belts, axes and lasers |
 A blank map starts you on bare ground, 40 kinds of it. There are eight ready-made maps too, under World, Ready-made maps.
+Skybreak Clash is a four-way platform fight, and Pickup Grand Prix is a cup of four kart races. The Platform fighter template and the Kart racing template are small starting points for games of your own.
 # Land, Roads and Sky
 fig 3
 + paint Land: Raise it, lower it, smooth it, flatten it, paint it, or plant a wood with one drag.
 + flag Roads: Click the ground to add points. Computer racers follow the first road.
 + eye Sky: Pick a sky, then set the hour, the clouds, the fog and the glow.
+# Fighting Games
+Give any character the Platform fighter ability. Damage counts up in percent, and the higher it is, the farther a hit sends you. There are 500 fighters with their own weight, speed and moves, and 500 moves to mix into a set of sixteen. Up to eight can fight at once, and two people can share a keyboard or use two controllers.
+# Kart Racing
+New kart race, in the Games window, builds a race on any of 50 tracks. Pick a kart, a driver, the rivals and the laps. Hold drift through a bend and let go for a boost, and drive through item boxes for one of 50 pickups. Rivals use them too.
 # The Level Generator
 + gear Fifteen methods: A drifting walk, a rhythm, a spiral tower, a maze, a cave, rooms and halls, puzzle tiles, a side-scroller and more.
 + flag It teaches: Each idea shows up somewhere safe first, then in earnest, then with a twist, then you rest at a checkpoint.
