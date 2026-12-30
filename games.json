@@ -908,7 +908,6 @@
       "name": "LODGEB",
       "title": "Green Hill Beta",
       "path": "../JORJ1989F33/games/lodgepole-beta/index.html",
-      "before": "JORJ1989F23",
       "readme": "Survival horror in a ten-by-ten log cabin. Your dog Tick is taken on the third night and it takes two weeks to find him. Wedge the door, hide under the bed, watch your light, and get the wood in. Two valleys, a full year, 115 odd jobs, 48 papers and four endings. Starts in a small window at 4K.",
       "added": "2026-12-26",
       "size": 204153979
@@ -1177,7 +1176,7 @@
       "path": "../JORJ1989F10/games/plush-bedlam-beta/index.html",
       "readme": "The plush wrestling game again, with solid squashy toys and new grapple controls",
       "added": "2026-12-26",
-      "size": 9291609
+      "size": 9949551
     },
     {
       "id": "plush-valley",
@@ -1361,7 +1360,7 @@
       "path": "../JORJ1989F10/games/seamrippers-beta/index.html",
       "readme": "Ten plush games in one, as a remaster in progress",
       "added": "2026-12-26",
-      "size": 63128973
+      "size": 63919861
     },
     {
       "id": "seamwreckers-beta",

@@ -12501,7 +12501,6 @@
    "id": "lodgepole-beta",
    "title": "Green Hill Beta",
    "path": "../../JORJ1989F33/games/lodgepole-beta/index.html",
-   "before": "JORJ1989F23",
    "manual": "manuals/books/lodgepole-beta.txt",
    "exit": "own",
    "tagline": "Somebody took your dog. You’ve got two weeks, a lamp, and a chair to put against the door.",
@@ -35025,7 +35024,7 @@
   {
    "id": "seamrippers-1b",
    "title": "Seamrippers 1B",
-   "path": "../../JORJ1989F22/games/seamrippers-1b/index.html",
+   "path": "../../JORJ1989F10/games/seamrippers-1b/index.html",
    "tagline": "Skateboard as any of 326 sewn animals, each with a park of its own.",
    "kind": "game",
    "categories": [
