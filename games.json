@@ -740,6 +740,15 @@
       "size": 1410228
     },
     {
+      "id": "last-frost-north",
+      "name": "FROST",
+      "title": "Last Frost North",
+      "path": "../JORJ1989F10/games/last-frost-north/index.html",
+      "readme": "A realistic 2,000-mile hike in 40 stages, with blisters, storms and sunrises",
+      "added": "2026-12-30",
+      "size": 3938161
+    },
+    {
       "id": "lantern-lode",
       "name": "LANTLODE",
       "title": "Lantern Lode",

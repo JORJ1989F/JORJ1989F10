@@ -9903,6 +9903,204 @@
    "readme": "An old house, 459 animals to keep, and something that dislikes the light"
   },
   {
+   "id": "last-frost-north",
+   "title": "Last Frost North",
+   "exit": "own",
+   "path": "../../JORJ1989F10/games/last-frost-north/index.html",
+   "manual": "manuals/books/last-frost-north.txt",
+   "tagline": "2,000 miles on foot from the last frost to the first fall color. Mind your heels.",
+   "kind": "game",
+   "categories": [
+    "Walking and exploring",
+    "Adventure"
+   ],
+   "tags": [
+    "Simulator",
+    "3D",
+    "Realistic",
+    "Hiking",
+    "Relaxing"
+   ],
+   "keywords": [
+    "hiking",
+    "hike",
+    "trail",
+    "thru-hike",
+    "backpacking",
+    "walking simulator",
+    "appalachian",
+    "mountains",
+    "forest",
+    "camping",
+    "shelter",
+    "blisters",
+    "storm",
+    "weather",
+    "sunrise",
+    "watch all",
+    "mp4",
+    "video",
+    "4k",
+    "realistic"
+   ],
+   "genres": [
+    "Simulation",
+    "Adventure"
+   ],
+   "version": "1.0",
+   "added": "2026-12-30",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F10/games/last-frost-north/art/cover.jpg",
+   "spine": {
+    "bg": "#a5380f",
+    "ink": "#efe6d0",
+    "font": "../../JORJ1989F10/games/last-frost-north/vendor/national-park-latin-800-normal.woff2",
+    "size": 1
+   },
+   "hero": "../../JORJ1989F10/games/last-frost-north/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F10/games/last-frost-north/art/shot1.jpg",
+     "Mile zero. New boots, bare trees and 2,000 miles to go"
+    ],
+    [
+     "../../JORJ1989F10/games/last-frost-north/art/shot2.jpg",
+     "Fresh snow keeps every boot print"
+    ],
+    [
+     "../../JORJ1989F10/games/last-frost-north/art/shot3.jpg",
+     "The first green of spring"
+    ],
+    [
+     "../../JORJ1989F10/games/last-frost-north/art/shot4.jpg",
+     "A wild pony on the open balds"
+    ],
+    [
+     "../../JORJ1989F10/games/last-frost-north/art/shot5.jpg",
+     "Almost north, and the leaves know it"
+    ],
+    [
+     "../../JORJ1989F10/games/last-frost-north/art/shot6.jpg",
+     "Above the trees, following the cairns"
+    ],
+    [
+     "../../JORJ1989F10/games/last-frost-north/art/shot7.jpg",
+     "A boardwalk across the summer marsh"
+    ],
+    [
+     "../../JORJ1989F10/games/last-frost-north/art/shot8.jpg",
+     "Boots off. A blister on one foot, a hot spot on the other"
+    ],
+    [
+     "../../JORJ1989F10/games/last-frost-north/art/shot9.jpg",
+     "Firelight in the shelter at the end of a day"
+    ]
+   ],
+   "about": [
+    "Walk 2,000 miles from south to north, from March 10 to September 25. There are 40 stages in 10 regions, each with its own land, trees, weather and something that happens there.",
+    "You walk part of one day in each stage, from before dawn until camp. The days between go by in your journal, and how they went depends on your feet, your pack and your choices.",
+    "Each foot is tracked in six places. A hot spot you ignore turns into a blister, and a blister slows you for days. Sit down, take off your boots and look after them.",
+    "You can see a storm coming, hear it before it arrives, and get down off the ridge in time. There are 40 sunrises, each placed by the real date and latitude.",
+    "A guide tells you the next thing to do in one line. You can also pick any stage, watch the whole hike, sit through just the sunrises, or walk every mile at true scale.",
+    "The trail and its places are invented and modeled on the Appalachians. It opens in a window a bit over a third of the screen and saves in this browser by itself."
+   ],
+   "features": [
+    "40 stages in 10 regions",
+    "Feet, boots, food, water and pack weight",
+    "Storms, snow, fog, ice and heat",
+    "40 sunrises at the real time and place",
+    "Guided play",
+    "Watch all mode",
+    "Every mile mode at true scale",
+    "Ten cameras",
+    "4K photos and MP4 video",
+    "Full controller support"
+   ],
+   "controls": [
+    [
+     "Walk",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Walk by itself",
+     "Left stick click",
+     "R"
+    ],
+    [
+     "Do the thing offered",
+     "A",
+     "E"
+    ],
+    [
+     "Look after your feet",
+     "X",
+     "F"
+    ],
+    [
+     "Careful steps",
+     "Hold LT",
+     "Hold C"
+    ],
+    [
+     "Brisk pace",
+     "Hold RT",
+     "Hold Shift"
+    ],
+    [
+     "Drink",
+     "D-pad left",
+     "Q"
+    ],
+    [
+     "Eat",
+     "D-pad right",
+     "T"
+    ],
+    [
+     "Rest",
+     "D-pad down",
+     "Z"
+    ],
+    [
+     "Headlamp",
+     "D-pad up",
+     "L"
+    ],
+    [
+     "Camera view",
+     "Y",
+     "V"
+    ],
+    [
+     "4K photo",
+     "Right stick click",
+     "H"
+    ],
+    [
+     "Hide the display",
+     "View button",
+     "U"
+    ],
+    [
+     "Menu",
+     "Menu button",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT), video files by mp4-muxer (MIT). Lettering is National Park and Caveat, under the SIL Open Font License.",
+   "readme": "A realistic 2,000-mile hike in 40 stages, with blisters, storms and sunrises"
+  },
+  {
    "id": "lantern-lode",
    "title": "Lantern Lode",
    "path": "../../JORJ1989F09/games/lantern-lode/index.html",
