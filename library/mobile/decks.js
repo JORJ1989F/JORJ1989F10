@@ -38,7 +38,6 @@ window.PHONE_DECKS = (() => {
   'chonk-and-slim-beta': { noDeck: true },
   'glazewick': { noDeck: true },
   'first-loaf': { view: ['Y'], move: 'stick', keys: [['RB', 'Throw right'], ['LB', 'Throw left'], ['A', 'Hop'], ['B', 'Sprint'], ['X', 'Bell']], more: [['LT', 'Brake']], play: '#hud', menu: '.screen', hide: '#pad,#bpause', css: '#hud{left:var(--phone-left)!important;right:var(--phone-right)!important;top:var(--phone-top)!important}@media(orientation:portrait){#hC{bottom:auto!important;top:186px!important}}' },
-  'gatepost-83': { view: ['SELECT'], move: 'steer', keys: [['RT', 'Go'], ['LT', 'Brake'], ['A', 'Handbrake']], more: [['Y', 'Reset']], play: '#hud', menu: '.ov,#menu', hide: '#touch' },
   'racing-world': { view: ['Y'], move: 'steer', keys: [['RT', 'Gas'], ['LT', 'Brake'], ['X', 'Rewind']], more: [['RB', 'Behind'], ['LB', 'Pit']], play: '#hud', menu: '.scr', hide: '#touch',
     css: '#dash{bottom:var(--phone-b)!important;right:var(--phone-r)!important}#radio{bottom:var(--phone-b)!important;left:var(--phone-l)!important}' },
   'street-illegal-rally': { view: ['Y'], move: 'steer', keys: [['RT', 'Gas'], ['LT', 'Brake'], ['B', 'Slide'], ['L3', 'Boost']], more: [['RB', 'Lights'], ['DOWN', 'Reset']], play: '#hud', menu: '.screen,#load', hide: '#touch,#atr-vb,#rkHow,.h-bc' },

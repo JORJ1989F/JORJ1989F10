@@ -7282,157 +7282,6 @@
    "readme": "Five Christmas games starring one determined snowman"
   },
   {
-   "id": "gatepost-83",
-   "title": "Gatepost 83",
-   "path": "../../JORJ1989F05/games/gatepost-83/index.html",
-   "manual": "manuals/books/gatepost-83.txt",
-   "tagline": "Squeeze a 1983 rally coupe through stone gates on thirty stages of tarmac, gravel and snow.",
-   "kind": "game",
-   "categories": [
-    "Racing"
-   ],
-   "tags": [
-    "Rally Racing",
-    "Racing",
-    "3D",
-    "Cars",
-    "Retro"
-   ],
-   "keywords": [
-    "rally",
-    "co-driver",
-    "pace notes",
-    "1980s",
-    "onboard camera",
-    "cockpit",
-    "stone walls",
-    "gravel",
-    "snow",
-    "replays"
-   ],
-   "genres": [
-    "Racing",
-    "Rally"
-   ],
-   "version": "1.1",
-   "added": "2026-12-22",
-   "input": [
-    "Controller",
-    "Keyboard",
-    "Touch"
-   ],
-   "cover": "../../JORJ1989F05/games/gatepost-83/art/cover.jpg",
-   "spine": {
-    "bg": "#f4f0e4",
-    "ink": "#17191c",
-    "font": "../../JORJ1989F05/games/gatepost-83/fonts/barlow-condensed-latin-800-normal.woff2",
-    "size": 1.2
-   },
-   "hero": "../../JORJ1989F05/games/gatepost-83/art/hero.jpg",
-   "shots": [
-    [
-     "../../JORJ1989F05/games/gatepost-83/art/shot1.jpg",
-     "Through the first gate at Glen Varrow, 19 cm to spare"
-    ],
-    [
-     "../../JORJ1989F05/games/gatepost-83/art/shot5.jpg",
-     "Low sun on the Langsjo Trail"
-    ],
-    [
-     "../../JORJ1989F05/games/gatepost-83/art/shot2.jpg",
-     "Gull Road, along the cliff top"
-    ],
-    [
-     "../../JORJ1989F05/games/gatepost-83/art/shot3.jpg",
-     "Climbing the Col de Vaire"
-    ],
-    [
-     "../../JORJ1989F05/games/gatepost-83/art/shot4.jpg",
-     "Golden trees and gravel at Larch Walk"
-    ],
-    [
-     "../../JORJ1989F05/games/gatepost-83/art/shot6.jpg",
-     "A gate and a crowd at Ponte Vella"
-    ],
-    [
-     "../../JORJ1989F05/games/gatepost-83/art/shot7.jpg",
-     "Ballavane Lanes in the wet, from the driver’s seat"
-    ],
-    [
-     "../../JORJ1989F05/games/gatepost-83/art/shot8.jpg",
-     "The 1983 tape picture"
-    ],
-    [
-     "../../JORJ1989F05/games/gatepost-83/art/shot9.jpg",
-     "The co-driver’s notes for the stage, and its tightest gate to scale"
-    ]
-   ],
-   "about": [
-    "Thirty narrow roads in six regions: walled green lanes, sea cliffs, fir forests, alpine passes, packed snow and dry southern hills. Every one has at least one stone gateway barely wider than the car. Get through and you are told how many centimetres were left, and how fast you were going.",
-    "The view is an onboard camera between the seats, as it was in 1983. The driver’s hands work the wheel and gear lever, and the co-driver’s notebook shows the real notes for the road ahead, read aloud as you go.",
-    "Tarmac, gravel and snow each let go in their own way, and rain or snowfall changes them again. Drive any stage in either direction, chase the works time, then watch the replay from the roadside."
-   ],
-   "features": [
-    "30 stages, each way",
-    "6 regions",
-    "Tarmac, gravel and snow",
-    "Spoken pace notes",
-    "Five camera views",
-    "Three levels of driving help",
-    "Roadside replays",
-    "Modern, film or 1983 tape picture",
-    "Works offline"
-   ],
-   "controls": [
-    [
-     "Steer",
-     "Left stick",
-     "A / D or arrows"
-    ],
-    [
-     "Throttle",
-     "RT",
-     "W or up"
-    ],
-    [
-     "Brake, reverse",
-     "LT",
-     "S or down"
-    ],
-    [
-     "Handbrake",
-     "A or B",
-     "Space"
-    ],
-    [
-     "Shift up, down",
-     "RB, LB",
-     "E, Q"
-    ],
-    [
-     "Next view",
-     "Select",
-     "V"
-    ],
-    [
-     "Back on the road, +5 seconds",
-     "Y",
-     "R"
-    ],
-    [
-     "Change the picture",
-     "",
-     "F"
-    ],
-    [
-     "Pause",
-     "Start",
-     "P or Esc"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr. The car, crew and places are made up, and everything in it is drawn and sounded in code. 3D graphics by three.js."
-  },
-  {
    "id": "glasshouse-bloom",
    "title": "Glasshouse Bloom",
    "path": "../../JORJ1989F07/games/glasshouse-bloom/index.html",
@@ -29768,41 +29617,6 @@
    ]
   },
   {
-   "id": "headcam-simulators",
-   "title": "Headcam Simulators",
-   "path": "../../JORJ1989F05/games/headcam-simulators/index.html",
-   "kind": "game",
-   "tagline": "Ski, surf, fly, dive and fight fires through a helmet camera: 42 first-person simulators in realistic 3D.",
-   "added": "2026-12-25",
-   "categories": [
-    "More games"
-   ],
-   "tags": [
-    "Simulator",
-    "First-Person",
-    "3D",
-    "Sports",
-    "Bikes"
-   ],
-   "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../../JORJ1989F05/games/headcam-simulators/art/cover.jpg",
-   "hero": "../../JORJ1989F05/games/headcam-simulators/art/hero.jpg",
-   "shots": [
-    [
-     "../../JORJ1989F05/games/headcam-simulators/art/shot1.jpg",
-     "Wingsuit: lower is worth more"
-    ],
-    [
-     "../../JORJ1989F05/games/headcam-simulators/art/shot2.jpg",
-     "Downhill, with a wall on one side"
-    ],
-    [
-     "../../JORJ1989F05/games/headcam-simulators/art/shot3.jpg",
-     "Forty-two things to try in a helmet"
-    ]
-   ]
-  },
-  {
    "id": "lightning-rod",
    "manual": "manuals/books/lightning-rod.txt",
    "title": "Lightning Rod",
@@ -34091,18 +33905,19 @@
    "path": "../../JORJ1989F41/games/shadowskim/index.html",
    "manual": "manuals/books/shadowskim.txt",
    "exit": "own",
-   "tagline": "Step off the ledge. Skim the rock. Roll, boost, and try not to tumble.",
+   "tagline": "Fly a wingsuit off 225 maps. Then try 42 headcam sims and a rally from the driver’s seat.",
    "kind": "game",
    "categories": [
     "Action and strategy",
-    "Adventure"
+    "Adventure",
+    "Racing"
    ],
    "tags": [
     "Simulator",
     "3D",
     "Flight",
-    "Realistic",
-    "Sports"
+    "First-Person",
+    "Rally Racing"
    ],
    "keywords": [
     "wingsuit",
@@ -34134,7 +33949,39 @@
     "formation",
     "norway",
     "controller",
-    "105 maps",
+    "225 maps",
+    "city",
+    "skyscraper",
+    "sinkhole",
+    "mars",
+    "wonders of the world",
+    "headcam",
+    "headcam simulators",
+    "first person",
+    "ski",
+    "ski jump",
+    "luge",
+    "snowmobile",
+    "mountain bike",
+    "motocross",
+    "surf",
+    "kayak",
+    "diving",
+    "orca",
+    "fighter jet",
+    "eagle",
+    "drone",
+    "balloon",
+    "firefighter",
+    "space docking",
+    "gatepost 83",
+    "rally",
+    "co-driver",
+    "pace notes",
+    "1980s",
+    "cockpit",
+    "driver's seat",
+    "stone gates",
     "stunts",
     "barrel roll",
     "boost",
@@ -34150,9 +33997,10 @@
    "genres": [
     "Simulation",
     "Sports",
-    "Action"
+    "Action",
+    "Racing"
    ],
-   "version": "3.0",
+   "version": "4.0",
    "added": "2026-12-29",
    "input": [
     "Keyboard and mouse",
@@ -34191,15 +34039,35 @@
     [
      "../../JORJ1989F41/games/shadowskim/art/shot6.jpg",
      "A stunt run: rolls, balloons and turbo gates"
+    ],
+    [
+     "../../JORJ1989F41/games/shadowskim/headcam/art/shot2.jpg",
+     "Headcam sims: downhill, with a wall on one side"
+    ],
+    [
+     "../../JORJ1989F41/games/shadowskim/headcam/art/shot3.jpg",
+     "Forty-two things to try in a helmet"
+    ],
+    [
+     "../../JORJ1989F41/games/shadowskim/gatepost/art/shot7.jpg",
+     "Gatepost 83, from the driver’s seat"
+    ],
+    [
+     "../../JORJ1989F41/games/shadowskim/gatepost/art/shot1.jpg",
+     "Through the first gate at Glen Varrow, 19 cm to spare"
     ]
    ],
    "about": [
     "You stand on a ledge the size of a kitchen table with a village somewhere far below. Lean forward, wait three seconds, and the wings fill. From there it is you, the wind and the rock sliding past, close enough to chase your own shadow down the mountain.",
-    "There are 105 maps: deep valleys, fjords, lone peaks, rock towers, misty karst, red canyons, sea cliffs, volcanoes and granite spires. Each one has 20 places to jump from, and every one of them has been test-flown. Pick a ledge from the relief map, look over the edge, and go.",
-    "Fly close to the rock to fill your boost, then burn it to climb over the next ridge. Roll, flip, bounce off a hot-air balloon and ride the rising air, and keep the chain going for bigger points. When the ground gets close, open the parachute and steer for the column of light. If you leave it too late, you get to watch the whole tumble in slow motion."
+    "There are 225 maps: fjords, rock towers, red canyons and volcanoes, then sinkholes, wonders of the world, mile-high towers, floating islands and Mars. On twenty of them you leave a mountain far away and land in a big city. Each one has 20 places to jump from, and every one of them has been test-flown. Pick a ledge from the relief map, look over the edge, and go.",
+    "Fly close to the rock to fill your boost, then burn it to climb over the next ridge. Roll, flip, bounce off a hot-air balloon and ride the rising air, and keep the chain going for bigger points. When the ground gets close, open the parachute and steer for the column of light. If you leave it too late, you get to watch the whole tumble in slow motion.",
+    "Headcam Simulators and Gatepost 83 live here now. Open Headcam sims for 42 first-person simulators, from skiing and surfing to a house fire and a space docking. Open Rally for thirty stages in a 1983 coupe, seen from the driver’s seat, with a co-driver reading the notes and stone gates barely wider than the car."
    ],
    "features": [
-    "105 maps with 20 launch points each, 2,100 in all",
+    "225 maps with 20 launch points each, 4,500 in all",
+    "42 first-person headcam simulators: snow, dirt, air, water and beyond",
+    "Gatepost 83: 30 rally stages, each way, from the driver’s seat with spoken pace notes",
+    "20 flights from a far mountain into a big city",
     "Nine kinds of light: a sea of clouds, misty dawn, red sunset, thunderstorm, northern lights and more",
     "Every map picks the light that suits it best",
     "Boost, barrel rolls, flips and near-miss chains worth up to eight times as much",
@@ -34291,8 +34159,8 @@
      "F"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr 2026. The maps, pilot, sounds and flight model are made for this game, and the maps are not real places. Rock, grass and soil scans from ambientCG (CC0). Foliage and bark pictures from EZ-Tree by Dan Greenheck (MIT). 3D graphics by three.js (MIT). Lettering: Istok Web (SIL Open Font License).",
-   "readme": "Fly a wingsuit from 2,100 ledges on 105 maps. Boost, roll, skim the rock and land on the light"
+   "credits": "Produced by Jack Orville Rose Jr 2026. The maps, pilot, sounds and flight model are made for this game, and the maps are not real places. Rock, grass and soil scans from ambientCG (CC0). Foliage and bark pictures from EZ-Tree by Dan Greenheck (MIT). 3D graphics by three.js (MIT). Lettering: Istok Web, Archivo, Barlow and Caveat (SIL Open Font License). The headcam sims list their scans and people in headcam/LICENSES.txt.",
+   "readme": "Fly a wingsuit from 4,500 ledges on 225 maps, try 42 headcam sims, and drive a 1983 rally car from the driver’s seat"
   }
  ]
 }

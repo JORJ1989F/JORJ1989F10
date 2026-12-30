@@ -13,13 +13,15 @@ Lean forward. Wait three seconds. Then the wings fill, and the mountain starts t
 Watch your shadow. When it gets bigger, so does everything else.
 = quest Ledge to Meadow
 Every flight is the same promise: step off, fly it well, open the parachute in time, and land on the light.
-$ Gold is waiting on every one of 2,100 launch points.
+$ Gold is waiting on every one of 4,500 launch points.
 # Before You Start
 | Board | What it does |
-| Map | 105 places in ten groups, from fjords and rock towers to canyons, sea cliffs and volcanoes |
+| Map | 225 places, from fjords and rock towers to sinkholes, wonders of the world, mile-high towers and Mars |
 | Launch point | 20 ledges on every map, on a relief map and with a real view from each edge |
 | Flight | Eight kinds of flight. Rings is a good place to begin, Stunts is the loudest |
 | Suit | Six suits. Bigger wings glide farther and roll slower |
+| Headcam sims | 42 other simulators, seen through a helmet camera |
+| Rally | Gatepost 83: thirty stages from the driver’s seat of a 1983 coupe |
 | Light | Nine to pick from, or let each map choose its own: a sea of clouds, a red sunset, a thunderstorm, the northern lights |
 Picture quality is in Settings. Start on Standard. The resolution looks after itself, up to 4K.
 # Flying
@@ -78,3 +80,52 @@ Hold {Z}, or B on a controller, to rewind and fly from there. Flights that used 
 Watch the replay after any flight, good or bad.
 # Six Cameras
 Press {V}, or Y on a controller: chase, helmet, face camera, under the suit, drone and spotter.
+# Headcam Sims
+Open **Headcam sims** in the menu for 42 more things to do in a helmet. Pick a picture and it opens.
+| Group | What is in it |
+| Snow and ice | Skiing, ski jumping, night luge, snowmobiles, a towed sled and a summit |
+| Dirt and road | Downhill bikes, motocross, a trail dog, a hill climb and a mountain road |
+| Air | A fighter jet, pylon racing, skydiving, a golden eagle, a drone and a rope swing |
+| Water | Surfing, foiling with dolphins, a kayak, orcas, a humpback and a cliff jump |
+| Beyond | A space docking, a house fire, fire spinning, a garden railway and a neon alley |
+The page before each one shows its goal and its buttons. {C} changes the camera and {Esc} pauses.
+Every sim has bronze, silver and gold. Your medals show on the pictures in the menu.
+# Gatepost 83
+It is 1983. The roads are narrow, the walls are stone, and a rally coupe is about to be driven faster than the people who built the gates had in mind.
+Open **Rally** and pick a stage. There are thirty in six regions, each with a **works time** to chase, and all of them can be driven both ways.
+| Region | What it is like |
+| The Isle | Green lanes between stone walls |
+| Skerry Coast | Cliff-top roads and squalls |
+| Carrick Forest | Fir trees and gravel |
+| High Passes | Alpine tarmac with long drops |
+| Vinterskog | Packed snow |
+| Costa Serra | Dry southern hills |
+| Do this | Keyboard | Controller |
+| Steer | {A} {D} or arrows | Left stick |
+| Go, brake | {W} {S} | RT, LT |
+| Handbrake | {Space} | A |
+| Shift | {E} {Q} | RB, LB |
+| Next view | {V} | View |
+| Back on the road, +5 seconds | {R} | Y |
+Every stage has at least one stone gateway barely wider than the car. Get through and you are told how many centimetres were left.
+# Listening To Your Co-Driver
+He speaks early, so listen to the end of the note. A corner has a **direction**, a **number**, and sometimes a warning.
+| He says | He means |
+| Hairpin | The slowest corner there is |
+| Low number | Slow. Brake in a straight line first |
+| High number | Fast. Lift, or do not |
+| Long | It goes on for longer than you expect |
+| Tightens | It gets worse before it gets better |
+# Three Ways To Slide
++ tire Tarmac: Grips hard, then lets go all at once. Be smooth.
++ block Gravel: The car moves about under you. Turn in early and let it.
++ snow Packed Snow: Do everything sooner than feels right, and more gently.
++ rain Weather: Rain and snowfall change all three. The first corner will tell you by how much.
+## The handbrake
+It swings the tail round a hairpin. Use a touch. Anywhere else it swings the tail into a wall.
+# Hints From the Notebook
+- Straighten the car before a gate, not in it.
+- Look past the gate at where you are going, not at the posts.
+- The bonnet view makes a gap look wider. It is not.
+- Watch the replay from the roadside. You will see how much road you did not use.
+- Try a stage backwards. It is a new road.
