@@ -31,6 +31,8 @@ A game here can hold both kinds of level, in any order. The hero can finish a 2D
 + person Make a hero: Select a model and give it the ability **Player**. There are 55 abilities, from enemies to shops.
 + shield Rules: The Rules tab says what happens when, with 157 actions and no code.
 + ghost Bring in a whole game: File, New game, then **Add its levels to this game**.
++ gear Share pieces: **3D models** in the 2D Library places a model as a picture. **2D pieces** in the 3D Library stands a piece up as a solid cut-out.
++ wave Share songs: On the Sound tab, take a song or a sound from the other side.
 $ 3,663 models, 62 skies, 50 kart tracks, 500 fighting moves. Start with one tree.
 # What a Piece Can Do
 fig 1

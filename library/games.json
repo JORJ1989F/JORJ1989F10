@@ -32443,7 +32443,7 @@
     "Game making",
     "Design"
    ],
-   "version": "5.0",
+   "version": "5.1",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32486,13 +32486,13 @@
     ]
    ],
    "about": [
-    "One studio builds both kinds of game. A 2D level and a 3D level sit in the same list, in any order, and hearts, score and the clock carry from one to the next. Pick a hero and some ground from the Library, press Play and the level runs where it stands.",
+    "One studio builds both kinds of game. A 2D level and a 3D level sit in the same list, in any order, and hearts, score and the clock carry from one to the next. Pick a hero and some ground from the Library, press Play and the level runs where it stands. Any 3D model can be placed in a 2D level as a picture, and any 2D piece can stand in a 3D level as a solid cut-out.",
     "The 2D side has 1,132 pieces drawn as shapes, 30 backdrops and 334 tested mechanics, from wall jumps to gates on switches. The 3D side has 3,663 models, 55 abilities, 157 actions, 62 skies, land you can shape, roads, 500 fighting moves and 50 kart tracks. Both draw at up to 3840 by 2160 pixels.",
     "97 demos with 250 levels, twelve 3D games and eight 3D maps show how it is done, and any of them can start a new game or join the one you have open. Level builders make a fresh 2D run or a 3D platform course in seconds.",
-    "Every level has its own song, and any sound can be changed. Guitar Pro, MIDI, Power Tab and MP3 files can be used. When the game is ready, export it as a web app with its own icons and offline support, or as one page."
+    "Every level has its own song, and any sound can be changed. Guitar Pro, MIDI, Power Tab and MP3 files can be used, and a song or sound from one side can be taken over to the other. When the game is ready, export it as a web app with its own icons and offline support, as one page, or as a Godot project with the 2D and 3D levels in one game."
    ],
    "features": [
-    "2D and 3D levels in one game",
+    "2D and 3D levels, pieces and songs in one game",
     "1,132 2D pieces and 3,663 3D models",
     "334 tested mechanics and 157 rule actions",
     "97 2D demos, 12 3D games, 8 3D maps",
@@ -32502,7 +32502,7 @@
     "101 tunes and songs, 214 more sounds",
     "MIDI editor and song editor",
     "Imports Guitar Pro, MIDI, Power Tab, MP3",
-    "Exports a web app, one page or a Godot project",
+    "One web app, page or Godot project for both",
     "Mouse, keyboard, touch and controller"
    ],
    "credits": "Produced by Jack Orville Rose Jr. Lettering is Barlow Semi Condensed and JetBrains Mono, under the SIL Open Font License.",
