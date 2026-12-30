@@ -16,6 +16,8 @@ Every flight is the same promise: step off, fly it well, open the parachute in t
 $ Gold is waiting on every one of 4,500 launch points.
 # Before You Start
 | Board | What it does |
+| Sport | Wingsuit, skydiving or paragliding |
+| Mission | For skydiving and paragliding: pick a picture, and the map comes with it |
 | Map | 225 places, from fjords and rock towers to sinkholes, wonders of the world, mile-high towers and Mars |
 | Launch point | 20 ledges on every map, on a relief map and with a real view from each edge |
 | Flight | Eight kinds of flight. Rings is a good place to begin, Stunts is the loudest |
@@ -80,6 +82,32 @@ Hold {Z}, or B on a controller, to rewind and fly from there. Flights that used 
 Watch the replay after any flight, good or bad.
 # Six Cameras
 Press {V}, or Y on a controller: chase, helmet, face camera, under the suit, drone and spotter.
+# Skydiving
+One hundred jumps, each on its own map. The aircraft is already up there. You are already regretting it.
+| Mission | What counts |
+| Spot landing | How close your feet come to the middle of the target |
+| Gates | The rings you fall through, then the landing |
+| Speed dive | Your top speed, head down, if you land it |
+| Tracking | How far you get across the sky before you open |
+| Link-up | The shapes you build with a team |
+| Under the wing | Gates again, but with the parachute already open |
+A red light means the aircraft is not over the right place yet. Green means go. Press {Space} to leave, and {Space} again to open.
+- Lie flat to fall slowly. Nose down puts your arms back and carries you forward.
+- {Shift} turns you head down, the fastest way there is.
+- {E} spreads you wide. That is how you rise back up to a team below you.
+! Forget to open and a small computer does it for you. That costs you the medal.
+# Paragliding
+Fifty flights. No engine, no hurry, and the air does the work if you ask it nicely.
+| Mission | What counts |
+| Spot landing | How close you land to the middle |
+| Thermal climb | How high you get above the start |
+| Ridge run | Gates along a slope the wind blows up |
+| Cross-country | Every marker, in order, then the landing |
+| Gate run | Gates on the way down, then the landing |
+- Blue columns are rising air. Fly in, wait for the climb needle to swing, then circle and stay inside.
+- On a ridge, stay close to the side the wind blows onto.
+- Nose down is faster but you sink more. A little nose up floats longest.
+- Hold nose up just before you touch down.
 # Headcam Sims
 Open **Headcam sims** in the menu for 42 more things to do in a helmet. Pick a picture and it opens.
 | Group | What is in it |
@@ -88,7 +116,7 @@ Open **Headcam sims** in the menu for 42 more things to do in a helmet. Pick a p
 | Air | A fighter jet, pylon racing, skydiving, a golden eagle, a drone and a rope swing |
 | Water | Surfing, foiling with dolphins, a kayak, orcas, a humpback and a cliff jump |
 | Beyond | A space docking, a house fire, fire spinning, a garden railway and a neon alley |
-The page before each one shows its goal and its buttons. {C} changes the camera and {Esc} pauses.
+The page before each one shows its goal and its buttons. {C} or the **View** button goes from the helmet to a chase camera to a wide one, and {Esc} pauses.
 Every sim has bronze, silver and gold. Your medals show on the pictures in the menu.
 # Gatepost 83
 It is 1983. The roads are narrow, the walls are stone, and a rally coupe is about to be driven faster than the people who built the gates had in mind.
@@ -105,10 +133,11 @@ Open **Rally** and pick a stage. There are thirty in six regions, each with a **
 | Go, brake | {W} {S} | RT, LT |
 | Handbrake | {Space} | A |
 | Shift | {E} {Q} | RB, LB |
-| Next view | {V} | View |
+| Next view, six of them | {V} | View |
 | Back on the road, +5 seconds | {R} | Y |
 Every stage has at least one stone gateway barely wider than the car. Get through and you are told how many centimetres were left.
 # Listening To Your Co-Driver
+He swears when a gate gets close. The bleep is on by default, and **Swearing** in the options makes him polite.
 He speaks early, so listen to the end of the note. A corner has a **direction**, a **number**, and sometimes a warning.
 | He says | He means |
 | Hairpin | The slowest corner there is |

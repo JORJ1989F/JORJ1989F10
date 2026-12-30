@@ -34111,7 +34111,7 @@
    "path": "../../JORJ1989F41/games/shadowskim/index.html",
    "manual": "manuals/books/shadowskim.txt",
    "exit": "own",
-   "tagline": "Fly a wingsuit off 225 maps. Then try 42 headcam sims and a rally from the driver’s seat.",
+   "tagline": "Wingsuit, skydiving and paragliding, then 42 headcam sims and a rally from the driver’s seat.",
    "kind": "game",
    "categories": [
     "Action and strategy",
@@ -34126,6 +34126,16 @@
     "Rally Racing"
    ],
    "keywords": [
+    "skydive",
+    "freefall",
+    "canopy",
+    "aircraft",
+    "paragliding",
+    "paraglider",
+    "thermals",
+    "ridge soaring",
+    "cross-country",
+    "missions",
     "wingsuit",
     "wing suit",
     "base jump",
@@ -34206,7 +34216,7 @@
     "Action",
     "Racing"
    ],
-   "version": "4.0",
+   "version": "5.0",
    "added": "2026-12-29",
    "input": [
     "Keyboard and mouse",
@@ -34247,6 +34257,14 @@
      "A stunt run: rolls, balloons and turbo gates"
     ],
     [
+     "../../JORJ1989F41/games/shadowskim/img/sp_sky.jpg",
+     "Skydiving: out of the door over the farmland"
+    ],
+    [
+     "../../JORJ1989F41/games/shadowskim/img/sp_para.jpg",
+     "Paragliding: one more turn in the lift"
+    ],
+    [
      "../../JORJ1989F41/games/shadowskim/headcam/art/shot2.jpg",
      "Headcam sims: downhill, with a wall on one side"
     ],
@@ -34267,12 +34285,15 @@
     "You stand on a ledge the size of a kitchen table with a village somewhere far below. Lean forward, wait three seconds, and the wings fill. From there it is you, the wind and the rock sliding past, close enough to chase your own shadow down the mountain.",
     "There are 225 maps: fjords, rock towers, red canyons and volcanoes, then sinkholes, wonders of the world, mile-high towers, floating islands and Mars. On twenty of them you leave a mountain far away and land in a big city. Each one has 20 places to jump from, and every one of them has been test-flown. Pick a ledge from the relief map, look over the edge, and go.",
     "Fly close to the rock to fill your boost, then burn it to climb over the next ridge. Roll, flip, bounce off a hot-air balloon and ride the rising air, and keep the chain going for bigger points. When the ground gets close, open the parachute and steer for the column of light. If you leave it too late, you get to watch the whole tumble in slow motion.",
+    "There are two more sports in the menu. Skydiving has 100 missions, each on its own map: walk to the door of a plane, a helicopter, a balloon or a lander, fall for a minute through gates or into a formation with three other jumpers, then steer the canopy to the target. Paragliding has 50: circle up in rising air, soar along a windy ridge, fly from marker to marker over the mountains, and put it down on the spot.",
     "Headcam Simulators and Gatepost 83 live here now. Open Headcam sims for 42 first-person simulators, from skiing and surfing to a house fire and a space docking. Open Rally for thirty stages in a 1983 coupe, seen from the driver’s seat, with a co-driver reading the notes and stone gates barely wider than the car."
    ],
    "features": [
     "225 maps with 20 launch points each, 4,500 in all",
-    "42 first-person headcam simulators: snow, dirt, air, water and beyond",
-    "Gatepost 83: 30 rally stages, each way, from the driver’s seat with spoken pace notes",
+    "100 skydiving missions on 100 maps: spot landings, gates, speed, tracking, link-ups and canopy courses",
+    "50 paragliding missions: rising air, ridge soaring, cross-country, slalom and spot landings",
+    "42 headcam simulators: snow, dirt, air, water and beyond, each with a helmet view and views from outside",
+    "Gatepost 83: 30 rally stages, each way, from the driver’s seat or five other views, with spoken pace notes and a co-driver who swears in bleeps",
     "20 flights from a far mountain into a big city",
     "Nine kinds of light: a sea of clouds, misty dawn, red sunset, thunderstorm, northern lights and more",
     "Every map picks the light that suits it best",
@@ -34366,7 +34387,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr 2026. The maps, pilot, sounds and flight model are made for this game, and the maps are not real places. Rock, grass and soil scans from ambientCG (CC0). Foliage and bark pictures from EZ-Tree by Dan Greenheck (MIT). 3D graphics by three.js (MIT). Lettering: Istok Web, Archivo, Barlow and Caveat (SIL Open Font License). The headcam sims list their scans and people in headcam/LICENSES.txt.",
-   "readme": "Fly a wingsuit from 4,500 ledges on 225 maps, try 42 headcam sims, and drive a 1983 rally car from the driver’s seat"
+   "readme": "Fly a wingsuit from 4,500 ledges, take on 100 skydives and 50 paragliding missions, try 42 headcam sims, and drive a 1983 rally car from the driver’s seat"
   }
  ]
 }
