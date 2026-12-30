@@ -42,7 +42,7 @@ Every one is built from what the account says: height, skin, eyes, hands, clothi
 fig 2
 A hundred and eighteen craft: eighteen kinds of object from the released videos, from a white capsule to a flock of birds, and a hundred more, each built from one famous report.
 # The Hundred
-fig 10 right
+fig 11 right
 Pick {100 from famous reports} in the craft list to see them, oldest first, from the tubes over Nuremberg in 1561 to the drones over New Jersey in 2024. Each card says what the witnesses described, how big they said it was, and what was found.
 - The shape follows the words of the report: a shoe heel is a shoe heel, an acorn is an acorn.
 - Press {Watch the sighting} to see it happen.
@@ -58,17 +58,18 @@ fig 3 right
 = part Just Watch @
 fig 8
 Prefer to sit back? Choose {Just watch the sightings} on the title screen. They play one after another, by themselves.
-- First you stand where the witness stood, and look up.
-- Then you see it through a camera: infrared, night vision, 16 mm film or hand-held.
+- You see each one through the kind of camera of its day: black and white film, home movies, video tape, a phone, infrared or night vision.
+- It is far away, and it does not hold still. Whoever is filming has to find it, follow it and focus.
 - A narrator says where it was, who saw it and what was found.
 | Key | What it does |
 | Left and right arrows | Previous and next sighting |
 | Space | Pause |
-| V | Witness, camera, both, or a close look all round |
+| V | Camera, witness then camera, witness, or a close look all round |
+| M | Wild flying, or only the moves in the report |
 | P | Quick, normal or slow |
 | N and C | Narrator and captions |
 | Esc | Back to the list |
-! These are recreations built from the reports, not real footage. Where nobody filmed the real thing, the caption says so.
+! These are recreations built from the reports, not real footage. Where nobody filmed the real thing, or the flying is dramatized, the caption says so.
 = part Real Air, Real Weight @
 In as-built craft the physics is the real thing.
 - Air thins with height the way it does in the U.S. Standard Atmosphere, and Mars, Venus and Titan have their own.
