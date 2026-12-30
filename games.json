@@ -2510,16 +2510,6 @@
       "size": 11325319
     },
     {
-      "id": "game-dev-studio-4k",
-      "name": "GDS3D",
-      "title": "4K Game Dev Studio 3D",
-      "path": "../JORJ1989F33/games/game-dev-studio-4k/index.html",
-      "readme": "Build 3D worlds from 3,662 models, play them on the spot, and export a web page, a web app, a Godot project or 3D models",
-      "kind": "app",
-      "added": "2026-12-29",
-      "size": 7961712
-    },
-    {
       "id": "force-majeure",
       "name": "FORCEMAJ",
       "title": "Force Majeure",
@@ -2596,6 +2586,7 @@
     "../JORJ1989F02/games/play-something",
     "../JORJ1989F19/games/play-something-beta",
     "../JORJ1989F05/games/gatepost-83",
-    "../JORJ1989F05/games/headcam-simulators"
+    "../JORJ1989F05/games/headcam-simulators",
+    "../JORJ1989F33/games/game-dev-studio-4k"
   ]
 }
