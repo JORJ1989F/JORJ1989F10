@@ -32,7 +32,7 @@ Every piece has a job, and you can change it. A cloud can be solid ground. A cra
 + gear Machines: Switches and gates on four channels, teleporters, fans, crates, lasers, ladders and lifts.
 + shield Power-ups: Shield, speed, magnet, power star, high jump, blaster, jet pack, freeze, double points and extra time.
 + wave Ground: Ice, mud, bouncy, moving belts, and blocks that crumble or break.
-# 264 Things a Game Can Do
+# 334 Things a Game Can Do
 
 Every one of these has its own test that plays it and checks the result.
 
@@ -47,6 +47,8 @@ Pieces: fields that change gravity, speed, jumping, shooting or health inside th
 Level rules, under Levels, More rules: win by collecting, scoring, surviving or beating every enemy; bonuses for par time, a perfect run and no hits; limits on hearts, jumps and shots; wind, rising lava, an icy world, wrap-round edges, a camera that never goes back, mirror controls and more.
 
 New in 3.1. Heroes can duck under low gaps, walk up steps, walk on water, gather speed, aim down, be pushed by their own shots, and have a guard orb, a buddy that shoots, camouflage, a second chance or a parachute. Enemies can copy you, rise, rain down, go up and down, get up again, steal points, chill you, pull you in, send shots back or fire in a ring. Blocks can blink, take several hits, break in chains, stop only enemies or let shots through. Collectibles can run away or vanish. Levels can have earthquakes, falling rocks, shifting gravity, turning wind and a clock that grows as you collect. A finish can lead to any level you like.
+
+New in 3.4. Heroes can grab ledges, stick to walls, zip up on a grapple, go back two seconds, stand on their own clouds, dig down, stun enemies with a hard landing, or drive like a car. Shots can explode, freeze, push, repeat, go through walls, fire eight ways, aim themselves or leave a step on a wall. Enemies can circle you, crawl round walls and ceilings, leap, roll, guard a post, sleep until a switch, protect each other, hold on to you or grow with every hit. Collectibles can be numbered or switch a channel on. Four power-ups make you tiny or giant, take you to the next checkpoint, or turn enemies into coins. Level rules add floods, day and night, a hot floor, enemies that arrive, power-ups that drop in, time that stops when you do, and three new ways to win.
 
 # 77 Demos to Start From
 fig 2
