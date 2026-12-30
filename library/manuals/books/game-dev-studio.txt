@@ -50,9 +50,9 @@ New in 3.1. Heroes can duck under low gaps, walk up steps, walk on water, gather
 
 New in 3.4. Heroes can grab ledges, stick to walls, zip up on a grapple, go back two seconds, stand on their own clouds, dig down, stun enemies with a hard landing, or drive like a car. Shots can explode, freeze, push, repeat, go through walls, fire eight ways, aim themselves or leave a step on a wall. Enemies can circle you, crawl round walls and ceilings, leap, roll, guard a post, sleep until a switch, protect each other, hold on to you or grow with every hit. Collectibles can be numbered or switch a channel on. Four power-ups make you tiny or giant, take you to the next checkpoint, or turn enemies into coins. Level rules add floods, day and night, a hot floor, enemies that arrive, power-ups that drop in, time that stops when you do, and three new ways to win.
 
-# 77 Demos to Start From
+# 97 Demos to Start From
 fig 2
-File, New game has 77 finished demos with 200 levels, grouped as Run, Auto-run, Tricks, Tower, Swim, Maze, Arena and Puzzle. Pick a group or search by name. Open one, press Play, then change anything. Six demos were built by hand; the rest come from short recipes, and the test player has finished every level.
+File, New game has 97 finished demos with 250 levels, grouped as Run, Auto-run, Tricks, Tower, Swim, Maze, Arena, Drive and Puzzle. Pick a group or search by name. Open one, press Play, then change anything. Six demos were built by hand; the rest come from short recipes, and the test player has finished every level.
 | Game | What it shows |
 | Flag Run | Running and jumping, lava, a key and a portal |
 | Deep and High | Swimming, ladders, fans, lifts, lasers and a timed climb |
@@ -64,7 +64,7 @@ File, New game has 77 finished demos with 200 levels, grouped as Run, Auto-run, 
 | Moon Lab | A trick course: low gravity, lifts and doors that jump you about |
 # A Level in Ten Seconds
 fig 3
-File, Generate a level has seven builders: run and jump, trick course, tower climb, swim, maze, open field and puzzle rooms, in 65 looks between them. Each is laid out so it can be finished. Roll again until you like it, then add it and make it yours.
+File, Generate a level has eight builders: run and jump, trick course, tower climb, swim, maze, open field, race track and puzzle rooms, in over 80 looks between them. Each is laid out so it can be finished. Roll again until you like it, then add it and make it yours.
 ! The level check in the Inspector tells you when something cannot work, such as a gate with no switch or a hero with nothing to stand on.
 # Good Habits
 + eye Play Early: Press Play after every few pieces. A jump that looks easy is not always easy.
