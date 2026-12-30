@@ -33444,7 +33444,7 @@
    "title": "Left Standing",
    "path": "../../JORJ1989F10/games/left-standing/index.html",
    "manual": "manuals/books/left-standing.txt",
-   "tagline": "Two hundred real places that everybody left. Go in and see what is still there.",
+   "tagline": "Two hundred and ten real places that everybody left. Go in and see what is still there.",
    "kind": "game",
    "categories": [
     "Walking and exploring"
@@ -33498,7 +33498,7 @@
     "Simulation",
     "First person"
    ],
-   "version": "2.0",
+   "version": "2.1",
    "added": "2026-12-29",
    "updated": "2026-12-29",
    "input": [
@@ -33545,14 +33545,14 @@
     ]
    ],
    "about": [
-    "Pick a place on the map and walk in. There are two hundred of them, from sea forts and missile bunkers to seaside hotels, mining towns, steelworks and hospitals. Every one is a real place, and every one is built at one unit to the metre.",
+    "Pick a place on the map and walk in. There are two hundred and ten of them, from sea forts and missile bunkers to seaside hotels, mining towns, steelworks and hospitals. Every one is a real place, and every one is built at one unit to the metre.",
     "You are there to survey it. Photograph three things, read three survey tags, and the place is finished. Bring a laser that measures any distance, a two-metre pole for scale, a torch, and a drone view for the big ones.",
     "Every place is dressed for what it was. Hospitals have wheelchairs and drip stands, prisons have bunks and broken gates, mines have tubs and winches, and seaside places have anchors and nets. Roads break up under weeds, wires sag between leaning poles, and somebody has always left a car.",
     "Change the hour, the cloud, the mist, the rain, the snow or the dust whenever you like, then save a still at 3840 by 2160.",
     "The buildings are simplified models made in code, not scans. Published sizes are used where we had them, and estimates are marked as estimates. It is heavy on the graphics card: start on High, and go down a step if it feels slow. It is an original game and is not connected with any television series."
    ],
    "features": [
-    "200 real places in every part of the world",
+    "210 real places in every part of the world",
     "117 kinds of things left behind, matched to each place",
     "Built to scale, with a laser to check",
     "Three photographs and three survey tags in each place",
@@ -33624,7 +33624,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The places, textures, skies and sounds are made in code. 3D graphics use three.js (MIT) and three-mesh-bvh (MIT). Coastlines from Natural Earth (public domain). Lettering: Big Shoulders Stencil and Instrument Sans (SIL Open Font License).",
-   "readme": "Walk through 200 real abandoned places around the world, built to scale: bunkers, ghost towns, sea forts and empty hospitals, in up to 4K"
+   "readme": "Walk through 210 real abandoned places around the world, built to scale: bunkers, ghost towns, sea forts and empty hospitals, in up to 4K"
   },
   {
    "id": "unidentified-test-flight",

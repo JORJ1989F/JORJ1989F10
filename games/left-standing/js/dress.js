@@ -15,6 +15,7 @@ const KINDS = [
 // places whose parts or notes point the wrong way
 const SET = { road: 'grand-goulets mam-tor foreshore petrobras centralia borovsko sarajevo', rail: 'crozet canfranc thurmond', radar: 'teufelsberg hario herouni camp-hero denge', ship: 'rubjerg waugoshance bahia-honda djupavik', war: 'orford cheorwon torpedownia black-hills buckner fort-jefferson nekoma', mine: 'porto-flavia cable-ingles chacabuco', monument: 'buzludzha the-henge yekaterinburg linnahall heavy-load initiation-well phoenix-shot shukhov', village: 'kolmanskop ksar tyneham san-pietro gamsutl houtouwan spinalonga dallol', town: 'hashima plymouth doel ponte-city variety-theatre 1936-olympic salton', mill: 'packard kreenholm cockatoo montech', castle: 'vardzia pidhirtsi chateau old-croton paris', hotel: 'cape-romano', dam: 'inchindown' };
 export function kindOf(s, k) {
+  if (s.env.kind) return s.env.kind;
   for (const q in SET) if (SET[q].split(' ').some(x => s.id.startsWith(x))) return q;
   const t = (s.name + ' ' + s.note).toLowerCase(), p = k.parts.map(q => q.n); const has = (r) => r.test(t);
   const big = [...k.parts].sort((a, b) => vol(b) - vol(a))[0]; const main = big ? KINDS.find(q => q[1]([big.n])) : null;

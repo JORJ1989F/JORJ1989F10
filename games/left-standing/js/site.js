@@ -5,11 +5,12 @@ import { Terrain } from './world.js';
 import * as P1 from './parts1.js';
 import * as P2 from './parts2.js';
 import * as P3 from './parts3.js';
+import * as P4 from './parts4.js';
 import { SITES } from './sites.js';
 import { dress } from './dress.js';
 import { MORE2 } from './detail2.js';
 const size = (p) => Math.min(400, p.bx[3] - p.bx[0]) * Math.max(3, p.bx[4] - Math.max(p.bx[1], -20)) + Math.min(400, p.bx[5] - p.bx[2]) * 3;
-const LIB = { ...P1, ...P2, ...P3 };
+const LIB = { ...P1, ...P2, ...P3, ...P4 };
 export { SITES };
 export function buildSite(s) {
   const E = { ...s.env }, seed = 1000 + s.i * 7919; if (E.valley === null) delete E.valley; const T = new Terrain(E, seed), k = new Kit(seed); k.ground = (x, z) => T.base(x, z); k.more = (n, o) => k.trim((R) => MORE2[n](k, { ...o }, R));

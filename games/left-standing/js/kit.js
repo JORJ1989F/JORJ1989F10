@@ -17,13 +17,15 @@ export class Kit {
   constructor(seed) {
     this.b = new Map(); this.col = new Grow(Float32Array, 65536); this.cs = new Grow(Uint8Array, 8192); this.m = new THREE.Matrix4(); this.nm = new THREE.Matrix3(); this.stack = []; this.ident = true;
     this.exp = 1; this.tint = [1, 1, 1]; this.R = rng(seed); this.lod = 0; this.nc = false; this.floors = []; this.subj = []; this.lad = []; this.ivy = []; this.parts = []; this.props = new Map(); this.cuts = []; this.lights = []; this.pads = []; this.waters = []; this.ground = () => 0; this.box3 = new THREE.Box3(); this.tracks = []; this.surfaces = ['c', 'w', 'm', 'd', 'g', 's', 'v', 'n'];
-    this.R2 = rng(seed + 991); this.more = () => { }; this.fine = 1; this.weeds = []; this.nd = 0; this.fh = 3;
+    this.R2 = rng(seed + 991); this.more = () => { }; this.fine = 1; this.weeds = []; this.trees = []; this.nd = 0; this.fh = 3;
   }
   // decoration: drawn from its own random stream and left out of the measured size, so adding detail never moves or resizes a building
   trim(fn) { if (!this.fine) return; const t = this.track, R = this.R; this.track = null; this.R = this.R2; const e = this.exp; fn(this.R2); this.exp = e; this.track = t; this.R = R; }
   // flat mark on a surface: a, b, c, d counter-clockwise from outside; kind is a cell of the 4 x 4 mark sheet
   mark(kind, a, b, c, d, o) { if (this.nd++ > 9000) return; const u = (kind % 4) / 4 + .004, v = (kind >> 2) / 4 + .004, w = .242, f = o && o.flip; this.q('decal', a, b, c, d, f ? [u + w, v, u, v, u, v + w, u + w, v + w] : [u, v, u + w, v, u + w, v + w, u, v + w], { nc: true, ...o }); }
   weed(kind, x, y, z, s = 1) { const p = this.w(x, y, z); this.weeds.push([kind, p.x, p.y, p.z, s, this.exp]); }
+  // a full-size tree at an exact spot, for the places where one has grown into the walls
+  tree(kind, x, y, z, s = 1) { const p = this.w(x, y, z); this.trees.push([kind, p.x, p.y, p.z, s, this.trees.length]); }
   // transforms
   tf(mat, fn) { const p = this.m, n = this.nm; this.m = new THREE.Matrix4().multiplyMatrices(p, mat); this.nm = new THREE.Matrix3().setFromMatrix4(this.m); fn(); this.m = p; this.nm = n; }
   at(x, y, z, ry, fn) { this.tf(new THREE.Matrix4().makeRotationY(ry || 0).setPosition(x, y, z), fn); }

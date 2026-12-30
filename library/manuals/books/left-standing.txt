@@ -11,7 +11,7 @@ Then the money ran out, or the war ended, or the bus came and everybody got on i
 -- Your Job
 You are a surveyor. You go in with a camera, a laser and a torch, and you write down what is still there.
 You leave it the way you found it.
-= quest Survey All 200
+= quest Survey All 210
 fig 0
 Each place has six jobs: three photographs and three survey tags. Do all six and the place is finished on the map.
 $ Finished places turn green on the map.
