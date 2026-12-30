@@ -1,4 +1,4 @@
-logo SIM / PACK // Seven simulators, one night
+logo SIM / PACK // Eight simulators, one night
 code smpk
 band #0b0e10
 frame #ffd36b
@@ -23,17 +23,18 @@ Press {Esc} or the Menu button for the pause menu.
 # Getting Around
 controls
 Every sim has buttons of its own. **Controls** in the pause menu shows them, for keys and for a controller.
-= part The Night @7
-Seven places, in the order the clock reaches them.
+= part The Night @8
+Eight places, in the order the clock reaches them.
 # What Is Open
 + star 9:10 pm, Home Aquarium: Build a planted tank, keep the water safe, and raise fish that behave like real ones.
 + star 11:40 pm, Campfire: Gather wood, strike a spark, and keep one fire alive in a dark forest until morning.
 + car 2:15 am, Deep Fog: Drive home on a back road when you can only see ten feet ahead.
 fig 1
++ snow 3:05 am, Snowblind: Drive through a whiteout when the road, the sky and the ditch are all the same white.
 + star 4:00 am, Street Sweeper: Clean the empty downtown streets before the city wakes up.
 + star 4:45 am, Garbage Truck: Work the arm, crush the load, and clear the whole route before sunrise.
-+ fish 5:52 am, Fishing at Dawn: Mist, still water and one rod. Read the lake and land the big one.
 fig 4
++ fish 5:52 am, Fishing at Dawn: Mist, still water and one rod. Read the lake and land the big one.
 + star 12:20 pm, Drowned Town: Dive the streets of a town that has been under a lake for seventy years.
 # If It Runs Slowly
 ~ Leave Resolution on Up to 4K, so it can choose for itself.
