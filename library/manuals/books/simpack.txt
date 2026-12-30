@@ -1,0 +1,37 @@
+logo SIM / PACK // Three simulators, one night
+code smpk
+band #0b0e10
+frame #ffd36b
+deep #101a20
+icon moon
+save Every sim saves by itself when you pause or leave. There are three more slots in the pause menu.
+= story One Night
+At nine in the evening somebody is feeding their fish. At four in the morning somebody is washing the streets. In between there is fog on the road, a fire that needs another log, and a lake that has not woken up yet.
+Most people sleep through all of it. SimPack is for staying up.
+= quest Pick an Hour
+fig 0
+Each picture on the front page is one simulator, at one hour of the night. Choose it and press Play. Continue takes you back to where you left it.
+$ Nothing has to be won. Most sims have a calm mode with no clock, on their own page in Settings or when you start.
+# Before You Start
+Press {Esc} or the Menu button for the pause menu.
+| Setting | What it changes |
+| Resolution | Up to 4K, or a fixed size. Up to 4K finds the sharpest picture your computer can keep smooth |
+| Quality | Fog, shadows, reflections and how much there is to see |
+| Brightness and Text size | For your screen and your eyes |
+| Vibration and Look speed | For your controller |
+| Save states | Three slots for each sim, and a code you can carry to another device |
+# Getting Around
+controls
+Every sim has buttons of its own. **Controls** in the pause menu shows them, for keys and for a controller.
+= part The Night @3
+Three places, in the order the clock reaches them.
+# What Is Open
++ star 9:10 pm, Home Aquarium: Build a planted tank, keep the water safe, and raise fish that behave like real ones.
++ car 2:15 am, Deep Fog: Drive home on a back road when you can only see ten feet ahead.
++ star 4:00 am, Street Sweeper: Clean the empty downtown streets before the city wakes up.
+fig 1
+# If It Runs Slowly
+~ Leave Resolution on Up to 4K, so it can choose for itself.
+~ Set Quality to Medium or Low.
+~ Close other tabs that are showing video or games.
+! The picture is drawn by your graphics card. On a computer without one, these sims will be slow at any setting.

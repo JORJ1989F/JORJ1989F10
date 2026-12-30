@@ -2591,6 +2591,15 @@
       "readme": "Fly a wingsuit from 2,100 ledges on 105 maps. Boost, roll, skim the rock and land on the light",
       "added": "2026-12-29",
       "size": 538083689
+    },
+    {
+      "id": "simpack",
+      "name": "SIMPACK",
+      "title": "SimPack",
+      "path": "../JORJ1989F37/games/simpack/index.html",
+      "readme": "Three realistic simulators in one app, each at its own hour of the night",
+      "added": "2026-12-30",
+      "size": 65210262
     }
   ],
   "gone": [

@@ -33440,6 +33440,142 @@
    "readme": "Ride or walk through eighteen scenes of Christmas lights, inflatables and moving displays, from the front yard to a lake of lanterns"
   },
   {
+   "id": "simpack",
+   "title": "SimPack",
+   "path": "../../JORJ1989F37/games/simpack/index.html",
+   "manual": "manuals/books/simpack.txt",
+   "exit": "own",
+   "tagline": "Three realistic simulators, each at its own hour of the night.",
+   "kind": "game",
+   "categories": [
+    "Work simulators",
+    "Walking and exploring"
+   ],
+   "tags": [
+    "Simulator",
+    "Realistic",
+    "3D",
+    "First-Person",
+    "Night"
+   ],
+   "keywords": [
+    "simpack",
+    "sim pack",
+    "simulator",
+    "sim",
+    "simulation",
+    "realistic",
+    "3d",
+    "4k",
+    "night",
+    "relaxing",
+    "controller",
+    "home aquarium",
+    "aquarium",
+    "fish",
+    "tank",
+    "planted",
+    "neon",
+    "tetra",
+    "angelfish",
+    "water",
+    "chemistry",
+    "deep fog",
+    "fog",
+    "driving",
+    "car",
+    "back",
+    "road",
+    "drive",
+    "street sweeper",
+    "street",
+    "sweeper",
+    "cleaning",
+    "downtown",
+    "truck"
+   ],
+   "genres": [
+    "Simulation",
+    "Exploration",
+    "Cozy"
+   ],
+   "version": "0.3",
+   "added": "2026-12-30",
+   "input": [
+    "Controller",
+    "Keyboard and mouse",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F37/games/simpack/art/cover.jpg",
+   "spine": {
+    "bg": "#0b0e10",
+    "ink": "#ffffff",
+    "font": "../../JORJ1989F37/games/simpack/assets/fonts/archivo.woff2",
+    "size": 1.2
+   },
+   "hero": "../../JORJ1989F37/games/simpack/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F37/games/simpack/art/shot1.jpg",
+     "Home Aquarium, 9:10 pm"
+    ],
+    [
+     "../../JORJ1989F37/games/simpack/art/shot2.jpg",
+     "Deep Fog, 2:15 am"
+    ],
+    [
+     "../../JORJ1989F37/games/simpack/art/shot3.jpg",
+     "Street Sweeper, 4:00 am"
+    ]
+   ],
+   "about": [
+    "SimPack is one night in three places. Home Aquarium is at 9:10 pm, and the clock moves on from there: Home Aquarium, Deep Fog and Street Sweeper.",
+    "These are real simulators. Water has chemistry, wood has moisture, tires have grip, fish have moods and fog stops you seeing further than your brakes can handle. You learn how each thing works by doing it.",
+    "The picture goes up to 4K, with light you can see in the air, mirror reflections on wet ground and photo-scanned materials. All the sound is made live."
+   ],
+   "features": [
+    "Home Aquarium: Build a planted tank, keep the water safe, and raise fish that behave like real ones.",
+    "Deep Fog: Drive home on a back road when you can only see ten feet ahead.",
+    "Street Sweeper: Clean the empty downtown streets before the city wakes up.",
+    "Full controller support in every menu and every sim",
+    "Autosave, three save slots and save codes for each sim"
+   ],
+   "controls": [
+    [
+     "Move or steer",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Gas and brake",
+     "RT and LT",
+     "W and S"
+    ],
+    [
+     "Use",
+     "A",
+     "E"
+    ],
+    [
+     "Pause, settings, saves",
+     "Menu",
+     "Esc"
+    ],
+    [
+     "Every other button",
+     "Pause, then Controls",
+     "Pause, then Controls"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr 2026. Materials and skies: Poly Haven and ambientCG (CC0). Models: Khronos samples (CC0 and CC BY 4.0) and Babylon.js assets (CC BY 4.0). Trees: ez-tree (MIT). 3D graphics by three.js (MIT). Typeface: Archivo (OFL).",
+   "readme": "Three realistic simulators in one app, each at its own hour of the night"
+  },
+  {
    "id": "left-standing",
    "title": "Left Standing",
    "path": "../../JORJ1989F10/games/left-standing/index.html",
