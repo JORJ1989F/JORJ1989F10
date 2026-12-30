@@ -39,6 +39,6 @@ export function makeShots(site, sim, first, blocks) {
     close: (t) => ({ p: [fp[0] + Math.sin(a4) * edge, y4, fp[2] + Math.cos(a4) * edge], t: [fp[0] * 0.8, Math.min(H * 0.3, 4) + t * 0.12, fp[2] * 0.8], fov: 58, hand: 1.5 }),
     side: (t) => ({ p: [Math.sin(a3) * d0 * 1.15, 6 + t * 0.2, Math.cos(a3) * d0 * 1.15], t: [0, H * 0.34, 0], fov: 40, hand: 0.8 }),
   };
-  const cut = H < 42 ? [[0, 'close'], [1.7, 'wide'], [6.5, 'drone'], [13, 'side'], [20, 'wide']] : [[0, 'close'], [1.7, 'wide'], [4.4, 'street'], [6.2, 'drone'], [14, 'side'], [21, 'wide']]; /* low buildings: the street is nothing but dust by then */ S.director = (t) => { let k = cut[0]; for (const c of cut) if (t >= c[0]) k = c; return S[k[1]](t - k[0]); };
+  const cut = H < 42 ? [[0, 'close'], [1.7, 'wide'], [6.5, 'drone'], [13, 'side'], [20, 'wide']] : [[0, 'close'], [1.7, 'wide'], [6, 'drone'], [14, 'side'], [21, 'wide']]; /* low buildings: the street is nothing but dust by then */ S.director = (t) => { let k = cut[0]; for (const c of cut) if (t >= c[0]) k = c; return S[k[1]](t - k[0]); };
   return S;
 }
