@@ -1,0 +1,60 @@
+logo SHADOW // skim
+code skim
+band #ffcb05
+frame #3a4147
+deep #101112
+icon wind
+save Settings, best flights and medals are kept in this browser.
+warn Fast movement and camera shake. Motion blur and camera shake can be switched off in Settings.
+= story Your Shadow Is the Closest Thing to You
+You are standing on a ledge the size of a kitchen table. There is a village down there somewhere.
+The suit is zipped. The helmet camera is on. Everyone who loves you has stopped asking why.
+Lean forward. Wait three seconds. Then the wings fill, and the mountain starts to slide past.
+Watch your shadow. When it gets bigger, so does everything else.
+= quest Ledge to Meadow
+Every flight is the same promise: step off, fly it well, open the parachute in time, and land on the light.
+$ Gold is waiting on every one of 2,100 launch points.
+# Before You Start
+| Board | What it does |
+| Map | 105 places in ten groups, from fjords and rock towers to canyons, sea cliffs and volcanoes |
+| Launch point | 20 ledges on every map, on a relief map and with a real view from each edge |
+| Flight | Seven kinds of flight. Rings is a good place to begin |
+| Suit | Six suits. Bigger wings glide farther and roll slower |
+| Light | Morning, midday or evening. The mountain shadows really move |
+Picture quality is in Settings. Start on Standard. The resolution looks after itself, up to 4K.
+# Flying
+controls
+& Dive: Nose down builds speed. Speed lets you flatten out or climb for a moment.
+& Tuck: Pulls the wings in for a steep, fast drop.
+& Stall: Pull too long and the suit stops flying. Nose down to get it back.
+! Wait three seconds after you step off before you turn.
+# Rings
+The next ring glows orange. Fly through it.
+- Every ring in a row is worth more, up to five times.
+- The middle of a ring pays half as much again.
+- Gold rings are smaller and worth 250.
+- Each ring gives you a small kick of speed.
+- Missing one ends the run, not the flight.
+# Landing on the Light
+A column of light stands where you should land, and a yellow marker shows the way and the distance.
+Open the parachute when the game asks, with at least 120 meters below you. Turn with left and right. Pull back just before you touch down.
+| Distance from the middle | How it went |
+| Under 3 m | Right on the light |
+| Under 8 m | Inside the second circle |
+| Under 16 m | Inside the third circle |
+| Under 28 m | Inside the big circle |
+In Rings, a landing in the middle is worth 1,500 points.
+# Seven Flights
+| Flight | What counts |
+| Rings | Points for rings, runs and the landing |
+| Low line | Staying close to the rock |
+| Free flight | Nothing. Enjoy it |
+| Speed run | Your top speed, if you land it |
+| Max glide | How far you get from the ledge |
+| Target | Hitting the foam bullseye on the tower |
+| Formation | Holding the slot behind three pilots |
+# When It Goes Wrong
+Hold {Z}, or B on a controller, to rewind and fly from there. Flights that used rewind are not logged.
+Watch the replay after any flight, good or bad.
+# Six Cameras
+Press {V}, or Y on a controller: chase, helmet, face camera, under the suit, drone and spotter.

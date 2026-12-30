@@ -33827,6 +33827,185 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr 2026. Maps: NASA Blue Marble, Lunar Reconnaissance Orbiter and MOLA, Solar System Scope (CC BY 4.0), Viewfinder Panoramas by Jonathan de Ferranti. Ground materials: ambientCG and Poly Haven (CC0). Stars: HYG Database (CC BY-SA 4.0). Constellations: d3-celestial. 3D graphics by three.js (MIT).",
    "readme": "Fly the craft from the UAP videos as one of 500 reported beings, from a dry lake bed on Earth to other galaxies"
+  },
+  {
+   "id": "shadowskim",
+   "title": "Shadowskim",
+   "path": "../../JORJ1989F41/games/shadowskim/index.html",
+   "manual": "manuals/books/shadowskim.txt",
+   "exit": "own",
+   "tagline": "Step off the ledge. Skim the rock. Thread the rings. Land on the light.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy",
+    "Adventure"
+   ],
+   "tags": [
+    "Simulator",
+    "3D",
+    "Flight",
+    "Realistic",
+    "Sports"
+   ],
+   "keywords": [
+    "wingsuit",
+    "wing suit",
+    "base jump",
+    "base jumping",
+    "skydiving",
+    "parachute",
+    "flying",
+    "flight",
+    "mountains",
+    "alps",
+    "dolomites",
+    "fjord",
+    "canyon",
+    "cliff",
+    "proximity",
+    "rings",
+    "waypoint",
+    "landing",
+    "helmet camera",
+    "realistic",
+    "3d",
+    "4k",
+    "simulator",
+    "sim",
+    "extreme sports",
+    "gopro",
+    "formation",
+    "norway",
+    "controller",
+    "105 maps"
+   ],
+   "genres": [
+    "Simulation",
+    "Sports",
+    "Action"
+   ],
+   "version": "2.0",
+   "added": "2026-12-29",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F41/games/shadowskim/art/cover.jpg",
+   "spine": {
+    "bg": "#101112",
+    "ink": "#ffcb05",
+    "font": "../../JORJ1989F41/games/shadowskim/fonts/istok-web-latin-700-normal.woff2",
+    "size": 1.2
+   },
+   "hero": "../../JORJ1989F41/games/shadowskim/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F41/games/shadowskim/art/shot1.jpg",
+     "Threading the rings at Sawtooth Alley"
+    ],
+    [
+     "../../JORJ1989F41/games/shadowskim/art/shot2.jpg",
+     "On the ledge above Black Fjord"
+    ],
+    [
+     "../../JORJ1989F41/games/shadowskim/art/shot3.jpg",
+     "Red Canyon, seven seconds after the step"
+    ],
+    [
+     "../../JORJ1989F41/games/shadowskim/art/shot4.jpg",
+     "The Green Ramparts from the drone"
+    ],
+    [
+     "../../JORJ1989F41/games/shadowskim/art/shot5.jpg",
+     "The face camera in the White Couloir"
+    ],
+    [
+     "../../JORJ1989F41/games/shadowskim/art/shot6.jpg",
+     "Twenty launch points to pick from on every map"
+    ]
+   ],
+   "about": [
+    "You stand on a ledge the size of a kitchen table with a village somewhere far below. Lean forward, wait three seconds, and the wings fill. From there it is you, the wind and the rock sliding past, close enough to chase your own shadow down the mountain.",
+    "There are 105 maps: deep valleys, fjords, lone peaks, rock towers, misty karst, red canyons, sea cliffs, volcanoes and granite spires. Each one has 20 places to jump from, and every one of them has been test-flown. Pick a ledge from the relief map, look over the edge, and go.",
+    "Thread the rings for points and speed, or stay low for the highest line score. When the ground gets close, open the parachute and steer for the column of light. The suit really flies: speed gives you lift, pulling too long stalls it, and a dive buys the speed back."
+   ],
+   "features": [
+    "105 maps with 20 launch points each, 2,100 in all",
+    "Rings that build a combo, with gold ones worth more",
+    "A column of light and a marker that show where to land",
+    "Seven kinds of flight, including wingmen and a foam target on a tower",
+    "Six suits that fly differently",
+    "Six cameras, with a helmet view and a face camera",
+    "Morning, midday and evening, with real mountain shadows",
+    "Rewind five seconds or watch the whole replay",
+    "Full controller support, with rumble and button names on screen",
+    "Draws at up to 4K and plays with no connection"
+   ],
+   "controls": [
+    [
+     "Nose down, nose up",
+     "Left stick",
+     "W, S"
+    ],
+    [
+     "Bank",
+     "Left stick",
+     "A, D"
+    ],
+    [
+     "Tuck and dive",
+     "RT",
+     "Shift"
+    ],
+    [
+     "Slow down",
+     "LT",
+     "E"
+    ],
+    [
+     "Step off, open the parachute",
+     "A",
+     "Space"
+    ],
+    [
+     "Rewind",
+     "Hold B",
+     "Hold Z"
+    ],
+    [
+     "Change view",
+     "Y",
+     "V"
+    ],
+    [
+     "Look around",
+     "Right stick",
+     "Right mouse button"
+    ],
+    [
+     "Smoke",
+     "X",
+     "X"
+    ],
+    [
+     "Start over",
+     "View",
+     "R"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "P"
+    ],
+    [
+     "Full screen",
+     "",
+     "F"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr 2026. The maps, pilot, sounds and flight model are made for this game, and the maps are not real places. Rock, grass and soil scans from ambientCG (CC0). Foliage and bark pictures from EZ-Tree by Dan Greenheck (MIT). 3D graphics by three.js (MIT). Lettering: Istok Web (SIL Open Font License).",
+   "readme": "Fly a wingsuit from 2,100 ledges on 105 maps, thread the rings, and land on the light"
   }
  ]
 }
