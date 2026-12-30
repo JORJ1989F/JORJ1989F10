@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script src="../shared/screen.js" data-game="drop-day" data-box="own"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="author" content="Jack Orville Rose Jr">
@@ -8,10 +8,10 @@
 <title>Drop Day</title>
 <meta name="claude:search" content="Drop Day is a realistic 3D demolition simulator game. Plan charges and delays on 124 buildings, towers and bridges, then watch them collapse under a real structural load solver, or use a wrecking ball crane and an excavator. Contracts, free demolition, replay cameras, photo stills at 3840 by 2160. Also called: building demolition game, implosion simulator, blow up buildings, destruction physics sandbox.">
 <link rel="stylesheet" href="./lib/fonts.css">
-<script>/* The play window: the title, every menu and the game live inside one box, a bit over a third of the screen to start with. */
+<script>/* The play window: the title, every menu and the game live inside one box, half of the screen to start with. */
 (function(){var o={};try{o=JSON.parse(localStorage.getItem('dropday.settings'))||{}}catch(e){}
 var coarse=false;try{coarse=matchMedia('(pointer:coarse)').matches}catch(e){}
-var EXE=0,F={third:1/3,mid:.42,half:1/2,two:2/3,full:1},R=document.documentElement;
+var EXE=0,F={third:1/3,mid:.5,half:.6,two:2/3,full:1},R=document.documentElement;
 var B=window.Box={coarse:coarse,x:0,y:0,w:innerWidth,h:innerHeight,fills:true,mode:F[o.size]?o.size:'mid',pick:null,
  apply:function(){var W=Math.max(1,innerWidth),H=Math.max(1,innerHeight),f=F[B.mode]||1,fs=document.fullscreenElement||document.webkitFullscreenElement;
   if(EXE||coarse||fs||f>=1){B.x=B.y=0;B.w=W;B.h=H}else{B.w=Math.min(W,Math.max(640,Math.round((screen.width||W)*f)));B.h=Math.min(H,Math.max(360,Math.round((screen.height||H)*f)));B.x=Math.round((W-B.w)/2);B.y=Math.max(0,Math.round((H-B.h)/2)-(H-B.h>120?26:0))}
@@ -198,7 +198,7 @@ dl{display:grid;grid-template-columns:1fr auto;gap:5px 16px;margin:14px 0;paddin
 .padded,.padded *{cursor:none!important}
 </style>
 </div>
-<nav id="mat" aria-label="Window size"><button data-w="third">Small</button><button data-w="mid">Medium</button><button data-w="half">Half</button><button data-w="two">Large</button><button data-w="full">Full window</button></nav>
+<nav id="mat" aria-label="Window size"><button data-w="third">Small</button><button data-w="mid">Half</button><button data-w="half">Bigger</button><button data-w="two">Large</button><button data-w="full">Full window</button></nav>
 
 <script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
 <script>addEventListener('error',e=>{const t=document.getElementById('load-t');if(t&&!window.DD?.ready)t.textContent='The game could not start: '+(e.message||'a file did not load')+'. Check the connection and reload.'},true)</script>

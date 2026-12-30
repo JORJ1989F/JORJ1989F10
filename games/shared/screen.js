@@ -16,7 +16,8 @@
   const me = document.currentScript, D = (me && me.dataset) || {}, here = me ? me.src : location.href;
   const ID = D.game || (location.pathname.match(/\/games\/([^/]+)/) || [])[1] || 'game', HOTKEY = D.key || 'F10', OWN = D.box === 'own', MARK = 'inbox=1';
   let LS = null; try { LS = window.localStorage; } catch (e) { }
-  const read = k => { try { return JSON.parse(LS.getItem(k)) || {}; } catch (e) { return {}; } }, write = (k, v) => { try { Object.keys(v).length ? LS.setItem(k, JSON.stringify(v)) : LS.removeItem(k); } catch (e) { } };
+  const SP = window.Storage && Storage.prototype, sg = SP && SP.getItem, ss = SP && SP.setItem, sr = SP && SP.removeItem;   // the browser's own, from before any page script renames keys
+  const read = k => { try { return JSON.parse(sg.call(LS, k)) || {}; } catch (e) { return {}; } }, write = (k, v) => { try { Object.keys(v).length ? ss.call(LS, k, JSON.stringify(v)) : sr.call(LS, k); } catch (e) { } };
   const same = w => { try { return !!w.document; } catch (e) { return false; } };
   const UA = navigator.userAgent, PHONE = matchMedia('(pointer: coarse)').matches && !matchMedia('(any-pointer: fine)').matches || /iPhone|iPad|Android.*Mobile/.test(UA) || navigator.maxTouchPoints > 1 && /Macintosh/.test(UA);
 
