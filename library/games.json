@@ -32422,7 +32422,7 @@
     "Game making",
     "Design"
    ],
-   "version": "2.2",
+   "version": "2.3",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32466,11 +32466,11 @@
    ],
    "about": [
     "Pick a hero, some ground and a finish out of the Library, click them onto the stage and press Play. The level runs where it stands, so you find out at once whether the jump can be made.",
-    "The stage is 3840 by 2160 pixels to the screen and every piece is drawn as shapes, so games stay sharp on a 4K display. There are 484 pieces, 30 backdrops and 9 tunes, and each piece can be told what to do: a hero that wall jumps and dashes, ground that is ice or a moving belt, switches that open gates, crates that fill pits.",
+    "The stage is 3840 by 2160 pixels to the screen and every piece is drawn as shapes, so games stay sharp on a 4K display. There are 674 pieces, 30 backdrops and 9 tunes, and each piece can be told what to do: a hero that wall jumps and dashes, ground that is ice or a moving belt, switches that open gates, crates that fill pits.",
     "Six sample games with 15 levels show how it is done, and a generator builds a new level in ten seconds. When the game is ready, export it as a web app with its own icons and offline support, or as one HTML page."
    ],
    "features": [
-    "484 pieces, 30 backdrops, 9 tunes",
+    "674 pieces, 30 backdrops, 9 tunes",
     "Side view and top-down",
     "About 60 game mechanics",
     "Level generator in ten themes",

@@ -16,7 +16,7 @@ Everything is made on a stage that is 3840 by 2160 pixels to the screen, so the 
 $ Pick a piece. Click the stage. Press Play. That is the whole idea, and the rest is detail.
 # The Workbench
 screen 0
-1 7,40 Library: 484 pieces in nine groups. Pick one, then click the stage.
+1 7,40 Library: 674 pieces in nine groups. Pick one, then click the stage.
 2 48,50 Stage: The dashed frame is what the player sees first.
 3 92,45 Inspector: What the selected piece does, how it moves and what colour it is.
 4 96,2 Play: Runs the level where it stands. Press it again to stop.
