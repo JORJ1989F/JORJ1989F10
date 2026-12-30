@@ -14,3 +14,10 @@
 - Pitched roofs have courses of shingles. Flat roofs have felt seams, patches, dried puddles, vent pipes, cooling units and dishes, and all of it comes down with the building.
 - Wall and ground patterns no longer repeat in a visible grid.
 - Soft shadows cost less, to pay for part of this.
+
+## Realism pass 3: streets and ground (December 30, 2026)
+- Cities are laid out in blocks. Where there was bare asphalt between buildings there are now streets with kerbs, pavements, lane lines, crossings, car parks and small lawns, with parked cars and street trees along them.
+- Main streets have worn wheel lanes, dirty gutters, drains, stop lines and zebra crossings at every junction.
+- Lorry tracks lead into the site, bare earth has damp patches, and fallen leaves and scraps of paper lie where they would.
+- Fuller grass with small flowers, and weeds along walls, fences and kerbs.
+- Rain streaks stay on walls and no longer run across roofs and decks.

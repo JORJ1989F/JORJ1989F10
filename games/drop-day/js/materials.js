@@ -28,7 +28,7 @@ vec3 qrot(vec4 q,vec3 v){ return v+2.*cross(q.xyz,cross(q.xyz,v)+q.w*v); }
 `;
 
 const COMMON_F = /* glsl */`
-varying vec3 vW; varying vec2 vT;
+varying vec3 vW; varying vec2 vT; varying float vNy;
 uniform sampler2D uDustMap,uCloudMap; uniform vec4 uDustRect,uCloudRect; uniform vec3 uSun,uDustCol; uniform float uTime,uSnow,uWet,uNight,uCity;
 float hh(vec2 p){ vec3 a=fract(p.xyx*.1031); a+=dot(a,a.yzx+33.33); return fract((a.x+a.y)*a.z); }
 float vns(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); return mix(mix(hh(i),hh(i+vec2(1,0)),f.x),mix(hh(i+vec2(0,1)),hh(i+1.),f.x),f.y); }
@@ -48,7 +48,7 @@ export function pbr(o) {
     Object.assign(s.uniforms, U, o.uniforms || {});
     if (t) { s.uniforms.tA = { value: t.a }; s.uniforms.tN = { value: t.n }; }
     s.vertexShader = s.vertexShader
-      .replace('#include <common>', `#include <common>\nvarying vec3 vW; varying vec2 vT; uniform float uTime,uWind; ${mode === 'attr' ? 'attribute vec2 aUv;' : ''} ${o.chunk ? CHUNK_V : ''} ${o.headV || ''}`)
+      .replace('#include <common>', `#include <common>\nvarying vec3 vW; varying vec2 vT; varying float vNy; uniform float uTime,uWind; ${mode === 'attr' ? 'attribute vec2 aUv;' : ''} ${o.chunk ? CHUNK_V : ''} ${o.headV || ''}`)
       .replace('#include <beginnormal_vertex>', o.chunk ? 'vec4 cq=ck(1.); vec3 objectNormal=qrot(cq,normal);' : `#include <beginnormal_vertex>\n${o.normalV || ''}`)
       .replace('#include <begin_vertex>', (o.chunk ? `vec4 c0=ck(0.); vC2=ck(2.); vC3=ck(3.); vRestY=position.y+vC3.y; vLp=position; { vec4 h4=texelFetch(uHalf,ivec2(int(mod(aId,uChunkW)),int(floor(aId/uChunkW))),0); vHf=h4.xyz; vOwn=h4.w; } float on=c0.w${o.glass ? '*vC2.w' : ''}; vec3 transformed=qrot(cq,position*on)+c0.xyz; if(on<.5)transformed=vec3(0.,-900.,0.);`
         : 'vec3 transformed=position;') + (o.extraV || ''))
@@ -57,7 +57,7 @@ export function pbr(o) {
         #ifdef USE_INSTANCING
           w=instanceMatrix*w;
         #endif
-        w=modelMatrix*w; vW=w.xyz; }
+        w=modelMatrix*w; vW=w.xyz; vNy=abs(normal.y); }
         ${mode === 'attr' ? 'vT=aUv;' : mode === 'world' ? 'vT=vW.xz;' : 'vec3 an=abs(normal); vT=an.y>max(an.x,an.z)?position.xz:an.x>an.z?position.zy:position.xy; vT*=' + (o.boxScale || 1).toFixed(2) + ';'}`);
     let f = s.fragmentShader
       .replace('#include <common>', `#include <common>\n${COMMON_F} ${t ? 'uniform sampler2D tA,tN;' : ''} ${o.chunk ? 'varying vec3 vLp; varying vec3 vHf; varying float vOwn; uniform float uPow; uniform sampler2D tFr; varying vec4 vC2; varying vec4 vC3; varying float vRestY; uniform float uView,uCut;' : ''} float gSun; float gAO; ${o.headF || ''}`)
@@ -69,7 +69,7 @@ export function pbr(o) {
  gAO=1.; float gR=1.; float vRY=${o.chunk ? 'vRestY' : 'vW.y'}; ${o.fac ? 'gGl=0.; gWS=1.; gF0=vec3(.04);' : ''} vec3 gN=vec3(0,0,1); vec2 uvT=vT/${(o.tile || (t ? t.tile : 1)).toFixed(3)};
         ${o.chunk ? 'if(vRestY>uCut)discard; if(uView>.5&&vC2.z<.5&&mod(gl_FragCoord.x+gl_FragCoord.y*2.,5.)>.9)discard;' : ''}
         ${t ? `vec4 a4=texture2D(tA,uvT),n4=texture2D(tN,uvT); ${OFFS[o.tex] ? `{ float tb=smoothstep(.40,.60,vns(vT*${(1.7 / (o.tile || t.tile)).toFixed(3)}+.37)); if(tb>0.){ vec2 u2=uvT+vec2(${OFFS[o.tex]}); a4=mix(a4,textureGrad(tA,u2,dFdx(uvT),dFdy(uvT)),tb); n4=mix(n4,textureGrad(tN,u2,dFdx(uvT),dFdy(uvT)),tb); } }` : ''} vec3 mac=texture2D(tA,uvT*.137+.31).rgb; diffuseColor.rgb*=a4.rgb*a4.rgb*(.62+.55*mac.g/${(o.macro || 0.7).toFixed(2)}); gN=vec3(n4.xy*2.-1.,0.); gN.z=sqrt(max(.05,1.-dot(gN.xy,gN.xy))); gR=n4.z; gAO=.35+.65*smoothstep(0.,.5,n4.w); { float nd=length(vViewPosition),fk=smoothstep(34.,5.,nd); if(fk>0.){ vec4 f4=texture2D(tN,uvT*5.3+.17),g4=texture2D(tA,uvT*5.3+.17); gN.xy+=(f4.xy*2.-1.)*.55*fk; gN.z=sqrt(max(.05,1.-min(.9,dot(gN.xy,gN.xy)))); diffuseColor.rgb*=mix(1.,.62+.62*g4.g/${(o.macro || 0.7).toFixed(2)},fk*.55); gAO*=mix(1.,.6+.5*f4.w,fk*.5); } }` : ''}
-        ${o.grime ? `{ float st=vns(vec2(vT.x*2.3,vT.y*.11))*.6+vns(vec2(vT.x*7.1,vT.y*.17))*.4; float lo=${o.chunk ? 'vRestY' : 'vW.y'}; diffuseColor.rgb*=1.-${o.grime.toFixed(2)}*(.55*smoothstep(.45,.85,st)+.5*smoothstep(1.6,0.,lo+st)); }` : ''}
+        ${o.grime ? `{ float st=vns(vec2(vT.x*2.3,vT.y*.11))*.6+vns(vec2(vT.x*7.1,vT.y*.17))*.4; if(vNy>.7)st=vns(vT*.7)*.55+vns(vT*2.3+4.)*.45; float lo=${o.chunk ? 'vRestY' : 'vW.y'}; diffuseColor.rgb*=1.-${o.grime.toFixed(2)}*(.55*smoothstep(.45,.85,st)+.5*smoothstep(1.6,0.,lo+st)); }` : ''}
         ${o.map || ''}
         ${o.tex === 'brick' ? 'diffuseColor.rgb=mix(vec3(dot(diffuseColor.rgb,vec3(.3,.6,.1))),diffuseColor.rgb,.90)*(.74+.46*vns(vT*.23+vColor.rg*9.))*(.90+.20*vns(vT*vec2(.9,1.7)+3.)); { float wl=smoothstep(.66,.86,vns(vT*vec2(.5,.33)+11.)*.65+vns(vT*vec2(5.,2.))*.35); diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.50,.48,.45),wl*.26); float dp=smoothstep(.9,0.,vRY)*(.5+.6*vns(vT*vec2(2.2,1.))); diffuseColor.rgb*=1.-.38*dp; diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.10,.115,.06),dp*.18); }' : ''}
         ${mode === 'world' && t && ['asphalt', 'paving', 'dirt', 'concrete'].includes(o.tex) ? 'float g1=vns(vW.xz*.083)*.6+vns(vW.xz*.29)*.4; diffuseColor.rgb*=.70+.52*g1; float oil=smoothstep(.70,.92,vns(vW.xz*1.1+7.)*.75+vns(vW.xz*4.3)*.25)*smoothstep(.45,.75,vns(vW.xz*.17+3.)); diffuseColor.rgb*=1.-.42*oil; gR*=1.-.25*oil;' : ''}
