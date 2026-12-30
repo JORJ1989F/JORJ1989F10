@@ -21,3 +21,10 @@
 - Lorry tracks lead into the site, bare earth has damp patches, and fallen leaves and scraps of paper lie where they would.
 - Fuller grass with small flowers, and weeds along walls, fences and kerbs.
 - Rain streaks stay on walls and no longer run across roofs and decks.
+
+## Realism pass 4: dust, smoke and blasts (December 30, 2026)
+- Sunlight and skylight are now carried through the whole dust cloud, so it is bright on the sunny side and dark underneath, and buildings throw their shadows into it.
+- The cloud has real billows: every lump has a lit side and a shaded side, and the pattern rolls and travels with the dust.
+- Heavy dust near the ground is browner, fine dust higher up is paler, and fresh dust has crisper edges than old dust.
+- Falling lumps leave streams of powder behind them.
+- The flash of each charge lights the dust around it.
