@@ -32439,7 +32439,7 @@
     "Game making",
     "Design"
    ],
-   "version": "4.2",
+   "version": "4.3",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32484,7 +32484,7 @@
    "about": [
     "Pick a hero, some ground and a finish out of the Library, click them onto the stage and press Play. The level runs where it stands, so you find out at once whether the jump can be made.",
     "The stage is 3840 by 2160 pixels to the screen and every piece is drawn as shapes, so games stay sharp on a 4K display. There are 1,132 pieces, 30 backdrops and 23 tunes, and each piece can be told what to do: a hero that wall jumps and dashes, ground that is ice or a moving belt, switches that open gates, crates that fill pits.",
-    "97 demos with 250 levels show how it is done: runs, auto-runs, trick courses, towers, swims, mazes, open fields, race tracks and puzzle rooms. Eight level builders make a new level in seconds. When the game is ready, export it as a web app with its own icons and offline support, or as one HTML page.",
+    "97 demos with 250 levels show how it is done: runs, auto-runs, trick courses, towers, swims, mazes, open fields, race tracks and puzzle rooms. Eight level builders make a new level in seconds. When the game is ready, export it as a web app with its own icons and offline support, as one HTML page, or as a Godot 4 project.",
     "Music follows the game: each level has its own song, and areas, encounters, bosses, the last seconds and the title screen can have theirs. Every sound effect can be changed in the sound maker, and all of it goes along when the game is exported."
    ],
    "features": [
@@ -32498,7 +32498,7 @@
     "Eight level builders in 83 looks",
     "97 demos, 250 levels",
     "Play-test at up to 4K",
-    "Exports a web app or one page",
+    "Exports a web app, one page or a Godot 4 project",
     "Works without the internet"
    ],
    "credits": "Produced by Jack Orville Rose Jr. Lettering is Barlow Semi Condensed and JetBrains Mono, under the SIL Open Font License.",
