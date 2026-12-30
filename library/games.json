@@ -33798,7 +33798,7 @@
    "features": [
     "500 pilots, each sculpted from what its account says, who breathe, blink, look around and walk",
     "118 craft: 18 kinds from the released videos and 100 modeled on famous reported cases",
-    "Just Watch: all 385 sightings play by themselves, each opening with a picture while the narrator introduces it",
+    "Just Watch: all 385 sightings play by themselves, each opening with a picture while the narrator introduces it. Or skip the intros and see one video after another",
     "86 cameras to film them with: 30 iPhones, 34 Android phones and 22 others, from a VHS-C camcorder to a GoPro, a drone and a cinema camera",
     "Filmed wide and zoomed out, with the land, the horizon and the whole sky in view, and five zoom steps to choose from",
     "They dart, stop dead, spin and vanish, while whoever holds the camera tries to keep up",
@@ -33874,6 +33874,11 @@
      "Just Watch: zoom",
      "LT and RT",
      "- and +"
+    ],
+    [
+     "Just Watch: skip intros",
+     "Right stick click",
+     "I"
     ],
     [
      "Menu",

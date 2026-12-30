@@ -65,6 +65,7 @@ Prefer to sit back? Choose {Just watch the sightings} on the title screen. They 
 | Key | What it does |
 | Left and right arrows | Previous and next sighting |
 | Space | Pause |
+| I | Skip the intros: no pictures, titles or narrator, just one video after another |
 | - and + | Zoom out and in: Farthest, Far, Wide, Medium, Close. The mouse wheel works too |
 | K | Choose a camera |
 | [ and ] | Previous and next camera |
