@@ -16,7 +16,7 @@ Place models, shape the land and lay roads. Give things abilities, write rules w
 $ Pick a model. Click the ground. Press Play. The rest is detail.
 # The Workbench
 screen 0
-1 9,45 Library: 2,942 models. Pick one, then click the ground. The tabs above it hold the list of objects, the world and the game.
+1 9,45 Library: 3,142 models. Pick one, then click the ground. The tabs above it hold the list of objects, the world and the game.
 2 47,55 View: Drag to look around, scroll to zoom, drag with the right button to slide.
 3 88,45 Selected: Where the object is, its size and color, and what it can do.
 4 43,2 Tools: Select, move, turn, size, land and road.
@@ -45,12 +45,17 @@ Press the name of the game at the top left for the samples. Open one, press Play
 | Starfall Outpost | A blaster, turrets and a boss |
 | Frostpine Village | Quests, crafting, fishing and two levels |
 | Marble Canyon | A rolling ball, belts, axes and lasers |
-There are eight ready-made maps too, under World, Ready-made maps.
+A blank map starts you on bare ground, 40 kinds of it. There are eight ready-made maps too, under World, Ready-made maps.
 # Land, Roads and Sky
 fig 3
 + paint Land: Raise it, lower it, smooth it, flatten it, paint it, or plant a wood with one drag.
 + flag Roads: Click the ground to add points. Computer racers follow the first road.
 + eye Sky: Pick a sky, then set the hour, the clouds, the fog and the glow.
+# The Level Generator
++ gear Fifteen methods: A drifting walk, a rhythm, a spiral tower, a maze, a cave, rooms and halls, puzzle tiles, a side-scroller and more.
++ flag It teaches: Each idea shows up somewhere safe first, then in earnest, then with a twist, then you rest at a checkpoint.
++ star Every level has a number: Type the same number again and you get the same level.
+Press the name of the game, then Generate a platform level.
 # Rules Without Code
 fig 4
 Under Game, a rule says when something happens and what to do about it. When you have 25 coins, show a message. When all waves are beaten, win the game.

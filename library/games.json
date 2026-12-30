@@ -32388,13 +32388,15 @@
     "textures",
     "cars",
     "monsters",
-    "characters"
+    "characters",
+    "level generator",
+    "random levels"
    ],
    "genres": [
     "Game making",
     "3D"
    ],
-   "version": "2.5",
+   "version": "2.6",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32437,16 +32439,17 @@
    ],
    "about": [
     "Place models, shape the land, lay roads and pick a sky, then press Play and walk about in what you made. The studio draws at up to 3840 by 2160 pixels, and lowers the size by itself if the graphics card cannot keep up.",
-    "There are 2,942 models, and every one can be given abilities: a player, an enemy, a boss, a shop, a crop, a power-up. Change the color or texture of any part and save the result as your own variant. Rules say what happens when, with no code to write. Eight sample games and eight ready-made maps show how it is done.",
+    "There are 3,142 models, and every one can be given abilities: a player, an enemy, a boss, a shop, a crop, a power-up. Change the color or texture of any part and save the result as your own variant. Rules say what happens when, with no code to write. Eight sample games and eight ready-made maps show how it is done.",
     "When the game is ready, export it as one web page, a web app with its files, a Godot project, 3D models or 4K pictures. Games are kept in your browser."
    ],
    "features": [
-    "2,942 models and 49 abilities",
+    "3,142 models and 49 abilities",
     "Recolor and retexture any model, saved as a variant",
     "Walk, drive, fly, sail, roll or shoot",
     "Eight sample games, eight ready-made maps",
-    "Games with several levels",
-    "Rules without code, with 24 actions",
+    "A level generator with 15 building methods",
+    "62 skies, 40 kinds of ground, blank maps",
+    "Rules without code, with 150 actions",
     "Bosses, quests, crafting, shops and power-ups",
     "Exports a web page, a web app or a Godot project"
    ],
