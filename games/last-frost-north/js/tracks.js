@@ -1,10 +1,10 @@
 // Boot prints: the last 90 steps, pressed into snow, mud and soft dirt around the walker.
 import { THREE } from './util.js';
 import { U } from './shade.js';
-const N = 90, SIZE = 24;
+const N = 90, SIZE = 17;
 export class Tracks {
   constructor(renderer) {
-    this.r = renderer; this.rt = new THREE.WebGLRenderTarget(1024, 1024, { depthBuffer: false, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter }); U.uTk.value = this.rt.texture; U.uTkC.value.set(0, 0, SIZE); this.L = []; this.cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+    this.r = renderer; this.rt = new THREE.WebGLRenderTarget(2048, 2048, { depthBuffer: false, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter }); U.uTk.value = this.rt.texture; U.uTkC.value.set(0, 0, SIZE); this.L = []; this.cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
     const g = new THREE.InstancedBufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute([-.5, -.5, 0, .5, -.5, 0, -.5, .5, 0, .5, .5, 0], 3)); g.setIndex([0, 1, 2, 2, 1, 3]); this.a = new THREE.InstancedBufferAttribute(new Float32Array(N * 4), 4); this.b = new THREE.InstancedBufferAttribute(new Float32Array(N), 1); g.setAttribute('a', this.a); g.setAttribute('b', this.b); g.instanceCount = 0; this.g = g;
     const m = new THREE.ShaderMaterial({ glslVersion: THREE.GLSL3, side: THREE.DoubleSide, transparent: true, depthTest: false, depthWrite: false, blending: THREE.CustomBlending, blendEquation: THREE.MaxEquation, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor, uniforms: { uC: { value: new THREE.Vector3() } }, vertexShader: 'in vec4 a;in float b;out vec2 q;out float k;uniform vec3 uC;void main(){q=position.xy*2.;k=b;float s=sin(a.z),c=cos(a.z);vec2 l=position.xy*vec2(.24,.42);vec2 w=a.xy+vec2(-c*l.x*a.w+s*l.y,s*l.x*a.w+c*l.y);vec2 p=(w-uC.xy)/uC.z*2.;gl_Position=vec4(p,0.,1.);}',
       fragmentShader: 'in vec2 q;in float k;out vec4 O;void main(){vec2 p=q*vec2(.12,.21);float w=mix(.036,.049,smoothstep(-.07,.09,p.y));w-=smoothstep(-.005,-.03,p.y)*smoothstep(-.06,-.03,p.y)*.006;float d=length(vec2(max(abs(p.x)-w+.03,0.),max(abs(p.y)-.145+.034,0.)))-.03;float in_=smoothstep(.004,-.004,d);float lug=step(.32,fract(p.y*42.))*step(.16,abs(fract(p.x*14.+.5)-.5));float gap=smoothstep(.006,.0,abs(p.y+.035));float rim=smoothstep(.026,.002,d)*(1.-in_);O=vec4(in_*(.72+.28*lug)*(1.-gap*.5)*k,rim*k,in_*k,1.);}' });

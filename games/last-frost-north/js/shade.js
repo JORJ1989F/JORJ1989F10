@@ -9,7 +9,7 @@ export const U = {
   uWet: u(0), uSnow: u(0), uRain: u(0), uRime: u(0), uWind: u(new THREE.Vector4(1, 0, .3, 0)), uFlash: u(new THREE.Vector4(0, 1, 0, 0)),
   uH: u(null), uT: u(null), uD: u(null), uVis: u(null), uN2: u(null), uCloudSh: u(0), uWorld: u(1024),
   uLampP: u(V3()), uLampD: u(V3(0, 0, -1)), uLamp: u(0), uPL: u([0, 1, 2, 3].map(() => new THREE.Vector4(0, -999, 0, 1))), uPLc: u([0, 1, 2, 3].map(() => V3())),
-  uCanA: u(V3(.05, .09, .03)), uCanB: u(V3(.1, .14, .05)), uSeason: u(1), uShR: u(new THREE.Vector2(419, 1 / 100)), uIce: u(0), uMirT: u(null), uMirM: u(new THREE.Matrix4()), uMirOn: u(0), uTk: u(null), uTkC: u(V3(0, 0, 24)),
+  uCanA: u(V3(.05, .09, .03)), uCanB: u(V3(.1, .14, .05)), uSeason: u(1), uShR: u(new THREE.Vector2(419, 1 / 100)), uIce: u(0), uMirT: u(null), uMirM: u(new THREE.Matrix4()), uMirOn: u(0), uTk: u(null), uTkC: u(V3(0, 0, 17)),
 };
 Object.defineProperty(U, 'soft', { value: { blk: 7, taps: 12, leaf: 5 }, enumerable: false });
 
@@ -56,7 +56,7 @@ const SOFT = (blk, taps) => /* glsl */`
 #if defined(USE_SHADOWMAP) && NUM_DIR_LIGHT_SHADOWS > 0
 uniform vec2 uShR;
 float softSh(sampler2D m,vec2 sz,float bias,vec4 co){vec3 c=co.xyz/co.w;c.z+=bias;vec2 e=abs(c.xy-.5);if(max(e.x,e.y)>.5||c.z>1.)return 1.;float a=ign2(gl_FragCoord.xy)*6.2831853,mn=1.35/sz.x,r=mn;
- ${blk ? `{float b=0.,n=0.;for(int i=0;i<${blk};i++){float t=(float(i)+.5)/${blk}.;float an=a+float(i)*2.39996;vec2 q=vec2(cos(an),sin(an))*sqrt(t)*uShR.y*.42;float d=unpackRGBAToDepth(texture2D(m,c.xy+q));if(d<c.z){b+=d;n+=1.;}}if(n<.5)return 1.;r=clamp((c.z-b/n)*uShR.x*.0105*uShR.y,mn,uShR.y*.5);}` : ''}
+ ${blk ? `{float b=0.,n=0.;for(int i=0;i<${blk};i++){float t=(float(i)+.5)/${blk}.;float an=a+float(i)*2.39996;vec2 q=vec2(cos(an),sin(an))*sqrt(t)*uShR.y*.42;float d=unpackRGBAToDepth(texture2D(m,c.xy+q));if(d<c.z){b+=d;n+=1.;}}if(n<.5)return 1.;r=clamp((c.z-b/n)*uShR.x*.0105*uShR.y,mn,uShR.y*.34);}` : ''}
  float s=0.;for(int i=0;i<${taps};i++){float t=(float(i)+.5)/${taps}.;float an=a+float(i)*2.39996;vec2 q=vec2(cos(an),sin(an))*sqrt(t)*r;s+=step(c.z,unpackRGBAToDepth(texture2D(m,c.xy+q)));}s/=${taps}.;return mix(s,1.,smoothstep(.44,.5,max(e.x,e.y)));}
 #endif
 `;
