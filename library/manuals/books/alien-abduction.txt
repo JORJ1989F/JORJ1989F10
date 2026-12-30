@@ -18,13 +18,14 @@ fig 0
 Hover low. Hold the beam. Keep still. Everything a contract asks for has to be aboard before the clock runs out. Then hold {R} to leave.
 $ Three cows make a good first night.
 # Before You Start
-The game opens in a window a little under half the size of your screen, which keeps your computer cool. The buttons under the picture make it smaller or bigger. On a phone it always fills the screen.
+The game opens in a window half as wide and half as high as your screen, which keeps your computer cool. The buttons under the picture make it smaller or bigger. On a phone it always fills the screen.
 | Setting | What it changes |
 | Window size | Small, Medium, Large or Whole window. It starts at Medium |
 | Frames | 30 or 60 a second, or no limit |
 | Resolution | Auto, 4K, 1440p, 1080p or 720p. Auto looks for the sharpest picture your computer can keep smooth |
 | Detail | Medium, High or Ultra: corn, grass and shadows. It takes effect at the next landing |
 | Bright flashes | Lightning and white-outs. Off makes them faint |
+| Motion blur | A slight blur when you move fast. On or off |
 | Controller rumble | On or off |
 If your graphics card ever drops out, the game says so and offers a restart with lighter settings.
 # Flying the Ship
