@@ -47,7 +47,7 @@ void main(){
   col=mix(pa,mix(pl,pa*.8,.35),peel);h=mix(h,.52+(mid-.5)*.10+(fin-.5)*.06,peel);ro=mix(.55+.2*mid,.95,peel);
   float nx=floor(tile/.22+.5),ny=2.*floor(tile/.075*.5+.5);vec2 q=uv*vec2(nx,ny);float row=floor(q.y);q.x+=.5*mod(row,2.);vec2 f=fract(q),e=min(f,1.-f)*vec2(.22,.075);float mo=1.-ss(.004,.012,min(e.x,e.y));
   vec3 bk=mix(c3*(.45+.6*h21(vec2(mod(floor(q.x),nx),row)))*(.6+.6*mid),vec3(.36,.33,.29),mo);bk=mix(bk,vec3(dot(bk,vec3(.33))),.22);col=mix(col,bk*(.8+.4*fin),gone);h=mix(h,mix(.30,.18,mo)+(fin-.5)*.08,gone);ro=mix(ro,.95,gone);
-  float mould=ss(.58,.8,fb(uv+.9,4.,7));vec4 ms=vo(uv*60.,vec2(60.));mould*=ss(.75,.2,ms.x)*.8+.2;col=mix(col,vec3(.035,.042,.03),mould*.55*p.y);
+  float mould=ss(.58,.8,fb(uv+.9,4.,7));mould*=ss(.40,.64,fb(uv+.73,46.,5))*.88+.12;col=mix(col,vec3(.035,.042,.03),mould*.55*p.y);
   float st=ss(.58,.9,fb(uv+vec2(mid*.02,0.),vec2(11.,1.),5))*ss(.4,.7,fb(uv+.21,3.,3));col=mix(col,col*vec3(.62,.48,.30),st*.55);
  }else if(kind==3){ // stone: coursed rubble (p.x=0) or dressed ashlar (p.x=1)
   if(p.x<.5){vec2 g=vec2(floor(tile/p.y+.5),floor(tile/(p.y*.62)+.5));vec2 w=uv+(vec2(fb(uv,9.,4),fb(uv+.4,9.,4))-.5)*.05;vec4 v=vo(w*g,g);float e=v.y-v.x;float mo=1.-ss(.05,.20,e);
