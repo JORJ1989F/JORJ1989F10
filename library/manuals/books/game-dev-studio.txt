@@ -16,7 +16,7 @@ Everything is made on a stage that is 3840 by 2160 pixels to the screen, so the 
 $ Pick a piece. Click the stage. Press Play. That is the whole idea, and the rest is detail.
 # The Workbench
 screen 0
-1 7,40 Library: 694 pieces in nine groups. Pick one, then click the stage.
+1 7,40 Library: 707 pieces in nine groups. Pick one, then click the stage.
 2 48,50 Stage: The dashed frame is what the player sees first.
 3 92,45 Inspector: What the selected piece does, how it moves and what colour it is.
 4 96,2 Play: Runs the level where it stands. Press it again to stop.
@@ -32,6 +32,20 @@ Every piece has a job, and you can change it. A cloud can be solid ground. A cra
 + gear Machines: Switches and gates on four channels, teleporters, fans, crates, lasers, ladders and lifts.
 + shield Power-ups: Shield, speed, magnet, power star, high jump, blaster, jet pack, freeze, double points and extra time.
 + wave Ground: Ice, mud, bouncy, moving belts, and blocks that crumble or break.
+# 209 Things a Game Can Do
+
+Every one of these has its own test that plays it and checks the result.
+
+Hero abilities, in the Inspector with the hero selected: extra air jumps, hover, flap, free flight, jet pack, pogo, sprint, charged jump, wall climb, more air dashes, an upward dash, blink through thin walls, grip on ice, and a heavy hero that walks under water. Weapons: aim up, spread, rapid, piercing, bouncing, seeking and lobbed shots, boomerang, bombs and a two-sided sword. Toughness: armour, healing, hearts for beaten enemies, a built-in magnet, heavy boots and thorns.
+
+Enemies: thirteen new ways to move (walker, jumper, waves, circling, dive, bomber, shy, bouncing, slam, pop-up, flee, ambush, blink) and twelve traits (burst, fan and mortar shots, a front shield, armour, exploding, leaving a prize, a boss health bar, calling help, a burning trail, healing, and shooting while walking).
+
+Power-ups: thirty in all. The new twenty include full hearts, a ghost cloak, six weapons, wings, slow motion, a screen clearer, a coin shower and a mystery box. Two are traps: dizzy and heavy.
+
+Pieces: fields that change gravity, speed, jumping, shooting or health inside them; chests, shops, barrel cannons, TNT crates, sliding ice blocks, falling and sinking steps, speed strips, hot coals, targets, warp doors and hidden blocks. Keys and doors come in colours. Any ground, hazard, fan, nest or teleporter can be wired to a switch channel so it appears, vanishes or only runs while the channel is on.
+
+Level rules, under Levels, More rules: win by collecting, scoring, surviving or beating every enemy; bonuses for par time, a perfect run and no hits; limits on hearts, jumps and shots; wind, rising lava, an icy world, wrap-round edges, a camera that never goes back, mirror controls and more.
+
 # 61 Demos to Start From
 fig 2
 File, New game has 61 finished demos with 160 levels, grouped as Run, Auto-run, Tower, Swim, Maze, Arena and Puzzle. Pick a group or search by name. Open one, press Play, then change anything. Six demos were built by hand; the rest come from short recipes, and the test player has finished every level.
