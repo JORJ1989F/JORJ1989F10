@@ -9,13 +9,13 @@ export const U = {
   uWet: u(0), uSnow: u(0), uRain: u(0), uRime: u(0), uWind: u(new THREE.Vector4(1, 0, .3, 0)), uFlash: u(new THREE.Vector4(0, 1, 0, 0)),
   uH: u(null), uT: u(null), uD: u(null), uVis: u(null), uN2: u(null), uCloudSh: u(0), uWorld: u(1024),
   uLampP: u(V3()), uLampD: u(V3(0, 0, -1)), uLamp: u(0), uPL: u([0, 1, 2, 3].map(() => new THREE.Vector4(0, -999, 0, 1))), uPLc: u([0, 1, 2, 3].map(() => V3())),
-  uCanA: u(V3(.05, .09, .03)), uCanB: u(V3(.1, .14, .05)), uSeason: u(1), uShR: u(new THREE.Vector2(419, 1 / 100)),
+  uCanA: u(V3(.05, .09, .03)), uCanB: u(V3(.1, .14, .05)), uSeason: u(1), uShR: u(new THREE.Vector2(419, 1 / 100)), uIce: u(0), uMirT: u(null), uMirM: u(new THREE.Matrix4()), uMirOn: u(0), uTk: u(null), uTkC: u(V3(0, 0, 24)),
 };
 Object.defineProperty(U, 'soft', { value: { blk: 7, taps: 12, leaf: 5 }, enumerable: false });
 
 export const COMMON = /* glsl */`
 #define TAU2 6.2831853
-uniform float uTime,uPanoMix,uAmb,uWet,uSnow,uRain,uRime,uCloudSh,uWorld,uLamp,uSeason;uniform vec3 uCam,uSunDir,uSunCol,uBounce,uFogTint,uLampP,uLampD,uCanA,uCanB;uniform vec4 uFog,uSea,uWind,uFlash,uPL[4];uniform vec3 uPLc[4];
+uniform float uIce,uTime,uPanoMix,uAmb,uWet,uSnow,uRain,uRime,uCloudSh,uWorld,uLamp,uSeason;uniform vec3 uCam,uSunDir,uSunCol,uBounce,uFogTint,uLampP,uLampD,uCanA,uCanB;uniform vec4 uFog,uSea,uWind,uFlash,uPL[4];uniform vec3 uPLc[4];
 uniform sampler2D uPanoA,uPanoB,uVis,uN2,uT;
 vec2 panoUv(vec3 d){float e=max(asin(clamp(d.y,-1.,1.))/1.5707963,0.);return vec2(atan(d.z,d.x)/TAU2+.5,sqrt(e)*.996+.002);}
 vec4 pano(vec3 d,float lod){vec2 q=panoUv(d);return mix(textureLod(uPanoA,q,lod),textureLod(uPanoB,q,lod),uPanoMix);}
@@ -76,7 +76,8 @@ export function patch(mat, o = {}) {
       .replace('#include <normal_fragment_maps>', `${o.normal !== undefined ? o.normal : '#include <normal_fragment_maps>'}
  vec3 wN=inverseTransformDirection(normal,viewMatrix);float occ=1.;${o.surface || ''}
  ${o.noWeather ? '' : `{float por=${o.porous ?? '1.'};float up=clamp(wN.y,0.,1.);float w=uWet*(.35+.65*up);diffuseColor.rgb*=mix(1.,.5,w*por);roughnessFactor=mix(roughnessFactor,mix(.42,.2,up),w*${o.shine ?? '.75'});
- if(uSnow>0.){float sn=n2(vW.xz*.37)*.5+n2(vW.xz*2.1+vW.y)*.5;float c=smoothstep(.62-.0*sn,.82,up+(sn-.5)*.55+uSnow*.35-.2)*smoothstep(0.,.35,uSnow);${o.snowMask || ''}diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.83,.87,.92),c);roughnessFactor=mix(roughnessFactor,.85,c);}}`}
+ if(uIce>0.){float ik=uIce*smoothstep(.1,.75,up*.7+n2(vW.xz*.9+vW.y*.7)*.5+${o.iceMask || '0.'});diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*.7+vec3(.13,.15,.165),ik);roughnessFactor=mix(roughnessFactor,.07,ik);}
+ if(uSnow>0.){float sn=n2(vW.xz*.37)*.5+n2(vW.xz*2.1+vW.y)*.5;float c=smoothstep(.62-.0*sn,.82,up+(sn-.5)*.55+uSnow*.35-.2)*smoothstep(0.,.35,uSnow);${o.snowMask || ''}diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.83,.87,.92)*(.93+.1*n2(vW.xz*3.7)),c);roughnessFactor=mix(roughnessFactor,.8,c);${o.snowEnd || ''}}}`}
  float opn=tmap(vW.xz).a;`);
     f = f.replace('#include <lights_fragment_begin>', THREE.ShaderChunk.lights_fragment_begin
       .replace('getDirectionalLightInfo( directionalLight, directLight );', `getDirectionalLightInfo( directionalLight, directLight );float sv=sunVis(vW);directLight.color*=sv;${o.canopy ? 'float dl=length(vW.xz-uCam.xz);directLight.color*=mix(1.,mix(.16+.5*smoothstep(.5,.72,n2(vW.xz*.09)),1.,smoothstep(.3,.8,opn)),smoothstep(38.,60.,dl)*uSeason);' : ''}`)
