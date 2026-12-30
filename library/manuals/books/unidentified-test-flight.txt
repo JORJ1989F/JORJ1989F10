@@ -65,6 +65,7 @@ Prefer to sit back? Choose {Just watch the sightings} on the title screen. They 
 | Key | What it does |
 | Left and right arrows | Previous and next sighting |
 | Space | Pause |
+| - and + | Zoom out and in: Farthest, Far, Wide, Medium, Close. The mouse wheel works too |
 | K | Choose a camera |
 | [ and ] | Previous and next camera |
 | V | Camera, witness then camera, witness, or a close look all round |

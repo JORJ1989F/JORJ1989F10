@@ -33800,6 +33800,7 @@
     "118 craft: 18 kinds from the released videos and 100 modeled on famous reported cases",
     "Just Watch: all 385 sightings play by themselves, each opening with a picture while the narrator introduces it",
     "86 cameras to film them with: 30 iPhones, 34 Android phones and 22 others, from a VHS-C camcorder to a GoPro, a drone and a cinema camera",
+    "Filmed wide and zoomed out, with the land, the horizon and the whole sky in view, and five zoom steps to choose from",
     "They dart, stop dead, spin and vanish, while whoever holds the camera tries to keep up",
     "Each craft flies as it could be built today, or on the invented Origin drive",
     "Test cards for every craft, 385 sightings to recreate and seven voyages",
@@ -33868,6 +33869,11 @@
      "Just Watch: choose a camera",
      "Y",
      "K"
+    ],
+    [
+     "Just Watch: zoom",
+     "LT and RT",
+     "- and +"
     ],
     [
      "Menu",
