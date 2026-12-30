@@ -1,0 +1,61 @@
+logo LAST FROST / NORTH
+code lastf
+band #efe6d0
+frame #5a4936
+deep #a5380f
+icon boot
+save Your hike, journal and sunrise photos are kept in this browser. Settings has a save code to move them.
+warn Storm stages have bright flashes of lightning. Camera sway can be turned down in Settings.
+= story Mile Zero
+There is a brass plaque bolted to a rock, and a white rectangle painted on a tree.
+Behind you is a parking lot. In front of you is a path about as wide as your shoulders, and it goes on for 2,000 miles.
+It is March 10. There is frost on the ground. If you walk ten miles a day and take care of your feet, you will be there when the first leaves turn.
+Your new boots feel fine. Your heels feel a little warm.
+= quest Walk North
+fig 1
+There are 40 stages. One day of each is yours to walk, from before dawn until camp. The four days after it go by in your journal, and your choices decide how they went.
+Nothing chases you. What you have to beat is distance, weather, weight and your own two feet.
+$ Leave the guide on. It tells you the next thing to do, in one line.
+# Your First Morning
+- It is dark. Press {L} for your headlamp.
+- Follow the path until the trees open.
+- Press {E}, sit down, and watch the sun come up.
+- Then walk. White rectangles on the trees show the way.
+$ Press {R} and you walk by yourself. You can still look around.
+# Feet
+The two feet in the corner of the screen are the most important thing on it.
+| Color | What it means |
+| Faint | Fine |
+| Orange | A hot spot. Something is rubbing |
+| Red | A blister |
+| Dark red | An open blister |
+Press {F} to sit down and take your boots off. Tape a hot spot while it is only warm and it goes away. Leave it and it becomes a blister, and a blister slows you for days.
+& Dry socks: Wet socks make everything worse. You carry two spare pairs.
+& Grit: Shake your boots out. It takes ten seconds.
+& Long downhills: These hurt your toes. Long climbs hurt your heels.
+& Boots: A pair lasts about 500 miles.
+# Food, Water and Weight
+Food is two pounds a day. Water is over two pounds a liter. Carry too much and it hurts. Run out and it hurts more.
+Fill up at streams. Some springs on the dry ridges have nothing in them.
+$ Towns come every four stages. Buy food, socks and tape, sleep in a bed, and mail home the camp chair.
+# Weather
+You can see it coming. Tall white clouds in the morning are thunder by the afternoon.
+! Lightning: get down off the ridge, stay away from the tallest tree, and wait thirty minutes after the last thunder.
+Ice, wet rock and roots can put you on the ground. Hold {C} for careful steps. If you start to slip, press {SPACE}.
+# Sunrises
+There is one good place to sit in every stage, 40 in all. The sun rises where and when it really would on that date. Watch one to the end and the photo goes in your journal.
+Nothing is ever printed on the screen during a sunrise.
+# Using the Controller
+controls
+# Other Ways to Walk
+| Mode | What it is |
+| Stage select | Any stage, any time |
+| Watch all | The game walks every stage with film cameras |
+| Sunrise mode | Just the 40 dawns |
+| Every mile | Endless trail at true scale |
+| Trail boss | You choose the place, hour, weather and pack |
+$ {V} changes the camera. There are ten. {H} saves a 4K photo, and the menu records MP4 video.
+# From the Shelter Logbook
+"Start slow. Then slow down." Old Tom
+"The best view is the one you sat down for." Heron
+"There is always room for one more." Biscuit
