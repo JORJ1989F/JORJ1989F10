@@ -35,3 +35,11 @@
 - Offices have desks, screens, chairs, cabinets, shelves, ceiling lights, ducts and pipes. You see them when the front opens, and they go down with their floor.
 - Fixed: loose scraps could stay hanging in the air after the piece they landed on fell further. They now fall with it.
 - Shingles stay shingles when a roof ends up flat on the ground, and young puffs of dust no longer have hard edges.
+
+## Realism pass 6: sky, surroundings and camera (December 30, 2026)
+- Smoother clouds with thin high cloud above them, and shade that is blue or grey instead of purple.
+- Clouds drag their shadows over the land around the site.
+- Farm sites look out on fields, hedges and woods. Desert hills have layers of rock and scrub. Cities have a distant skyline.
+- Water-mist cannons stand at the corners of the site and spray while the building comes down.
+- Leaves no longer turn white against the sun.
+- A faint colour fringe in the corners of the picture, as from a real lens.

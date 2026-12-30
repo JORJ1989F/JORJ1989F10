@@ -13,7 +13,7 @@ export const U = {
   uCut: { value: 1e4 },      // hides everything above this height (cutaway)
   uSnow: { value: 0 }, uWet: { value: 0 }, uWind: { value: 1 },
   uDustCol: { value: new THREE.Color(0.42, 0.39, 0.35) },
-  uNight: { value: 0 }, uCity: { value: 0 },
+  uNight: { value: 0 }, uCity: { value: 0 }, uCS: { value: 0 },
 };
 
 let TEX = null; const OFFS = { brick: '.375,.41666', concrete: '.37,.33333', plaster: '.43,.29', steel: '.31,.57', metal: '.3,.37', asphalt: '.41,.27', dirt: '.37,.61', grass: '.43,.31', paving: '.5,.5', roof: '.37,.66667', broken: '.4,.3' };
@@ -29,10 +29,11 @@ vec3 qrot(vec4 q,vec3 v){ return v+2.*cross(q.xyz,cross(q.xyz,v)+q.w*v); }
 
 const COMMON_F = /* glsl */`
 varying vec3 vW; varying vec2 vT; varying float vNy;
-uniform sampler2D uDustMap,uCloudMap; uniform vec4 uDustRect,uCloudRect; uniform vec3 uSun,uDustCol; uniform float uTime,uSnow,uWet,uNight,uCity;
+uniform sampler2D uDustMap,uCloudMap; uniform vec4 uDustRect,uCloudRect; uniform vec3 uSun,uDustCol; uniform float uTime,uSnow,uWet,uNight,uCity,uCS;
 float hh(vec2 p){ vec3 a=fract(p.xyx*.1031); a+=dot(a,a.yzx+33.33); return fract((a.x+a.y)*a.z); }
 float vns(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); return mix(mix(hh(i),hh(i+vec2(1,0)),f.x),mix(hh(i+vec2(0,1)),hh(i+1.),f.x),f.y); }
 float dustShade(vec3 w){ vec3 p=w-uSun*(w.y/max(uSun.y,.08)); vec2 q=(p.xz-uCloudRect.xy)/uCloudRect.z+.5; if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)return 1.; return mix(texture2D(uCloudMap,q).r,1.,smoothstep(uCloudRect.w*.4,uCloudRect.w,w.y)); }
+float cloudShade(vec3 w){ float k=uCS*smoothstep(55.,170.,length(w.xz)); if(k<=0.)return 1.; vec2 p=(w.xz-uSun.xz/max(uSun.y,.2)*w.y)*.0058+uTime*vec2(.006,.003); return 1.-k*smoothstep(.47,.60,vns(p)*.62+vns(p*2.7+3.)*.27+vns(p*7.1)*.11); } // clouds drag their shadows over the land around the site
 vec3 bend(vec3 N,vec3 nt,vec2 uv,float k){ vec3 q0=dFdx(-vViewPosition),q1=dFdy(-vViewPosition); vec2 s0=dFdx(uv),s1=dFdy(uv); vec3 a=cross(q1,N),b=cross(N,q0); vec3 T=a*s0.x+b*s1.x,B=a*s0.y+b*s1.y; float d=max(dot(T,T),dot(B,B)); float m=d==0.?0.:inversesqrt(d); return normalize(T*(nt.x*m*k)+B*(nt.y*m*k)+N*nt.z); }
 `;
 
@@ -80,7 +81,7 @@ export function pbr(o) {
         ${o.noDust ? '' : `{ vec2 q=(vW.xz-uDustRect.xy)/uDustRect.z+.5; vec2 dq=(q.x>0.&&q.y>0.&&q.x<1.&&q.y<1.)?texture2D(uDustMap,q).rg:vec2(0.); float dm=dq.x; float so=dq.y*smoothstep(.2,.7,wg.y)*smoothstep(6.,.5,vW.y); so*=.7+.5*vns(vW.xz*6.); diffuseColor.rgb*=1.-.86*clamp(so,0.,1.); dm*=smoothstep(-.15,.5,wg.y+.25*(gAO-.6)); ${o.chunk ? 'dm=max(dm*smoothstep(12.,2.,vW.y),vC2.y*(.35+.65*smoothstep(-.2,.7,wg.y)));' : ''} dm=clamp(dm*(1.1-.35*vns(vW.xz*9.+vW.y*5.)),0.,.94); diffuseColor.rgb=mix(diffuseColor.rgb,uDustCol*(.8+.35*vns(vW.xz*40.)),dm); roughnessFactor=mix(roughnessFactor,1.,dm); }`}
         if(uSnow>0.){ float sn=smoothstep(.45,.75,wn.y+.22*(vns(vW.xz*1.7)-.5)+.12*(vns(vW.xz*13.)-.5))*uSnow; diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.80,.84,.90),sn*${(o.snow ?? 0.95).toFixed(2)}); roughnessFactor=mix(roughnessFactor,.75,sn); }
         ${o.surf || ''}
-        diffuseColor.rgb*=mix(1.,gAO,.6); gSun=dustShade(vW)${o.fac ? '*gWS' : ''};`)
+        diffuseColor.rgb*=mix(1.,gAO,.6); gSun=dustShade(vW)*cloudShade(vW)${o.fac ? '*gWS' : ''};`)
       .replace('#include <lights_fragment_begin>', LIGHTS)
       .replace('#include <lights_physical_fragment>', `#include <lights_physical_fragment>\n${o.fac ? 'material.specularColor=mix(material.specularColor,gF0,gGl);' : ''}`)
       .replace('#include <lights_fragment_maps>', `#include <lights_fragment_maps>\n${o.fac ? SKYL.replaceAll('GL', 'gGl') : o.glass ? SKYL.replaceAll('GL', '1.') : ''}`)

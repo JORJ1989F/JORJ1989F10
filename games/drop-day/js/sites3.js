@@ -15,7 +15,7 @@ Object.assign(SKY, {
   autumn: { ...SKY.golden, sun: sun(22, -48), cov: 0.5, clit: [1.8, 1.45, 1.1], light: [1, 0.8, 0.58], fogD: 0.0018, exposure: 0.84 },
   breezy: { ...SKY.noon, sun: sun(44, -36), cov: 0.58, zen: [0.09, 0.24, 0.58] },
   haze: { ...SKY.desert, sun: sun(34, 62), hor: [0.92, 0.82, 0.68], zen: [0.16, 0.26, 0.48], fogA: [0.7, 0.6, 0.48], fogD: 0.0024, light: [1, 0.88, 0.7], exposure: 0.74 },
-  violet: { ...SKY.dusk, sun: sun(7, -58), zen: [0.12, 0.125, 0.30], hor: [0.82, 0.46, 0.42], fogA: [0.32, 0.28, 0.35], tintS: [0.98, 0.975, 1.05] },
+  violet: { ...SKY.dusk, vio: 1, sun: sun(7, -58), zen: [0.12, 0.125, 0.30], hor: [0.82, 0.46, 0.42], fogA: [0.32, 0.28, 0.35], tintS: [0.98, 0.975, 1.05] },
   moon: { ...SKY.night, sun: sun(30, 48), zen: [0.012, 0.018, 0.045], hor: [0.05, 0.06, 0.10], light: [0.58, 0.72, 1], power: 0.95, exposure: 1.42, cov: 0.22 },
   winter: { ...SKY.snow, sun: sun(16, 58), hor: [0.92, 0.80, 0.74], light: [1, 0.86, 0.72], cov: 0.4, fogD: 0.0018, exposure: 0.78 },
 });

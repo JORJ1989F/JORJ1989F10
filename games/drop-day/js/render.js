@@ -47,12 +47,14 @@ float n3(vec3 p){ vec3 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); return mix(mix(mi
 float den(vec3 p,int o){ float hh=clamp((p.y-1.)/.55,0.,1.); vec3 q=p*vec3(2.3,3.2,2.3)*cscale+vec3(11.,0.,4.); float cv=n3(p*.55+7.)*.6+n3(p*1.3+2.)*.4; float f=0.,a=.5,n=0.; for(int i=0;i<6;i++){ if(i>=o)break; f+=a*n3(q); n+=a; q=q*2.13+vec3(3.1,1.7,5.3); a*=.5; } f/=n; float prof=smoothstep(0.,.08,hh)*pow(1.-hh,.55); float th=mix(.80,.26,cov)-(cv-.5)*.55*(1.-cov*.6); return clamp((f*(.55+.45*prof)+.10*prof-th)*9.*prof,0.,1.); }
 void main(){ float th=(vUv.x-.5)*6.2831853,ph=(vUv.y-.5)*3.14159265; vec3 d=vec3(cos(ph)*cos(th),sin(ph),cos(ph)*sin(th));
   float y=max(d.y,0.),mu=dot(d,sun),a=pow(1.-y,3.2+2.*haze); vec3 c=mix(zen,hor,a);
-  float day=1.-night; c+=sunC*(.55*pow(max(mu,0.),6.)*a*.35+.09*pow(max(mu,0.),28.)+.25*pow(max(mu,0.),260.))*(.35+.65*day);
+  float hi=0.; float day=1.-night; c+=sunC*(.55*pow(max(mu,0.),6.)*a*.35+.09*pow(max(mu,0.),28.)+.25*pow(max(mu,0.),260.))*(.35+.65*day);
   float disc=smoothstep(.99975,.99993,mu); c+=sunC*disc*mix(26.,2.2,night);
   if(night>.5&&d.y>0.){ vec3 q=floor(d*260.); float s=h31(q); c+=vec3(.9,.95,1.)*step(.9975,s)*fract(s*8131.)*.35*smoothstep(0.,.35,d.y); }
-  if(d.y>.015&&cov>.01){ float t0=1./d.y,t1=1.55/d.y,far=smoothstep(15.,4.5,t0); if(far>0.){ float T=1.; vec3 L=vec3(0); const int N=26; float j=h31(vec3(gl_FragCoord.xy,1.)); float ds=(t1-t0)/float(N);
+  if(d.y>.015&&cov>.01){ float t0=1./d.y,t1=1.55/d.y,far=smoothstep(15.,4.5,t0); if(far>0.){ float T=1.; vec3 L=vec3(0); const int N=44; float j=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715)))); float ds=(t1-t0)/float(N);
     for(int i=0;i<N;i++){ vec3 p=d*(t0+ds*(float(i)+j)); float k=den(p,6); if(k>.01){ float l=0.; for(int s=1;s<=4;s++)l+=den(p+sun*.07*float(s),3); float tr=exp(-l*1.25); float pw=1.-exp(-k*3.); vec3 e=mix(cdark,clit,tr*(.55+.45*pw))+sunC*tr*pow(max(mu,0.),12.)*.35; float al=1.-exp(-k*ds*15.); L+=T*al*e; T*=1.-al; if(T<.02)break; } }
     vec3 cl=L+c*T; c=mix(c,cl,far); } }
+  if(d.y>.03&&night<.5&&cov<.8){ vec2 q=d.xz/(d.y+.12)*.55; float w1=n3(vec3(q*vec2(.7,2.6)+vec2(n3(vec3(q*1.3,2.))*1.6,0.),5.)),w2=n3(vec3(q*vec2(2.6,11.)+w1*2.,8.)),w3=n3(vec3(q*vec2(7.,31.)+w2*2.5,3.)); float ci=smoothstep(.50,.95,w1*.62+w2*.26+w3*.12)*smoothstep(.03,.22,d.y); hi=ci*.55; } 
+  if(hi>0.)c=mix(c,mix(clit*.72,hor*1.05,.35)+sunC*.12*pow(max(mu,0.),8.),hi*(1.-smoothstep(.55,1.2,dot(c,vec3(.33)))));
   if(d.y<0.)c=mix(hor*.9,gnd,smoothstep(0.,-.09,d.y));
   gl_FragColor=vec4(c,1.); }`;
 
@@ -61,10 +63,10 @@ export async function makeSky(p) {
   if (R.skyRT) R.skyRT.dispose();
   const rt = new THREE.WebGLRenderTarget(w, h, { type: THREE.HalfFloatType, depthBuffer: false, wrapS: THREE.RepeatWrapping });
   rt.texture.mapping = THREE.EquirectangularReflectionMapping;
-  const c = (x) => new THREE.Vector3(...x);
+  const c = (x) => new THREE.Vector3(...x), cool = (x) => { const v = c(x); if (!p.vio) v.y = Math.max(v.y, (v.x + v.z) * 0.495); return v; }; // shade is blue or grey, never pink
   const m = new THREE.ShaderMaterial({
     vertexShader: 'varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.,1.); }', fragmentShader: SKY_F, depthTest: false,
-    uniforms: { sun: { value: c(p.sun).normalize() }, zen: { value: (z => p.zen[2] > p.zen[0] * 2 && p.zen[2] > 0.15 ? z.set(p.zen[0] * 0.62, p.zen[1] * 1.12, p.zen[2] * 0.94) : z)(c(p.zen)) }, hor: { value: c(p.hor) }, sunC: { value: c(p.sunC) }, gnd: { value: c(p.gnd) }, clit: { value: c(p.clit) }, cdark: { value: c(p.cdark) }, cov: { value: p.cov }, haze: { value: p.haze ?? 0.4 }, night: { value: p.night ? 1 : 0 }, cscale: { value: p.cscale ?? 1 } },
+    uniforms: { sun: { value: c(p.sun).normalize() }, zen: { value: (z => p.zen[2] > p.zen[0] * 2 && p.zen[2] > 0.15 ? z.set(p.zen[0] * 0.62, p.zen[1] * 1.12, p.zen[2] * 0.94) : z)(c(p.zen)) }, hor: { value: c(p.hor) }, sunC: { value: c(p.sunC) }, gnd: { value: c(p.gnd) }, clit: { value: c(p.clit) }, cdark: { value: cool(p.cdark) }, cov: { value: p.cov }, haze: { value: p.haze ?? 0.4 }, night: { value: p.night ? 1 : 0 }, cscale: { value: p.cscale ?? 1 } },
   });
   const q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m); q.frustumCulled = false; const s = new THREE.Scene(); s.add(q); const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
   const nx = 8, ny = 4; rt.scissorTest = true;
@@ -77,14 +79,14 @@ export async function makeSky(p) {
     R.dome = new THREE.Mesh(new THREE.SphereGeometry(3000, 48, 32), new THREE.ShaderMaterial({
       side: THREE.BackSide, depthWrite: false, uniforms: { t: { value: null }, uTime: U.uTime },
       vertexShader: 'varying vec3 d; void main(){ d=position; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
-      fragmentShader: 'varying vec3 d; uniform sampler2D t; void main(){ vec3 n=normalize(d); vec2 u=vec2(atan(n.z,n.x)/6.2831853+.5,asin(clamp(n.y,-1.,1.))/3.14159265+.5); vec2 gx=dFdx(u),gy=dFdy(u); gx.x-=floor(gx.x+.5); gy.x-=floor(gy.x+.5); gl_FragColor=vec4(textureGrad(t,u,gx,gy).rgb,1.); }',
+      fragmentShader: 'varying vec3 d; uniform sampler2D t; void main(){ vec3 n=normalize(d); vec2 u=vec2(atan(n.z,n.x)/6.2831853+.5,asin(clamp(n.y,-1.,1.))/3.14159265+.5); vec2 gx=dFdx(u),gy=dFdy(u); gx.x-=floor(gx.x+.5); gy.x-=floor(gy.x+.5); vec2 q=vec2(textureSize(t,0)); q=.6/q; vec3 c=textureGrad(t,u+q,gx,gy).rgb+textureGrad(t,u-q,gx,gy).rgb+textureGrad(t,u+q*vec2(1.,-1.),gx,gy).rgb+textureGrad(t,u+q*vec2(-1.,1.),gx,gy).rgb; gl_FragColor=vec4(c*.25,1.); }',
     }));
     R.dome.frustumCulled = false; R.dome.renderOrder = -10; R.scene.add(R.dome);
   }
   R.dome.material.uniforms.t.value = rt.texture;
   const S = new THREE.Vector3(...p.sun).normalize(); U.uSun.value.copy(S);
   R.sunDir = S; R.sun.color.setRGB(...p.light); R.sun.intensity = p.power * (p.cov > 0.8 || p.night ? 1.1 : 1.24);
-  R.eyeNew = 3; R.eyeI = 0; R.preset = p; R.exposure = p.exposure ?? 1; U.uNight.value = p.night ? 1 : 0;
+  R.eyeNew = 3; R.eyeI = 0; R.preset = p; R.exposure = p.exposure ?? 1; U.uNight.value = p.night ? 1 : 0; U.uCS.value = p.night || p.cov > 0.72 ? 0 : 0.7 * clamp(p.cov * 2.4, 0, 1);
   setShadowBox(p.shadow || 90, p.center || [0, 0, 0]);
 }
 export function setShadowBox(r, c) {
@@ -131,7 +133,7 @@ function buildPost() {
     float l=dot(v,vec3(.2126,.7152,.0722)); v=max(v-.035,0.)*1.036; v=mix(v,v*v*(3.-2.*v),.30); v=pow(v,vec3(1.52)); l=dot(v,vec3(.2126,.7152,.0722)); v=max(l+(v-l)*1.16,0.); v=mat3(1.19687900512017,-.0528968517574562,-.0529716355144438,-.0980208811401368,1.15190312990417,-.0980434501171241,-.0990297440797205,-.0989611768448433,1.15107367264116)*v; return pow(clamp(v,0.,1.),vec3(2.2)); }
    float h(vec2 p){ return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715)))); }
    void main(){ vec2 u=vUv; for(int i=0;i<3;i++){ if(sk[i].w>0.){ vec2 q=(vUv-sk[i].xy)*vec2(asp,1.); float d=length(q); float w=exp(-pow((d-sk[i].z)*26.,2.)); u-=q/max(d,.001)*vec2(1./asp,1.)*w*sk[i].w*.02; } }
-    vec3 c=texture2D(tC,u).rgb; vec3 n=texture2D(tC,u+vec2(px.x,0)).rgb+texture2D(tC,u-vec2(px.x,0)).rgb+texture2D(tC,u+vec2(0,px.y)).rgb+texture2D(tC,u-vec2(0,px.y)).rgb; vec3 lo=n*.25; vec3 dd=clamp(c-lo,-.25*lo-.01,.25*lo+.01); c=max(c+dd*.32,0.);
+    vec3 c=texture2D(tC,u).rgb; { vec2 ca=(vUv-.5)*dot(vUv-.5,vUv-.5)*.0034; c.r=texture2D(tC,u+ca).r; c.b=texture2D(tC,u-ca).b; } vec3 n=texture2D(tC,u+vec2(px.x,0)).rgb+texture2D(tC,u-vec2(px.x,0)).rgb+texture2D(tC,u+vec2(0,px.y)).rgb+texture2D(tC,u-vec2(0,px.y)).rgb; vec3 lo=n*.25; vec3 dd=clamp(c-lo,-.25*lo-.01,.25*lo+.01); c=max(c+dd*.32,0.);
     float z=texture2D(tD,u).r; vec3 p=vpos(u); vec4 ao=texture2D(tAO,u); if(aoOn>.5){ float a=ao.r; float l=dot(c,vec3(.3,.6,.1)); c*=mix(a,1.,smoothstep(.6,3.5,l)*.6); }
     vec3 rd=(invV*vec4(normalize(p),0.)).xyz; float dist=z>.99999?1400.:length(p); float hy=camP.y+rd.y*min(dist,1400.); float hm=exp(-max(.5*(hy+camP.y),0.)*fogH); float f=1.-exp(-dist*fogD*hm); if(z>.99999)f*=smoothstep(.16,.0,rd.y); float mu=max(dot(rd,sunV),0.);
     vec3 fc=fogA+fogS*(.25+.75*pow(mu,5.))*mix(.12,1.,ao.g); c=mix(c,fc,clamp(f,0.,1.)); c+=fogS*pow(mu,10.)*.10*(ao.g*ao.g)*smoothstep(4.,90.,dist);
@@ -189,9 +191,9 @@ export function renderFrame(outTarget) {
   }
   const u = P.comp.uniforms, p = R.preset || {};
   u.tC.value = R.rtScene.texture; u.tAO.value = R.rtA.texture; u.tDust.value = R.rtDust.texture; u.tB.value = R.mips[0].u.texture; u.px.value.set(1 / R.W, 1 / R.H); u.dpx.value.set(1 / R.rtDust.width, 1 / R.rtDust.height);
-  u.fogA.value.set(...(p.fogA || [0.5, 0.55, 0.6])); u.fogS.value.set(...(p.fogS || [0.3, 0.27, 0.2])); u.fogD.value = p.fogD ?? 0.0012; u.fogH.value = p.fogH ?? 0.012; u.sunV.value.copy(R.sunDir || v3.set(0, 1, 0));
+  { const f = p.fogA || [0.5, 0.55, 0.6]; u.fogA.value.set(f[0], p.vio ? f[1] : Math.max(f[1], (f[0] + f[2]) * 0.49), f[2]); } u.fogS.value.set(...(p.fogS || [0.3, 0.27, 0.2])); u.fogD.value = p.fogD ?? 0.0012; u.fogH.value = p.fogH ?? 0.012; u.sunV.value.copy(R.sunDir || v3.set(0, 1, 0));
   u.expo.value = R.exposure; u.flash.value = R.flash; u.bloom.value = q.bloom ? (p.bloom ?? 0.05) : 0; u.aoOn.value = q.ao ? 1 : 0; u.sat.value = (p.sat ?? 1.06) * 0.9; u.asp.value = c.aspect; u.camP.value.copy(c.position);
-  if (p.tintS) u.tintS.value.set(...p.tintS); else u.tintS.value.set(1, 1, 1);
+  if (p.tintS) u.tintS.value.set(p.tintS[0], p.vio ? p.tintS[1] : Math.max(p.tintS[1], (p.tintS[0] + p.tintS[2]) / 2), p.tintS[2]); else u.tintS.value.set(1, 1, 1);
   if (p.tintH) u.tintH.value.set(...p.tintH); else u.tintH.value.set(1, 1, 1);
   for (let i = 0; i < 3; i++) {
     const s = R.shocks[i], k = u.sk.value[i];
