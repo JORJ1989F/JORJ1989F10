@@ -12589,7 +12589,7 @@
     "Life sim",
     "Exploration"
    ],
-   "version": "0.19",
+   "version": "0.20",
    "added": "2026-12-26",
    "input": [
     "Keyboard and mouse",
@@ -12636,9 +12636,9 @@
     "You live alone in a ten-by-ten log cabin above a mountain lake, with no road, no neighbors, a bay mare and a black and white dog named Tick. Start in any season. Snow is always coming, and everything you put by before then will matter in January.",
     "Fell trees and split them on the block, come up on deer from downwind and follow the blood afterward, set snares on the hare runs, fight a trout in without breaking the line, and cook it before it burns. Keep an eye on warmth, food, water, sleep and your spirits, which wear down as surely as the rest. Tick sits when you ask, tracks game, warns you of trouble and stands up to wolves.",
     "Go over the hill and there is a second valley as big as the first: Swift River, where everybody packed up one October and left. A red barn, a roadhouse, a summer camp, a mill, a geyser basin and a lake with an island. You can turn on the lights, ring the bells, pick the garden, paddle the canoe, pump the handcar, saw the planks and look at Saturn.",
-    "New in 0.17: the fourth of six realism passes, water and weather. A calmer lake that carries the far shore and the mountains, finer rain with splashes and rings in the puddles, and proper grey skies for rain and snow.",
     "New in 0.18: the story has a real narrator. The film, the opening, and every card, paper, tape and radio call are read aloud, with separate voices for Wren and the man on the radio. You can switch it off in Settings.",
-    "New in 0.19: the fifth of six realism passes, people and animals. The hill people wear sewn hide with worn hems, and fur is fine and soft on Tick, the mare and everything else in the woods."
+    "New in 0.19: the fifth of six realism passes, people and animals. The hill people wear sewn hide with worn hems, and fur is fine and soft on Tick, the mare and everything else in the woods.",
+    "New in 0.20: the last of six realism passes, the cabin and the final picture. Shadow gathers in the corners and between the logs, wood and cloth have grain up close, the windows are real glass, and colours look like film."
    ],
    "features": [
     "Survival horror: a nerve bar, places to hide, a door to wedge, and something different every night",
