@@ -9,8 +9,9 @@ export const U = {
   uWet: u(0), uSnow: u(0), uRain: u(0), uRime: u(0), uWind: u(new THREE.Vector4(1, 0, .3, 0)), uFlash: u(new THREE.Vector4(0, 1, 0, 0)),
   uH: u(null), uT: u(null), uD: u(null), uVis: u(null), uN2: u(null), uCloudSh: u(0), uWorld: u(1024),
   uLampP: u(V3()), uLampD: u(V3(0, 0, -1)), uLamp: u(0), uPL: u([0, 1, 2, 3].map(() => new THREE.Vector4(0, -999, 0, 1))), uPLc: u([0, 1, 2, 3].map(() => V3())),
-  uCanA: u(V3(.05, .09, .03)), uCanB: u(V3(.1, .14, .05)), uSeason: u(1),
+  uCanA: u(V3(.05, .09, .03)), uCanB: u(V3(.1, .14, .05)), uSeason: u(1), uShR: u(new THREE.Vector2(419, 1 / 100)),
 };
+Object.defineProperty(U, 'soft', { value: { blk: 7, taps: 12, leaf: 5 }, enumerable: false });
 
 export const COMMON = /* glsl */`
 #define TAU2 6.2831853
@@ -35,6 +36,7 @@ vec2 wuv(vec2 p){return p/(2.*uWorld)+.5;}
 vec4 tmap(vec2 p){return textureLod(uT,wuv(p),0.);}
 float sunVis(vec3 w){vec2 q=wuv(w.xz);float v=1.;if(all(greaterThan(q,vec2(.004)))&&all(lessThan(q,vec2(.996))))v=smoothstep(-5.,9.,w.y-textureLod(uVis,q,0.).r);
  if(uCloudSh>0.){float c=n2(w.xz*.00023+uTime*uWind.xy*.00035);v*=mix(1.,smoothstep(.62,.42,c)*.85+.15,uCloudSh);}return v;}
+float ign2(vec2 p){return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715))));}
 vec3 lampLight(vec3 w,vec3 n){vec3 r=vec3(0.);if(uLamp>0.){vec3 v=uLampP-w;float d2=dot(v,v);vec3 l=v*inversesqrt(d2);float c=dot(-l,uLampD);float k=smoothstep(.72,.97,c)*.8+smoothstep(.955,.995,c)*1.6+smoothstep(.3,.8,c)*.06;r+=vec3(1.,.93,.82)*uLamp*k*max(dot(n,l)*.8+.2,0.)/(1.+d2*.55);}
  for(int i=0;i<4;i++){vec3 v=uPL[i].xyz-w;float d2=dot(v,v);if(d2<uPL[i].w*uPL[i].w){vec3 l=v*inversesqrt(d2);float f=1.-d2/(uPL[i].w*uPL[i].w);r+=uPLc[i]*f*f*max(dot(n,l)*.75+.25,0.)/(.35+d2);}}return r;}
 `;
@@ -48,6 +50,17 @@ float hBase(vec2 p,out vec2 gr){vec2 q=clamp((p+uWorld)/2.,vec2(0.),vec2(1022.99
 float hGround(vec2 p,vec4 t){vec2 g;float h=hBase(p,g);float ad=abs(t.r),k=1.-smoothstep(.5,1.9,ad);float dn=(textureLod(uD,p/17.,0.).r-.5)*.5+(textureLod(uD,p/4.3,0.).r-.5)*.13;return h+t.g*k+dn*(1.-.82*k)-.1*(1.-smoothstep(.2,.95,ad));}
 `;
 
+
+// Sun shadows with a penumbra that widens with distance from whatever casts them
+const SOFT = (blk, taps) => /* glsl */`
+#if defined(USE_SHADOWMAP) && NUM_DIR_LIGHT_SHADOWS > 0
+uniform vec2 uShR;
+float softSh(sampler2D m,vec2 sz,float bias,vec4 co){vec3 c=co.xyz/co.w;c.z+=bias;vec2 e=abs(c.xy-.5);if(max(e.x,e.y)>.5||c.z>1.)return 1.;float a=ign2(gl_FragCoord.xy)*6.2831853,mn=1.35/sz.x,r=mn;
+ ${blk ? `{float b=0.,n=0.;for(int i=0;i<${blk};i++){float t=(float(i)+.5)/${blk}.;float an=a+float(i)*2.39996;vec2 q=vec2(cos(an),sin(an))*sqrt(t)*uShR.y*.42;float d=unpackRGBAToDepth(texture2D(m,c.xy+q));if(d<c.z){b+=d;n+=1.;}}if(n<.5)return 1.;r=clamp((c.z-b/n)*uShR.x*.0105*uShR.y,mn,uShR.y*.5);}` : ''}
+ float s=0.;for(int i=0;i<${taps};i++){float t=(float(i)+.5)/${taps}.;float an=a+float(i)*2.39996;vec2 q=vec2(cos(an),sin(an))*sqrt(t)*r;s+=step(c.z,unpackRGBAToDepth(texture2D(m,c.xy+q)));}s/=${taps}.;return mix(s,1.,smoothstep(.44,.5,max(e.x,e.y)));}
+#endif
+`;
+
 let KEY = 0;
 export function patch(mat, o = {}) {
   const key = o.key || 'k' + (++KEY); mat.customProgramCacheKey = () => key; mat.defines = { ...(mat.defines || {}), USE_UV: '' };
@@ -58,6 +71,7 @@ export function patch(mat, o = {}) {
       .replace('#include <begin_vertex>', (o.vertex !== undefined ? o.vertex : '#include <begin_vertex>'))
       .replace('#include <fog_vertex>', `{vec4 q=vec4(transformed,1.);vec3 on=objectNormal;\n#ifdef USE_INSTANCING\nq=instanceMatrix*q;on=mat3(instanceMatrix)*on;\n#endif\nvW=(modelMatrix*q).xyz;vWN=normalize(mat3(modelMatrix)*on);${o.vend || ''}}`);
     let f = s.fragmentShader.replace('#include <common>', `#include <common>\nvarying vec3 vW;varying vec3 vWN;\n${COMMON}\n${o.ffull ? HEIGHT : ''}\n${o.fhead || ''}`)
+      .replace('#include <shadowmap_pars_fragment>', `#include <shadowmap_pars_fragment>\n${o.leaf ? SOFT(0, U.soft.leaf) : SOFT(U.soft.blk, U.soft.taps)}`)
       .replace('#include <map_fragment>', o.map !== undefined ? o.map : '#include <map_fragment>')
       .replace('#include <normal_fragment_maps>', `${o.normal !== undefined ? o.normal : '#include <normal_fragment_maps>'}
  vec3 wN=inverseTransformDirection(normal,viewMatrix);float occ=1.;${o.surface || ''}
@@ -67,7 +81,8 @@ export function patch(mat, o = {}) {
     f = f.replace('#include <lights_fragment_begin>', THREE.ShaderChunk.lights_fragment_begin
       .replace('getDirectionalLightInfo( directionalLight, directLight );', `getDirectionalLightInfo( directionalLight, directLight );float sv=sunVis(vW);directLight.color*=sv;${o.canopy ? 'float dl=length(vW.xz-uCam.xz);directLight.color*=mix(1.,mix(.16+.5*smoothstep(.5,.72,n2(vW.xz*.09)),1.,smoothstep(.3,.8,opn)),smoothstep(38.,60.,dl)*uSeason);' : ''}`)
       .replace(/RE_Direct\( directLight, geometryPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, material, reflectedLight \);\s*\}\s*#pragma unroll_loop_end\s*#endif\s*#if \( NUM_RECT/, m => `${o.leaf ? `{float tr=pow(clamp(dot(geometryViewDir,-directLight.direction),0.,1.),3.)*.9+.25;float wrap=clamp(-dot(geometryNormal,directLight.direction)*.6+.5,0.,1.);reflectedLight.directDiffuse+=directLight.color*tr*wrap*${o.leaf}*diffuseColor.rgb*vec3(1.05,1.1,.55)*.62;}` : ''}\n${m}`)
-      .replace('vec3 irradiance = getAmbientLightIrradiance( ambientLightColor );', `float co=mix(${o.under ?? '.42'},1.,mix(1.,opn,uSeason*.75));vec3 irradiance=3.14159*skyAmb(wN)*co*occ;`)
+      .replace('getShadow( directionalShadowMap[ i ], directionalLightShadow.shadowMapSize, directionalLightShadow.shadowIntensity, directionalLightShadow.shadowBias, directionalLightShadow.shadowRadius, vDirectionalShadowCoord[ i ] )', 'softSh(directionalShadowMap[ i ],directionalLightShadow.shadowMapSize,directionalLightShadow.shadowBias,vDirectionalShadowCoord[ i ])')
+      .replace('vec3 irradiance = getAmbientLightIrradiance( ambientLightColor );', `float co=mix(${o.under ?? '.42'},1.,mix(1.,opn,uSeason*.75));vec3 irradiance=3.14159*skyAmb(wN)*co*occ*mix(vec3(1.),vec3(.86,1.,.66),(1.-opn)*uSeason*.75);`)
       .replace('vec3 radiance = vec3( 0.0 );', `vec3 radiance=pano(normalize(inverseTransformDirection(reflect(-geometryViewDir,geometryNormal),viewMatrix)*vec3(1.,1.,1.)+vec3(0.,.05,0.)),roughnessFactor*8.).rgb*co*occ*uAmb*${o.spec ?? '1.'}*smoothstep(-.35,.25,inverseTransformDirection(reflect(-geometryViewDir,geometryNormal),viewMatrix).y);`))
       .replace('#include <lights_fragment_end>', `#include <lights_fragment_end>\nreflectedLight.directDiffuse+=diffuseColor.rgb*.318*lampLight(vW,wN);reflectedLight.directDiffuse+=diffuseColor.rgb*.318*uFlash.rgb*uFlash.a*max(wN.y*.5+.5,0.);`)
       .replace('#include <fog_fragment>', `${o.last || ''}\ngl_FragColor.rgb=air(gl_FragColor.rgb,vW);`);

@@ -72,7 +72,7 @@ export class Sky {
     this.u.uS.value.set(...s); this.u.uM.value.set(...m); const ill = .5 - .5 * Math.cos(ph * TAU); this.u.uME.value = .035 * (.12 + ill) * sstep(-.05, .15, m[1]) * sstep(.02, -.12, s[1]);
     const L = lat * Math.PI / 180; this.du.uPole.value.set(0, Math.sin(L), -Math.cos(L)); this.du.uSid.value = -(hr / 24 + doy / 365.25) * TAU; this.du.uTrueSun.value.set(...s); this.du.uMoon.value.set(...m); this.du.uMoonPh.value = ph; this.du.uNight.value = sstep(-.03, -.2, s[1]);
     const alt = this.u.uAlt.value, tr = this.trans(alt, s[1]), e = this.sunE; this.cloudCut = this.cloudCut ?? 1; const cut = this.cloudCut;
-    if (s[1] > -.02) { const f = sstep(-.018, .012, s[1]); this.sun.color.setRGB(1, 1, 1); this.sc = tr.map(v => v * e * f * cut); this.dir = s; this.night = 0; }
+    if (s[1] > -.02) { const f = sstep(-.013, .03, s[1]); { const l = tr[0] * .3 + tr[1] * .6 + tr[2] * .1, k = .34 * sstep(.35, .0, s[1]); for (let i = 0; i < 3; i++) tr[i] = lerp(tr[i], l * [1.18, .98, .8][i], k); } this.sun.color.setRGB(1, 1, 1); this.sc = tr.map(v => v * e * f * cut); this.dir = s; this.night = 0; }
     else { const k = this.u.uME.value * cut; this.sc = [k * .72, k * .85, k]; this.dir = m[1] > .02 ? m : [.3, .9, .2]; this.night = 1; if (m[1] <= .02) this.sc = [0, 0, 0]; }
     const mx = Math.max(...this.sc, 1e-6); this.sun.color.setRGB(this.sc[0] / mx, this.sc[1] / mx, this.sc[2] / mx, THREE.LinearSRGBColorSpace); this.sun.intensity = mx; U.uSunCol.value.set(...this.sc); U.uSunDir.value.set(...this.dir);
     U.uBounce.value.set(...[0, 1, 2].map(i => (this.sc[i] * Math.max(0, this.dir[1]) * .3183 + .02 * this.sc[i]) * [.13, .12, .08][i]));
