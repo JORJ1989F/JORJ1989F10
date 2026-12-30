@@ -58,17 +58,31 @@ fig 3 right
 = part Just Watch @
 fig 8
 Prefer to sit back? Choose {Just watch the sightings} on the title screen. They play one after another, by themselves.
+- A picture of what you are about to see comes up first, while the narrator introduces it. Then it starts.
 - You see each one through the kind of camera of its day: black and white film, home movies, video tape, a phone, infrared or night vision.
-- It is far away, and it does not hold still. Whoever is filming has to find it, follow it and focus.
+- It is small and far away, over trees, wires and rooftops, and it does not hold still. Whoever is filming has to find it, follow it and focus.
 - A narrator says where it was, who saw it and what was found.
 | Key | What it does |
 | Left and right arrows | Previous and next sighting |
 | Space | Pause |
+| K | Choose a camera |
+| [ and ] | Previous and next camera |
 | V | Camera, witness then camera, witness, or a close look all round |
 | M | Wild flying, or only the moves in the report |
 | P | Quick, normal or slow |
 | N and C | Narrator and captions |
 | Esc | Back to the list |
+# Film It With Any Camera
+Press K, or Y on a controller, and pick one. The same moment plays again through the new camera. {Automatic} fits the year, and {Shuffle} picks a different one every time.
+| Group | Cameras |
+| 1990s | Panasonic Palmcorder VHS-C, Sharp ViewCam, Sony Handycam TR Hi8, Connectix QuickCam, Sony DCR-VX1000 |
+| 2000s | Hitachi DZ-MV100, Panasonic AG-DVX100, Sony HDR-FX1, Flip Video, Canon 5D Mark II |
+| 2010s | ARRI Alexa, GoPro HD Hero, DJI Phantom, Panasonic GH4, Samsung Gear 360 |
+| 2020s | Sony FX3, DJI Avata, Ray-Ban Meta, DJI Osmo Pocket 3, iPhone 15 Pro |
+| iPhone | 30 models, from the 3GS to the 18 Pro |
+| Android | 34 phones, from the first one in 2008 to the Galaxy S26 Ultra and Pixel 11 Pro |
+| Film and sensors | Home movie film, infrared and night vision |
+Each one copies the look: how sharp it is, its colors, its noise, how it zooms, shakes and handles bright light. They are not footage from those cameras, and the makers have nothing to do with this game.
 ! These are recreations built from the reports, not real footage. Where nobody filmed the real thing, or the flying is dramatized, the caption says so.
 = part Real Air, Real Weight @
 In as-built craft the physics is the real thing.

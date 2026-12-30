@@ -33712,14 +33712,21 @@
     "belgian triangle",
     "phoenix lights",
     "foo fighter",
-    "airship"
+    "airship",
+    "iphone",
+    "android",
+    "camcorder",
+    "vhs",
+    "gopro",
+    "drone",
+    "cameras"
    ],
    "genres": [
     "Simulation",
     "Flight",
     "Exploration"
    ],
-   "version": "1.4",
+   "version": "1.5",
    "added": "2026-12-29",
    "input": [
     "Keyboard and mouse",
@@ -33768,7 +33775,7 @@
     ],
     [
      "../../JORJ1989F36/games/unidentified-test-flight/art/shot9.jpg",
-     "Just Watch: the Cash-Landrum case, as home movie film"
+     "Just Watch: the Socorro landing, filmed from a drone"
     ],
     [
      "../../JORJ1989F36/games/unidentified-test-flight/art/shot10.jpg",
@@ -33776,7 +33783,7 @@
     ],
     [
      "../../JORJ1989F36/games/unidentified-test-flight/art/shot12.jpg",
-     "Just Watch: the Navy flyby, on a phone camera"
+     "Just Watch: the New Jersey drones, on an iPhone 18 Pro"
     ],
     [
      "../../JORJ1989F36/games/unidentified-test-flight/art/shot11.jpg",
@@ -33785,13 +33792,14 @@
    ],
    "about": [
     "Five hundred beings that people have reported, 118 craft, and one question: what can they really do? Eighteen craft come from the released UAP videos. A hundred more are built from famous reports, from the Nuremberg sky battle of 1561 to the New Jersey drones of 2024: Kenneth Arnold's flying heel, the Socorro egg, the Kecksburg acorn, the Belgian triangle.",
-    "Or fly nothing at all. Just Watch plays all 385 sightings one after another where they happened, far off, grainy and moving like nothing else in the sky, through the kind of camera of their day, with a narrator telling you who saw it and what was found. They are recreations, and every picture says so.",
+    "Or fly nothing at all. Just Watch plays all 385 sightings one after another where they happened, tiny, far off and moving like nothing else in the sky, with a narrator telling you who saw it and what was found. Watch through the kind of camera people had that year, or film it with any of 86: an old camcorder, your own phone, a GoPro, a drone. They are recreations, and every picture says so.",
     "Every craft flies two ways. As built today, it has the limits an engineer could give it. On the Origin drive it does what the witnesses said, from a silent hover to another galaxy, with the same stick. Explore 100 real places built from measured ground, on Earth, the Moon and Mars. Many of the sightings have ordinary explanations, and the game tells you where one is known."
    ],
    "features": [
     "500 pilots, each sculpted from what its account says, who breathe, blink, look around and walk",
     "118 craft: 18 kinds from the released videos and 100 modeled on famous reported cases",
-    "Just Watch: all 385 sightings play by themselves through the kind of camera of their day: phone, home video, 8 mm film, infrared or night vision",
+    "Just Watch: all 385 sightings play by themselves, each opening with a picture while the narrator introduces it",
+    "86 cameras to film them with: 30 iPhones, 34 Android phones and 22 others, from a VHS-C camcorder to a GoPro, a drone and a cinema camera",
     "They dart, stop dead, spin and vanish, while whoever holds the camera tries to keep up",
     "Each craft flies as it could be built today, or on the invented Origin drive",
     "Test cards for every craft, 385 sightings to recreate and seven voyages",
@@ -33855,6 +33863,11 @@
      "Just Watch: next, pause",
      "RB and A",
      "Right arrow and Space"
+    ],
+    [
+     "Just Watch: choose a camera",
+     "Y",
+     "K"
     ],
     [
      "Menu",
