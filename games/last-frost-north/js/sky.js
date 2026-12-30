@@ -40,9 +40,10 @@ vec3 stars(vec3 d){vec3 q=rot(d,uPole,-uSid);vec3 r=vec3(0.);for(int L=0;L<3;L++
  float mw=exp(-pow(dot(q,normalize(vec3(.3,.5,.81)))*3.1,2.));vec3 qq=q*1.7;float n=textureLod(uN2,qq.xy+qq.z*.7,1.).a*.6+textureLod(uN2,qq.yz*2.3,1.).r*.4;r+=vec3(.55,.62,.8)*mw*smoothstep(.3,.75,n)*.05;return r;}
 vec4 bic(sampler2D t,vec2 q){vec2 s=vec2(textureSize(t,0)),x=q*s-.5,f=fract(x);x-=f;vec2 f2=f*f,f3=f2*f,w0=(1.-f)*(1.-f)*(1.-f)/6.,w1=(4.-6.*f2+3.*f3)/6.,w3=f3/6.,w2=1.-w0-w1-w3,g0=w0+w1,g1=w2+w3,h0=(w1/g0-.5+x)/s,h1=(w3/g1+1.5+x)/s;h0.y=clamp(h0.y,.0,1.);h1.y=min(h1.y,1.);return (textureLod(t,vec2(h0.x,h0.y),0.)*g0.x+textureLod(t,vec2(h1.x,h0.y),0.)*g1.x)*g0.y+(textureLod(t,vec2(h0.x,h1.y),0.)*g0.x+textureLod(t,vec2(h1.x,h1.y),0.)*g1.x)*g1.y;}
 void main(){vec3 d=normalize(vD);vec2 pq=panoUv(d);{vec2 cl=d.xz/max(d.y+.12,.06);float a=textureLod(uN2,cl*.31+uTime*.0006,0.).r-.5,b=textureLod(uN2,cl*.27+.4-uTime*.0005,0.).a-.5,e=textureLod(uN2,cl*.9,0.).r-.5;pq+=vec2(a+e*.4,(b+e*.35)*.6)*.0042*smoothstep(.0,.15,d.y);}pq.y=clamp(pq.y,.0015,.998);vec4 p=mix(bic(uPanoA,pq),bic(uPanoB,pq),uPanoMix);vec3 c=p.rgb;float hz=smoothstep(-.012,.02,d.y);
- if(uNight>0.)c+=stars(d)*uNight*.02*p.a*hz*smoothstep(0.,.18,d.y+.03);
+ if(uNight>0.)c+=stars(d)*uNight*.024*p.a*p.a*p.a*hz*smoothstep(0.,.18,d.y+.03);
  float cs=dot(d,uTrueSun);if(cs>.9999&&uDisc>0.){float r=sqrt(max(0.,2.*(1.-cs)))/.0052;c+=uSunCol*uDisc*(1.-smoothstep(.86,1.04,r))*(1.-.55*r*r*.6)*p.a*p.a;}
  float cm=dot(d,uMoon);if(cm>.9998){vec3 X=normalize(cross(uMoon,vec3(0.,1.,0.))),Y=cross(X,uMoon);vec2 m=vec2(dot(d,X),dot(d,Y))/.0066;float r=dot(m,m);if(r<1.){vec3 n=vec3(m,sqrt(1.-r));float a=uMoonPh*6.2832;float li=max(0.,dot(n,vec3(sin(a),0.,-cos(a))));float cr=.72+.5*textureLod(uN2,m*.21+.3,0.).a;c+=vec3(.95,.93,.86)*(li*cr*.09+.0008)*p.a*hz;}}
+ if(uFog.y>0.){float H=uFog.z,tau=uFog.y*H*exp(-clamp((uCam.y-uFog.w)/H,-6.,60.))/max(d.y,.0025);float s=pow(max(dot(d,uSunDir),0.),10.);vec3 f=mix(pano(vec3(0.,1.,0.),7.).rgb,airCol(d),.6)*uAmb+uSunCol*s*.06+uFlash.rgb*uFlash.a*.6;c=mix(f,c,exp(-tau));}
  if(uSea.z>0.&&d.y<.01)c=mix(c,air(c,uCam+d*30000.),smoothstep(.01,-.01,d.y));O=vec4(c,1.);}`;
 
 export class Sky {

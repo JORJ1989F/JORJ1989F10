@@ -19,7 +19,7 @@ export class World {
   async load(st, tick = async () => { }) {
     this.st = st; const t = (a, b) => async x => { await tick(lerp(a, b, x)); await nextFrame(); };
     if (this.tex.ground) this.tex.ground.dispose(); this.tex.ground = makeGround(this.f, this.q.ground, st.look); await t(0, .1)(1); this.sky.dome.visible = true;
-    await this.terr.build(st, t(.1, .45)); const extra = [...new Set([...(st.cards || []), 'twig'])].map(c => CARDS[c]); await this.forest.build(st, this.terr, extra, t(.45, .85)); this.cover.build(st, this.terr, this.forest); await t(.85, .92)(1); this.fr = 0; this.post.first = true; this.tracks.clear();
+    await this.terr.build(st, t(.1, .45)); const extra = [...new Set([...(st.cards || []), 'twig'])].map(c => CARDS[c]); await this.forest.build(st, this.terr, extra, t(.45, .85)); this.cover.build(st, this.terr, this.forest); if (this.detail && this.detail < 1) this.setDetail(this.detail); await t(.85, .92)(1); this.fr = 0; this.post.first = true; this.tracks.clear();
   }
   // wx: live weather state; clock: {doy, lat, hour}
   setSky(clock, wx, instant) {
@@ -27,6 +27,8 @@ export class World {
     U.uFog.value.set(wx.hazeD ?? .000022, wx.fog || 0, wx.fogH || 30, wx.fogY ?? 0); U.uSea.value.set(wx.sea ?? -9999, 28, wx.seaK || 0, 0); U.uWet.value = wx.wet || 0; U.uIce.value = wx.ice || 0; U.uSnow.value = wx.snow || 0; U.uRime.value = wx.rime || 0; U.uRain.value = wx.rain || 0; U.uCloudSh.value = wx.cloudSh ?? sstep(.15, .5, wx.cover) * (1 - sstep(.75, .95, wx.cover)) * (s.night ? 0 : 1); const wa = wx.windDir ?? .6; U.uWind.value.set(Math.cos(wa), Math.sin(wa), (wx.wind ?? 3) / 12, 0); U.uSeason.value = { bare: .22, bud: .55 }[this.st.season] ?? 1;
     if (instant) { this.terr.sunShadow(s.dir); s.now(this.time); }
   }
+  // thin the small plants when the graphics card is struggling, before the picture gets too soft
+  setDetail(k) { this.detail = k; for (const m of this.cover.group.children) { const g = m.geometry; if (!g.isInstancedBufferGeometry || g.instanceCount === Infinity) continue; if (!m.userData.n) m.userData.n = g.instanceCount; g.instanceCount = Math.max(1, Math.round(m.userData.n * k)); } }
   resize(w, h) { this.r.setSize(w, h, false); this.cam.aspect = w / h; this.cam.updateProjectionMatrix(); this.post.size(w, h); }
   frame(dt, o = {}) {
     const c = this.cam, s = this.sky, sun = s.sun, r = this.r; this.fr++; this.time += dt; U.uTime.value = this.time; c.updateMatrixWorld(); U.uCam.value.setFromMatrixPosition(c.matrixWorld); r.info.reset();
