@@ -33871,7 +33871,7 @@
    "path": "../../JORJ1989F41/games/shadowskim/index.html",
    "manual": "manuals/books/shadowskim.txt",
    "exit": "own",
-   "tagline": "Step off the ledge. Skim the rock. Thread the rings. Land on the light.",
+   "tagline": "Step off the ledge. Skim the rock. Roll, boost, and try not to tumble.",
    "kind": "game",
    "categories": [
     "Action and strategy",
@@ -33914,14 +33914,25 @@
     "formation",
     "norway",
     "controller",
-    "105 maps"
+    "105 maps",
+    "stunts",
+    "barrel roll",
+    "boost",
+    "crash",
+    "ragdoll",
+    "northern lights",
+    "sunset",
+    "waterfall",
+    "hot-air balloon",
+    "lava",
+    "thunderstorm"
    ],
    "genres": [
     "Simulation",
     "Sports",
     "Action"
    ],
-   "version": "2.0",
+   "version": "3.0",
    "added": "2026-12-29",
    "input": [
     "Keyboard and mouse",
@@ -33939,42 +33950,46 @@
    "shots": [
     [
      "../../JORJ1989F41/games/shadowskim/art/shot1.jpg",
-     "Threading the rings at Sawtooth Alley"
+     "Red sunset over Red Canyon"
     ],
     [
      "../../JORJ1989F41/games/shadowskim/art/shot2.jpg",
-     "On the ledge above Black Fjord"
+     "Misty dawn at the sea stacks"
     ],
     [
      "../../JORJ1989F41/games/shadowskim/art/shot3.jpg",
-     "Red Canyon, seven seconds after the step"
+     "Northern lights above Black Fjord"
     ],
     [
      "../../JORJ1989F41/games/shadowskim/art/shot4.jpg",
-     "The Green Ramparts from the drone"
+     "Low over the lava"
     ],
     [
      "../../JORJ1989F41/games/shadowskim/art/shot5.jpg",
-     "The face camera in the White Couloir"
+     "When it goes wrong, it really goes wrong"
     ],
     [
      "../../JORJ1989F41/games/shadowskim/art/shot6.jpg",
-     "Twenty launch points to pick from on every map"
+     "A stunt run: rolls, balloons and turbo gates"
     ]
    ],
    "about": [
     "You stand on a ledge the size of a kitchen table with a village somewhere far below. Lean forward, wait three seconds, and the wings fill. From there it is you, the wind and the rock sliding past, close enough to chase your own shadow down the mountain.",
     "There are 105 maps: deep valleys, fjords, lone peaks, rock towers, misty karst, red canyons, sea cliffs, volcanoes and granite spires. Each one has 20 places to jump from, and every one of them has been test-flown. Pick a ledge from the relief map, look over the edge, and go.",
-    "Thread the rings for points and speed, or stay low for the highest line score. When the ground gets close, open the parachute and steer for the column of light. The suit really flies: speed gives you lift, pulling too long stalls it, and a dive buys the speed back."
+    "Fly close to the rock to fill your boost, then burn it to climb over the next ridge. Roll, flip, bounce off a hot-air balloon and ride the rising air, and keep the chain going for bigger points. When the ground gets close, open the parachute and steer for the column of light. If you leave it too late, you get to watch the whole tumble in slow motion."
    ],
    "features": [
     "105 maps with 20 launch points each, 2,100 in all",
+    "Nine kinds of light: a sea of clouds, misty dawn, red sunset, thunderstorm, northern lights and more",
+    "Every map picks the light that suits it best",
+    "Boost, barrel rolls, flips and near-miss chains worth up to eight times as much",
+    "Crashes that really tumble, with dust, snow, splashes and slow motion",
+    "Waterfalls, lava, sailing boats, birds and hot-air balloons you can bounce off",
     "Rings that build a combo, with gold ones worth more",
     "A column of light and a marker that show where to land",
-    "Seven kinds of flight, including wingmen and a foam target on a tower",
+    "Eight kinds of flight, including stunts, wingmen and a foam target on a tower",
     "Six suits that fly differently",
     "Six cameras, with a helmet view and a face camera",
-    "Morning, midday and evening, with real mountain shadows",
     "Rewind five seconds or watch the whole replay",
     "Full controller support, with rumble and button names on screen",
     "Draws at up to 4K and plays with no connection"
@@ -33994,6 +34009,21 @@
      "Tuck and dive",
      "RT",
      "Shift"
+    ],
+    [
+     "Boost",
+     "RB",
+     "Q"
+    ],
+    [
+     "Barrel roll",
+     "LB and stick",
+     "A A, D D"
+    ],
+    [
+     "Front flip, backflip",
+     "LB and stick",
+     "W W, S S"
     ],
     [
      "Slow down",
@@ -34042,7 +34072,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr 2026. The maps, pilot, sounds and flight model are made for this game, and the maps are not real places. Rock, grass and soil scans from ambientCG (CC0). Foliage and bark pictures from EZ-Tree by Dan Greenheck (MIT). 3D graphics by three.js (MIT). Lettering: Istok Web (SIL Open Font License).",
-   "readme": "Fly a wingsuit from 2,100 ledges on 105 maps, thread the rings, and land on the light"
+   "readme": "Fly a wingsuit from 2,100 ledges on 105 maps. Boost, roll, skim the rock and land on the light"
   }
  ]
 }

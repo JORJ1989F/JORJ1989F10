@@ -18,9 +18,9 @@ $ Gold is waiting on every one of 2,100 launch points.
 | Board | What it does |
 | Map | 105 places in ten groups, from fjords and rock towers to canyons, sea cliffs and volcanoes |
 | Launch point | 20 ledges on every map, on a relief map and with a real view from each edge |
-| Flight | Seven kinds of flight. Rings is a good place to begin |
+| Flight | Eight kinds of flight. Rings is a good place to begin, Stunts is the loudest |
 | Suit | Six suits. Bigger wings glide farther and roll slower |
-| Light | Morning, midday or evening. The mountain shadows really move |
+| Light | Nine to pick from, or let each map choose its own: a sea of clouds, a red sunset, a thunderstorm, the northern lights |
 Picture quality is in Settings. Start on Standard. The resolution looks after itself, up to 4K.
 # Flying
 controls
@@ -28,6 +28,21 @@ controls
 & Tuck: Pulls the wings in for a steep, fast drop.
 & Stall: Pull too long and the suit stops flying. Nose down to get it back.
 ! Wait three seconds after you step off before you turn.
+# Boost
+Hold {Q}, or RB on a controller, to burn boost. It pushes you faster and can lift you over a ridge.
+- Flying within 40 feet of the rock fills the bar.
+- So do rings, tricks, updrafts and near misses.
+- Blue columns are rising air. Fly into one to climb.
+# Tricks and Chains
+| Move | How |
+| Barrel roll | Tap {A} or {D} twice, or LB with the stick |
+| Front flip | Tap {W} twice |
+| Backflip | Tap {S} twice. It also throws you upward |
+| Near miss | Skim the rock, then get away |
+| Treetop | Brush the very top of a tree |
+| Balloon bounce | Land on a hot-air balloon. Yes, really |
+Do something new every four seconds. Each link in the chain is worth more, up to eight times.
+Tricks near the ground count double.
 # Rings
 The next ring glows orange. Fly through it.
 - Every ring in a row is worth more, up to five times.
@@ -44,9 +59,10 @@ Open the parachute when the game asks, with at least 120 meters below you. Turn 
 | Under 16 m | Inside the third circle |
 | Under 28 m | Inside the big circle |
 In Rings, a landing in the middle is worth 1,500 points.
-# Seven Flights
+# Eight Flights
 | Flight | What counts |
 | Rings | Points for rings, runs and the landing |
+| Stunts | Tricks, turbo gates and balloons, all in one chain |
 | Low line | Staying close to the rock |
 | Free flight | Nothing. Enjoy it |
 | Speed run | Your top speed, if you land it |
@@ -54,6 +70,10 @@ In Rings, a landing in the middle is worth 1,500 points.
 | Target | Hitting the foam bullseye on the tower |
 | Formation | Holding the slot behind three pilots |
 # When It Goes Wrong
+A light touch only scuffs the suit. The three white bars under the boost show how many you have left.
+Anything harder is a crash. You tumble until the mountain is done with you, then you get up and wave.
+Hitting a wall, a tree, snow or a lake all look different. Try them, for science.
+Press {Space} to skip the tumble.
 Hold {Z}, or B on a controller, to rewind and fly from there. Flights that used rewind are not logged.
 Watch the replay after any flight, good or bad.
 # Six Cameras
