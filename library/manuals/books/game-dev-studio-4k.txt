@@ -23,7 +23,7 @@ screen 0
 5 55,2 Play: Runs the game where it stands. Press it again to stop.
 6 76,2 Export: Every way to take your game out of the studio.
 # What an Object Can Do
-Select anything and add an ability. There are 53.
+Select anything and add an ability. There are 55.
 + person Player: Ten ways to play: on foot, with a sword, with a blaster, farming, running, driving, flying, sailing or rolling.
 + ghost Enemies: They chase, guard or shoot, alone or in waves. A boss has a health bar.
 + gear Moving things: Platforms, belts, fans, swinging axes, lasers, turrets, gates and buttons.
