@@ -32440,7 +32440,7 @@
     "Game making",
     "Design"
    ],
-   "version": "4.0",
+   "version": "4.1",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32492,6 +32492,7 @@
     "1,132 pieces, 30 backdrops, 23 tunes",
     "Music by level, area and encounter",
     "Sound effect maker",
+    "Imports Guitar Pro, MIDI, Power Tab, MP3",
     "Side view and top-down",
     "334 tested game mechanics",
     "Eight level builders in 83 looks",
