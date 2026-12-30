@@ -34283,7 +34283,7 @@
     "Action",
     "Racing"
    ],
-   "version": "5.0",
+   "version": "6.0",
    "added": "2026-12-29",
    "input": [
     "Keyboard and mouse",
@@ -34341,11 +34341,11 @@
     ],
     [
      "../../JORJ1989F41/games/shadowskim/gatepost/art/shot7.jpg",
-     "Gatepost 83, from the driver’s seat"
+     "Gatepost 83: late sun in Carrick Forest"
     ],
     [
      "../../JORJ1989F41/games/shadowskim/gatepost/art/shot1.jpg",
-     "Through the first gate at Glen Varrow, 19 cm to spare"
+     "Inside the car, on the way to the first gate at Glen Varrow"
     ]
    ],
    "about": [
@@ -34372,8 +34372,12 @@
     "Eight kinds of flight, including stunts, wingmen and a foam target on a tower",
     "Six suits that fly differently",
     "Six cameras, with a helmet view and a face camera",
-    "Rewind five seconds or watch the whole replay",
-    "Full controller support, with rumble and button names on screen",
+    "Rewind five seconds, or replay the whole flight at any speed from seven cameras",
+    "The ghost of your best flight beside you, with the time gap",
+    "Photo mode with three lenses and a soft background, saved as a picture",
+    "Find box, filters and a surprise button on every board",
+    "Full controller support, with rumble, steering feel, dead zone and button names on screen",
+    "Larger text and dark plates behind the readouts",
     "Draws at up to 4K and plays with no connection"
    ],
    "controls": [

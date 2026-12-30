@@ -26,6 +26,21 @@ $ Gold is waiting on every one of 4,500 launch points.
 | Rally | Gatepost 83: thirty stages from the driver’s seat of a 1983 coupe |
 | Light | Nine to pick from, or let each map choose its own: a sea of clouds, a red sunset, a thunderstorm, the northern lights |
 Picture quality is in Settings. Start on Standard. The resolution looks after itself, up to 4K.
+# Finding Something New
+The boards for maps, missions, headcam sims and rally stages all have a **Find** box and a row of filters.
+- Type any word: a place, a country, a kind of mission. Try night, canyon or landing.
+- **Not flown** shows what you have not tried. **Gold to win** shows what is still waiting.
+- **Surprise me** picks one for you.
+The **Logbook** opens with everything you have won, sport by sport.
+# Make It Fit You
+| Setting | What it does |
+| Steering feel | Gentle for small moves, Quick for sharp ones |
+| Stick, dead middle | Make it larger if your stick drifts |
+| Controller rumble | On or off |
+| Ghost | A see-through pilot flies your best flight beside you |
+| Text size | Normal, large or largest |
+| Readouts | Clear, or on dark plates that are easier to read |
+Steering feel and the dead middle are shared with the headcam sims and the rally.
 # Flying
 controls
 & Dive: Nose down builds speed. Speed lets you flatten out or climb for a moment.
@@ -36,7 +51,7 @@ controls
 Hold {Q}, or RB on a controller, to burn boost. It pushes you faster and can lift you over a ridge.
 - Flying within 40 feet of the rock fills the bar.
 - So do rings, tricks, updrafts and near misses.
-- Blue columns are rising air. Fly into one to climb.
+- Drifting dust, turning leaves and circling birds show rising air. Fly through it to climb.
 # Tricks and Chains
 | Move | How |
 | Barrel roll | Tap {A} or {D} twice, or LB with the stick |
@@ -79,7 +94,10 @@ Anything harder is a crash. You tumble until the mountain is done with you, then
 Hitting a wall, a tree, snow or a lake all look different. Try them, for science.
 Press {Space} to skip the tumble.
 Hold {Z}, or B on a controller, to rewind and fly from there. Flights that used rewind are not logged.
-Watch the replay after any flight, good or bad.
+# Replays, Ghosts and Pictures
+Watch the replay after any flight, good or bad. Slow it to a quarter, drag the bar to any moment, hold {A} or {D} to run back and forth, and pick any camera. The director is the one who changes his mind.
+Land a new best and your ghost flies it with you next time. The number under the clock says how far ahead or behind you are.
+Pause and choose **Take a picture** to stop the moment and walk around it. Pick a lens, decide how soft the background is, and keep the shot.
 # Six Cameras
 Press {V}, or Y on a controller: chase, helmet, face camera, under the suit, drone and spotter.
 # Skydiving
@@ -104,10 +122,11 @@ Fifty flights. No engine, no hurry, and the air does the work if you ask it nice
 | Ridge run | Gates along a slope the wind blows up |
 | Cross-country | Every marker, in order, then the landing |
 | Gate run | Gates on the way down, then the landing |
-- Blue columns are rising air. Fly in, wait for the climb needle to swing, then circle and stay inside.
+- Look for dust, drifting leaves and circling birds. Fly in, wait for the climb needle to swing, then circle and stay inside.
 - On a ridge, stay close to the side the wind blows onto.
 - Nose down is faster but you sink more. A little nose up floats longest.
 - Hold nose up just before you touch down.
+- Brush a wall and the wing turns you away. Twice. The third time it folds.
 # Headcam Sims
 Open **Headcam sims** in the menu for 42 more things to do in a helmet. Pick a picture and it opens.
 | Group | What is in it |
@@ -118,6 +137,7 @@ Open **Headcam sims** in the menu for 42 more things to do in a helmet. Pick a p
 | Beyond | A space docking, a house fire, fire spinning, a garden railway and a neon alley |
 The page before each one shows its goal and its buttons. {C} or the **View** button goes from the helmet to a chase camera to a wide one, and {Esc} pauses.
 Every sim has bronze, silver and gold. Your medals show on the pictures in the menu.
+Crash in one that counts points and you still keep half of them. Get stuck on a trail and you are put back on course.
 # Gatepost 83
 It is 1983. The roads are narrow, the walls are stone, and a rally coupe is about to be driven faster than the people who built the gates had in mind.
 Open **Rally** and pick a stage. There are thirty in six regions, each with a **works time** to chase, and all of them can be driven both ways.
@@ -135,6 +155,8 @@ Open **Rally** and pick a stage. There are thirty in six regions, each with a **
 | Shift | {E} {Q} | RB, LB |
 | Next view, six of them | {V} | View |
 | Back on the road, +5 seconds | {R} | Y |
+Under the stage list, each option opens a row of pictures: weather, view, picture, graphics and more. Pick what you like the look of.
+Wedge the car and it goes back on the road by itself after three seconds, for five seconds of penalty.
 Every stage has at least one stone gateway barely wider than the car. Get through and you are told how many centimetres were left.
 # Listening To Your Co-Driver
 He swears when a gate gets close. The bleep is on by default, and **Swearing** in the options makes him polite.
