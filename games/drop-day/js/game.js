@@ -1,6 +1,6 @@
 // Drop Day: game flow, tools, input, scoring, replay.
 import * as THREE from 'three';
-import { R, initRenderer, gpuIdle, makeSky, renderFrame, applySize, autoScale, setTargets, photo4k, setShadowBox, RES } from './render.js';
+import { R, initRenderer, gpuIdle, makeSky, renderFrame, applySize, autoScale, setTargets, photo4k, setShadowBox, RES, shadowTaps } from './render.js';
 import { bakeTextures, bakePuffs } from './textures.js';
 import { U, setTextures, meshesFrom, mat, resetMaterials } from './materials.js';
 import { Builder } from './builder.js';
@@ -41,6 +41,7 @@ const toolOf = (id) => TOOLS.find((t) => t.id === id);
 const prog = (t, k) => { $('load-t').textContent = t; $('bar-i').style.width = Math.round(k * 100) + '%'; }; const tick = () => new Promise((r) => setTimeout(r, 0));
 function pickQuality() {
   const gl = R.renderer.getContext(), e = gl.getExtension('WEBGL_debug_renderer_info'), n = e ? String(gl.getParameter(e.UNMASKED_RENDERER_WEBGL)) : ''; G.gpu = n; let q = cfg.q; if (q === 'auto') q = /swiftshader|llvmpipe|software|basic render/i.test(n) ? 'low' : touch || /mali|adreno|powervr/i.test(n) ? 'medium' : /intel(?!.*arc)/i.test(n) ? 'medium' : 'high'; if (window.DDQ) q = window.DDQ; G.q = q;
+  if (q === 'low') shadowTaps(4, 6); else if (q === 'medium') shadowTaps(5, 9); else shadowTaps(7, 14);
   const Q = { ultra: { tex: 2048, shadow: 8192, msaa: 4, puff: 384, sky: 4096, dustDiv: 2, grass: 60000, dust: 3400, scraps: 3000 }, high: { tex: 2048, shadow: 4096, msaa: 4, puff: 320, sky: 3072, dustDiv: 2, grass: 40000, dust: 2700, scraps: 2600 }, medium: { tex: 1024, shadow: 3072, msaa: 2, puff: 256, sky: 2048, dustDiv: 3, grass: 22000, dust: 2000, scraps: 1900 }, low: { tex: 512, shadow: 2048, msaa: 0, puff: 96, sky: 1024, dustDiv: 4, grass: 5000, dust: 800, scraps: 900, shafts: false } }[q]; Object.assign(R.quality, { ao: true, shafts: true, bloom: true }, Q); R.quality.shadow = Math.min(R.quality.shadow, R.renderer.capabilities.maxTextureSize); if (q === 'low' && cfg.res === 'auto4k') R.scale = 0.34; else if (q === 'medium') R.scale = 0.6;
 }
 async function boot() {

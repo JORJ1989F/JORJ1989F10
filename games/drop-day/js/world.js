@@ -8,7 +8,7 @@ import { V, rng, lerp, clamp, smooth, hex } from './util.js';
 const AREA = 260; // metres covered by the painted ground map
 
 export class World {
-  constructor(seed, base) {
+  constructor(seed, base) { U.uCity.value = 0;
     this.g = new THREE.Group(); R.scene.add(this.g); this.r = rng(seed); this.base = base; this.trees = []; this.owned = [];
     this.s = new Builder(seed); this.s.chunks.push({ id: 0, com: [0, 0, 0], hull: null, bb: [0, 0, 0, 0, 0, 0], glass: 0 });
     const n = this.px = R.quality.tex >= 2048 ? 4096 : 2048; const mk = (bg) => { const c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d'); x.fillStyle = bg; x.fillRect(0, 0, n, n); x.setTransform(n / AREA, 0, 0, n / AREA, n / 2, n / 2); return x; };
@@ -35,7 +35,7 @@ export class World {
   box(c, s, m, col = [1, 1, 1], ry = 0) { this.s.dbox(0, c, s, m, col, ry); }
   cyl(a, b, r, seg, m, col, r2, cap) { this.s.dcyl(0, a, b, r, seg, m, col, r2, cap); }
   facade(x, z, w, d, h, m, col, ry = 0) { // box with window walls; sides rounded to whole bays
-    (this.solid || (this.solid = [])).push([x - w / 2, z - d / 2, x + w / 2, z + d / 2, h]);
+    (this.solid || (this.solid = [])).push([x - w / 2, z - d / 2, x + w / 2, z + d / 2, h]); U.uCity.value = Math.max(U.uCity.value, Math.min(60, h * 0.55));
     const bw = { facA: 3.2, facB: 3.6, facC: 1.6 }[m], cs = Math.cos(ry), sn = Math.sin(ry); w = Math.max(1, Math.round(w / bw)) * bw; d = Math.max(1, Math.round(d / bw)) * bw; const b = this.s.buf(m), P = (x1, y, z1) => [x + x1 * cs + z1 * sn, y, z - x1 * sn + z1 * cs];
     const F = (ax, az, bx, bz, nx, nz, L) => { const n = [nx * cs + nz * sn, 0, -nx * sn + nz * cs], ix = [[ax, 0, az, 0, 0], [bx, 0, bz, L, 0], [bx, h, bz, L, h], [ax, h, az, 0, h]].map((q) => b.vert(...P(q[0], q[1], q[2]), ...n, q[3], q[4], col, 0)); b.i.push(ix[0], ix[1], ix[2], ix[0], ix[2], ix[3]); };
     F(-w / 2, d / 2, w / 2, d / 2, 0, 1, w); F(w / 2, -d / 2, -w / 2, -d / 2, 0, -1, w); F(w / 2, d / 2, w / 2, -d / 2, 1, 0, d); F(-w / 2, -d / 2, -w / 2, d / 2, -1, 0, d);

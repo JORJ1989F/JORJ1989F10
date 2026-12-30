@@ -1,6 +1,6 @@
 // Reusable building types, put together from pre-fractured pieces.
 import { AX } from './builder.js';
-import { V, lerp } from './util.js';
+import { V, lerp, rng } from './util.js';
 
 export const PAPER = [[0.62, 0.52, 0.36], [0.36, 0.47, 0.42], [0.66, 0.36, 0.30], [0.35, 0.42, 0.55], [0.68, 0.60, 0.28], [0.60, 0.44, 0.50], [0.72, 0.70, 0.64], [0.44, 0.36, 0.28], [0.46, 0.55, 0.36], [0.74, 0.56, 0.42]];
 const dim = (c, k = 0.72) => c.map((v) => v * k);
@@ -29,9 +29,16 @@ export function masonry(b, o) {
     }
     for (let i = 0; i < bays; i++) for (let j = 0; j < db; j++) { const top = f === floors - 1, a = i === 0 ? x0 + t : x0 + i * bw, e = i === bays - 1 ? x1 - t : x0 + (i + 1) * bw, p = j === 0 ? z0 + t : z0 + j * dw, q = j === db - 1 ? z1 - t : z0 + (j + 1) * dw; out.slabs.push(...b.slab(a, p, e, q, y1, st, { mat: o.floorPhys || 'wood', dens: o.floorPhys ? 1 : 0.8, mf: top && o.roof !== 'gable' ? 'roof' : o.floorMat || 'wood', cf: top ? [1, 1, 1] : dim(b.r.pick([[0.62, 0.42, 0.25], [0.5, 0.36, 0.22], [0.42, 0.3, 0.2]]), 0.9), mb: 'plaster', cb: [0.62, 0.6, 0.56], mk: o.floorPhys ? 'broken' : 'wood', ck: [0.55, 0.42, 0.28], ms: 'plaster', cell: cell * 1.35, rebar: o.floorPhys ? 1 : 0 })); if (!top && o.furn !== 0) furnish(b, a, p, e, q, y1, o.furn ?? 0.5); }
   }
-  const H = floors * h; b.floor = floors;
+  const H = floors * h; b.floor = floors; if (o.roof !== 'gable' && o.gear !== 0) roofGear(b, out.slabs.filter((q) => b.chunks[q].floor === floors - 1), x0 + t, z0 + t, x1 - t, z1 - t, H);
   if (o.roof === 'gable') gable(b, x0, z0, x1, z1, H, o.pitch ?? 0.7, t, W, o); else { const ph = o.parapet ?? 0.9; for (const [f, at, a, e] of [['+z', z1, x0, x1], ['-z', z0, x0, x1], ['+x', x1, z0 + t, z1 - t], ['-x', x0, z0 + t, z1 - t]]) { const ids = b.wall(f, at, a, e, H, H + ph, t, { ...W, cell: cell * 1.1, kind: 'parapet' }); const s = f[0] === '+' ? 1 : -1, zf = f[1] === 'z'; if (o.cornice !== 0) { const k = o.cornice || 0.32; for (const [y, dep, hh] of [[H + ph - 0.08, k, 0.18], [H + ph - 0.28, k * 0.6, 0.22]]) zf ? trim(b, ids, [a - (y > H + ph - 0.2 ? k / 2 : 0), y, at + (s * dep) / 2 - s * 0.1], [e + (y > H + ph - 0.2 ? k / 2 : 0), y, at + (s * dep) / 2 - s * 0.1], [hh, dep + 0.2], 'clean', o.lintelCol || [0.86, 0.82, 0.74]) : trim(b, ids, [at + (s * dep) / 2 - s * 0.1, y, a - t], [at + (s * dep) / 2 - s * 0.1, y, e + t], [hh, dep + 0.2], 'clean', o.lintelCol || [0.86, 0.82, 0.74]); } } }
   b.floor = 0; return out;
+}
+// What stands on every flat roof: vent pipes, mushroom vents, a hatch, a cooling unit on sleepers, a dish.
+// It has its own dice, so the building underneath stays exactly the one its plan was made for.
+export function roofGear(b, ids, x0, z0, x1, z1, y) {
+  if (!ids.length || x1 - x0 < 5 || z1 - z0 < 5) return; const r = rng(Math.round(x0 * 31 + z0 * 17 + y * 7) + 4000), at = (m) => [x0 + m + r() * (x1 - x0 - 2 * m), z0 + m + r() * (z1 - z0 - 2 * m)], put = (x, z) => b.near(ids, [x, y, z]), n = Math.min(9, 2 + Math.round(((x1 - x0) * (z1 - z0)) / 42)), g = [0.62, 0.63, 0.62];
+  for (let i = 0; i < n; i++) { const [x, z] = at(1.2), id = put(x, z), k = r(); if (k < 0.45) { const h = 0.35 + r() * 0.55, q = 0.045 + r() * 0.05; b.dcyl(id, [x, y - 0.02, z], [x, y + h, z], q, 9, 'steel', [0.75, 0.74, 0.72], q, true); b.dcyl(id, [x, y, z], [x, y + 0.05, z], q + 0.13, 12, 'rubber', [0.1, 0.1, 0.1], q + 0.02); } else if (k < 0.7) { b.dcyl(id, [x, y, z], [x, y + 0.42, z], 0.16, 12, 'metal', g); b.dcyl(id, [x, y + 0.38, z], [x, y + 0.62, z], 0.32, 14, 'metal', g, 0.1, true); } else if (k < 0.82) { b.dbox(id, [x, y + 0.18, z], [0.95, 0.36, 0.8], 'metal', [0.55, 0.56, 0.55]); b.dbox(id, [x, y + 0.38, z], [1.03, 0.05, 0.88], 'metal', [0.7, 0.7, 0.68]); } else { b.dcyl(id, [x, y, z], [x, y + 0.8, z], 0.025, 6, 'steel'); b.dcyl(id, [x, y + 0.8, z + 0.02], [x + 0.05, y + 0.9, z + 0.14], 0.36, 14, 'paint', [0.7, 0.7, 0.68], 0.05); } }
+  if ((x1 - x0) * (z1 - z0) > 70) for (let i = 0; i < 1 + (r() < 0.5); i++) { const [x, z] = at(2), id = put(x, z), w = 1.3 + r() * 0.7, d = 0.9 + r() * 0.3, h = 0.8 + r() * 0.35, c = [0.74, 0.74, 0.7]; for (const s of [-1, 1]) b.dbox(id, [x + s * w * 0.34, y + 0.07, z], [0.12, 0.14, d + 0.3], 'wood', [0.4, 0.33, 0.27]); b.dbox(id, [x, y + 0.14 + h / 2, z], [w, h, d], 'metal', c); for (let q = 0; q < 7; q++) b.dbox(id, [x, y + 0.26 + (q * (h - 0.2)) / 7, z + d / 2 + 0.01], [w * 0.86, 0.045, 0.03], 'paint', [0.16, 0.17, 0.17]); b.dcyl(id, [x, y + 0.14 + h, z], [x, y + 0.2 + h, z], d * 0.36, 18, 'paint', [0.12, 0.12, 0.12], d * 0.36, true); b.dcyl(id, [x + w * 0.4, y + 0.3, z + d / 2 - 0.1], [x + w * 0.4 + 0.9, y + 0.08, z + d / 2 - 0.1], 0.035, 6, 'rubber', [0.09, 0.09, 0.09]); }
 }
 export function gable(b, x0, z0, x1, z1, y, pitch, t, W, o) { // ridge along x
   const d = z1 - z0, rh = (d / 2) * pitch, zc = (z0 + z1) / 2, L = Math.hypot(d / 2 + 0.4, rh + 0.4 * pitch), ov = 0.35, tc = o.roofCol || [0.62, 0.42, 0.36];
@@ -53,6 +60,7 @@ export function frame(b, o) {
     for (let i = 0; i + 1 < nx; i++) for (let j = 0; j + 1 < nz; j++) { if (o.noSlab && o.noSlab(i, j, f)) continue; const x0 = xs[i] - (i ? 0 : ov), x1 = xs[i + 1] + (i + 2 < nx ? 0 : ov), z0 = zs[j] - (j ? 0 : ov), z1 = zs[j + 1] + (j + 2 < nz ? 0 : ov), top = f === floors - 1; out.slabs.push(...b.slab(x0, z0, x1, z1, e, st, { mf: top ? o.roofMat || 'roof' : o.floorMat || 'concrete', cf: top ? [1, 1, 1] : o.floorCol || [0.7, 0.68, 0.65], mb: o.ceil || 'concrete', cb: o.ceilCol || [0.6, 0.6, 0.58], ms: 'concrete', cs: o.edgeCol || [1, 1, 1], cell: o.cell ?? 3.6, gx: i, gz: j })); }
     o.each && o.each(f, a, e, { xs, zs, ov, st, x0: xs[0] - ov, x1: xs[nx - 1] + ov, z0: zs[0] - ov, z1: zs[nz - 1] + ov });
   }
+  if (o.gear !== 0 && !o.noSlab && !o.noCol) { const e = H(floors); roofGear(b, out.slabs.filter((q) => b.chunks[q].floor === floors - 1), xs[0] - ov, zs[0] - ov, xs[nx - 1] + ov, zs[nz - 1] + ov, e); }
   out.top = H(floors); b.floor = 0; return out;
 }
 export function rail(b, id, a, e, h = 1.05, col = [0.3, 0.32, 0.33]) { b.dcyl(id, [a[0], a[1] + h, a[2]], [e[0], e[1] + h, e[2]], 0.025, 6, 'paint', col); b.dcyl(id, [a[0], a[1] + 0.1, a[2]], [e[0], e[1] + 0.1, e[2]], 0.016, 5, 'paint', col); const L = V.len(V.sub(e, a)), n = Math.max(2, Math.round(L / 0.16)); for (let i = 0; i <= n; i++) { const p = [0, 1, 2].map((k) => lerp(a[k], e[k], i / n)); b.dcyl(id, [p[0], p[1] + 0.1, p[2]], [p[0], p[1] + h, p[2]], i % 10 ? 0.009 : 0.022, 4, 'paint', col); } }

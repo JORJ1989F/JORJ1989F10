@@ -11,11 +11,13 @@ export const R = {
 };
 
 // Shadows as the real sun makes them: sharp where a thing touches the ground, softer the further the shadow falls.
-THREE.ShaderChunk.shadowmap_pars_fragment = THREE.ShaderChunk.shadowmap_pars_fragment.replace(/if \( frustumTest \) \{[\s\S]*?#endif\s*\}/, `
+const SMAP = THREE.ShaderChunk.shadowmap_pars_fragment;
+export const shadowTaps = (a, b) => { THREE.ShaderChunk.shadowmap_pars_fragment = SMAP.replace(/if \( frustumTest \) \{[\s\S]*?#endif\s*\}/, `
   vec2 tx=vec2(1.)/shadowMapSize; vec3 sdx=dFdx(shadowCoord.xyz),sdy=dFdy(shadowCoord.xyz); float sdt=sdx.x*sdy.y-sdx.y*sdy.x; vec2 sgr=abs(sdt)>1e-14?vec2(sdy.y*sdx.z-sdx.y*sdy.z,sdx.x*sdy.z-sdy.x*sdx.z)/sdt:vec2(0.);
   if(frustumTest){ float ign=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715)))); float bz=0.,bn=0.,sr=clamp(shadowRadius*.09,2.5*tx.x,26.*tx.x);
-    for(int k=0;k<7;k++){ float a=(float(k)+ign)*2.39996; vec2 o=vec2(cos(a),sin(a))*sqrt((float(k)+.5)/7.)*sr; float d=unpackRGBAToDepth(texture2D(shadowMap,shadowCoord.xy+o)); if(d<shadowCoord.z+clamp(dot(sgr,o),-.0016,.0004)){ bz+=d; bn+=1.; } }
-    if(bn>.5){ float pen=clamp((shadowCoord.z-bz/bn)*shadowRadius,1.15*tx.x,26.*tx.x),s=0.; for(int k=0;k<14;k++){ float a=(float(k)+ign)*2.39996; vec2 o=vec2(cos(a),sin(a))*sqrt((float(k)+.5)/14.)*pen; s+=texture2DCompare(shadowMap,shadowCoord.xy+o,shadowCoord.z+clamp(dot(sgr,o),-.0016,.0004)); } shadow=s/14.; } }`);
+    for(int k=0;k<${a};k++){ float a=(float(k)+ign)*2.39996; vec2 o=vec2(cos(a),sin(a))*sqrt((float(k)+.5)/${a}.)*sr; float d=unpackRGBAToDepth(texture2D(shadowMap,shadowCoord.xy+o)); if(d<shadowCoord.z+clamp(dot(sgr,o),-.0016,.0004)){ bz+=d; bn+=1.; } }
+    if(bn>${a}.-.5)shadow=0.; else if(bn>.5){ float pen=clamp((shadowCoord.z-bz/bn)*shadowRadius,1.15*tx.x,26.*tx.x),s=0.; for(int k=0;k<${b};k++){ float a=(float(k)+ign)*2.39996; vec2 o=vec2(cos(a),sin(a))*sqrt((float(k)+.5)/${b}.)*pen; s+=texture2DCompare(shadowMap,shadowCoord.xy+o,shadowCoord.z+clamp(dot(sgr,o),-.0016,.0004)); } shadow=s/${b}.; } }`); };
+shadowTaps(7, 14);
 
 export function initRenderer(canvas) {
   const r = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance', stencil: false, depth: false, alpha: false });
