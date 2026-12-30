@@ -81,6 +81,10 @@ export class BareFeet {
       diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.7,.6,.54),uPrune*.4);bh+=uPrune*sin(n3l(vLo*60.)*40.)*.0007*smoothstep(.03,.0,vLo.y);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.13,.09,.06),uDirt*smoothstep(.5,.78,n3l(vLo*33.+2.)+smoothstep(.12,.2,vLo.y)*.0));roughnessFactor=mix(roughnessFactor,.18,gl);` }); m.side = THREE.DoubleSide; const h = new THREE.Mesh(g, m); h.scale.set(s, 1, 1); h.castShadow = h.receiveShadow = true; h.frustumCulled = false; h.renderOrder = 2; this.group.add(h); return { m: h, u, s }; });
     const leg = matte('cloth', 0x4d4a3f, { key: 'cuff' }); leg.side = THREE.DoubleSide; this.cuffs = this.feet.map(f => { const c = new THREE.Mesh(new Geo().tube([[0, .2, -.062], [0, .235, -.064], [0, .4, -.075], [0, .62, -.1]], [.062, .066, .076, .09], 20, [1, 1, 1], 1, false).build(), leg); c.castShadow = c.receiveShadow = true; c.frustumCulled = false; f.m.add(c); return c; });
   }
+  // turn each foot so the chosen spot faces the hiker
+  pose(sel, zone, dt) {
+    const N = { heel: [0, .1, -1], ball: [0, -1, .25], arch: [-.8, -.5, .1], toe: [-.5, .35, .8], toes: [.65, .35, .65], ankle: [1, .1, -.1] }[zone], tilt = { heel: -.12, ankle: -.45, ball: -1.15, arch: -.8 }[zone] ?? -.95; this.feet.forEach((f, i) => { const on = i === sel, t = on ? tilt : -1.02, c = Math.cos(t), s = Math.sin(t), nx = N[0] * f.s, nz = N[1] * s + N[2] * c; const yaw = on ? -Math.atan2(nx, nz) : f.s * .16, y = on ? .055 : .02; f.rx = damp(f.rx ?? t, t, 5, dt); let d = Math.atan2(Math.sin(yaw - (f.ry ?? yaw)), Math.cos(yaw - (f.ry ?? yaw))); f.ry = (f.ry ?? yaw) + d * (1 - Math.exp(-5 * dt)); f.m.position.set(f.s * (on ? .06 : .13), damp(f.m.position.y, y, 5, dt), on ? .04 : -.05); f.m.rotation.order = 'YXZ'; f.m.rotation.set(f.rx, f.ry, 0); });
+  }
   sync(feet, tape) { feet.forEach((F, i) => ZONES.forEach(([k], j) => { const z = F[k]; this.z[i][j].set(sstep(.18, .6, z.h), z.s === 2 ? 1 : 0, z.s === 3 ? 1 : 0, z.tape > 0 ? 2 : clamp(z.c)); })); }
   dispose() { }
 }

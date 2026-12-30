@@ -38,7 +38,7 @@ export const SPECIES = {
   pitchpine: { n: 'Pitch pine', k: 'p', h: 13, r: .2, cb: .38, sp: .26, wh: .7, bark: 4, kind: 'tuft', sz: .1, cols: [[84, 37, 29], [78, 39, 32]] },
   tablepine: { n: 'Table mountain pine', k: 'p', h: 14, r: .21, cb: .34, sp: .28, wh: .7, bark: 4, kind: 'tuft', sz: .085, cols: [[96, 33, 28], [88, 33, 31]] },
   snag: { n: 'Standing dead tree', k: 'b', h: 15, r: .2, cb: .4, sp: .12, nb: 8, bark: 7, leaf: null },
-  rhodo: { n: 'Catawba rhododendron', k: 's', h: 3.2, r: .05, sp: .62, nb: 11, bark: 6, kind: 'whorl', sz: .098, cols: [[112, 33, 22], [104, 35, 26], [120, 31, 19]], bloomCol: [312, 52, 62], ever: 1 },
+  rhodo: { n: 'Catawba rhododendron', k: 's', h: 3.2, r: .05, sp: .62, nb: 11, bark: 6, kind: 'whorl', sz: .098, cols: [[112, 33, 22], [104, 35, 26], [120, 31, 19]], bloomCol: [312, 38, 66], ever: 1 },
   laurel: { n: 'Mountain laurel', k: 's', h: 2.3, r: .035, sp: .6, nb: 10, bark: 6, kind: 'whorl', sz: .072, cols: [[96, 37, 25], [88, 39, 29]], bloomCol: [340, 40, 84], ever: 1 },
   hobble: { n: 'Hobblebush', k: 's', h: 1.6, r: .02, sp: .75, nb: 8, bark: 1, leaf: 'heart', sz: .17, fall: [[350, 50, 34], [40, 60, 42]] },
   blueberry: { n: 'Blueberry', k: 's', h: .7, r: .012, sp: .8, nb: 9, bark: 1, leaf: 'oval', sz: .06, fall: [[0, 76, 36], [8, 78, 40]] },
@@ -99,7 +99,7 @@ export class Forest {
     const sprays = sps.map((s, i) => { const L = leafLook(s, season); if (SPECIES[s].bloomCol && st.bloom) L.bloom = st.bloom; return sprayCanvas(L, st.seed * 3 + i, q.card); }); this.layers = {}; extra.forEach((e, i) => { sprays.push(sprayCanvas(e, st.seed * 5 + i, q.card)); this.layers[e.id] = sps.length + i; }); await tick(.2);
     this.cards = cardArray(sprays, this.f.r); this.uni = { uCards: { value: this.cards }, uBarkA: { value: this.tex.bark.alb.texture }, uBarkN: { value: this.tex.bark.nor.texture }, uR: { value: new THREE.Vector4(q.r0, q.r1, q.r0 * .4, q.r1 * .22) } };
     // average crown colour for the far mountains
-    let A = [0, 0, 0], W = 0; st.trees.forEach(([s, w], i) => { if (SPECIES[s].k === 's') return; const c = sprays[i].avg.map(v => Math.pow(v, 2.2)); for (let k = 0; k < 3; k++) A[k] += c[k] * w; W += w; }); A = A.map(v => v / W); const f = st.farTint || [1, 1, 1]; U.uCanA.value.set(A[0] * .62 * f[0], A[1] * .62 * f[1], A[2] * .62 * f[2]); U.uCanB.value.set(A[0] * 1.15 * f[0], A[1] * 1.15 * f[1], A[2] * 1.05 * f[2]);
+    let A = [0, 0, 0], W = 0; st.trees.forEach(([s, w], i) => { if (SPECIES[s].k === 's') return; const c = sprays[i].avg.map(v => Math.pow(v, 2.2)); for (let k = 0; k < 3; k++) A[k] += c[k] * w; W += w; }); A = A.map(v => v / W); { const l = A[0] * .3 + A[1] * .6 + A[2] * .1; A = A.map(v => lerp(v, l, .3) * (season === 'spring' || season === 'bud' ? .72 : .86)); } const f = st.farTint || [1, 1, 1]; U.uCanA.value.set(A[0] * .62 * f[0], A[1] * .62 * f[1], A[2] * .62 * f[2]); U.uCanB.value.set(A[0] * 1.15 * f[0], A[1] * 1.15 * f[1], A[2] * 1.05 * f[2]);
     this.mats(); this.vars = []; const nv = q.variants; for (let i = 0; i < sps.length; i++) for (let v = 0; v < nv; v++) { const sd = st.seed * 31 + i * 17 + v * 7, a = grow(sps[i], sd, i, 0), b = grow(sps[i], sd, i, 1); this.vars.push({ sp: sps[i], a, b, h: a.h, w: a.w, shrub: SPECIES[sps[i]].k === 's' }); if (v === nv - 1) await tick(.2 + .4 * i / sps.length); }
     this.place(st, terr, r); await tick(.75); this.meshes(); this.impostors(); await tick(.92); this.chunks(); this.last = [1e9, 0];
   }
