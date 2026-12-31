@@ -44,6 +44,11 @@ Every kind has a guided demo. In the chooser press **Show me how**, or open **He
 A level can say where the camera goes. The Library group **Cameras** has nine pieces: one screen at a time, stand still here, close up, wide view, look ahead, look at this, stop here, this floor, and an opening shot. They are not drawn in the game.
 + person Follow: Under Levels, Camera, choose smooth, tight, steady or one screen at a time, and how far to look ahead.
 + bolt In 3D: Turn the view until it looks right, then press **Place a camera spot here** on the Rules tab. The camera moves there when the hero comes near.
+# Zoom
+Every level has its own zoom, from 25% (far away) to 400% (very close).
++ star Where: Under Levels, Zoom in 2D, or Game, Camera, Zoom in 3D. The Level menu has it too. The dashed frame on the stage shows how much the player sees.
++ star Players can zoom: Tick it and the mouse wheel, plus and minus, 0 and a button on the pause screen change the zoom while playing.
+
 # Filters
 A filter gives one look to a whole level. There are 31: black and white, sepia, noir, old film, moonlight, comic, pop art, night vision, heat camera, old TV, worn tape, big pixels and more.
 + star Where: Under Levels, Filter in 2D, or World, Filter in 3D. The Level menu has them too. Set the strength, or use one on every level.
