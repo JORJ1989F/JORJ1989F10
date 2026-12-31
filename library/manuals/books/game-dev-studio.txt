@@ -44,6 +44,12 @@ Every kind has a guided demo. In the chooser press **Show me how**, or open **He
 A level can say where the camera goes. The Library group **Cameras** has nine pieces: one screen at a time, stand still here, close up, wide view, look ahead, look at this, stop here, this floor, and an opening shot. They are not drawn in the game.
 + person Follow: Under Levels, Camera, choose smooth, tight, steady or one screen at a time, and how far to look ahead.
 + bolt In 3D: Turn the view until it looks right, then press **Place a camera spot here** on the Rules tab. The camera moves there when the hero comes near.
+# Characters from your games
+The list at the top of the Library switches it from the main pieces to one of your games. Each game is a library of its own, so nothing in it mixes with the main pieces.
++ star Seamrippers: 339 riders in 14 groups. Each one is a moving picture for 2D levels (standing, walking, jumping, falling, hurt and acting) and a model with joints for 3D levels.
+**Place as** says what a character does. *Hero* takes over from the hero that is in the level and keeps its moves. In a kart game the character takes the wheel. *Enemy* puts in one that comes after the hero. *Friend* just walks about in 3D and stands in 2D.
+A character you place is kept inside your game, so exports to a web page and to Godot carry it along.
+
 # Weather
 There are 124 weather effects in 12 groups: rain, storms, snow, wind, fog, leaves, fire, magic, water, party, spooky and space.
 + star Where: Under Levels, Weather in 2D, or World, Weather in 3D. **See all** shows every one of them moving. The Level menu has them too.
