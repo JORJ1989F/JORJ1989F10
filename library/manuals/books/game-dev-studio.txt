@@ -16,7 +16,7 @@ Everything is made on a stage that is 3840 by 2160 pixels to the screen, so the 
 $ Pick a piece. Click the stage. Press Play. That is the whole idea, and the rest is detail.
 # The Workbench
 screen 0
-1 7,40 Library: 1,132 pieces in ten groups. Pick one, then click the stage.
+1 7,40 Library: 1,141 pieces in eleven groups. Pick one, then click the stage.
 2 48,50 Stage: The dashed frame is what the player sees first.
 3 92,45 Inspector: What the selected piece does, how it moves and what colour it is.
 4 96,2 Play: Runs the level where it stands. Press it again to stop.
@@ -24,16 +24,24 @@ screen 0
 6 5,6 Tools: Select, draw, erase, paint and pan.
 7 31,6 View: Rulers, minimap, live preview and more.
 8 78,92 Minimap: Click it to jump along the level.
+# Getting Around
++ wave Scroll: The mouse wheel moves along the level. Hold **Ctrl** to zoom. Drag the bars at the edge of the stage, or press Home, End, Page Up and Page Down.
++ gear Screens: The strip under the stage shows a picture of every screen in the level. Click one to go there, or press **Add a screen** to make the level longer. A level can be 240 screens long.
++ star See all: The button by the Library search opens every piece in one big window, in three sizes. Press **O** to open it.
+# Cameras
+A level can say where the camera goes. The Library group **Cameras** has nine pieces: one screen at a time, stand still here, close up, wide view, look ahead, look at this, stop here, this floor, and an opening shot. They are not drawn in the game.
++ person Follow: Under Levels, Camera, choose smooth, tight, steady or one screen at a time, and how far to look ahead.
++ bolt In 3D: Turn the view until it looks right, then press **Place a camera spot here** on the Rules tab. The camera moves there when the hero comes near.
 # 2D and 3D in One Game
 A game here can hold both kinds of level, in any order. The hero can finish a 2D run and walk out into a 3D world, and the hearts and the score go along.
 + gear Add one: Levels, then **Add 3D**. The stage, the Library and the tools change to 3D ones, and the bar on top stays the same.
 + wave Look around: Drag to turn, right-drag to slide, scroll to zoom. Pick a model on the left and click the ground.
-+ person Make a hero: Select a model and give it the ability **Player**. There are 62 abilities, from enemies to shops.
++ person Make a hero: Select a model and give it the ability **Player**. There are 63 abilities, from enemies to shops.
 + shield Rules: The Rules tab says what happens when, with 157 actions and no code.
 + ghost Bring in a whole game: File, New game, then **Add its levels to this game**.
 + star Colours: under Look, pick from 18 quick swatches or **500 more colours** in 25 families. Shift and click, or Set Detail, changes the second colour.
 + gear Share pieces: **3D models** in the 2D Library places a model as a picture. **2D pieces** in the 3D Library stands a piece up as a solid cut-out.
-+ bolt 2D moves in 3D: The abilities under **From the 2D side** add jet packs, ground pounds, weapons, enemy tricks, force fields, cannons and level twists. The Library group of the same name has 21 pieces ready to place, and the 3D games Petalwind Cannons and Cinder Stair are built from them.
++ bolt 2D moves in 3D: The abilities under **From the 2D side** add jet packs, ground pounds, weapons, enemy tricks, force fields, cannons and level twists. The Library group of the same name has 22 pieces ready to place, and the 3D games Petalwind Cannons and Cinder Stair are built from them.
 + wave Share songs: On the Sound tab, take a song or a sound from the other side.
 $ 3,684 models, 62 skies, 50 kart tracks, 500 fighting moves. Start with one tree.
 # What a Piece Can Do
@@ -44,7 +52,7 @@ Every piece has a job, and you can change it. A cloud can be solid ground. A cra
 + gear Machines: Switches and gates on four channels, teleporters, fans, crates, lasers, ladders and lifts.
 + shield Power-ups: Shield, speed, magnet, power star, high jump, blaster, jet pack, freeze, double points and extra time.
 + wave Ground: Ice, mud, bouncy, moving belts, and blocks that crumble or break.
-# 334 Things a Game Can Do
+# 349 Things a Game Can Do
 
 Every one of these has its own test that plays it and checks the result.
 
