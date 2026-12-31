@@ -46,8 +46,8 @@ A level can say where the camera goes. The Library group **Cameras** has nine pi
 + bolt In 3D: Turn the view until it looks right, then press **Place a camera spot here** on the Rules tab. The camera moves there when the hero comes near.
 # Characters from your games
 The list at the top of the Library switches it from the main pieces to one of your games. Each game is a library of its own, so nothing in it mixes with the main pieces.
-+ star Seamrippers: 339 riders in 14 groups. Each one is a moving picture for 2D levels (standing, walking, jumping, falling, hurt and acting) and a model with joints for 3D levels.
-+ star Plush Hill: 79 characters from Beta, One Too Many and Two Weeks, in 5 groups. The animals walk on four legs, the moths fly, and the unstuffed shuffle.
++ star Seamrippers: 554 pieces. The 339 riders in 14 groups, each a moving picture for 2D levels (standing, walking, jumping, falling, hurt and acting) and a model with joints for 3D levels, and 215 things from their rooms: ramps, rails and quarter pipes, furniture, windows, lamps and plants, toys to knock over, and chalets and pines from the snow games.
++ star Plush Hill: 171 pieces. The 79 characters from Beta, One Too Many and Two Weeks (the animals walk on four legs, the moths fly, and the unstuffed shuffle), and 92 things: all 40 pieces you can build, 19 places on the hill, the streets of the cloth city, the beds of the children's home, and the giant sewing box.
 + star Hollow Woods: 217 pieces. The boy in 6 scarves, 4 fireflies, the shadow, the traps, the things that work, the finds and the ten worlds, as the original drawings and as the 4K remaster.
 + star Hollow Woods II: 196 pieces. The boy in 7 scarves, 7 monsters, 5 giants, and everything the levels are made of in 5 worlds, as the original drawings and as the 4K remaster.
 + star Post: 804 pieces. Every hero in every form, the townsfolk, 76 animals, 102 foes, 52 bosses, 273 things to find, swing and wear, and 210 pieces of scenery, from houses and trees to windmills that turn. In 2D they use the game's own hand-posed frames. In 3D each one is a stuffed figure with its front and back printed on.
