@@ -16543,6 +16543,361 @@
    "readme": "Green Hill sewn again from cloth: the same frightening survival game in two huge quilted valleys, where everyone is a stuffed animal. Hunt, fish, craft, build and mind the hill people."
   },
   {
+   "id": "plush-hill-one-too-many",
+   "title": "Plush Hill: One Too Many",
+   "path": "../../JORJ1989F27/games/plush-hill-one-too-many/index.html",
+   "manual": "manuals/books/plush-hill-one-too-many.txt",
+   "exit": "own",
+   "tagline": "Thirteen beds, thirteen of you, and a Night Nurse who always counts one too many.",
+   "kind": "game",
+   "categories": [
+    "Survival and horror"
+   ],
+   "tags": [
+    "Horror",
+    "Stealth",
+    "Story",
+    "3D",
+    "Plush"
+   ],
+   "keywords": [
+    "plush",
+    "stuffed animals",
+    "teddy bear",
+    "scary",
+    "creepy",
+    "horror",
+    "jumpscares",
+    "nurse",
+    "orphanage",
+    "dummies",
+    "hide",
+    "hiding",
+    "beds",
+    "dark",
+    "ghost",
+    "voices",
+    "voice acting",
+    "cutscenes",
+    "story",
+    "flashback",
+    "prequel",
+    "sequel",
+    "3d",
+    "first person",
+    "lullaby",
+    "plush hill"
+   ],
+   "genres": [
+    "Horror",
+    "Stealth",
+    "Story adventure"
+   ],
+   "version": "1.0",
+   "added": "2026-12-31",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F27/games/plush-hill-one-too-many/art/cover.jpg",
+   "spine": {
+    "bg": "#17110f",
+    "ink": "#d9b56a",
+    "font": "../../JORJ1989F27/games/plush-hill-beta/fonts/barlow-condensed-latin-700-normal.woff2",
+    "size": 1.02
+   },
+   "hero": "../../JORJ1989F27/games/plush-hill-one-too-many/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F27/games/plush-hill-one-too-many/art/shot1.jpg",
+     "Bed thirteen. She has not got to you yet"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-one-too-many/art/shot2.jpg",
+     "The halt, where they leave you"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-one-too-many/art/shot3.jpg",
+     "The sewing room. They were by the wall"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-one-too-many/art/shot4.jpg",
+     "Do not run. She can hear that"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-one-too-many/art/shot5.jpg",
+     "One button for everybody who was here"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-one-too-many/art/shot6.jpg",
+     "The drying room"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-one-too-many/art/shot7.jpg",
+     "Eighty years later: everybody has been put to bed"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-one-too-many/art/shot8.jpg",
+     "The bottom of the lake. They get up when you look away"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-one-too-many/art/shot9.jpg",
+     "Reading her the names"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-one-too-many/art/shot10.jpg",
+     "Marjorie, in a very long bed"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-one-too-many/art/shot11.jpg",
+     "Who the one too many was"
+    ]
+   ],
+   "about": [
+    "This is the frightening one. You are a cub, posted in a box to a home for small things. Lights out is at eight. The Night Nurse comes round to count the beds, she always gets one too many, and in the morning somebody has never existed.",
+    "You cannot fight her. You can get under something and shut your eyes, and keep them shut, whatever the voice says.",
+    "Then you open them. It was a memory, and it is eighty years after Plush Hill. The whole country has been tucked in and sewn down, and you have to go back to the house and find out who the one too many always was."
+   ],
+   "features": [
+    "Two halves on two maps",
+    "Twenty chapters from beginning to end",
+    "Hold a key to shut your eyes",
+    "Dummies that only move when you look away",
+    "A house of 21 rooms to hide in",
+    "A field of thousands of beds",
+    "More than 300 recorded lines",
+    "Fifteen small wrong things, with a setting for all, a few or none",
+    "Saves by itself"
+   ],
+   "controls": [
+    [
+     "Walk",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Use, talk or hide",
+     "A",
+     "E"
+    ],
+    [
+     "Shut your eyes",
+     "Hold B",
+     "Hold C"
+    ],
+    [
+     "Light",
+     "X",
+     "F"
+    ],
+    [
+     "Run (she can hear it)",
+     "Push the stick right in",
+     "Hold Shift"
+    ],
+    [
+     "Whistle",
+     "Y",
+     "V"
+    ],
+    [
+     "Jump",
+     "",
+     "Space"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The toys, the houses, the story and the music were made for this game. Snow and one rock from Poly Haven and ambientCG (CC0), leaf shapes and two rocks from EZ-Tree (MIT). 3D graphics by three.js (MIT). Voices made with Kokoro (Apache 2.0). Lettering: Barlow (SIL Open Font License).",
+   "readme": "The frightening Plush Hill, in two halves: a children’s home where the Night Nurse always counts one too many, and the same house eighty years later."
+  },
+  {
+   "id": "plush-hill-two-weeks",
+   "title": "Plush Hill: Two Weeks",
+   "path": "../../JORJ1989F27/games/plush-hill-two-weeks/index.html",
+   "manual": "manuals/books/plush-hill-two-weeks.txt",
+   "exit": "own",
+   "tagline": "Everybody is to go home. It is only for two weeks. Do leave your chairs.",
+   "kind": "game",
+   "categories": [
+    "Survival and horror"
+   ],
+   "tags": [
+    "Survival",
+    "Horror",
+    "Story",
+    "3D",
+    "Plush"
+   ],
+   "keywords": [
+    "plush",
+    "stuffed animals",
+    "teddy bear",
+    "giraffe",
+    "city",
+    "road trip",
+    "prequel",
+    "moths",
+    "comedy",
+    "scary",
+    "jumpscares",
+    "voices",
+    "voice acting",
+    "cutscenes",
+    "truck",
+    "driving",
+    "lockdown",
+    "cloth",
+    "buttons",
+    "3d",
+    "first person",
+    "errands",
+    "open world",
+    "plush hill"
+   ],
+   "genres": [
+    "Story adventure",
+    "Survival horror"
+   ],
+   "version": "0.4",
+   "added": "2026-12-31",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F27/games/plush-hill-two-weeks/art/cover.jpg",
+   "spine": {
+    "bg": "#7a2f5e",
+    "ink": "#ffe9b8",
+    "font": "../../JORJ1989F27/games/plush-hill-beta/fonts/barlow-condensed-latin-700-normal.woff2",
+    "size": 1.05
+   },
+   "hero": "../../JORJ1989F27/games/plush-hill-two-weeks/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F27/games/plush-hill-two-weeks/art/shot1.jpg",
+     "The neighbors, on the last normal morning"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-two-weeks/art/shot2.jpg",
+     "Monday, and the buses are still running"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-two-weeks/art/shot3.jpg",
+     "Night six. The power is out, and somebody has sat down"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-two-weeks/art/shot4.jpg",
+     "Somebody is in the back seat"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-two-weeks/art/shot5.jpg",
+     "Somebody is at the window. They are watching your television"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-two-weeks/art/shot6.jpg",
+     "The truck, with one careful owner"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-two-weeks/art/shot7.jpg",
+     "A frog who knows somebody who knows somebody"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-two-weeks/art/shot8.jpg",
+     "Her mother is in front of the barn"
+    ],
+    [
+     "../../JORJ1989F27/games/plush-hill-two-weeks/art/shot9.jpg",
+     "They come to the light"
+    ]
+   ],
+   "about": [
+    "This is the fortnight before Plush Hill Beta. You are a stuffed bear with a job in soft goods and a giraffe for a wife. There are moths in the wool district, and everybody has been asked to go home.",
+    "It lasts fourteen days, from the last ordinary morning to the end of the hill road. There is a cloth city, a camp under the motorway, and a truck to drive out of it. Your care label tells you what to do next.",
+    "Moths the size of sofas come to any light. The ones who have lost their stuffing come to you. You keep yourself fed, warm and full of fluff, and you leave before your two weeks are up."
+   ],
+   "features": [
+    "Fourteen days, start to finish",
+    "A cloth city, a harbor, farms and the hills",
+    "44 people to meet",
+    "25 errands",
+    "More than 80 acted scenes with voices",
+    "A truck to drive",
+    "Moths, the unstuffed, and the Mother of Moths",
+    "Jumpscares: all, a few or none",
+    "Saves by itself"
+   ],
+   "controls": [
+    [
+     "Walk",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Talk, use, pick up, search",
+     "A",
+     "E"
+    ],
+    [
+     "Swing the needle",
+     "RT",
+     "Left click"
+    ],
+    [
+     "Run",
+     "Push the stick right in",
+     "Hold Shift"
+    ],
+    [
+     "Crouch",
+     "B",
+     "C"
+    ],
+    [
+     "Torch or truck lamps",
+     "X",
+     "L"
+    ],
+    [
+     "Throw a mothball",
+     "",
+     "G"
+    ],
+    [
+     "What you are carrying",
+     "Y",
+     "Tab"
+    ],
+    [
+     "Map",
+     "",
+     "M"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The toys, the houses, the story and the music were made for this game. Snow and one rock from Poly Haven and ambientCG (CC0), leaf shapes and two rocks from EZ-Tree (MIT). 3D graphics by three.js (MIT). Voices made with Kokoro (Apache 2.0). Lettering: Barlow (SIL Open Font License).",
+   "readme": "The two weeks before Plush Hill Beta: a stuffed bear, his giraffe wife and a city with moths in it. Fourteen days, 44 people, more than 80 voiced scenes and a truck to leave in."
+  },
+  {
    "id": "plush-voltage",
    "title": "Plush Voltage",
    "path": "../../JORJ1989F03/games/plush-voltage/index.html",

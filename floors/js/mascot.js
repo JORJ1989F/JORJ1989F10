@@ -6,7 +6,7 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { clone as skinClone } from 'three/addons/utils/SkeletonUtils.js';
 
 // games with no cut-out in the arcade's cast: a cut-out made for the floors, or the game it was made from
-const OWN = { 'plush-hill-beta': 'art/plush-hill-beta.webp' };
+const OWN = Object.fromEntries(['plush-hill-beta', 'plush-hill-two-weeks', 'plush-hill-one-too-many'].map(id => [id, `art/${id}.webp`]));
 const HI = ['Hi!', 'Hello!', 'Welcome!', 'Hey there!', 'Hiya!'];
 const load = src => new Promise((ok, no) => { const i = new Image(); i.decoding = 'async'; i.onload = () => ok(i); i.onerror = no; i.src = src; });
 let last = null;

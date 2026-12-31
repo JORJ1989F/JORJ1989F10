@@ -1,0 +1,52 @@
+logo TWO WEEKS
+code plush-hill-two-weeks
+band #ffe9b8
+frame #7a2f5e
+deep #2a1022
+icon car
+save The game saves by itself as you play, and when you leave.
+warn Moths come to light. The unstuffed come to you. Jumpscares can be set to all, a few, or none in Settings.
+= story Do Leave Your Chairs
+You are a stuffed bear. You have a job in soft goods, a wife who is a giraffe, and a house with a low ceiling, which is a matter you have been meaning to see to.
+Moths have been seen in the wool district. It is nothing. Everybody is to go home, and it is only for two weeks.
+By the second week there is no power, no bus and no ceiling, and some of the neighbors have nothing in them at all.
+= quest Get Out in a Fortnight
+Fourteen days. Seven in the city, three under the motorway, and the rest on the road to the hills.
+Your care label has been on your back since you were made. It tells you what to do next. Everybody finds it a relief.
+$ Say good morning to your wife. You will be glad that you did.
+# Before You Start
++ clock How long: Fourteen short days. Sleep moves the story on.
++ map Where: A city, a harbor, farms, a village and the hills, all on one map. Press M.
++ gears Settings: Detail, picture size, voices and jumpscares.
+# Paws
+controls
+& Talk, use, pick up, search: Bins and parked cars have things in them.
+& Torch: Moths can see it from across a street.
+# Staying Stuffed
+| Bar | What it wants |
+| Stuffing | Not to be bitten. A handful pushed back in |
+| Food | Tins, pie, whatever Dot has on |
+| Warmth | A coat, a fire, being indoors |
+| Nerve | Company, light, and not looking behind you |
+- Search the bins. Buttons are money.
+- A mothball clears a room.
+- At night, crouch, and keep out of the lamplight.
+! If somebody is standing very still with his back to you, leave him to it.
+# The Truck
+You get a truck on day ten. It has had one careful owner. Nobody will say who had it after that.
+1. Get in and drive with the walking keys.
+2. The lamp key is for the headlamps. So are the moths.
+3. It runs on cooking oil and optimism. Look in bins and parked cars for more.
+# People
+There are forty-four people to meet, and twenty-five of them want something.
+Errands are never needed to finish. They pay in buttons, tins, and things that people have not told anybody.
+| Who | Where |
+| Marjorie | At home. All of the way up |
+| Bodger | Under the motorway |
+| Dot | Behind the counter at the diner |
+| Stan | At the truck lot |
+| Her mother | In front of the barn. She has always been in front of the barn |
+## Last words of advice
+- Go to work on the first day. It is the last time that you will be able to.
+- The hole in the roof is the good part.
+- What happens next is in Plush Hill Beta.

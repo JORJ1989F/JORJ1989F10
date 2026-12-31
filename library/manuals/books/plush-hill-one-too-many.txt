@@ -1,0 +1,60 @@
+logo ONE TOO MANY
+code plush-hill-one-too-many
+band #d9b56a
+frame #17110f
+deep #0b0706
+icon moon
+save The game saves by itself at the start of every chapter. If she catches you, you start that chapter again, with one more stitch.
+warn This is a frightening game about stuffed animals. Jumpscares can be set to all, a few, or none in Settings, before you begin.
+= story Lights Out at Eight
+You are in a box. It is dark, because it is night, and because it is a box.
+Somebody has posted you to Threadneedle House, a home for small things. You have not got a name. You have got a number, and it is thirteen. It was free.
+There are four rules. Lights out at eight. Everybody in their own bed. The Night Nurse comes round to count. Do not help her.
+There are thirteen beds, and there are thirteen of you. It ought to be easy.
+She always gets one too many.
+= quest Stay Counted
+Every night she comes, and every night somebody goes. In the morning, everyone says that they were never there.
+Tuppence is writing the names down. She needs somebody small to help her.
+$ Wear headphones. Turn the lights off. If that is a bad idea for you, there is a setting.
+# Before You Start
++ clock How long: About an hour, in two halves. The second half is on a map of its own.
++ gears Settings: Brightness, detail, how loud the voices are, and how many jumpscares.
++ hand Help: Your care label tells you what to do next, and a marker shows you where.
+! The label is on your side. Sometimes something else uses its voice. It will tell you afterwards.
+# Paws
+controls
+& Shut your eyes: Hold it. She has no eyes, so she always knows about yours.
+& Light: You can see by it. So can she.
+# How Not to Be Found
+You cannot fight her. There is nothing in the game to hit her with.
+1. Listen. Her shoes are wet, and the floor creaks under her.
+2. Put your light out.
+3. Get under a bed, a table or a desk, or into the wardrobe, the hamper or the sheets.
+4. If she stops to look, shut your eyes, and keep them shut until she has gone.
+- Walk. Running is heard three rooms away.
+- She sees less when she has her back to you.
+- If she does start after you, run, turn a corner, and get under something.
+$ If a voice says that you can open your eyes now, wait until you hear her leave.
+# The Dummies
+There are dressmaker's dummies in the sewing room. They have not got heads.
+- They move only when you are not looking at them. Blinking counts.
+- Walk backwards, if you have to.
+- They are slower than you are, if you run.
+# Eighty Years Later
+You open your eyes, and you are very old. Everybody has been put to bed, for miles, and sewn in.
+! When the big lamp comes, find a bed with the sheet turned down. Get in, and shut your eyes.
+The people at the bottom of the lake are only looking up. They stand when you look away. They do not touch you.
+Bring the list. You will want it at the end.
+# People at the House
+| Who | What to know |
+| Tuppence | A mouse. Keeps the list. Does it properly |
+| Corky | A pig. Has got a star for arithmetic |
+| Ditto, and Ditto | Penguins. They came in the same box |
+| Fennel | A fox. Waves to the one in the wood |
+| Toggle | A dog. Knows where the key is |
+| Matron | Never late. Never looks behind her |
+| Nobody | Is in the wood. Matron says so |
+## Last words of advice
+- Look at the portraits. Then look again on the way back.
+- Being caught costs a stitch round the edge of the picture, and nothing else.
+- If it is too dark to play, turn Brightness up. If it is too dark to sleep, that is the game.

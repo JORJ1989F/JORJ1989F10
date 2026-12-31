@@ -1218,6 +1218,24 @@
       "size": 47664138
     },
     {
+      "id": "plush-hill-one-too-many",
+      "name": "ONE2MANY",
+      "title": "Plush Hill: One Too Many",
+      "path": "../JORJ1989F27/games/plush-hill-one-too-many/index.html",
+      "readme": "The frightening Plush Hill, in two halves: a children’s home where the Night Nurse always counts one too many, and the same house eighty years later.",
+      "added": "2026-12-31",
+      "size": 16264287
+    },
+    {
+      "id": "plush-hill-two-weeks",
+      "name": "TWOWEEKS",
+      "title": "Plush Hill: Two Weeks",
+      "path": "../JORJ1989F27/games/plush-hill-two-weeks/index.html",
+      "readme": "The two weeks before Plush Hill Beta: a stuffed bear, his giraffe wife and a city with moths in it. Fourteen days, 44 people, more than 80 voiced scenes and a truck to leave in.",
+      "added": "2026-12-31",
+      "size": 19022970
+    },
+    {
       "id": "plush-voltage",
       "name": "PLUSH",
       "title": "Plush Voltage",
