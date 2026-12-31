@@ -31,6 +31,11 @@ The studio asks when you start, and **Game, Kind of game** asks again at any tim
 + star In 3D: Platformer, climbing, adventure, karts, rally, flying, fighting, arena, shooter, farm, rolling ball, cannons, open world.
 + bolt What it loads: A level to start from, the right pieces first in the Library, the level settings, the builder, and a list of what a game like that still needs, with a button that adds it.
 $ Start with an example, start empty, or use the kind for the game you have open.
+# Show Me How
+Every kind has a guided demo. In the chooser press **Show me how**, or open **Help, Guided demo of this kind**. It takes a small game apart and you put it back together, about twenty steps: hero, pieces, a new move, colors, layers, scenery, the finish, a switch that opens it, background, music, a sound, the camera and a rule. Then you play it.
++ person By hand: A ring shows what to press, and the next step comes when you have done it.
++ bolt Do it for me: One button does the step. **Watch** does them all while you look on.
++ star Yours: What you built stays open when the guide ends, so keep changing it.
 # Getting Around
 + wave Scroll: The mouse wheel moves along the level. Hold **Ctrl** to zoom. Drag the bars at the edge of the stage, or press Home, End, Page Up and Page Down.
 + gear Screens: The strip under the stage shows a picture of every screen in the level. Click one to go there, or press **Add a screen** to make the level longer. A level can be 240 screens long.
@@ -106,6 +111,7 @@ Level, Generate a 2D level has eight builders: run and jump, trick course, tower
 + disk Web app: A zip with the page, the engine, your pictures, icons and offline support. Put it on any web host.
 + page Single file: One HTML page that is the whole game.
 + camera 4K pictures: The start of a level, every level, or the whole level as one wide picture.
++ gear Only what changed: File, Export, **Only what changed** makes a small zip with just the new and changed files, in the same folders as your last export, and a list of what to replace, add and delete.
 Exported games have a title screen, a level list with stars and best times, pause and settings, and they work with keys, a controller or touch.
 # Playing Your Game
 controls
