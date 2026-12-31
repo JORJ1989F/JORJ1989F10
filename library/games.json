@@ -12588,7 +12588,7 @@
     "Life sim",
     "Exploration"
    ],
-   "version": "0.24",
+   "version": "0.25",
    "added": "2026-12-26",
    "input": [
     "Keyboard and mouse",
@@ -12635,9 +12635,9 @@
     "You live alone in a ten-by-ten log cabin above a mountain lake, with no road, no neighbors, a bay mare and a black and white dog named Tick. Start in any season. Snow is always coming, and everything you put by before then will matter in January.",
     "Fell trees and split them on the block, come up on deer from downwind and follow the blood afterward, set snares on the hare runs, fight a trout in without breaking the line, and cook it before it burns. Keep an eye on warmth, food, water, sleep and your spirits, which wear down as surely as the rest. Tick sits when you ask, tracks game, warns you of trouble and stands up to wolves.",
     "Go over the hill and there is a second valley as big as the first: Swift River, where everybody packed up one October and left. A red barn, a roadhouse, a summer camp, a mill, a geyser basin and a lake with an island. You can turn on the lights, ring the bells, pick the garden, paddle the canoe, pump the handcar, saw the planks and look at Saturn.",
-    "New in 0.22: every job, dig, repair and search is now done with your own hands or the right tool, with sound, flying chips and a beat you can hit to work faster and better. Finish every job at a place and it looks after you.",
     "New in 0.23: splitting logs has a swing to it and the halves fly, trees fall faster if you keep to one cut, meat wants turning and tastes better taken off at the right moment, fish can be worked with the rod, and the darts at the roadhouse are three real throws.",
-    "New in 0.24: finished jobs leave something you can see: cans on the fence, a shelf for what you whittle, your map on the wall, plaques for your biggest fish, and a candle burning at night at every place you look after."
+    "New in 0.24: finished jobs leave something you can see: cans on the fence, a shelf for what you whittle, your map on the wall, plaques for your biggest fish, and a candle burning at night at every place you look after.",
+    "New in 0.25: Glitch pass, part one. Every person, animal and place was photographed and checked. Fixed: checkerboard trees, mirror-like ground in the quarry and stone forest, chalk-white chimneys, a bed inside a piano, and a long list of floating benches, logs, shelves and stones."
    ],
    "features": [
     "Survival horror: a nerve bar, places to hide, a door to wedge, and something different every night",
