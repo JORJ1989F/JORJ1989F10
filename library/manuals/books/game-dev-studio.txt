@@ -48,6 +48,9 @@ A level can say where the camera goes. The Library group **Cameras** has nine pi
 The list at the top of the Library switches it from the main pieces to one of your games. Each game is a library of its own, so nothing in it mixes with the main pieces.
 + star Seamrippers: 339 riders in 14 groups. Each one is a moving picture for 2D levels (standing, walking, jumping, falling, hurt and acting) and a model with joints for 3D levels.
 + star Plush Hill: 79 characters from Beta, One Too Many and Two Weeks, in 5 groups. The animals walk on four legs, the moths fly, and the unstuffed shuffle.
++ star Hollow Woods: 217 pieces. The boy in 6 scarves, 4 fireflies, the shadow, the traps, the things that work, the finds and the ten worlds, as the original drawings and as the 4K remaster.
++ star Hollow Woods II: 196 pieces. The boy in 7 scarves, 7 monsters, 5 giants, and everything the levels are made of in 5 worlds, as the original drawings and as the 4K remaster.
+Things keep their job when you place them. A lever works as a switch, a crate can be pushed, a lantern is a checkpoint, a mushroom bounces, a saw hurts, and the doorway of light ends the level. You can give any piece another job in its settings.
 **Place as** says what a character does. *Hero* takes over from the hero that is in the level and keeps its moves. In a kart game the character takes the wheel. *Enemy* puts in one that comes after the hero. *Friend* just walks about in 3D and stands in 2D.
 A character you place is kept inside your game, so exports to a web page and to Godot carry it along.
 
