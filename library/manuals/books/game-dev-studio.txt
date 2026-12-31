@@ -44,6 +44,11 @@ Every kind has a guided demo. In the chooser press **Show me how**, or open **He
 A level can say where the camera goes. The Library group **Cameras** has nine pieces: one screen at a time, stand still here, close up, wide view, look ahead, look at this, stop here, this floor, and an opening shot. They are not drawn in the game.
 + person Follow: Under Levels, Camera, choose smooth, tight, steady or one screen at a time, and how far to look ahead.
 + bolt In 3D: Turn the view until it looks right, then press **Place a camera spot here** on the Rules tab. The camera moves there when the hero comes near.
+# Filters
+A filter gives one look to a whole level. There are 31: black and white, sepia, noir, old film, moonlight, comic, pop art, night vision, heat camera, old TV, worn tape, big pixels and more.
++ star Where: Under Levels, Filter in 2D, or World, Filter in 3D. The Level menu has them too. Set the strength, or use one on every level.
++ gear My own mix: Seventeen sliders, from brightness and color to grain, scan lines and dark corners.
+$ The score, the signs and the menus stay clear. Exports and Godot look the same.
 # 2D and 3D in One Game
 A game here can hold both kinds of level, in any order. The hero can finish a 2D run and walk out into a 3D world, and the hearts and the score go along.
 + gear Add one: Levels, then **Add 3D**. The stage, the Library and the tools change to 3D ones, and the bar on top stays the same.

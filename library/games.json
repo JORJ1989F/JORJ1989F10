@@ -32798,7 +32798,7 @@
     "Game making",
     "Design"
    ],
-   "version": "5.7",
+   "version": "5.8",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32868,6 +32868,7 @@
     "A full menu bar: File, Edit, Add, View, Level, Game, Play, Options, Help",
     "A guided demo for each of the 32 kinds",
     "Exports only the files that changed",
+    "31 level filters, and sliders to mix your own",
     "Level builders for both kinds",
     "101 tunes and songs, 214 more sounds",
     "MIDI editor and song editor",
