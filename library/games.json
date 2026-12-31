@@ -32798,7 +32798,7 @@
     "Game making",
     "Design"
    ],
-   "version": "5.5",
+   "version": "5.6",
    "added": "2026-12-29",
    "input": [
     "Mouse",
@@ -32864,6 +32864,8 @@
     "30 backdrops, 62 skies, 40 kinds of ground",
     "518 colour swatches in 25 families, for pieces and models",
     "Camera pieces and camera spots for 2D and 3D levels",
+    "32 kinds of game to choose from, each with its own mode",
+    "A full menu bar: File, Edit, Add, View, Level, Game, Play, Options, Help",
     "Level builders for both kinds",
     "101 tunes and songs, 214 more sounds",
     "MIDI editor and song editor",

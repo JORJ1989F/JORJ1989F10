@@ -20,10 +20,17 @@ screen 0
 2 48,50 Stage: The dashed frame is what the player sees first.
 3 92,45 Inspector: What the selected piece does, how it moves and what colour it is.
 4 96,2 Play: Runs the level where it stands. Press it again to stop.
-5 13,2 File: New game, open, save, import pictures and export.
+5 24,2 Menus: File, Edit, Add, View, Level, Game, Play, Options and Help.
 6 5,6 Tools: Select, draw, erase, paint and pan.
-7 31,6 View: Rulers, minimap, live preview and more.
+7 40,2 Kind of game: What you are making. Press it to change.
 8 78,92 Minimap: Click it to jump along the level.
+# What Are You Making?
+The studio asks when you start, and **Game, Kind of game** asks again at any time. There are 32 kinds: 17 in 2D, 14 in 3D and one that is both.
++ person Side view: Run and jump, endless run, tower, under the sea, obstacle course, side-scrolling shooter, explore and unlock, boss fight, survive the waves, treasure hunt, story walk.
++ gear From above: Shooter, dungeon, puzzle rooms, racing, lost in the dark.
++ star In 3D: Platformer, climbing, adventure, karts, rally, flying, fighting, arena, shooter, farm, rolling ball, cannons, open world.
++ bolt What it loads: A level to start from, the right pieces first in the Library, the level settings, the builder, and a list of what a game like that still needs, with a button that adds it.
+$ Start with an example, start empty, or use the kind for the game you have open.
 # Getting Around
 + wave Scroll: The mouse wheel moves along the level. Hold **Ctrl** to zoom. Drag the bars at the edge of the stage, or press Home, End, Page Up and Page Down.
 + gear Screens: The strip under the stage shows a picture of every screen in the level. Click one to go there, or press **Add a screen** to make the level longer. A level can be 240 screens long.
@@ -38,7 +45,7 @@ A game here can hold both kinds of level, in any order. The hero can finish a 2D
 + wave Look around: Drag to turn, right-drag to slide, scroll to zoom. Pick a model on the left and click the ground.
 + person Make a hero: Select a model and give it the ability **Player**. There are 63 abilities, from enemies to shops.
 + shield Rules: The Rules tab says what happens when, with 157 actions and no code.
-+ ghost Bring in a whole game: File, New game, then **Add its levels to this game**.
++ ghost Bring in a whole game: File, Open a demo or a map, then **Add its levels to this game**.
 + star Colours: under Look, pick from 18 quick swatches or **500 more colours** in 25 families. Shift and click, or Set Detail, changes the second colour.
 + gear Share pieces: **3D models** in the 2D Library places a model as a picture. **2D pieces** in the 3D Library stands a piece up as a solid cut-out.
 + bolt 2D moves in 3D: The abilities under **From the 2D side** add jet packs, ground pounds, weapons, enemy tricks, force fields, cannons and level twists. The Library group of the same name has 22 pieces ready to place, and the 3D games Petalwind Cannons and Cinder Stair are built from them.
@@ -72,7 +79,7 @@ New in 3.4. Heroes can grab ledges, stick to walls, zip up on a grapple, go back
 
 # 97 Demos to Start From
 fig 2
-File, New game has 97 finished demos with 250 levels, grouped as Run, Auto-run, Tricks, Tower, Swim, Maze, Arena, Drive and Puzzle. Pick a group or search by name. Open one, press Play, then change anything. Six demos were built by hand; the rest come from short recipes, and the test player has finished every level.
+File, Open a demo or a map has 97 finished demos with 250 levels, grouped as Run, Auto-run, Tricks, Tower, Swim, Maze, Arena, Drive and Puzzle. Pick a group or search by name. Open one, press Play, then change anything. Six demos were built by hand; the rest come from short recipes, and the test player has finished every level.
 | Game | What it shows |
 | Flag Run | Running and jumping, lava, a key and a portal |
 | Deep and High | Swimming, ladders, fans, lifts, lasers and a timed climb |
@@ -87,7 +94,7 @@ File, New game has 97 finished demos with 250 levels, grouped as Run, Auto-run, 
 | Flood Warning | A river that keeps rising while you run |
 # A Level in Ten Seconds
 fig 3
-File, Generate a level has eight builders: run and jump, trick course, tower climb, swim, maze, open field, race track and puzzle rooms, in 83 looks between them. Each is laid out so it can be finished. Roll again until you like it, then add it and make it yours.
+Level, Generate a 2D level has eight builders: run and jump, trick course, tower climb, swim, maze, open field, race track and puzzle rooms, in 83 looks between them. Each is laid out so it can be finished. Roll again until you like it, then add it and make it yours.
 ! The level check in the Inspector tells you when something cannot work, such as a gate with no switch or a hero with nothing to stand on.
 # Good Habits
 + eye Play Early: Press Play after every few pieces. A jump that looks easy is not always easy.
