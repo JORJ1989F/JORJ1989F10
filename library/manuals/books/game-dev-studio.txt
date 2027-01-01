@@ -81,6 +81,10 @@ Wick and the Hearth Flame is a full adventure seen from above: a village and woo
 + star Rooms: Put door mats anywhere and give two the same name to join them. Enemies stay on their own screen, and lamp posts are where the hero wakes up again.
 + star Pieces: About 70 pieces made for it: people, houses, ground, dungeon walls, doors, chests, switches and enemies.
 
+# Letters
++ star Fonts: Game, Letters, hearts and word sizes has 17 fonts: clean, round, comic, handwriting, storybook, fantasy, spooky, typewriter, arcade, old screen and more.
++ star They travel along: The fonts go into the web page, the web app and the Godot project, so the game looks the same with no internet.
+
 # Weather
 There are 124 weather effects in 12 groups: rain, storms, snow, wind, fog, leaves, fire, magic, water, party, spooky and space.
 + star Where: Under Levels, Weather in 2D, or World, Weather in 3D. **See all** shows every one of them moving. The Level menu has them too.
