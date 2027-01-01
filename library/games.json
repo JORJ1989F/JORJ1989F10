@@ -35274,6 +35274,148 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "playing-card-simulator",
+   "title": "Playing Card Simulator",
+   "path": "../../JORJ1989F01/games/playing-card-simulator/index.html",
+   "tagline": "A card table that looks real, with 101 decks, 111 tables and 100 games to play on it.",
+   "kind": "game",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Cards",
+    "Solitaire",
+    "Board Games",
+    "Simulator",
+    "3D"
+   ],
+   "keywords": [
+    "playing cards",
+    "deck of cards",
+    "card deck",
+    "solitaire",
+    "klondike",
+    "freecell",
+    "spider",
+    "poker",
+    "texas hold'em",
+    "blackjack",
+    "casino",
+    "roulette",
+    "dice",
+    "yacht",
+    "chess",
+    "checkers",
+    "chinese checkers",
+    "mancala",
+    "board games",
+    "shuffle",
+    "card tricks",
+    "two players",
+    "realistic",
+    "3d",
+    "4k"
+   ],
+   "genres": [
+    "Cards",
+    "Casino",
+    "Board Games",
+    "Simulation"
+   ],
+   "version": "1.0",
+   "added": "2027-01-01",
+   "updated": "2027-01-01",
+   "input": [
+    "Mouse",
+    "Touch",
+    "Keyboard"
+   ],
+   "cover": "../../JORJ1989F01/games/playing-card-simulator/art/cover.jpg",
+   "spine": {
+    "bg": "#0d5a3f",
+    "ink": "#fdfcf7"
+   },
+   "hero": "../../JORJ1989F01/games/playing-card-simulator/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F01/games/playing-card-simulator/art/shot1.jpg",
+     "Chess on a wooden board"
+    ],
+    [
+     "../../JORJ1989F01/games/playing-card-simulator/art/shot2.jpg",
+     "Klondike"
+    ],
+    [
+     "../../JORJ1989F01/games/playing-card-simulator/art/shot3.jpg",
+     "Blackjack"
+    ],
+    [
+     "../../JORJ1989F01/games/playing-card-simulator/art/shot4.jpg",
+     "Roulette"
+    ],
+    [
+     "../../JORJ1989F01/games/playing-card-simulator/art/shot5.jpg",
+     "Yacht, with real dice in a tray"
+    ],
+    [
+     "../../JORJ1989F01/games/playing-card-simulator/art/shot6.jpg",
+     "Chinese Checkers with glass marbles"
+    ],
+    [
+     "../../JORJ1989F01/games/playing-card-simulator/art/shot7.jpg",
+     "Nine Men's Morris"
+    ],
+    [
+     "../../JORJ1989F01/games/playing-card-simulator/art/shot8.jpg",
+     "Texas Hold'em"
+    ]
+   ],
+   "about": [
+    "Pick up a deck and do what you like with it. Shuffle, riffle, fan, spread, build a card house or run a trick, with up to 20 decks on the table at once. There are 101 decks, each with its own faces and back, and 111 tables, from green felt to marble, leather and old planks.",
+    "Then sit down and play. One hundred games are laid out on the same table with real cards, clay chips, rolling dice and solid boards: Klondike, FreeCell, Spider and ten more solitaires, gin rummy, hearts, blackjack, hold'em, roulette, keno, Yacht, Farkle, chess, checkers, Chinese checkers, Mancala, Nine Men's Morris, Hex and many more.",
+    "Most board games can be played against the computer or by two people on one device. Casino games use pretend chips. There is no sign-up, and saves stay on your device."
+   ],
+   "features": [
+    "100 games: solitaires, card games, poker and casino, dice and board games",
+    "101 decks with their own faces and backs",
+    "111 tables",
+    "Up to 20 decks at once",
+    "Shuffles, spreads, fans, flourishes and card tricks",
+    "Draws at up to 4K, and still works where there is no 3D",
+    "Game modes, 680 boards and adventure levels",
+    "Two players on one device"
+   ],
+   "controls": [
+    [
+     "Pick up and move a card",
+     "",
+     "Drag"
+    ],
+    [
+     "Turn the view",
+     "",
+     "Drag the table"
+    ],
+    [
+     "Zoom",
+     "",
+     "Wheel or pinch"
+    ],
+    [
+     "Choose a game",
+     "",
+     "Games button"
+    ],
+    [
+     "Change decks and tables",
+     "",
+     "Decks and Tables buttons"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The cards, tables, boards, pieces and sounds are made in code. 3D graphics by three.js (MIT). Lettering: Rokkitt and others under the SIL Open Font License.",
+   "readme": "A realistic 3D card table: 101 decks, 111 tables, shuffles and tricks, and 100 card, dice, casino and board games"
   }
  ]
 }

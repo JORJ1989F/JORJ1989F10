@@ -2598,6 +2598,15 @@
       "readme": "Thirteen realistic simulators in one app, each at its own hour of the night",
       "added": "2026-12-30",
       "size": 105050026
+    },
+    {
+      "id": "playing-card-simulator",
+      "name": "CARDSIM",
+      "title": "Playing Card Simulator",
+      "path": "../JORJ1989F01/games/playing-card-simulator/index.html",
+      "readme": "A realistic 3D card table: 101 decks, 111 tables, shuffles and tricks, and 100 card, dice, casino and board games",
+      "added": "2027-01-01",
+      "size": 7142242
     }
   ],
   "gone": [
