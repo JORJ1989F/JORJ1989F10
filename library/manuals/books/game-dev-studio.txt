@@ -46,7 +46,7 @@ A level can say where the camera goes. The Library group **Cameras** has nine pi
 + bolt In 3D: Turn the view until it looks right, then press **Place a camera spot here** on the Rules tab. The camera moves there when the hero comes near.
 # Characters from your games
 The list at the top of the Library switches it from the main pieces to one of your games. Each game is a library of its own, so nothing in it mixes with the main pieces.
-+ star All your games: 120 games with 7,538 pieces of their own, each game in its own library. **See games** at the top of the Library shows them with pictures, and its search box finds a game or a thing in any of them.
++ star All your games: 151 games with 9,385 pieces of their own, each game in its own library. **See games** at the top of the Library shows them with pictures, and its search box finds a game or a thing in any of them.
 + star Seamrippers: 554 pieces. The 339 riders in 14 groups, each a moving picture for 2D levels (standing, walking, jumping, falling, hurt and acting) and a model with joints for 3D levels, and 215 things from their rooms: ramps, rails and quarter pipes, furniture, windows, lamps and plants, toys to knock over, and chalets and pines from the snow games.
 + star Plush Hill: 171 pieces. The 79 characters from Beta, One Too Many and Two Weeks (the animals walk on four legs, the moths fly, and the unstuffed shuffle), and 92 things: all 40 pieces you can build, 19 places on the hill, the streets of the cloth city, the beds of the children's home, and the giant sewing box.
 + star Hollow Woods: 217 pieces. The boy in 6 scarves, 4 fireflies, the shadow, the traps, the things that work, the finds and the ten worlds, as the original drawings and as the 4K remaster.
@@ -90,6 +90,14 @@ Wick and the Hearth Flame is a full adventure seen from above: a village and woo
 # Letters
 + star Fonts: Game, Letters, hearts and word sizes has 17 fonts: clean, round, comic, handwriting, storybook, fantasy, spooky, typewriter, arcade, old screen and more.
 + star They travel along: The fonts go into the web page, the web app and the Godot project, so the game looks the same with no internet.
+
+# Comfort And Keys
+Every game you make has this on its Settings and pause screens, as a web game and in Godot.
++ gear Keys: Players pick their own key for jump, left, right, up, down, shoot, dash, use and pause. It is kept on their device.
++ wave Colors: Three color settings for color-blind eyes: red and green in two kinds, and blue and yellow.
++ star High contrast: The background steps back, and the hero, enemies, finds and ways on each get one clear color. 3D levels get a stronger picture.
++ bolt Level check: Levels, Level check also says when a jump is too hard for your hero, and when a piece does not fit the weather, like lava in the snow. One button swaps those pieces.
++ star Day and night: A 3D level with a day and night cycle keeps it in Godot too.
 
 # Weather
 There are 124 weather effects in 12 groups: rain, storms, snow, wind, fog, leaves, fire, magic, water, party, spooky and space.
