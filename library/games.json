@@ -32857,7 +32857,7 @@
    "features": [
     "2D and 3D levels, pieces and songs in one game",
     "7,970 2D pieces (2,250 heroes, 2,250 enemies and 2,250 grounds in 80 art styles among them) and 3,684 3D models",
-    "Your own games as libraries, each kept apart from the main Library: 167 games with 9,806 pieces, from Seamrippers, Plush Hill, Hollow Woods, Post, Farm and LockDown to Goose Gate, Glazewick, Crumpet Squadron, Zoo Garden, Cat Quest and the 62 platformer styles. Most pieces come in 2D and 3D; some are pictures only",
+    "Your own games as libraries, each kept apart from the main Library: 170 games with 10,287 pieces, from Seamrippers, Plush Hill, Hollow Woods, Post, Farm and LockDown to Goose Gate, Glazewick, Crumpet Squadron, Zoo Garden, Cat Quest and the 62 platformer styles. Most pieces come in 2D and 3D; some are pictures only",
     "349 tested 2D mechanics, many of them in 3D too",
     "157 rule actions and 63 abilities in 3D",
     "97 2D demos, 14 3D games, 8 3D maps",
@@ -32873,6 +32873,8 @@
     "A zoom for every level, from 25% to 400%, and players can zoom too if you let them",
     "31 level filters, and sliders to mix your own",
     "Level builders for both kinds",
+    "A level maker that plans levels in parts, fits them to your hero and plays them through before you get them",
+    "Change a level in your own words, such as: make this level snowier and harder",
     "101 tunes and songs, 239 more sounds",
     "MIDI editor and song editor",
     "Imports Guitar Pro, MIDI, Power Tab, MP3",

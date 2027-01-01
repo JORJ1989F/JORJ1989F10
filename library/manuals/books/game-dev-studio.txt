@@ -46,7 +46,7 @@ A level can say where the camera goes. The Library group **Cameras** has nine pi
 + bolt In 3D: Turn the view until it looks right, then press **Place a camera spot here** on the Rules tab. The camera moves there when the hero comes near.
 # Characters from your games
 The list at the top of the Library switches it from the main pieces to one of your games. Each game is a library of its own, so nothing in it mixes with the main pieces.
-+ star All your games: 167 games with 9,806 pieces of their own, each game in its own library. **See games** at the top of the Library shows them with pictures, and its search box finds a game or a thing in any of them.
++ star All your games: 170 games with 10,287 pieces of their own, each game in its own library. **See games** at the top of the Library shows them with pictures, and its search box finds a game or a thing in any of them.
 + star Seamrippers: 554 pieces. The 339 riders in 14 groups, each a moving picture for 2D levels (standing, walking, jumping, falling, hurt and acting) and a model with joints for 3D levels, and 215 things from their rooms: ramps, rails and quarter pipes, furniture, windows, lamps and plants, toys to knock over, and chalets and pines from the snow games.
 + star Plush Hill: 171 pieces. The 79 characters from Beta, One Too Many and Two Weeks (the animals walk on four legs, the moths fly, and the unstuffed shuffle), and 92 things: all 40 pieces you can build, 19 places on the hill, the streets of the cloth city, the beds of the children's home, and the giant sewing box.
 + star Hollow Woods: 217 pieces. The boy in 6 scarves, 4 fireflies, the shadow, the traps, the things that work, the finds and the ten worlds, as the original drawings and as the 4K remaster.
@@ -180,7 +180,13 @@ File, Open a demo or a map has 98 finished demos with 253 levels, grouped as Adv
 | Flood Warning | A river that keeps rising while you run |
 # A Level in Ten Seconds
 fig 3
-Level, Generate a 2D level has eight builders: run and jump, trick course, tower climb, swim, maze, open field, race track and puzzle rooms, in 83 looks between them. Each is laid out so it can be finished. Roll again until you like it, then add it and make it yours.
+Level, Level maker plans a side-view level in parts. It teaches one thing, tests it, then builds up to a big moment, with rests and checkpoints between. Pick a look, a difficulty, a length and a story. The jumps fit your hero, and the dangers, enemies and pick-ups fit the look. A test player plays it through before you get it, and a part it cannot pass is swapped for another.
+| Window | What it is for |
+| Level maker | A new level in 57 looks, with a story to start it, 12 to choose from or your own line |
+| Make one part again | Roll one part again, make it easier or harder, take it out, or add one after it. In a level you drew yourself, choose the stretch |
+| Change in your own words | Type "make this level snowier and harder". You see the change and a test before you apply it |
+| Test player and difficulty | Watch where the test player went, and see how hard each stretch is |
+The words are matched inside the page. Nothing is sent anywhere. The other builders (trick course, tower climb, swim, maze, open field, race track and puzzle rooms) are under Other kinds.
 ! The level check in the Inspector tells you when something cannot work, such as a gate with no switch or a hero with nothing to stand on.
 # Good Habits
 + eye Play Early: Press Play after every few pieces. A jump that looks easy is not always easy.
