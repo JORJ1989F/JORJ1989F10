@@ -73,6 +73,14 @@ Any level, 2D or 3D, can be redrawn in one of 99 art styles: watercolor, crayon,
 + star World map: Game, World map. Between levels the player picks where to go on a map. A level that only a secret exit leads to stays hidden until somebody finds it.
 + star Best times: Each player's best times are kept on the device. Game, Best times can also send them to an online table of your own.
 
+# Top-down Adventure
+Wick and the Hearth Flame is a full adventure seen from above: a village and woods crossed screen by screen, a dungeon of ten rooms, and a boss.
++ star Start from it: New, Demos, **Wick and the Hearth Flame**. Or Game kind, **Top-down adventure**, which also has a guided demo that builds a small one with you.
++ star Tools to find: Sword, bow, bombs, lantern, giant's glove and otter boots. Each opens a new part of the map: bombs break cracked walls, the lantern lights torches and dark rooms, the glove moves heavy stone, the boots let you swim.
++ star Keys: X is the sword and talks to people, C uses the tool in hand, Q and E change it. On a controller it is LB and RB.
++ star Rooms: Put door mats anywhere and give two the same name to join them. Enemies stay on their own screen, and lamp posts are where the hero wakes up again.
++ star Pieces: About 70 pieces made for it: people, houses, ground, dungeon walls, doors, chests, switches and enemies.
+
 # Weather
 There are 124 weather effects in 12 groups: rain, storms, snow, wind, fog, leaves, fire, magic, water, party, spooky and space.
 + star Where: Under Levels, Weather in 2D, or World, Weather in 3D. **See all** shows every one of them moving. The Level menu has them too.
@@ -127,9 +135,9 @@ New in 3.1. Heroes can duck under low gaps, walk up steps, walk on water, gather
 
 New in 3.4. Heroes can grab ledges, stick to walls, zip up on a grapple, go back two seconds, stand on their own clouds, dig down, stun enemies with a hard landing, or drive like a car. Shots can explode, freeze, push, repeat, go through walls, fire eight ways, aim themselves or leave a step on a wall. Enemies can circle you, crawl round walls and ceilings, leap, roll, guard a post, sleep until a switch, protect each other, hold on to you or grow with every hit. Collectibles can be numbered or switch a channel on. Four power-ups make you tiny or giant, take you to the next checkpoint, or turn enemies into coins. Level rules add floods, day and night, a hot floor, enemies that arrive, power-ups that drop in, time that stops when you do, and three new ways to win.
 
-# 97 Demos to Start From
+# 98 Demos to Start From
 fig 2
-File, Open a demo or a map has 97 finished demos with 250 levels, grouped as Run, Auto-run, Tricks, Tower, Swim, Maze, Arena, Drive and Puzzle. Pick a group or search by name. Open one, press Play, then change anything. Six demos were built by hand; the rest come from short recipes, and the test player has finished every level.
+File, Open a demo or a map has 98 finished demos with 253 levels, grouped as Adventure, Run, Auto-run, Tricks, Tower, Swim, Maze, Arena, Drive and Puzzle. Pick a group or search by name. Open one, press Play, then change anything. Six demos were built by hand; the rest come from short recipes, and the test player has finished every level.
 | Game | What it shows |
 | Flag Run | Running and jumping, lava, a key and a portal |
 | Deep and High | Swimming, ladders, fans, lifts, lasers and a timed climb |

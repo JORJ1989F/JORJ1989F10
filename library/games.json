@@ -32825,7 +32825,7 @@
     ],
     [
      "../../JORJ1989F44/games/game-dev-studio/art/shot3.jpg",
-     "97 demos, 3D games and 3D maps to start from"
+     "98 demos, 3D games and 3D maps to start from"
     ],
     [
      "../../JORJ1989F44/games/game-dev-studio/art/shot4.jpg",
@@ -32851,7 +32851,7 @@
    "about": [
     "One studio builds both kinds of game. A 2D level and a 3D level sit in the same list, in any order, and hearts, score and the clock carry from one to the next. Pick a hero and some ground from the Library, press Play and the level runs where it stands. Any 3D model can be placed in a 2D level as a picture, and any 2D piece can stand in a 3D level as a solid cut-out.",
     "The 2D side has 1,141 pieces drawn as shapes, 30 backdrops and 349 tested mechanics, from wall jumps to gates on switches. The 3D side has 3,684 models, 63 abilities, 157 actions, 62 skies, land you can shape, roads, 500 fighting moves and 50 kart tracks. Jet packs, ground pounds, weapons that bounce or seek, force fields, cannons, rising lava and more of the 2D mechanics work in 3D levels too. Both draw at up to 3840 by 2160 pixels.",
-    "97 demos with 250 levels, fourteen 3D games and eight 3D maps show how it is done, and any of them can start a new game or join the one you have open. Level builders make a fresh 2D run or a 3D platform course in seconds.",
+    "98 demos with 250 levels, fourteen 3D games and eight 3D maps show how it is done, and any of them can start a new game or join the one you have open. Level builders make a fresh 2D run or a 3D platform course in seconds.",
     "Every level has its own song, and any sound can be changed. Guitar Pro, MIDI, Power Tab and MP3 files can be used, and a song or sound from one side can be taken over to the other. When the game is ready, export it as a web app with its own icons and offline support, as one page, or as a Godot project with the 2D and 3D levels in one game. All 349 mechanics of the 2D side work in Godot as well."
    ],
    "features": [
