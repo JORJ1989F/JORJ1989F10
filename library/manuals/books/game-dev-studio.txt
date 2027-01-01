@@ -62,6 +62,11 @@ Things keep their job when you place them. A lever works as a switch, a crate ca
 **Place as** says what a character does. *Hero* takes over from the hero that is in the level and keeps its moves. In a kart game the character takes the wheel. *Enemy* puts in one that comes after the hero. *Friend* just walks about in 3D and stands in 2D.
 A character you place is kept inside your game, so exports to a web page and to Godot carry it along.
 
+# 2,000 Heroes in 80 Art Styles
++ star Find them: Library, Heroes, then the list on top picks a style or a family of styles. **See all** lists them under Heroes by art style, and the search box knows style names too.
++ star The styles: Pixel art, neon sign, stained glass, origami, clay, chalkboard, knitted, toy bricks, galaxy, living flame and seventy more, with 25 heroes in each.
++ star They play like any hero: They walk, jump and stand, take any hero option, and go into every export.
+
 # Art styles
 Any level, 2D or 3D, can be redrawn in one of 99 art styles: watercolor, crayon, chalkboard, ink wash, stained glass, woodcut, pop art, blueprint, manga, toy bricks, neon tubes, 16-bit pixels, heat camera and 86 more.
 + star Where: The drop-down **No art style** in the bar over the level, or Levels, Art style, or the Level menu. **See all 99 on this level** shows your own level in every one of them.
