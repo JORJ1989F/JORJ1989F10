@@ -46,7 +46,7 @@ A level can say where the camera goes. The Library group **Cameras** has nine pi
 + bolt In 3D: Turn the view until it looks right, then press **Place a camera spot here** on the Rules tab. The camera moves there when the hero comes near.
 # Characters from your games
 The list at the top of the Library switches it from the main pieces to one of your games. Each game is a library of its own, so nothing in it mixes with the main pieces.
-+ star All your games: 151 games with 9,385 pieces of their own, each game in its own library. **See games** at the top of the Library shows them with pictures, and its search box finds a game or a thing in any of them.
++ star All your games: 167 games with 9,806 pieces of their own, each game in its own library. **See games** at the top of the Library shows them with pictures, and its search box finds a game or a thing in any of them.
 + star Seamrippers: 554 pieces. The 339 riders in 14 groups, each a moving picture for 2D levels (standing, walking, jumping, falling, hurt and acting) and a model with joints for 3D levels, and 215 things from their rooms: ramps, rails and quarter pipes, furniture, windows, lamps and plants, toys to knock over, and chalets and pines from the snow games.
 + star Plush Hill: 171 pieces. The 79 characters from Beta, One Too Many and Two Weeks (the animals walk on four legs, the moths fly, and the unstuffed shuffle), and 92 things: all 40 pieces you can build, 19 places on the hill, the streets of the cloth city, the beds of the children's home, and the giant sewing box.
 + star Hollow Woods: 217 pieces. The boy in 6 scarves, 4 fireflies, the shadow, the traps, the things that work, the finds and the ten worlds, as the original drawings and as the 4K remaster.
@@ -90,6 +90,16 @@ Wick and the Hearth Flame is a full adventure seen from above: a village and woo
 # Letters
 + star Fonts: Game, Letters, hearts and word sizes has 17 fonts: clean, round, comic, handwriting, storybook, fantasy, spooky, typewriter, arcade, old screen and more.
 + star They travel along: The fonts go into the web page, the web app and the Godot project, so the game looks the same with no internet.
+
+# Speech Bubbles
++ star Anybody can talk: Pick a piece and press **Let it say something**. The words come up in a bubble when the hero is near. An empty line starts the next bubble.
++ gear Speech spot: Put one anywhere in a level. When the hero gets there, the hero, the nearest enemy, the nearest person or a piece you choose says your words.
++ wave Fifty styles: Comic bubbles, thought clouds, shouting, whispers, parchment, wood, ice, slime, neon, pixel boxes and more. Game, Speech and text boxes sets them for speech, conversations and signs.
+
+# Screens
++ star Edit them: Game, Screens shows the title, pause, level complete, you win and game over screens as players see them.
++ bolt Looks: 14 to start from, such as storybook, arcade, haunted, candy and space. One button gives all five the same look.
++ gear Your own: Change the background, heading, letters, edge, colors, the words on each button, the button style and where everything sits. Put your hero or any piece on a screen, and drag it where you want it.
 
 # Comfort And Keys
 Every game you make has this on its Settings and pause screens, as a web game and in Godot.
