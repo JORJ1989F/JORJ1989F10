@@ -2607,6 +2607,15 @@
       "readme": "A realistic 3D card table: 101 decks, 111 tables, card tricks, 100 games, and a play-money poker room with cash games and tournaments",
       "added": "2027-01-01",
       "size": 7269565
+    },
+    {
+      "id": "ragtag-ruckus",
+      "name": "RUCKUS",
+      "title": "Ragtag Ruckus",
+      "path": "../JORJ1989F40/games/ragtag-ruckus/index.html",
+      "readme": "A 4K platform fighting game with the characters of every game here: 2,552 fighters, 312 maps and 655 items",
+      "added": "2027-01-01",
+      "size": 13795002
     }
   ],
   "gone": [

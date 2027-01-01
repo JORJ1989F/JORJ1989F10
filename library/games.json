@@ -35424,6 +35424,177 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. The cards, tables, boards, pieces and sounds are made in code. 3D graphics by three.js (MIT). Lettering: Rokkitt and others under the SIL Open Font License.",
    "readme": "A realistic 3D card table: 101 decks, 111 tables, card tricks, 100 games, and a play-money poker room with cash games and tournaments"
+  },
+  {
+   "id": "ragtag-ruckus",
+   "title": "Ragtag Ruckus",
+   "path": "../../JORJ1989F40/games/ragtag-ruckus/index.html",
+   "tagline": "Everybody from every game, in one big brawl: 2,552 fighters on 312 maps.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy"
+   ],
+   "tags": [
+    "Fighting",
+    "Party Game",
+    "Plush",
+    "3D",
+    "Multiplayer"
+   ],
+   "keywords": [
+    "platform fighter",
+    "platform fighting",
+    "fighting game",
+    "brawler",
+    "party game",
+    "crossover",
+    "all characters",
+    "plush",
+    "stuffed animals",
+    "bricks",
+    "robots",
+    "items",
+    "finisher",
+    "gauntlet",
+    "training",
+    "teams",
+    "four players",
+    "2 players",
+    "local multiplayer",
+    "seamrippers",
+    "shardfolk",
+    "post",
+    "threadbare",
+    "hollow woods",
+    "lockdown",
+    "4k",
+    "3d"
+   ],
+   "genres": [
+    "Fighting",
+    "Platform Fighter",
+    "Party"
+   ],
+   "version": "1.0",
+   "added": "2027-01-01",
+   "updated": "2027-01-01",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F40/games/ragtag-ruckus/art/cover.jpg",
+   "spine": {
+    "bg": "#ff4b3e",
+    "ink": "#fff2d9"
+   },
+   "hero": "../../JORJ1989F40/games/ragtag-ruckus/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F40/games/ragtag-ruckus/art/shot1.jpg",
+     "Parade Route"
+    ],
+    [
+     "../../JORJ1989F40/games/ragtag-ruckus/art/shot2.jpg",
+     "Regatta Green"
+    ],
+    [
+     "../../JORJ1989F40/games/ragtag-ruckus/art/shot3.jpg",
+     "Cinder Steps"
+    ],
+    [
+     "../../JORJ1989F40/games/ragtag-ruckus/art/shot4.jpg",
+     "Somebody goes flying at Petri Dish"
+    ],
+    [
+     "../../JORJ1989F40/games/ragtag-ruckus/art/shot5.jpg",
+     "Two fighters up in the banners"
+    ],
+    [
+     "../../JORJ1989F40/games/ragtag-ruckus/art/shot6.jpg",
+     "A dogpile at the fair"
+    ],
+    [
+     "../../JORJ1989F40/games/ragtag-ruckus/art/shot7.jpg",
+     "2,552 fighters, grouped by game"
+    ],
+    [
+     "../../JORJ1989F40/games/ragtag-ruckus/art/shot8.jpg",
+     "Choosing a map"
+    ]
+   ],
+   "about": [
+    "Everybody is here. Biscuit and the plush from Seamrippers, the postmen and bosses of Post, the Shardfolk robots, the crews of Hollow Woods, Lockdown and Threadbare, 25 brand new brick people and more: 2,552 fighters from 131 games and series, each with a set of moves that nobody else has.",
+    "Every hit adds fray. The more frayed somebody is, the further they fly, so knock them off any side of the screen to score. Jump, guard, dodge, grab, catch the edge, and fill the Ruckus bar for a finisher.",
+    "There are 312 maps: two in the style of every game, and 50 tournament maps in ten layouts. Five items from each game drop into the fight, from yarn balls and frying pans to storm jars. The camera stays close and swings to ten special views when something big happens.",
+    "Play Versus with up to four fighters, run the gauntlet of eight fights with a boss at the end, or try moves out in Training."
+   ],
+   "features": [
+    "2,552 fighters in 131 groups, with a search box",
+    "A move set of their own for every fighter",
+    "312 maps, 50 of them for tournaments",
+    "655 items, five from every game",
+    "A close camera with ten action views",
+    "Versus for up to four, with lives, time and teams",
+    "A gauntlet of eight fights",
+    "Training with a dummy",
+    "Nine levels of computer player",
+    "Draws at up to 4K, and lowers the detail by itself"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Jump, and again in the air",
+     "A or Y",
+     "Space"
+    ],
+    [
+     "Attack, with a direction",
+     "X",
+     "J"
+    ],
+    [
+     "Special, with a direction",
+     "B",
+     "K"
+    ],
+    [
+     "Power attack, hold to charge",
+     "Right stick",
+     "L"
+    ],
+    [
+     "Grab, throw an item",
+     "RB",
+     "I"
+    ],
+    [
+     "Guard, dodge with a direction",
+     "LT or RT",
+     "Left Shift or U"
+    ],
+    [
+     "Finisher on a full bar, taunt",
+     "LB",
+     "T"
+    ],
+    [
+     "Player 2",
+     "Second controller",
+     "Arrows, with comma, period and slash, or the number pad"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The fighters come from his own games; the places, items, music and sounds are made in code. 3D graphics by three.js (MIT). Lettering: Bowlby One and Rubik, under the SIL Open Font License 1.1.",
+   "readme": "A 4K platform fighting game with the characters of every game here: 2,552 fighters, 312 maps and 655 items"
   }
  ]
 }
