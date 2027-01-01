@@ -3,6 +3,16 @@
    - Games that read the controller themselves are left alone ("built-in").
    - Apps with a control map (window.PAD_GAME, see pad-config.js in their folders) get a full play mode, and menus or a pointer when one is open.
      Tap View in those for the list of controls and every other command.
+   - A game can be set up right here instead, with attributes on the script:
+       data-menus="#title,.pause"  what counts as a menu (CSS selectors). While one of these shows, the controller moves between its buttons and the game gets nothing.
+                                   A game that reads the controller itself but has menus for the mouse only needs just this one.
+       data-keys="0:Space,2:KeyE"  button number : key, held as long as the button is. data-press is the same, once for each press.
+                                   A selector in place of a key (9:#pause) clicks that button
+       data-move="wasd"            keys for the left stick and the D-pad: wasd, arrows, sides (left and right only), none. data-dpad="off" leaves the D-pad free for data-keys
+       data-look="mouse"           the right stick turns the view as a mouse does, or presses keys: data-look="arrows". data-speed="1.5" turns faster
+       data-mouse="7:0,6:2"        button number : mouse button (0 left, 2 right)
+       data-back="#close"          what B clicks in a menu, if it is there. Otherwise B is the Esc key. data-back="none" leaves B alone
+       data-help="A jump,X use"    what the View button shows
    - Other pages get three modes: Menus (move between buttons), Pointer (a cursor you steer) and Keys (the pad acts as keyboard and mouse look).
    Hold View (Back/Share) to change mode. Hold View + Menu (Start/Options) to return to the library. */
 
@@ -10,11 +20,30 @@
 
 (() => {
   if (window.__pinLocked || (document.currentScript && document.currentScript.hasAttribute('data-gate-only'))) return;
-  const FP = /^freeplay:/.test(window.name), fpOff = () => { if (!FP) return false; if (window.__padOff != null) return window.__padOff; try { return !!window.frameElement.dataset.off; } catch (e) { return false; } }; if (FP) addEventListener('message', e => { if (e.source === parent && e.data && typeof e.data.padOff === 'boolean') window.__padOff = e.data.padOff; }); if ((window.top !== window.self && !FP) || !navigator.getGamepads || window.__pad) return; window.__pad = 1;
+  const FP = /^freeplay:/.test(window.name), fpOff = () => { if (!FP) return false; if (window.__padOff != null) return window.__padOff; try { return !!window.frameElement.dataset.off; } catch (e) { return false; } }; if (FP) addEventListener('message', e => { if (e.source === parent && e.data && typeof e.data.padOff === 'boolean') window.__padOff = e.data.padOff; }); // inside the play box (screen.js) or a page of the library this page is the game itself, so it reads the controller. Inside another game's page that page does it.
+  const HOST = window.top !== window.self && (() => { try { return !parent.__pad && (!!parent.__screenShell || /\/(library|picks|dos|floors)\//.test(parent.location.pathname)); } catch (e) { return false; } })();
+  if ((window.top !== window.self && !FP && !HOST) || !navigator.getGamepads || window.__pad) return; window.__pad = 1;
   const me = document.currentScript, isHome = false;
   const app = FP ? window.name.slice(9) : (me && me.dataset.app || ''), KEY = 'hub-pad:' + app;
   const read0 = navigator.getGamepads.bind(navigator); let builtIn = false;
-  if (!isHome) try { navigator.getGamepads = () => { builtIn = true; return fpOff() ? [] : read0(); }; } catch (e) { }
+  if (!isHome) {
+    // only the game's own scripts count as a game that reads the controller. The pause menu, the options and the rumble read it too, in every game
+    const ours = () => { const L = (new Error().stack || '').split('\n').filter(l => /https?:|file:|blob:/.test(l) && !/hubpad\.js/.test(l)); return !L.length || L.some(l => /\/shared\/rumble\.js/.test(l)) || L.every(l => /\/shared\/(gamekit|screen|options|shaders)\.js/.test(l)); };
+    let hush = false; const IDLE = { pressed: false, touched: false, value: 0 };
+    // while the helper works a menu the game gets a controller with nothing pressed, and the button that closed the menu has to come up before the game hears of it
+    const quiet = L => { if (!C.menus || chosen && chosen !== 'built-in') return L; const up = menuUp(); if (!up && !hush) return L; if (!up && !L.some(p => p && p.buttons.some(b => b.pressed))) { hush = false; return L; } hush = true; return [...L].map(p => p && { id: p.id, index: p.index, connected: p.connected, mapping: p.mapping, timestamp: p.timestamp, axes: p.axes.map(() => 0), buttons: p.buttons.map(() => IDLE), vibrationActuator: p.vibrationActuator, hapticActuators: p.hapticActuators }); };
+    try { navigator.getGamepads = () => { const o = ours(); if (!builtIn && !o) builtIn = true; if (fpOff()) return []; const L = read0(); return o ? L : quiet([...L]); }; } catch (e) { }
+  }
+  const C = me ? me.dataset : {}, pairs = s => (s || '').split(',').map(x => { const i = x.indexOf(':'); return [+x.slice(0, i), x.slice(i + 1).trim()]; }).filter(x => x[1]);
+  const shown = e => { const r = e.getBoundingClientRect(); if (r.width < 4 || r.height < 4 || r.bottom <= 0 || r.right <= 0 || r.top >= innerHeight || r.left >= innerWidth) return false; if (e.checkVisibility) return e.checkVisibility({ opacityProperty: true, visibilityProperty: true }); const c = getComputedStyle(e); return c.visibility !== 'hidden' && +c.opacity > 0; };
+  let upT = -1e9, upIs = false; const menuUp = () => { if (!C.menus) return false; const n = performance.now(); if (n - upT < 60 && n >= upT) return upIs; upT = n; upIs = false; try { for (const e of document.querySelectorAll(C.menus)) if (shown(e)) { upIs = true; break; } } catch (x) { } return upIs; };
+  const KITESC = !!document.querySelector('script[src*="gamekit.js"][data-esc]');                // there the pause menu answers the Start button itself
+  const clickOn = q => { const e = [...document.querySelectorAll(q)].find(shown); if (e) e.click(); return !!e; };
+  if (C.keys || C.press || C.mouse) {                                                            // a control map made from the attributes
+    const sel = k => /^[#.[]/.test(k), M = {}; for (const [b, k] of pairs(C.keys)) M[b] = k; for (const [b, k] of pairs(C.press)) M[b] = () => sel(k) ? clickOn(k) : tapCode(k); const AR = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'];
+    const help = (C.help || '').split(',').filter(Boolean).map(s => { const i = s.trim().indexOf(' '); return [s.trim().slice(0, i), s.trim().slice(i + 1)]; });
+    window.PAD_GAME = Object.assign({ simple: true, state: () => menuUp() ? 'menus' : 'play', keys: () => M, stick: { wasd: ['KeyW', 'KeyS', 'KeyA', 'KeyD'], arrows: AR, sides: ['', '', 'ArrowLeft', 'ArrowRight'], ad: ['', '', 'KeyA', 'KeyD'], none: ['', '', '', ''] }[C.move || 'wasd'], stick2: C.look === 'arrows' ? AR : null, mouse: pairs(C.mouse), help: [...help, ['Start', 'Pause'], ['Hold Start', 'Sound, picture and controls'], ['Both sticks', 'Press in and hold: options'], ['View + Start', 'Back to the library']], actions: [] }, window.PAD_GAME || {});
+  }
   const KEYS_FIRST = /^(hollow-woods|hollow-woods-2|threadbare|weird-games\/games\/(neon-borough|liberty-95))$/;
   let chosen = null; try { chosen = localStorage.getItem(KEY); } catch (e) { }
   const mode = () => isHome ? 'menus' : chosen || (window.PAD_GAME ? 'game' : builtIn ? 'built-in' : KEYS_FIRST.test(app) ? 'keys' : 'menus');
@@ -63,11 +92,13 @@
     if (r.top < 70 || r.bottom > innerHeight - 40 || r.left < 0 || r.right > innerWidth) target.scrollIntoView({ block: 'center', inline: 'nearest' });
     try { target.focus({ preventScroll: true }); } catch (e) { } target.dispatchEvent(new tv.w.MouseEvent('mouseover', { bubbles: true, view: tv.w }));
   };
+  const typed = e => e.tagName === 'TEXTAREA' || e.tagName === 'INPUT' && !/^(checkbox|radio|button|submit|reset|file|color|range)$/.test(e.type);
   const move = (dx, dy) => {
     if (target && target.isConnected && dx && adjust(dx)) return;
     const L = list(); if (!L.length) { const v = main(); key(v, dx < 0 ? 'ArrowLeft' : dx > 0 ? 'ArrowRight' : dy < 0 ? 'ArrowUp' : 'ArrowDown', 2); return; }
     const here = target && target.isConnected && vis(rectOf(target, tv)) ? rectOf(target, tv) : null;
-    if (!here) { const st = window.PAD_START && document.querySelector(window.PAD_START), so = st && L.find(o => o.e === st); if (so) return focus(so); const V = L.filter(o => inView(o.r)); return focus((V.length ? V : L).sort((a, b) => a.r.top - b.r.top || a.r.left - b.r.left)[0]); }
+    if (!here) { const st = window.PAD_START && document.querySelector(window.PAD_START), so = st && L.find(o => o.e === st); if (so) return focus(so); // otherwise the largest button in view is the main one. Equal ones: the first. Boxes to type in and links that fill the page are left for later
+      const V = L.filter(o => inView(o.r)), big = o => { const r = o.r, a = r.width * r.height, W = innerWidth * innerHeight; return typed(o.e) || /^(SELECT|SUMMARY)$/.test(o.e.tagName) || a > W * .5 ? 0 : Math.round(Math.min(a, W * .12) / (W * .002)); }; return focus((V.length ? V : L).sort((a, b) => big(b) - big(a) || a.r.top - b.r.top || a.r.left - b.r.left)[0]); }
     let best = null, bs = 1e9;
     for (const o of L) {
       if (o.e === target || target.contains(o.e)) continue; const r = o.r;
@@ -82,7 +113,7 @@
   let syncT = 0, covered = 0; const sync = t => {
     if (t - syncT < 120 || (target && target.dataset && target.dataset.padOn)) return; syncT = t;
     const v = main(), A = v.d.activeElement;
-    if (A && A !== target && A !== v.d.body && A.matches && A.matches(SEL) && !(A.tagName === 'CANVAS') && vis(rectOf(A, v))) { target = A; tv = v; return; }
+    if (A && A !== target && A !== v.d.body && A.matches && A.matches(SEL) && !(A.tagName === 'CANVAS') && !(!target && (typed(A) || A.tagName === 'SELECT')) && vis(rectOf(A, v))) { target = A; tv = v; return; }
     if (!target) return; if (!target.isConnected) { target = null; return; }
     const r = rectOf(target, tv); if (!inView(r) || !(r.cx > 0 && r.cy > 0 && r.cx < innerWidth && r.cy < innerHeight)) return;
     const h = at(r.cx, r.cy).e; if (h && h !== target && !target.contains(h) && !h.contains(target) && !(h.closest && h.closest('label') && h.closest('label').control === target)) { if (++covered > 4) { covered = 0; target = null; try { A.blur(); } catch (e) { } } } else covered = 0;
@@ -129,10 +160,10 @@
   const MAP = { 0: ' ', 2: 'e', 3: 'Enter', 1: 'Escape', 4: 'q', 5: 'Shift', 9: 'Escape', 12: 'ArrowUp', 13: 'ArrowDown', 14: 'ArrowLeft', 15: 'ArrowRight', 10: 'Shift', 11: 'Tab' };
 
   // ---------- the loop ----------
-  let was = [], rep = 0, dir = '', viewT = 0, viewDone = false, px = innerWidth / 2, py = innerHeight / 2, hit = null, last = 0, hello = false, seen = false, prevState = '', asleep = new Set(), viewTap = false;
+  let inMenu = false, was = [], rep = 0, dir = '', viewT = 0, viewDone = false, px = innerWidth / 2, py = innerHeight / 2, hit = null, last = 0, hello = false, seen = false, prevState = '', asleep = new Set(), viewTap = false;
   const step = t => {
     requestAnimationFrame(step); const dt = Math.min(50, t - last); last = t; if (fpOff()) { letGo(); letGoC(); was = Array(20).fill(true); return; }
-    let g = null; for (const p of read0()) if (p && p.connected && (!g || p.buttons.some(b => b.pressed))) g = p; if (!g || document.hidden) return; if (!ready()) return;
+    let g = null; for (const p of read0()) if (p && p.connected && (!g || p.buttons.some(b => b.pressed))) g = p; if (!g || document.hidden) { if (ring) ring.style.display = cur.style.display = 'none'; return; } if (!ready()) return;
     if (!seen) { seen = true; still(); setTimeout(still, 600); }
     const b = g.buttons.map(x => x.pressed || x.value > .5), hitb = i => b[i] && !was[i], ax = i => Math.abs(g.axes[i] || 0) > .22 ? g.axes[i] : 0; const m = mode(); if (b.some(Boolean) || ax(0) || ax(1) || ax(2) || ax(3)) used = t;
     if (!hello && (b.some(Boolean) || ax(0) || ax(1))) { hello = true; if (!isHome) say('Controller on. ' + NAMES[m] + '. Hold View to change, View + Menu ' + (FP ? 'to get up.' : 'for the library.'), 6500); }
@@ -141,14 +172,16 @@
     const x = b[15] || ax(0) > .5 ? 1 : b[14] || ax(0) < -.5 ? -1 : 0, y = b[13] || ax(1) > .5 ? 1 : b[12] || ax(1) < -.5 ? -1 : 0;
     // Start is the Esc key on a pad. A real Esc also lets go of the mouse in games that lock it, and those games pause when that happens, so do the same here.
     if (hitb(9) && !isHome && m !== 'built-in') for (const v of views()) { try { if (v.d.pointerLockElement) v.d.exitPointerLock(); } catch (e) { } }
-    let now = mode(); ring.style.display = cur.style.display = 'none';
+    let now = mode(); ring.style.display = cur.style.display = 'none'; if (now === 'built-in' && C.menus && menuUp()) { now = 'menus'; if (!inMenu) { inMenu = true; asleep = new Set(b.map((v, i) => v ? i : -1)); target = null; } } else if (inMenu) { inMenu = false; target = null; }
+    if (inMenu) { for (const i of [...asleep]) if (!b[i]) asleep.delete(i); for (const i of asleep) if (i >= 0) { b[i] = false; } }
     if (now === 'game') {
       const G = window.PAD_GAME; let st = 'menus'; try { st = acts ? 'menus' : G.state(); } catch (e) { }
       if (st !== prevState) { letGoC(); asleep = new Set(b.map((v, i) => v ? i : -1)); if (st === 'play' || st === 'panel') { target = null; const A = document.activeElement; if (A && A !== document.body && A.blur && !/CANVAS/.test(A.tagName)) A.blur(); } if (prevState === 'play' && G.release) G.release(); prevState = st; }
       for (const i of [...asleep]) if (!b[i]) asleep.delete(i);
       if (st === 'play') {
         const on = {}, keys = G.keys(); for (const i in keys) { const c = keys[i]; if (typeof c === 'function') { if (hitb(+i) && !asleep.has(+i)) c(); } else on[c] = on[c] || (b[i] && !asleep.has(+i)); }
-        if (!G.move) { on.KeyW = on.KeyW || ax(1) < -.35; on.KeyS = on.KeyS || ax(1) > .35; on.KeyA = on.KeyA || ax(0) < -.35; on.KeyD = on.KeyD || ax(0) > .35; }
+        if (!G.move) { const K = G.stick || ['KeyW', 'KeyS', 'KeyA', 'KeyD'], dp = G.stick && C.dpad !== 'off', put = (k, v) => { if (k) on[k] = on[k] || v; }; put(K[0], ax(1) < -.35 || dp && b[12]); put(K[1], ax(1) > .35 || dp && b[13]); put(K[2], ax(0) < -.35 || dp && b[14]); put(K[3], ax(0) > .35 || dp && b[15]); const Q = G.stick2; if (Q) { put(Q[0], ax(3) < -.35); put(Q[1], ax(3) > .35); put(Q[2], ax(2) < -.35); put(Q[3], ax(2) > .35); } }
+        if (G.simple) { const v = main(), e = v.d.pointerLockElement || v.d.querySelector('canvas') || v.d.body, hx = innerWidth / 2, hy = innerHeight / 2; if (C.look === 'mouse' && (ax(2) || ax(3))) { const k = dt * .7 * (+C.speed || 1), mx = ax(2) * k, my = ax(3) * k * .8; for (const [T, n] of [['PointerEvent', 'pointermove'], ['MouseEvent', 'mousemove']]) e.dispatchEvent(ev(T, n, v, hx, hy, { movementX: mx, movementY: my })); } for (const [i, n] of G.mouse) { if (hitb(i) && !asleep.has(i)) down(e, v, hx, hy, n); if (!b[i] && was[i]) { up(e, v, hx, hy, n); if (!n) e.dispatchEvent(ev('MouseEvent', 'click', v, hx, hy)); } } }
         for (const c of [...heldC]) if (!on[c]) holdC(c, false); for (const c in on) holdC(c, !!on[c]);
         const soft = v => v ? Math.sign(v) * (Math.abs(v) - .22) / .78 : 0, lt = g.buttons[6] ? g.buttons[6].value : 0, rt = g.buttons[7] ? g.buttons[7].value : 0;
         if (G.move) G.move(soft(ax(0)), soft(ax(1)), rt, lt, dt / 1000); if (G.look) G.look(soft(ax(2)), soft(ax(3)), dt / 1000);
@@ -166,7 +199,7 @@
       sync(t);
       const d = x ? 'x' + x : y ? 'y' + y : ''; if (d && (d !== dir || t > rep)) { x ? move(x, 0) : move(0, y); rep = t + (d !== dir ? 380 : 110); } dir = d;
       const H = window.PAD_HOOKS || {}; for (let i = 0; i < b.length; i++) if (hitb(i) && H[i] && H[i]() !== false) { was = b; return; }
-      if (hitb(0)) choose(); if (hitb(1)) { if (target && target.dataset && target.dataset.padOn) delete target.dataset.padOn; else press(main(), 'Escape'); } if (hitb(2)) press(main(), ' '); if (hitb(3)) press(main(), 'Enter'); if (hitb(9)) press(main(), 'Escape');
+      if (hitb(0)) choose(); if (hitb(1)) { if (target && target.dataset && target.dataset.padOn) delete target.dataset.padOn; else if (!(C.back && C.back !== 'none' && clickOn(C.back)) && C.back !== 'none') press(main(), 'Escape'); } if (hitb(2)) press(main(), ' '); if (hitb(3)) press(main(), 'Enter'); if (hitb(9) && !KITESC) press(main(), 'Escape');
       if (hitb(4)) scroll(0, -innerHeight * .8); if (hitb(5)) scroll(0, innerHeight * .8); if (ax(3) || ax(2)) scroll(ax(2) * dt, ax(3) * dt * 1.3);
       if (target && target.isConnected) { const r = rectOf(target, tv); if (vis(r) && inView(r)) Object.assign(ring.style, { display: 'block', left: r.left - 5 + 'px', top: r.top - 5 + 'px', width: r.width + 10 + 'px', height: r.height + 10 + 'px' }); }
     } else if (now === 'pointer') {
@@ -178,6 +211,7 @@
       if (hitb(2)) { const h = at(px, py); if (h.e) { down(h.e, h.v, px, py, 2); up(h.e, h.v, px, py, 2); h.e.dispatchEvent(ev('MouseEvent', 'contextmenu', h.v, px, py, { button: 2 })); } }
       if (hitb(1) || hitb(9)) press(main(), 'Escape'); if (hitb(3)) press(main(), 'Enter'); if (ax(3)) { target = null; scroll(0, ax(3) * dt * 1.3); const h = at(px, py); if (h.e) h.e.dispatchEvent(new h.v.w.WheelEvent('wheel', { bubbles: true, cancelable: true, deltaY: ax(3) * dt * 1.3, clientX: px - h.v.x, clientY: py - h.v.y })); }
     } else if (now === 'keys') {
+      if (KITESC && b[9]) b[9] = false;
       hold('w', ax(1) < -.35); hold('s', ax(1) > .35); hold('a', ax(0) < -.35); hold('d', ax(0) > .35);
       const on = {}; for (const i in MAP) on[MAP[i]] = on[MAP[i]] || (b[i] && !b[8]); for (const k in on) hold(k, on[k]);
       const v = main(), e = v.d.pointerLockElement || v.d.querySelector('canvas') || v.d.body;
