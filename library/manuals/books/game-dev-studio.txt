@@ -191,6 +191,15 @@ Level, Level maker plans a side-view level in parts. It teaches one thing, tests
 | Make one part again | Roll one part again, make it easier or harder, take it out, or add one after it. In a level you drew yourself, choose the stretch |
 | Change in your own words | Type "make this level snowier and harder". You see the change and a test before you apply it |
 | Test player and difficulty | Watch where the test player went, and see how hard each stretch is |
+Level, 100 ways to make a level has a hundred more, each with a method of its own. Pick one from the little maps, or search for a word such as cave, maze or hills.
+| Group | What is in it |
+| Landscapes | 20 kinds of hills, cliffs, dunes and skylines |
+| Jumps and patterns | 23 ways to place gaps and steps: rhythms, number patterns, and one that learns from the level you have open |
+| Caves and ruins | 22 caves, tunnels, ruins and mazes seen from the side |
+| Climbs | 8 towers to climb |
+| Mazes, from above | 17 kinds of maze |
+| Dungeons and places, from above | 10 dungeons, towns, gardens and islands |
+Every one has a size, a difficulty, a look and a number. The same number makes the same level again. A test player plays it before you get it, and if it gets stuck the next number is tried.
 The words are matched inside the page. Nothing is sent anywhere. The other builders (trick course, tower climb, swim, maze, open field, race track and puzzle rooms) are under Other kinds.
 ! The level check in the Inspector tells you when something cannot work, such as a gate with no switch or a hero with nothing to stand on.
 # Good Habits
