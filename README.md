@@ -83,4 +83,8 @@ Press F10, or the button under the box, for the options menu (`games/shared/opti
 
 Save states are in the same menu: they keep the game's saved progress in slots in your browser, and can be exported to a file and imported again, for one game or for all of them. Loading one restarts the game from that progress.
 
+**Controllers.** `screen.js` tidies up every controller before a game sees it: the one you pick up becomes player 1, unplugging and plugging back in keeps its place, older USB pads and Nintendo and Sony layouts get the standard buttons, and a drifting stick is steadied. Press both sticks in and hold for the options menu, hold Start for the pause menu, and hold View then press Start to go back to the library.
+
+Games whose menus were made for a mouse use `games/shared/hubpad.js`, set up with attributes on its script tag. `data-menus="#title,#pause"` says what counts as a menu: while one shows, the D-pad moves, A chooses, B goes back and the game gets nothing. `data-start="#play"` names the button that lights up first. Games with no controller code add `data-keys="0:Space,2:KeyE"`, `data-press`, `data-move`, `data-look` and `data-help`. Buttons painted on a canvas are listed with `window.PAD_SPOTS`. Everything is explained at the top of that file.
+
 Adding a game: put `<script src="../shared/screen.js" data-game="folder-name"></script>` straight after `<head>`.

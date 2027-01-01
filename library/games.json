@@ -7388,7 +7388,8 @@
    "input": [
     "Mouse",
     "Touch",
-    "Keyboard"
+    "Keyboard",
+    "Controller"
    ],
    "spine": {
     "bg": "#1f4a48",
@@ -33421,7 +33422,8 @@
    "input": [
     "Mouse",
     "Keyboard",
-    "Touch"
+    "Touch",
+    "Controller"
    ],
    "cover": "../../JORJ1989F10/games/woodshop-500/art/cover.jpg",
    "spine": {
