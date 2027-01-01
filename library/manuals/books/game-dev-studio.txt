@@ -46,7 +46,7 @@ A level can say where the camera goes. The Library group **Cameras** has nine pi
 + bolt In 3D: Turn the view until it looks right, then press **Place a camera spot here** on the Rules tab. The camera moves there when the hero comes near.
 # Characters from your games
 The list at the top of the Library switches it from the main pieces to one of your games. Each game is a library of its own, so nothing in it mixes with the main pieces.
-+ star All your games: 170 games with 10,287 pieces of their own, each game in its own library. **See games** at the top of the Library shows them with pictures, and its search box finds a game or a thing in any of them.
++ star All your games: 173 games with 10,423 pieces of their own, each game in its own library. **See games** at the top of the Library shows them with pictures, and its search box finds a game or a thing in any of them.
 + star Seamrippers: 554 pieces. The 339 riders in 14 groups, each a moving picture for 2D levels (standing, walking, jumping, falling, hurt and acting) and a model with joints for 3D levels, and 215 things from their rooms: ramps, rails and quarter pipes, furniture, windows, lamps and plants, toys to knock over, and chalets and pines from the snow games.
 + star Plush Hill: 171 pieces. The 79 characters from Beta, One Too Many and Two Weeks (the animals walk on four legs, the moths fly, and the unstuffed shuffle), and 92 things: all 40 pieces you can build, 19 places on the hill, the streets of the cloth city, the beds of the children's home, and the giant sewing box.
 + star Hollow Woods: 217 pieces. The boy in 6 scarves, 4 fireflies, the shadow, the traps, the things that work, the finds and the ten worlds, as the original drawings and as the 4K remaster.
@@ -109,6 +109,10 @@ Every game you make has this on its Settings and pause screens, as a web game an
 + bolt Level check: Levels, Level check also says when a jump is too hard for your hero, and when a piece does not fit the weather, like lava in the snow. One button swaps those pieces.
 + star Day and night: A 3D level with a day and night cycle keeps it in Godot too.
 
+# Languages
+Game, Languages lets a game speak up to thirteen: English, Spanish, French, German, Portuguese, Italian, Dutch, Polish, Turkish, Russian, Japanese, Korean and Chinese. The menus, settings and messages are translated already. Your own texts (names, signs, speech, conversations, quests) go in a table, which you can also save as a CSV file for a translator and read back.
+The game starts in the language of the player's device when it has it. Players can change it in Settings, or under Comfort and keys in Godot. Text inside 3D levels stays as you wrote it where the 3D half draws it itself.
+! Native speakers have not checked the ready words. Have somebody read them before a big release.
 # Weather
 There are 124 weather effects in 12 groups: rain, storms, snow, wind, fog, leaves, fire, magic, water, party, spooky and space.
 + star Where: Under Levels, Weather in 2D, or World, Weather in 3D. **See all** shows every one of them moving. The Level menu has them too.
@@ -200,6 +204,8 @@ The words are matched inside the page. Nothing is sent anywhere. The other build
 + camera 4K pictures: The start of a level, every level, or the whole level as one wide picture.
 + gear Only what changed: File, Export, **Only what changed** makes a small zip with just the new and changed files, in the same folders as your last export, and a list of what to replace, add and delete.
 Exported games have a title screen, a level list with stars and best times, pause and settings, and they work with keys, a controller or touch.
+# The Export Check
+After every export the studio looks whether all files are there. A web app or one-page game is also opened out of sight, and every 2D level is started and played for two seconds. Options, Check an export file does the same for a file from earlier. A Godot project is checked for missing and broken files, not played.
 # Playing Your Game
 controls
 & Dash: Only if you gave the hero the dash.

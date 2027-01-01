@@ -32857,7 +32857,7 @@
    "features": [
     "2D and 3D levels, pieces and songs in one game",
     "7,970 2D pieces (2,250 heroes, 2,250 enemies and 2,250 grounds in 80 art styles among them) and 3,684 3D models",
-    "Your own games as libraries, each kept apart from the main Library: 170 games with 10,287 pieces, from Seamrippers, Plush Hill, Hollow Woods, Post, Farm and LockDown to Goose Gate, Glazewick, Crumpet Squadron, Zoo Garden, Cat Quest and the 62 platformer styles. Most pieces come in 2D and 3D; some are pictures only",
+    "Your own games as libraries, each kept apart from the main Library: 173 games with 10,423 pieces, from Seamrippers, Plush Hill, Hollow Woods, Post, Farm and LockDown to Goose Gate, Glazewick, Crumpet Squadron, Zoo Garden, Cat Quest and the 62 platformer styles. Most pieces come in 2D and 3D; some are pictures only",
     "349 tested 2D mechanics, many of them in 3D too",
     "157 rule actions and 63 abilities in 3D",
     "97 2D demos, 14 3D games, 8 3D maps",
@@ -32883,6 +32883,8 @@
     "A level check that finds jumps that are too hard and pieces that do not fit the weather",
     "Speech bubbles for the hero, enemies and any piece, with 50 styles for bubbles, conversations and signs",
     "A screen editor for the title, pause, level complete, you win and game over screens, with 14 looks",
+    "Games in up to 13 languages: the menus are translated, and a table takes your own texts, in web games and Godot",
+    "Every export is checked by itself: all files there, and every 2D level of a web export started",
     "Mouse, keyboard, touch and controller"
    ],
    "credits": "Produced by Jack Orville Rose Jr. Lettering is Barlow Semi Condensed and JetBrains Mono, under the SIL Open Font License.",
