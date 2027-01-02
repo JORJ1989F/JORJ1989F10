@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- Workbench War. Produced by Jack Orville Rose Jr -->
+<html lang="en"><head>
+<script src="/JORJ1989F07/games/shared/phonepad.js" data-game="workbench-war"></script><script src="/JORJ1989F07/games/shared/screen.js" data-game="workbench-war"></script><meta charset="utf-8"><script src="/JORJ1989F07/games/shared/gamekit.js" data-game="workbench-war" data-move="wasd" data-btn="Fire:Space" data-look="cap:0.8"></script><script src="/JORJ1989F07/games/shared/stamp.js" data-updated="2027-01-02 00:45 ET" defer></script>
+<script src="/JORJ1989F07/games/shared/rumble.js"></script>
+<script src="/JORJ1989F07/games/shared/pop.js"></script><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><script>/* this game draws into a picture first, so its shaders are built for that, once */globalThis.__spTarget=1</script><!-- /speed-first -->
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="preload" as="font" type="font/woff2" href="/JORJ1989F07/games/workbench-war/fonts/bungee-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/JORJ1989F07/games/workbench-war/fonts/rubik-latin-400-normal.woff2" crossorigin>
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/tex/layers.webp" fetchpriority="high">
+<link rel="preload" as="image" href="/JORJ1989F07/games/workbench-war/tex/chalk.webp" crossorigin fetchpriority="high">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/tex/noise.webp">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/models/machines.bin">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/models/kit.bin">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/models/plush.bin">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/sky/0.hdr">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/sky/0.webp">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/tex/bench_c.webp">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/tex/bench_n.webp">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/tex/bench_r.webp">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/tex/concrete_floor_worn_001_c.webp">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/tex/concrete_floor_worn_001_n.webp">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/tex/concrete_floor_worn_001_r.webp">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/toolbox.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/plane.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/hammer.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/pencil.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/basis/basis_transcoder.js">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/basis/basis_transcoder.wasm">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/cratea.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/vise.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/pipewrench.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/clipboard.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/mallet.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/glove.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/stapler.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/tapemeasure.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/pliers.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/thermos.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/milk.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/stool.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/cart.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/drawers.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/shelves.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/armycrate.glb">
+<link rel="prefetch" href="/JORJ1989F07/games/workbench-war/props/bucket.glb">
+<link rel="preload" as="image" href="/JORJ1989F07/games/workbench-war/tex/slate.webp" fetchpriority="low">
+<style>.load{transition-duration:.15s!important;transition-delay:0s!important}</style>
+<script>/* keeps downloaded files for the next visit, see speed-sw.js */if(/\.github\.io$/.test(location.hostname)&&'serviceWorker'in navigator)addEventListener('load',function(){setTimeout(function(){navigator.serviceWorker.register('../speed-sw.js',{scope:'./'}).then(function(){return navigator.serviceWorker.ready}).then(function(r){setTimeout(function(){r.active&&r.active.postMessage({keep:performance.getEntriesByType('resource').map(function(e){return e.name})})},4000)}).catch(function(){})},2500)})</script>
+<!-- /speed -->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="author" content="Produced by Jack Orville Rose Jr"><meta name="description" content="Two-minute duels with homemade remote-control machines on a real workshop bench. Loser sweeps the floor."><meta name="theme-color" content="#4A2F20"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><title>Workbench War</title><link rel="icon" href="/JORJ1989F07/games/workbench-war/icon.png">  <script type="module" crossorigin src="./app/index-DarBTW4L.js"></script>
+  <link rel="stylesheet" crossorigin href="./app/index-wwNGWsol.css">
+</head>
+<body><canvas id="c"></canvas><main id="ui"></main></body></html>
