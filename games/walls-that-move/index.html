@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- Walls That Move. Produced by Jack Orville Rose Jr -->
+<html lang="en"><head>
+<script src="/JORJ1989F03/games/shared/phonepad.js" data-game="walls-that-move"></script><script src="/JORJ1989F03/games/shared/screen.js" data-game="walls-that-move"></script><meta charset="utf-8"><script src="/JORJ1989F03/games/shared/gamekit.js" data-game="walls-that-move" data-levels="story" data-look="cap:0.8"></script><script src="/JORJ1989F03/games/shared/stamp.js" data-updated="2027-01-02 01:45 ET" defer></script>
+<script src="/JORJ1989F03/games/shared/rumble.js"></script>
+<script src="/JORJ1989F03/games/shared/pop.js"></script><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><script>/* this game draws into a picture first, so its shaders are built for that, once */globalThis.__spTarget=1</script><!-- /speed-first -->
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="preload" as="font" type="font/woff2" href="/JORJ1989F03/games/walls-that-move/fonts/kalam-latin-700-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/JORJ1989F03/games/walls-that-move/fonts/nunito-sans-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/JORJ1989F03/games/walls-that-move/fonts/nunito-sans-latin-600-normal.woff2" crossorigin>
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/world.bin" fetchpriority="high">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/sand_a.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/sand_n.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/pebble_a.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/pebble_n.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/litter_a.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/litter_n.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/moss_a.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/moss_n.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/dirt_a.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/dirt_n.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/scree_a.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/scree_n.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/snow_a.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/snow_n.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/rock_a.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/tex/rock_n.webp">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_deer.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_deer_l.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_boar.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_boar_l.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_wolf.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_wolf_l.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_hare.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_hare_l.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_dog.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_dog_l.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_crow.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_crow_l.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_gull.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_gull_l.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_grouse.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_grouse_l.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_trout.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_trout_l.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_hand.bin">
+<link rel="prefetch" href="/JORJ1989F03/games/walls-that-move/models/rig_hand_l.bin">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/fur_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/fur_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/ice_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/ice_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/f_pine.png" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/f_spruce.png" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/f_birch.png" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/f_twig.png" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/bark_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/birch_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/bark_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/birch_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/f_grass.png" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/f_dry.png" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/f_fern.png" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/f_bush.png" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/metal_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/metal_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/f_reed.png" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/logend_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/logend_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/plank_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/plank_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/canvas_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/canvas_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/rope_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/rope_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/cutwood_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/cutwood_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/masonry_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/masonry_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/shingle_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="/JORJ1989F03/games/walls-that-move/tex/shingle_n.webp" crossorigin fetchpriority="low">
+<style>#loading{transition-duration:.15s!important;transition-delay:0s!important}</style>
+<script>/* keeps downloaded files for the next visit, see speed-sw.js */if(/\.github\.io$/.test(location.hostname)&&'serviceWorker'in navigator)addEventListener('load',function(){setTimeout(function(){navigator.serviceWorker.register('../speed-sw.js',{scope:'./'}).then(function(){return navigator.serviceWorker.ready}).then(function(r){setTimeout(function(){r.active&&r.active.postMessage({keep:performance.getEntriesByType('resource').map(function(e){return e.name})})},4000)}).catch(function(){})},2500)})</script>
+<!-- /speed -->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="author" content="Produced by Jack Orville Rose Jr"><link rel="icon" href="data:,"><title>Walls That Move</title>  <script type="module" crossorigin src="./assets/index-BsJqnd2P.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D3CzVB6K.css">
+</head>
+<body data-dev="keys"><canvas id="c"></canvas><div id="hud"></div><div id="touch"></div><div id="menu"></div><div id="veil"></div><div id="white"></div>
+<div id="loading"><div class="slip"><h1>Walls That Move</h1><div class="tape"><i id="loadb"></i></div><p id="loadt">Unfolding the map</p></div></div><script type="module" src="./field.js?v=1"></script></body></html>
