@@ -35387,7 +35387,7 @@
     "Board Games",
     "Simulation"
    ],
-   "version": "2.9",
+   "version": "2.10",
    "added": "2027-01-01",
    "updated": "2027-01-02",
    "input": [
@@ -35436,7 +35436,7 @@
     ]
    ],
    "about": [
-    "Pick up a deck and do what you like with it. Shuffle, riffle, fan, spread, build a card house or run a trick, with up to 20 decks on the table at once. There are 126 decks, each with its own faces and back, and 136 tables, from green felt to marble, leather and old planks.",
+    "Pick up a deck and do what you like with it. Shuffle, riffle, fan, spread, build a card house or run a trick, with up to 20 decks on the table at once. There are 126 decks, each with its own faces and back, and 213 tables, from green felt to marble, leather and old planks.",
     "Then sit down and play. More than three hundred games are laid out on the same table with real cards, clay chips, rolling dice and solid boards: 68 solitaires from Klondike, FreeCell and Spider to Penguin, Bisley and Gaps, gin rummy, hearts, blackjack, hold'em, roulette, keno, Yacht, Farkle, chess, checkers, Chinese checkers, Mancala, Nine Men's Morris, Hex and many more.",
     "Card games against computer players: Spades, Whist, Euchre, Mini Bridge, Oh Hell and more, with real cards on the table. In every one of them you can watch a whole game first: the computer plays your cards too and explains each move.",
     "Word games, math drills, quizzes, memory, reflex and arcade games lie on the same table as real objects: letter tiles and an ivory keyboard, a wall clock, a globe, a brass balance, a typewriter, a bomb with a burning fuse, moles in a lawn. Mahjong has 251 boards, and there are 27 puzzles from Sudoku and Minesweeper to Tower of Hanoi.",
@@ -35450,7 +35450,7 @@
     "Lantern Street Card Room: cash games, blitz, sit and go and tournaments, with a lobby that never stands still",
     "Eight 3D slot machines with free spins and four climbing jackpots",
     "126 decks with their own faces and backs",
-    "136 tables, and every game stands on one that suits it",
+    "213 tables, and every game stands on one that suits it",
     "Up to 20 decks at once",
     "56 shuffles, spreads and flourishes, and card tricks",
     "Draws at up to 4K, and still works where there is no 3D",
@@ -35485,7 +35485,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The cards, tables, boards, pieces and sounds are made in code, with photographed wood, leather and stone from Poly Haven and ambientCG (CC0). 3D graphics by three.js (MIT). Lettering: Rokkitt, Limelight, Lobster and others under the SIL Open Font License.",
-   "readme": "A realistic 3D card table: 126 decks, 136 tables, card tricks, 333 games, and a play-money card room with poker tables, tournaments and slot machines"
+   "readme": "A realistic 3D card table: 126 decks, 213 tables, card tricks, 333 games, and a play-money card room with poker tables, tournaments and slot machines"
   },
   {
    "id": "ragtag-ruckus",
