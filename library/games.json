@@ -35281,7 +35281,7 @@
    "id": "playing-card-simulator",
    "title": "Playing Card Simulator",
    "path": "../../JORJ1989F01/games/playing-card-simulator/index.html",
-   "tagline": "A card table that looks real, with 100 games, 101 decks, a poker room with a live lobby and eight 3D slot machines.",
+   "tagline": "A card table that looks real, with 150 games, 101 decks, a poker room with a live lobby and eight 3D slot machines.",
    "kind": "game",
    "categories": [
     "Arcade and collections"
@@ -35327,7 +35327,16 @@
     "slots",
     "slot machine",
     "jackpot",
-    "free spins"
+    "free spins",
+    "patience",
+    "canfield",
+    "yukon",
+    "la belle lucie",
+    "penguin",
+    "poker squares",
+    "montana",
+    "golf solitaire",
+    "pyramid"
    ],
    "genres": [
     "Cards",
@@ -35335,7 +35344,7 @@
     "Board Games",
     "Simulation"
    ],
-   "version": "1.7",
+   "version": "1.8",
    "added": "2027-01-01",
    "updated": "2027-01-01",
    "input": [
@@ -35385,12 +35394,12 @@
    ],
    "about": [
     "Pick up a deck and do what you like with it. Shuffle, riffle, fan, spread, build a card house or run a trick, with up to 20 decks on the table at once. There are 101 decks, each with its own faces and back, and 111 tables, from green felt to marble, leather and old planks.",
-    "Then sit down and play. One hundred games are laid out on the same table with real cards, clay chips, rolling dice and solid boards: Klondike, FreeCell, Spider and ten more solitaires, gin rummy, hearts, blackjack, hold'em, roulette, keno, Yacht, Farkle, chess, checkers, Chinese checkers, Mancala, Nine Men's Morris, Hex and many more.",
+    "Then sit down and play. One hundred and fifty games are laid out on the same table with real cards, clay chips, rolling dice and solid boards: 68 solitaires from Klondike, FreeCell and Spider to Penguin, Bisley and Gaps, gin rummy, hearts, blackjack, hold'em, roulette, keno, Yacht, Farkle, chess, checkers, Chinese checkers, Mancala, Nine Men's Morris, Hex and many more.",
     "Lantern Street Card Room is the poker room inside it. The lobby moves all day: cash tables fill and empty, sit and gos start when the last seat is taken, and tournaments run on the clock with rising blinds, final tables and prize money. Sit down at hold'em, Omaha or Omaha Hi-Lo, or play blitz and get new cards the moment you fold. The same lobby leads to eight slot machines: lacquered cabinets with real turning drums, free spins and four jackpots that climb while you watch. It is play money only, and all the other players are computers.",
     "Most board games can be played against the computer or by two people on one device. Casino games use pretend chips. There is no sign-up, and saves stay on your device."
    ],
    "features": [
-    "100 games: solitaires, card games, poker and casino, dice and board games",
+    "150 games: 68 solitaires, card games, poker and casino, dice and board games",
     "Lantern Street Card Room: cash games, blitz, sit and go and tournaments, with a lobby that never stands still",
     "Eight 3D slot machines with free spins and four climbing jackpots",
     "101 decks with their own faces and backs",
@@ -35398,7 +35407,7 @@
     "Up to 20 decks at once",
     "56 shuffles, spreads and flourishes, and card tricks",
     "Draws at up to 4K, and still works where there is no 3D",
-    "Game modes, 680 boards and adventure levels",
+    "Game modes, 890 boards and adventure levels",
     "Two players on one device"
    ],
    "controls": [
@@ -35429,7 +35438,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The cards, tables, boards, pieces and sounds are made in code, with photographed wood, leather and stone from Poly Haven and ambientCG (CC0). 3D graphics by three.js (MIT). Lettering: Rokkitt, Limelight, Lobster and others under the SIL Open Font License.",
-   "readme": "A realistic 3D card table: 101 decks, 111 tables, card tricks, 100 games, and a play-money card room with poker tables, tournaments and slot machines"
+   "readme": "A realistic 3D card table: 101 decks, 111 tables, card tricks, 150 games, and a play-money card room with poker tables, tournaments and slot machines"
   },
   {
    "id": "ragtag-ruckus",
