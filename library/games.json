@@ -35358,7 +35358,10 @@
     "joystick",
     "two devices",
     "play with a friend",
-    "multiplayer"
+    "multiplayer",
+    "craps",
+    "sic bo",
+    "dice table"
    ],
    "genres": [
     "Cards",
@@ -35366,9 +35369,9 @@
     "Board Games",
     "Simulation"
    ],
-   "version": "2.1",
+   "version": "2.2",
    "added": "2027-01-01",
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "input": [
     "Mouse",
     "Touch",
@@ -35418,6 +35421,7 @@
     "Pick up a deck and do what you like with it. Shuffle, riffle, fan, spread, build a card house or run a trick, with up to 20 decks on the table at once. There are 101 decks, each with its own faces and back, and 111 tables, from green felt to marble, leather and old planks.",
     "Then sit down and play. More than three hundred games are laid out on the same table with real cards, clay chips, rolling dice and solid boards: 68 solitaires from Klondike, FreeCell and Spider to Penguin, Bisley and Gaps, gin rummy, hearts, blackjack, hold'em, roulette, keno, Yacht, Farkle, chess, checkers, Chinese checkers, Mancala, Nine Men's Morris, Hex and many more.",
     "Word games, math drills, quizzes, memory, reflex and arcade games lie on the same table as real objects: letter tiles and an ivory keyboard, a wall clock, a globe, a brass balance, a typewriter, a bomb with a burning fuse, moles in a lawn. Mahjong has 251 boards, and there are 27 puzzles from Sudoku and Minesweeper to Tower of Hanoi.",
+    "Dice tables in the card room: four craps tables and four sic bo tables with real casino payouts. You throw the dice yourself against the far wall; in sic bo they are shaken under a glass.",
     "Fifteen arcade games run on a screen set into the table, with a joystick and round buttons beside it: little lit worlds with logs on a river, a hedge maze, a fish tank, a moonlit village.",
     "Lantern Street Card Room is the poker room inside it. The lobby moves all day: cash tables fill and empty, sit and gos start when the last seat is taken, and tournaments run on the clock with rising blinds, final tables and prize money. Sit down at hold'em, Omaha or Omaha Hi-Lo, or play blitz and get new cards the moment you fold. The same lobby leads to eight slot machines: lacquered cabinets with real turning drums, free spins and four jackpots that climb while you watch. It is play money only, and all the other players are computers.",
     "Board games can be played against the computer, by two people on one device, or on two devices: one player gets a four-letter code, the other types it in. Casino games use pretend chips. There is no sign-up, and saves stay on your device."
