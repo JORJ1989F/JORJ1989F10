@@ -24340,7 +24340,7 @@
   {
    "id": "wild",
    "title": "Wild",
-   "path": "../../JORJ1989F04/games/wild/index.html",
+   "path": "../../JORJ1989F10/games/wild/index.html",
    "manual": "manuals/books/wild.txt",
    "tagline": "Survive above a gas that rises every night. Follow the story in West Virginia, or pick from 1,566 real places on 16 maps.",
    "kind": "game",
@@ -25304,7 +25304,7 @@
   {
    "id": "zuzu",
    "title": "Zuzu and the Wind-Up Isles",
-   "path": "../../JORJ1989F07/games/zuzu/index.html",
+   "path": "../../JORJ1989F10/games/zuzu/index.html",
    "manual": "manuals/books/zuzu.txt",
    "exit": "own",
    "tagline": "Three 3D platformers in one: a honey badger pulls the keys out of wind-up animals, winds the Moon and wins back the honey.",
@@ -25580,7 +25580,7 @@
   {
    "id": "workbench-war",
    "title": "Workbench War",
-   "path": "../../JORJ1989F07/games/workbench-war/index.html",
+   "path": "../../JORJ1989F10/games/workbench-war/index.html",
    "kind": "game",
    "tagline": "Homemade remote-control tanks and biplanes duel across a real workshop bench: 30 two-minute battles in five places, plush drivers, two bosses, a cat, and split screen for two. Loser sweeps the floor.",
    "added": "2026-12-25",
