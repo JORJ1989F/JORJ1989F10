@@ -7383,7 +7383,7 @@
     "Music",
     "Arcade"
    ],
-   "version": "1.0",
+   "version": "2.0",
    "added": "2026-12-25",
    "input": [
     "Mouse",
@@ -7452,7 +7452,7 @@
     "Five colouring pages, each with a finished picture to peek at",
     "A music strip with twelve instruments and four original tunes",
     "Films with up to three actors, twelve frames each and your own music",
-    "Lantern Loop: three places, nine nights and three bosses",
+    "Lantern Loop: 50 levels in three places, with three bosses",
     "A kiln with four shelves for saving everything"
    ],
    "controls": [
@@ -7746,7 +7746,7 @@
     "Platformer",
     "Action"
    ],
-   "version": "3.0",
+   "version": "4.0",
    "added": "2026-12-22",
    "input": [
     "Keyboard and mouse",
@@ -7777,10 +7777,10 @@
    ],
    "about": [
     "Throw the yarn at a ring, hold on, and let go at the top of the swing. Reel in to go higher, and leap off to catch the next one.",
-    "Six rooftops lead home, and an endless skyline is there when you just want to swing."
+    "Fifty rooftops lead home, and an endless skyline is there when you just want to swing."
    ],
    "features": [
-    "Six levels",
+    "50 levels",
     "Endless skyline",
     "Yarn that really swings",
     "Fish to collect",
@@ -12940,7 +12940,7 @@
     "Platformer",
     "Music"
    ],
-   "version": "3.0",
+   "version": "4.0",
    "added": "2026-12-22",
    "input": [
     "Keyboard and mouse",
@@ -12970,10 +12970,10 @@
    ],
    "about": [
     "Platforms appear, slide and vanish on the beat. Jump on it and you go higher, and the notes you pick up join the tune.",
-    "Eight levels build from first steps to a grand finale, each with its own piece of music made in code."
+    "Fifty levels build from first steps to a grand finale, each with its own piece of music made in code."
    ],
    "features": [
-    "Eight levels",
+    "50 levels",
     "Platforms on the beat",
     "Your notes join the tune",
     "Streaks for good timing",
@@ -14871,7 +14871,7 @@
     "Platformer",
     "Puzzle"
    ],
-   "version": "3.0",
+   "version": "4.0",
    "added": "2026-12-22",
    "input": [
     "Keyboard and mouse",
@@ -14905,7 +14905,7 @@
     "The white room is an open space with nothing to win and all the paint you want."
    ],
    "features": [
-    "Eight levels",
+    "50 levels",
     "Three paints",
     "Drops to collect",
     "The white room sandbox",
