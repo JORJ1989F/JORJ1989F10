@@ -24,7 +24,15 @@ let to = null; try { to = new URL(decodeURI(location.hash.slice(1)), location.or
 // only a page of this site is ever opened in here
 if (!to || to.origin !== location.origin || !/\.html?$/.test(to.pathname)) location.replace(LIB); else {
   document.title = title; $('wait').textContent = 'Starting ' + title;
-  const f = document.createElement('iframe'); f.allow = 'gamepad; fullscreen; autoplay; microphone'; f.title = title; f.src = to.href + (to.search ? '&' : '?') + 'library';
+  const f = document.createElement('iframe'); f.allow = 'gamepad; fullscreen; autoplay; microphone'; f.title = title; const src = to.href + (to.search ? '&' : '?') + 'library';
+  // On a phone the game brings its own controls (games/shared/phonepad.js). For a game whose page does not load them yet, they are put in from here.
+  const phone = matchMedia('(pointer:coarse)').matches && Math.min(screen.width, screen.height) <= 500 || /iPhone|iPod|Android.*Mobile/.test(navigator.userAgent);
+  if (!phone) f.src = src; else fetch(to.href).then(r => r.ok ? r.text() : Promise.reject()).then(t => {
+    const own = (to.pathname.match(/\/games\/([^/]+)\/index\.html$/) || [])[1]; if (!own || /phonepad\.js/.test(t)) { f.src = src; return; }
+    const d = f.contentDocument, q = s => JSON.stringify(s).replace(/</g, '\\u003c'); d.open(); d.write('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><script>history.replaceState(null, "", ' + q(src) + ')<\/script><script src=' + q(new URL('phonepad.js', location.href).href) + ' data-game=' + q(own) + ' data-inject><\/script><script>if (!window.PhonePad) location.reload()<\/script></head><body></body></html>'); d.close();
+  }).catch(() => { f.src = src; });
+  // with the controller switched off, such a game still gets the small tab that turns it on again
+  if (phone) f.addEventListener('load', () => { try { const w = f.contentWindow, d = f.contentDocument, own = (w.location.pathname.match(/\/games\/([^/]+)\/index\.html$/) || [])[1]; if (!own || w.__phonepad || w.PhonePad) return; const s = d.createElement('script'); s.src = new URL('phonepad.js', location.href).href; s.dataset.game = own; s.dataset.tab = ''; d.head.append(s); } catch (e) { /* not ours */ } });
   // The library is open in another tab, so the record of play time is read again each time before it is written.
   let t = Date.now(), hush = 0, quiet = false, held = 0;
   const count = () => { const n = Date.now(); try { const log = JSON.parse(localStorage.getItem(KEY) || '{}'), r = log[id] || (log[id] = { secs: 0, runs: 1, last: 0, fav: false }); if (!document.hidden) r.secs += Math.min(10, (n - t) / 1000); r.last = n; localStorage.setItem(KEY, JSON.stringify(log)); } catch (e) { /* not kept */ } t = n; };
