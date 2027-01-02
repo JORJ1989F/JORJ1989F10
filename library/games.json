@@ -35281,7 +35281,7 @@
    "id": "playing-card-simulator",
    "title": "Playing Card Simulator",
    "path": "../../JORJ1989F01/games/playing-card-simulator/index.html",
-   "tagline": "A card table that looks real, with 333 games, 101 decks, a poker room with a live lobby and eight 3D slot machines.",
+   "tagline": "A card table that looks real, with 333 games, 111 decks, a poker room with a live lobby and eight 3D slot machines.",
    "kind": "game",
    "categories": [
     "Arcade and collections"
@@ -35387,7 +35387,7 @@
     "Board Games",
     "Simulation"
    ],
-   "version": "2.7",
+   "version": "2.8",
    "added": "2027-01-01",
    "updated": "2027-01-02",
    "input": [
@@ -35436,7 +35436,7 @@
     ]
    ],
    "about": [
-    "Pick up a deck and do what you like with it. Shuffle, riffle, fan, spread, build a card house or run a trick, with up to 20 decks on the table at once. There are 101 decks, each with its own faces and back, and 136 tables, from green felt to marble, leather and old planks.",
+    "Pick up a deck and do what you like with it. Shuffle, riffle, fan, spread, build a card house or run a trick, with up to 20 decks on the table at once. There are 111 decks, each with its own faces and back, and 136 tables, from green felt to marble, leather and old planks.",
     "Then sit down and play. More than three hundred games are laid out on the same table with real cards, clay chips, rolling dice and solid boards: 68 solitaires from Klondike, FreeCell and Spider to Penguin, Bisley and Gaps, gin rummy, hearts, blackjack, hold'em, roulette, keno, Yacht, Farkle, chess, checkers, Chinese checkers, Mancala, Nine Men's Morris, Hex and many more.",
     "Card games against computer players: Spades, Whist, Euchre, Mini Bridge, Oh Hell and more, with real cards on the table. In every one of them you can watch a whole game first: the computer plays your cards too and explains each move.",
     "Word games, math drills, quizzes, memory, reflex and arcade games lie on the same table as real objects: letter tiles and an ivory keyboard, a wall clock, a globe, a brass balance, a typewriter, a bomb with a burning fuse, moles in a lawn. Mahjong has 251 boards, and there are 27 puzzles from Sudoku and Minesweeper to Tower of Hanoi.",
@@ -35449,7 +35449,7 @@
     "333 games: 68 solitaires, card games, poker and casino, dice, board games, puzzles, word games, math, quizzes, memory, reflex and arcade games",
     "Lantern Street Card Room: cash games, blitz, sit and go and tournaments, with a lobby that never stands still",
     "Eight 3D slot machines with free spins and four climbing jackpots",
-    "101 decks with their own faces and backs",
+    "111 decks with their own faces and backs",
     "136 tables, and every game stands on one that suits it",
     "Up to 20 decks at once",
     "56 shuffles, spreads and flourishes, and card tricks",
@@ -35485,7 +35485,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The cards, tables, boards, pieces and sounds are made in code, with photographed wood, leather and stone from Poly Haven and ambientCG (CC0). 3D graphics by three.js (MIT). Lettering: Rokkitt, Limelight, Lobster and others under the SIL Open Font License.",
-   "readme": "A realistic 3D card table: 101 decks, 136 tables, card tricks, 333 games, and a play-money card room with poker tables, tournaments and slot machines"
+   "readme": "A realistic 3D card table: 111 decks, 136 tables, card tricks, 333 games, and a play-money card room with poker tables, tournaments and slot machines"
   },
   {
    "id": "ragtag-ruckus",
