@@ -2616,6 +2616,15 @@
       "readme": "A 4K platform fighting game with the characters of every game here: 2,015 fighters, 312 maps and 655 items",
       "added": "2027-01-01",
       "size": 12233020
+    },
+    {
+      "id": "hard-tide",
+      "name": "HARDTIDE",
+      "title": "Hard Tide",
+      "path": "../JORJ1989F36/games/hard-tide/index.html",
+      "readme": "Fight over a container pier in a realistic first-person shooter: three modes, four guns, sliding, climbing and smart bots, in low sun, noon or a storm",
+      "added": "2027-01-02",
+      "size": 19753619
     }
   ],
   "gone": [

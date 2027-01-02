@@ -1,0 +1,50 @@
+logo HARD / TIDE // Two crews, one pier
+code hdtide
+band #ff8a2b
+frame #6ed3e8
+deep #0d1417
+icon helmet
+save Your settings and chosen gun are kept in this browser. Matches start fresh each time.
+warn Contains muzzle flashes, explosions and camera shake. Camera shake and weapon bob can be turned down in Settings.
+= story Pier Nineteen
+The last ship was supposed to sail at noon. It is still there, and so are two crews who both say the cargo is theirs.
+Breakwater came in through the west gate. Ironkeel came in through the east. The harbour office stopped answering an hour ago.
+The tide turns in ten minutes. Until then, the pier belongs to whoever is standing on it.
+= quest Take the Pier
+fig 0
+Pick a mode, the weather, how good the other side is, and a gun. Then press Deploy.
+$ Start with the Breaker 5.56. It is steady at every distance while you learn the map.
+# Three Ways to Play
+| Mode | How to win |
+| Team deathmatch | First crew to 50 kills |
+| Hold the pier | Stand in the marked zone to score. It moves every minute. First to 150 |
+| Free for all | Everyone is hostile. First to 20 |
+A match lasts ten minutes at most.
+# Getting Around
+controls
+& Slide: Crouch while you are sprinting. You keep your speed and can shoot on the way.
+& Climb: Jump at a crate or barrier. From a crate you can reach a container roof.
+= part The Guns @4
+# Pick One
+fig 5 right
++ target Breaker 5.56: A carbine for any distance.
++ bolt Stevedore .45: Fast and quiet. Firing it does not show you on the other side's radar.
++ eye Longshore .338: One shot to the chest or head. Work the bolt between shots.
+Everyone also carries the Tally 9 pistol. Switching to it is quicker than reloading.
+# Kills in a Row
++ star Three: Sonar sweep. Every hostile shows on your radar for 14 seconds.
++ star Five: Mortar drop. Aim at a spot and five rounds land there.
+= part The Pier @
+fig 1
+# Three Lanes
+- Cold store: the warehouse to the north, with a walkway above the racks.
+- The yard: stacked containers and a flatbed truck. Three containers are open at both ends.
+- The quay: long views under the crane, and the harbour office with stairs to its roof.
+# The Weather
+fig 2 right
+Low sun throws long shadows. Clear noon is the easiest to see in. The storm hides movement and fills the yard with puddles.
+# If It Runs Slowly
+~ Leave Adapt resolution on.
+~ Set Detail to Medium or Low in Settings.
+~ Choose 1440p or 1080p.
+! The picture is drawn by your graphics card. On a computer without one it will be slow at any setting.

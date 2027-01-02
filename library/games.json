@@ -35657,6 +35657,213 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. The fighters come from his own games; the places, items, music and sounds are made in code. 3D graphics by three.js (MIT). Lettering: Bowlby One and Rubik, under the SIL Open Font License 1.1.",
    "readme": "A 4K platform fighting game with the characters of every game here: 2,015 fighters, 312 maps and 655 items"
+  },
+  {
+   "id": "hard-tide",
+   "title": "Hard Tide",
+   "path": "../../JORJ1989F36/games/hard-tide/index.html",
+   "manual": "manuals/books/hard-tide.txt",
+   "tagline": "Two crews. One pier. Nobody leaves until the tide turns.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy"
+   ],
+   "tags": [
+    "Shooter",
+    "First-Person",
+    "3D",
+    "Realistic",
+    "Arcade"
+   ],
+   "keywords": [
+    "fps",
+    "first-person shooter",
+    "shooter",
+    "gun",
+    "guns",
+    "multiplayer style",
+    "team deathmatch",
+    "deathmatch",
+    "free for all",
+    "zone",
+    "hardpoint",
+    "bots",
+    "6v6",
+    "modern",
+    "military",
+    "soldier",
+    "soldiers",
+    "carbine",
+    "rifle",
+    "smg",
+    "sniper",
+    "scope",
+    "pistol",
+    "grenade",
+    "mortar",
+    "sonar",
+    "radar",
+    "slide",
+    "sliding",
+    "climb",
+    "mantle",
+    "container",
+    "containers",
+    "port",
+    "pier",
+    "harbour",
+    "harbor",
+    "dock",
+    "warehouse",
+    "crane",
+    "rain",
+    "storm",
+    "sunset",
+    "wet",
+    "reflections",
+    "realistic",
+    "4k",
+    "3d",
+    "killstreak",
+    "headshot",
+    "controller",
+    "touch"
+   ],
+   "genres": [
+    "Action",
+    "Shooter"
+   ],
+   "version": "1.0",
+   "added": "2027-01-02",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../../JORJ1989F36/games/hard-tide/art/cover.jpg",
+   "spine": {
+    "bg": "#0d1417",
+    "ink": "#ff8a2b",
+    "font": "../../JORJ1989F36/games/hard-tide/assets/x900.woff2",
+    "size": 1.3
+   },
+   "hero": "../../JORJ1989F36/games/hard-tide/art/hero.jpg",
+   "shots": [
+    [
+     "../../JORJ1989F36/games/hard-tide/art/shot1.jpg",
+     "Opening fire across the west gate"
+    ],
+    [
+     "../../JORJ1989F36/games/hard-tide/art/shot2.jpg",
+     "Inside the cold store, light through the roof"
+    ],
+    [
+     "../../JORJ1989F36/games/hard-tide/art/shot3.jpg",
+     "Storm over the harbour office"
+    ],
+    [
+     "../../JORJ1989F36/games/hard-tide/art/shot4.jpg",
+     "Clear noon at the flatbed"
+    ],
+    [
+     "../../JORJ1989F36/games/hard-tide/art/shot5.jpg",
+     "A grenade lands by the open container"
+    ],
+    [
+     "../../JORJ1989F36/games/hard-tide/art/shot6.jpg",
+     "Pick a mode, the weather and a gun, then deploy"
+    ]
+   ],
+   "about": [
+    "A container pier at the end of the day. Breakwater holds the west gate, Ironkeel holds the east, and everything between them is steel, wet concrete and bad sight lines.",
+    "It plays like the fast modern shooters: sprint, slide, climb a crate, clear the roof line, reload, go again. Three lanes cross the map: a warehouse with a mezzanine, a yard stacked with containers, and the open quay under the crane.",
+    "Play a team match, hold the moving zone, or fight everyone at once. String kills together to call a sonar sweep or a mortar drop."
+   ],
+   "features": [
+    "Team deathmatch, Hold the pier and Free for all, 4 v 4 or 6 v 6, against bots with four levels of skill",
+    "Carbine, suppressed SMG, scoped bolt-action rifle and pistol, all made for this game",
+    "Sprint, slide, jump and climb, with container roofs to reach",
+    "Low sun, clear noon or a storm with rain on the puddles",
+    "Scanned surfaces, baked light, wet-ground reflections and light shafts through the warehouse",
+    "Soldiers that fall with real weight",
+    "Sonar sweep after 3 kills in a row, mortar drop after 5",
+    "Keyboard and mouse, controller, or touch",
+    "Picture up to 4K that adjusts itself to stay smooth"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Fire and aim",
+     "RT and LT",
+     "Left and right click"
+    ],
+    [
+     "Sprint",
+     "Left stick click",
+     "Shift"
+    ],
+    [
+     "Jump and climb",
+     "A",
+     "Space"
+    ],
+    [
+     "Crouch, or slide while sprinting",
+     "B",
+     "C or Ctrl"
+    ],
+    [
+     "Reload",
+     "X",
+     "R"
+    ],
+    [
+     "Switch weapon",
+     "Y",
+     "Q or wheel"
+    ],
+    [
+     "Grenade",
+     "RB",
+     "G"
+    ],
+    [
+     "Melee",
+     "Right stick click",
+     "V"
+    ],
+    [
+     "Sonar sweep",
+     "D-pad left",
+     "3"
+    ],
+    [
+     "Mortar drop",
+     "D-pad right",
+     "4"
+    ],
+    [
+     "Scores",
+     "View",
+     "Tab"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr 2027. Skies and ground: Poly Haven and ambientCG (CC0). Body shapes: MakeHuman (CC0). Walk and run motion: three.js sample soldier, by Mixamo. 3D graphics by three.js (MIT).",
+   "readme": "Fight over a container pier in a realistic first-person shooter: three modes, four guns, sliding, climbing and smart bots, in low sun, noon or a storm"
   }
  ]
 }
