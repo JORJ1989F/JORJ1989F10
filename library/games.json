@@ -35430,7 +35430,7 @@
    "id": "ragtag-ruckus",
    "title": "Ragtag Ruckus",
    "path": "../../JORJ1989F40/games/ragtag-ruckus/index.html",
-   "tagline": "Everybody from every game, in one big brawl: 2,552 fighters on 312 maps.",
+   "tagline": "Everybody from every game, in one big brawl: 2,015 fighters on 312 maps.",
    "kind": "game",
    "categories": [
     "Action and strategy"
@@ -35476,7 +35476,7 @@
     "Platform Fighter",
     "Party"
    ],
-   "version": "1.0",
+   "version": "1.1",
    "added": "2027-01-01",
    "updated": "2027-01-01",
    "input": [
@@ -35517,7 +35517,7 @@
     ],
     [
      "../../JORJ1989F40/games/ragtag-ruckus/art/shot7.jpg",
-     "2,552 fighters, grouped by game"
+     "2,015 fighters, grouped by game"
     ],
     [
      "../../JORJ1989F40/games/ragtag-ruckus/art/shot8.jpg",
@@ -35525,13 +35525,13 @@
     ]
    ],
    "about": [
-    "Everybody is here. Biscuit and the plush from Seamrippers, the postmen and bosses of Post, the Shardfolk robots, the crews of Hollow Woods, Lockdown and Threadbare, 25 brand new brick people and more: 2,552 fighters from 131 games and series, each with a set of moves that nobody else has.",
+    "Everybody is here. Biscuit and the plush from Seamrippers, the postmen and bosses of Post, the Shardfolk robots, the crews of Hollow Woods, Lockdown and Threadbare, 25 brand new brick people and more: 2,015 fighters from 131 games and series, each with a set of moves that nobody else has.",
     "Every hit adds fray. The more frayed somebody is, the further they fly, so knock them off any side of the screen to score. Jump, guard, dodge, grab, catch the edge, and fill the Ruckus bar for a finisher.",
     "There are 312 maps: two in the style of every game, and 50 tournament maps in ten layouts. Five items from each game drop into the fight, from yarn balls and frying pans to storm jars. The camera stays close and swings to ten special views when something big happens.",
     "Play Versus with up to four fighters, run the gauntlet of eight fights with a boss at the end, or try moves out in Training."
    ],
    "features": [
-    "2,552 fighters in 131 groups, with a search box",
+    "2,015 fighters in 131 groups, with a search box",
     "A move set of their own for every fighter",
     "312 maps, 50 of them for tournaments",
     "655 items, five from every game",
@@ -35595,7 +35595,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The fighters come from his own games; the places, items, music and sounds are made in code. 3D graphics by three.js (MIT). Lettering: Bowlby One and Rubik, under the SIL Open Font License 1.1.",
-   "readme": "A 4K platform fighting game with the characters of every game here: 2,552 fighters, 312 maps and 655 items"
+   "readme": "A 4K platform fighting game with the characters of every game here: 2,015 fighters, 312 maps and 655 items"
   }
  ]
 }
